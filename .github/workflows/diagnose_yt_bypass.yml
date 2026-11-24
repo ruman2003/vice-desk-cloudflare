@@ -1,0 +1,157 @@
+name: Diagnose YouTube Bypass Matrix
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test_client_warp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: viperadnan-git/setup-warp@v1
+        with:
+          mode: client
+          stack: ipv4
+      - name: Run Client WARP Diagnostics
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg nodejs curl unzip
+          sudo curl -fsSL https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -o /usr/local/bin/yt-dlp
+          sudo chmod a+rx /usr/local/bin/yt-dlp
+          pip install -q "yt-dlp[default,curl-cffi]"
+
+          curl -fsSL -o /tmp/bgutil-pot https://github.com/jim60105/bgutil-ytdlp-pot-provider-rs/releases/download/v0.8.1/bgutil-ytdlp-pot-provider-rs-linux-x86_64
+          chmod +x /tmp/bgutil-pot
+          mkdir -p ~/.config/yt-dlp/plugins
+          curl -fsSL -o /tmp/plugin.zip https://github.com/Brainicism/bgutil-ytdlp-pot-provider/releases/latest/download/bgutil-ytdlp-pot-provider.zip
+          unzip -q -o /tmp/plugin.zip -d ~/.config/yt-dlp/plugins
+
+          echo "=== TRACE INITIAL ==="
+          curl -sm8 https://cloudflare.com/cdn-cgi/trace | grep -E "^(ip|loc|warp)=" || true
+
+          probe_yt() {
+            local label="$1"
+            shift
+            local out rc
+            out=$("$@" 2>&1) && rc=0 || rc=$?
+            if [ $rc -eq 0 ]; then
+              echo "PASS [$label]: got $(echo "$out" | head -n1 | cut -c1-80)"
+            else
+              echo "FAIL [$label] (rc=$rc): $(echo "$out" | tr '\n' ' ' | tail -c 240)"
+            fi
+          }
+
+          echo "=== TEST 1: bgutil-pot STOPPED (no node, no pot) ==="
+          for vid in qSyo5d-dVzA E07OTlhncP0 mlguGHEeVO0 QjbepgVChIA irNhWMG560k; do
+            probe_yt "android|$vid" /usr/local/bin/yt-dlp -4 --no-warnings -g --extractor-args "youtube:player_client=android" -f "best[height<=720]/18/best" "https://www.youtube.com/watch?v=$vid"
+            probe_yt "default|$vid" /usr/local/bin/yt-dlp -4 --no-warnings -g -f "best[height<=720]/18/best" "https://www.youtube.com/watch?v=$vid"
+            probe_yt "tv_ac|$vid" /usr/local/bin/yt-dlp -4 --no-warnings -g --extractor-args "youtube:player_client=tv,android_creator" -f "best[height<=720]/18/best" "https://www.youtube.com/watch?v=$vid"
+            probe_yt "cffi|$vid" python3 -m yt_dlp -4 --no-warnings -g --impersonate chrome -f "best[height<=720]/18/best" "https://www.youtube.com/watch?v=$vid"
+          done
+
+          echo "=== TEST 2: Start bgutil-pot + test node + android ==="
+          /tmp/bgutil-pot server --host 127.0.0.1 --port 4416 &
+          POT_PID=$!
+          sleep 2
+          for vid in qSyo5d-dVzA E07OTlhncP0 QjbepgVChIA; do
+            probe_yt "pot+node+def|$vid" /usr/local/bin/yt-dlp -4 --no-warnings -g --js-runtimes "node:/usr/bin/node" --extractor-args "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416" -f "best[height<=720]/18/best" "https://www.youtube.com/watch?v=$vid"
+            probe_yt "pot+android|$vid" /usr/local/bin/yt-dlp -4 --no-warnings -g --extractor-args "youtube:player_client=android" --extractor-args "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416" -f "best[height<=720]/18/best" "https://www.youtube.com/watch?v=$vid"
+          done
+          kill $POT_PID 2>/dev/null || true
+
+          echo "=== TEST 3: Real 5s download test ==="
+          for vid in qSyo5d-dVzA E07OTlhncP0 QjbepgVChIA; do
+            rm -f /tmp/test_dl.mp4
+            if /usr/local/bin/yt-dlp -4 --no-warnings --extractor-args "youtube:player_client=android" -f "best[height<=720]/18/best" --download-sections "*00:01:00-00:01:05" --force-overwrites -o /tmp/test_dl.mp4 "https://www.youtube.com/watch?v=$vid"; then
+              echo "DL_SECTION PASS [$vid]: $(stat -c%s /tmp/test_dl.mp4) bytes"
+            else
+              echo "DL_SECTION FAIL [$vid]"
+            fi
+          done
+
+          echo "=== TEST 4: WARP IP Rotation Check ==="
+          sudo warp-cli --accept-tos disconnect || true
+          sudo warp-cli --accept-tos registration delete || true
+          sudo warp-cli --accept-tos registration new || true
+          sudo warp-cli --accept-tos connect || true
+          sleep 5
+          curl -sm8 https://cloudflare.com/cdn-cgi/trace | grep -E "^(ip|loc|warp)=" || true
+          probe_yt "rotated+android|qSyo5d-dVzA" /usr/local/bin/yt-dlp -4 --no-warnings -g --extractor-args "youtube:player_client=android" -f "best[height<=720]/18/best" "https://www.youtube.com/watch?v=qSyo5d-dVzA"
+          probe_yt "rotated+android|E07OTlhncP0" /usr/local/bin/yt-dlp -4 --no-warnings -g --extractor-args "youtube:player_client=android" -f "best[height<=720]/18/best" "https://www.youtube.com/watch?v=E07OTlhncP0"
+
+  test_wireproxy_http:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run Wireproxy HTTP WARP Diagnostics
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg curl
+          sudo curl -fsSL https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -o /usr/local/bin/yt-dlp
+          sudo chmod a+rx /usr/local/bin/yt-dlp
+          pip install -q cryptography "yt-dlp[default,curl-cffi]"
+
+          curl -fsSL -o /tmp/wireproxy.tar.gz https://github.com/whyvl/wireproxy/releases/latest/download/wireproxy_linux_amd64.tar.gz
+          tar -xzf /tmp/wireproxy.tar.gz -C /tmp wireproxy
+          sudo mv /tmp/wireproxy /usr/local/bin/wireproxy
+          sudo chmod +x /usr/local/bin/wireproxy
+
+          rm -f data/warp/wgcf-profile.conf
+          python3 scripts/setup_warp.py
+          /usr/local/bin/wireproxy -c data/warp/wgcf-profile.conf > /tmp/wireproxy.log 2>&1 &
+          WP_PID=$!
+          sleep 3
+
+          echo "=== HOST vs WIREPROXY TRACE ==="
+          curl -sm8 https://cloudflare.com/cdn-cgi/trace | grep -E "^(ip|loc|warp)=" || true
+          echo "--- via http://127.0.0.1:8080 ---"
+          curl -sm8 -x http://127.0.0.1:8080 https://cloudflare.com/cdn-cgi/trace | grep -E "^(ip|loc|warp)=" || tail -n 20 /tmp/wireproxy.log
+
+          probe_wp() {
+            local label="$1"
+            shift
+            local out rc
+            out=$("$@" 2>&1) && rc=0 || rc=$?
+            if [ $rc -eq 0 ]; then
+              echo "PASS [$label]: got $(echo "$out" | head -n1 | cut -c1-80)"
+            else
+              echo "FAIL [$label] (rc=$rc): $(echo "$out" | tr '\n' ' ' | tail -c 240)"
+            fi
+          }
+
+          for vid in qSyo5d-dVzA E07OTlhncP0 mlguGHEeVO0 QjbepgVChIA; do
+            probe_wp "wp+android|$vid" /usr/local/bin/yt-dlp --proxy http://127.0.0.1:8080 -4 --no-warnings -g --extractor-args "youtube:player_client=android" -f "best[height<=720]/18/best" "https://www.youtube.com/watch?v=$vid"
+            probe_wp "wp+default|$vid" /usr/local/bin/yt-dlp --proxy http://127.0.0.1:8080 -4 --no-warnings -g -f "best[height<=720]/18/best" "https://www.youtube.com/watch?v=$vid"
+          done
+
+          echo "=== WIREPROXY 5s DOWNLOAD VIA HTTP_PROXY + FFMPEG ==="
+          for vid in qSyo5d-dVzA E07OTlhncP0 QjbepgVChIA; do
+            rm -f /tmp/wp_dl.mp4
+            if HTTP_PROXY=http://127.0.0.1:8080 HTTPS_PROXY=http://127.0.0.1:8080 http_proxy=http://127.0.0.1:8080 https_proxy=http://127.0.0.1:8080 /usr/local/bin/yt-dlp --proxy http://127.0.0.1:8080 -4 --no-warnings --extractor-args "youtube:player_client=android" -f "best[height<=720]/18/best" --download-sections "*00:01:00-00:01:05" --force-overwrites -o /tmp/wp_dl.mp4 "https://www.youtube.com/watch?v=$vid"; then
+              echo "WP_DL_SECTION PASS [$vid]: $(stat -c%s /tmp/wp_dl.mp4) bytes"
+            else
+              echo "WP_DL_SECTION FAIL [$vid]"
+            fi
+          done
+          kill $WP_PID 2>/dev/null || true
+
+  test_wireguard_mode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: viperadnan-git/setup-warp@v1
+        with:
+          mode: wireguard
+          stack: ipv4
+      - name: Run WireGuard WARP Diagnostics
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg curl
+          sudo curl -fsSL https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -o /usr/local/bin/yt-dlp
+          sudo chmod a+rx /usr/local/bin/yt-dlp
+          curl -sm8 https://cloudflare.com/cdn-cgi/trace | grep -E "^(ip|loc|warp)=" || true
+          for vid in qSyo5d-dVzA E07OTlhncP0 mlguGHEeVO0 QjbepgVChIA; do
+            out=$(/usr/local/bin/yt-dlp -4 --no-warnings -g --extractor-args "youtube:player_client=android" -f "best[height<=720]/18/best" "https://www.youtube.com/watch?v=$vid" 2>&1) && echo "PASS [wg+android|$vid]" || echo "FAIL [wg+android|$vid]: $(echo "$out" | tr '\n' ' ' | tail -c 220)"
+          done
