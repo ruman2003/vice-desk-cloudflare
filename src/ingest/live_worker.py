@@ -208,30 +208,39 @@ class LiveIngestWorker:
 
         has_cookies = bool(temp_cookies and temp_cookies.exists() and temp_cookies.stat().st_size > 500)
 
-        # 3. Primary Method: Direct yt-dlp slice with visionos,ios,web and bgutil-pot (via Cloudflare WARP if active)
+        def _build_proxy_env(proxy_url: Optional[str]) -> Optional[Dict[str, str]]:
+            if proxy_url and proxy_url.startswith(("http://", "https://")):
+                env = os.environ.copy()
+                env["HTTP_PROXY"] = proxy_url
+                env["HTTPS_PROXY"] = proxy_url
+                env["http_proxy"] = proxy_url
+                env["https_proxy"] = proxy_url
+                return env
+            return None
+
+        # 3. Primary Method: Prefer verified local wireproxy HTTP WARP bridge if active, then direct + fallbacks
         if os.path.exists(self.ytdlp_bin) and (url.startswith("http://") or url.startswith("https://")):
             local_warp = [p for p in candidate_proxies if "127.0.0.1" in p]
             warp_proxy = local_warp[0] if local_warp else None
 
             # Primary strategies ladder:
-            # 1. Direct connection without cookies using android client (Golden Path: 100% bypasses bot check in 4 seconds)
-            # 2. Direct connection + verified cookies (if available)
-            # 3. WARP / external proxy fallbacks (if configured and active)
-            primary_strategies = [[]]
-            if has_cookies and temp_cookies:
-                primary_strategies.append(["--cookies", str(temp_cookies)])
+            # When wireproxy/WARP local bridge is running (CI/cloud), route through it FIRST so both yt-dlp and ffmpeg use clean WARP egress.
+            primary_strategies = []
             if warp_proxy:
                 primary_strategies.append(["--proxy", warp_proxy])
                 if has_cookies and temp_cookies:
                     primary_strategies.append(["--proxy", warp_proxy, "--cookies", str(temp_cookies)])
+            primary_strategies.append([])
+            if has_cookies and temp_cookies:
+                primary_strategies.append(["--cookies", str(temp_cookies)])
 
             for auth_args_primary in primary_strategies:
                 is_cookie = "--cookies" in auth_args_primary
-                is_proxy = "--proxy" in auth_args_primary
                 proxy_label = [auth_args_primary[i+1] for i, a in enumerate(auth_args_primary) if a == "--proxy"]
                 proxy_str = proxy_label[0] if proxy_label else "direct"
+                sub_env = _build_proxy_env(proxy_label[0] if proxy_label else None)
                 logger.info(f"[INGEST] Downloading stream footage [{section_range}] via yt-dlp ({proxy_str}, cookies={'yes' if is_cookie else 'no'})...")
-                
+
                 # Check if local bgutil-pot service on 4416 is actually listening
                 import socket
                 has_pot_srv = False
@@ -245,15 +254,17 @@ class LiveIngestWorker:
 
                 node_bin = shutil.which("node") or ("/usr/bin/node" if os.path.exists("/usr/bin/node") else None)
 
-                # Client strategy ladder: auto-negotiation (1080p HD), android (Nov 21 fast cookie-less bypass), tv+android_creator, ios+web
+                # Client strategy ladder: android cookie-less first (verified fast bypass via wireproxy/WARP), then auto-negotiation (1080p), tv+android_creator, ios+web
+                android_args = ["--extractor-args", "youtube:player_client=android"]
                 client_variants = [
+                    android_args,
                     [],
-                    ["--extractor-args", "youtube:player_client=android"],
                     ["--extractor-args", "youtube:player_client=tv,android_creator"],
                     ["--extractor-args", "youtube:player_client=ios,web"],
                 ]
 
                 for c_args in client_variants:
+                    is_android_only = (c_args == android_args)
                     cmd_cookie_direct = [
                         self.ytdlp_bin,
                         "-4",
@@ -267,10 +278,12 @@ class LiveIngestWorker:
                         "--no-playlist",
                         "--no-warnings",
                     ]
-                    if node_bin:
-                        cmd_cookie_direct.extend(["--js-runtimes", f"node:{node_bin}"])
-                    if has_pot_srv:
-                        cmd_cookie_direct.extend(["--extractor-args", "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416"])
+                    # Only attach JS runtime & bgutil PO-token provider to JS/web-capable clients; android uses direct API JSON cleanly
+                    if not is_android_only:
+                        if node_bin:
+                            cmd_cookie_direct.extend(["--js-runtimes", f"node:{node_bin}"])
+                        if has_pot_srv:
+                            cmd_cookie_direct.extend(["--extractor-args", "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416"])
                     cmd_cookie_direct.extend(c_args)
                     cmd_cookie_direct += auth_args_primary + [
                         "-o", str(target_file),
@@ -283,7 +296,10 @@ class LiveIngestWorker:
                                 wait = _YTDLP_MIN_INTERVAL_SEC - elapsed
                                 time.sleep(wait)
                             _ytdlp_last_call_time = time.monotonic()
-                            res_cookie = subprocess.run(cmd_cookie_direct, capture_output=True, text=True, errors="replace", timeout=120)
+                            run_kwargs: Dict[str, Any] = {"capture_output": True, "text": True, "errors": "replace", "timeout": 120}
+                            if sub_env is not None:
+                                run_kwargs["env"] = sub_env
+                            res_cookie = subprocess.run(cmd_cookie_direct, **run_kwargs)
 
                         actual_file = _find_actual_output(target_file)
                         if res_cookie.returncode == 0 and actual_file:
@@ -438,11 +454,12 @@ class LiveIngestWorker:
                         logger.warning(f"[INGEST][DIRECT] Direct download exception: {de}")
                         break
 
-            # 4. Fallback Method: yt-dlp -g + FFmpeg direct slice (supports WARP TUN direct or HTTP proxy; never pass socks5 to ffmpeg)
+            # 4. Fallback Method: yt-dlp -g + FFmpeg direct slice (supports HTTP proxy/wireproxy or direct; never pass socks5 to ffmpeg)
             http_candidates = [p for p in candidate_proxies if not p.startswith("socks5")]
-            fallback_proxies: List[Optional[str]] = http_candidates[:2] if http_candidates else [None]
+            fallback_proxies: List[Optional[str]] = (http_candidates[:2] + [None]) if http_candidates else [None]
             for current_proxy in fallback_proxies:
-                proxy_desc = current_proxy.split('@')[-1] if current_proxy else "direct/WARP"
+                proxy_desc = current_proxy.split('@')[-1] if current_proxy else "direct"
+                sub_env_fb = _build_proxy_env(current_proxy)
                 try:
                     logger.info(f"Fallback: Extracting live stream URLs for {url} [{start_str} +{duration_sec}s] via {proxy_desc}...")
                     cmd_g = [
@@ -465,7 +482,10 @@ class LiveIngestWorker:
                         if elapsed < _YTDLP_MIN_INTERVAL_SEC:
                             time.sleep(_YTDLP_MIN_INTERVAL_SEC - elapsed)
                         _ytdlp_last_call_time = time.monotonic()
-                        res_g = subprocess.run(cmd_g, capture_output=True, text=True, errors="replace", timeout=30)
+                        g_kwargs: Dict[str, Any] = {"capture_output": True, "text": True, "errors": "replace", "timeout": 30}
+                        if sub_env_fb is not None:
+                            g_kwargs["env"] = sub_env_fb
+                        res_g = subprocess.run(cmd_g, **g_kwargs)
 
                     if res_g.returncode == 0 and res_g.stdout.strip():
                         stream_urls = res_g.stdout.strip().splitlines()
@@ -513,7 +533,10 @@ class LiveIngestWorker:
                                 str(target_file),
                             ]
 
-                        res_ff = subprocess.run(cmd_ff, capture_output=True, text=True, timeout=120)
+                        ff_kwargs: Dict[str, Any] = {"capture_output": True, "text": True, "errors": "replace", "timeout": 120}
+                        if sub_env_fb is not None:
+                            ff_kwargs["env"] = sub_env_fb
+                        res_ff = subprocess.run(cmd_ff, **ff_kwargs)
                         actual_file = _find_actual_output(target_file)
                         if res_ff.returncode == 0 and actual_file:
                             try:
@@ -529,7 +552,9 @@ class LiveIngestWorker:
                                 logger.warning(f"Fallback probe error: {p_err}")
                                 actual_file.unlink(missing_ok=True)
                         else:
-                            logger.warning(f"Fallback FFmpeg direct slice failed (code {res_ff.returncode}) via {proxy_desc}")
+                            logger.warning(f"Fallback FFmpeg direct slice failed (code {res_ff.returncode}) via {proxy_desc}: {(res_ff.stderr or '')[-250:]}")
+                    else:
+                        logger.warning(f"Fallback -g extraction failed (code {res_g.returncode}) via {proxy_desc}: {(res_g.stderr or '')[-250:]}")
                 except Exception as eg:
                     logger.warning(f"Direct stream slice error: {eg}")
 

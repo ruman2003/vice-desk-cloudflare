@@ -186,10 +186,12 @@ def _pull_next_candidate(
     skipped_keys: Set[str],
     allow_scavenge: bool = True,
     attempted_ids: Optional[Set[str]] = None,
+    failed_urls: Optional[Set[str]] = None,
 ) -> Optional[Dict[str, Any]]:
     """Finds the next unique, non-duplicate scheduled event, scavenging YouTube if backlog is empty."""
     scavenged_once = False
     attempted_ids = attempted_ids if attempted_ids is not None else set()
+    failed_urls = failed_urls if failed_urls is not None else set()
     for _ in range(30):
         ev = _next_ledger_event(ledger, attempted_ids)
         if not ev:
@@ -208,6 +210,11 @@ def _pull_next_candidate(
         ev_id = ev.get("id")
         if ev_id:
             attempted_ids.add(ev_id)
+
+        # Skip alternate timestamps of a URL that already failed ingest in this session without marking them FAILED
+        ev_url = ev.get("stream_url") or ""
+        if ev_url and ev_url in failed_urls:
+            continue
 
         item_key = f"{ev.get('creator')}:{ev.get('stream_url')}:{ev.get('section_range', '')}"
         if item_key in skipped_keys:
@@ -238,6 +245,7 @@ def run_single_cycle(
     skipped_keys: Optional[Set[str]] = None,
     allow_scavenge: bool = True,
     attempted_ids: Optional[Set[str]] = None,
+    failed_urls: Optional[Set[str]] = None,
 ) -> dict:
     """Executes a single end-to-end viral moment publish cycle."""
     init_db()
@@ -246,6 +254,7 @@ def run_single_cycle(
     ig_publisher = ig_publisher or InstagramPublisher()
     skipped_keys = skipped_keys if skipped_keys is not None else set()
     attempted_ids = attempted_ids if attempted_ids is not None else set()
+    failed_urls = failed_urls if failed_urls is not None else set()
 
     # Step 1: Pick Next Non-Duplicate Event from Ledger (or Scavenger)
     ev = _pull_next_candidate(
@@ -254,6 +263,7 @@ def run_single_cycle(
         skipped_keys,
         allow_scavenge=allow_scavenge,
         attempted_ids=attempted_ids,
+        failed_urls=failed_urls,
     )
     if not ev:
         logger.warning("[CYCLE] No unposted events available in ledger or scavenger.")
@@ -297,7 +307,7 @@ def run_single_cycle(
         logger.error("[CYCLE] Video render failed: %s", e, exc_info=True)
         if event_id:
             ledger.update_event_status(event_id, "FAILED", None)
-        return {"status": "FAILED", "error": str(e)}
+        return {"status": "FAILED", "error": str(e), "stream_url": url}
 
     video_path = render_res.get("output_path")
     if not video_path or not Path(video_path).exists() or not render_res.get("qc_passed", False):
@@ -307,7 +317,7 @@ def run_single_cycle(
             ledger.update_event_status(event_id, "FAILED", None)
         if video_path and Path(video_path).exists():
             Path(video_path).unlink(missing_ok=True)
-        return {"status": "FAILED", "error": err_reason}
+        return {"status": "FAILED", "error": err_reason, "stream_url": url}
 
     logger.info("[CYCLE] ✅ Rendered 1080p 60FPS Video: %s", video_path)
 
@@ -447,6 +457,7 @@ def main():
         quota_paused = False
         skipped_keys: Set[str] = set()
         attempted_ids: Set[str] = set()
+        failed_urls: Set[str] = set()
         max_attempts = max(3, args.count * 3)
         attempt = 0
 
@@ -461,6 +472,7 @@ def main():
                     worker=worker,
                     skipped_keys=skipped_keys,
                     attempted_ids=attempted_ids,
+                    failed_urls=failed_urls,
                 )
                 status = res.get("status")
                 if status == "COMPLETED":
@@ -470,6 +482,8 @@ def main():
                     break
                 elif status == "NO_CANDIDATE":
                     break
+                elif status == "FAILED" and res.get("stream_url"):
+                    failed_urls.add(res["stream_url"])
         finally:
             ledger.export_state(LEDGER_STATE_PATH)
 

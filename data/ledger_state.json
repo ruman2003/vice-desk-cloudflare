@@ -21,9 +21,9 @@
       "section_range": "*00:22:15-00:23:25",
       "viral_hook": "SPEED FIRST REACTION TO LUCIA IN GTA 6 🤯🔥",
       "priority": 99,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "_consecutive_failures": 1
+        "_consecutive_failures": 0
       }
     },
     {
@@ -35,9 +35,9 @@
       "section_range": "*01:15:30-01:16:40",
       "viral_hook": "SPEED GETS 5-STAR SWAT WANTED LEVEL IN GTA 6 💀🚨",
       "priority": 100,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "_consecutive_failures": 1
+        "_consecutive_failures": 0
       }
     },
     {
@@ -49,9 +49,9 @@
       "section_range": "*02:40:10-02:41:20",
       "viral_hook": "SPEED FORGOT HIS PARACHUTE IN GTA 6 💀🪂",
       "priority": 97,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "_consecutive_failures": 1
+        "_consecutive_failures": 0
       }
     },
     {

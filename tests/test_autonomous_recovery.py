@@ -136,3 +136,57 @@ def test_transcription_extracts_valid_wav_audio(sample_video, tmp_path):
     ok = eng.extract_audio_slice(sample_video, 0.5, 2.0, str(out_wav))
     assert ok is True
     assert out_wav.exists() and out_wav.stat().st_size > 1000
+
+
+def test_run_cycle_skips_same_failed_url_on_retry():
+    """When one video URL fails ingest, the next attempt in the same session moves to another URL without burning retries."""
+    from scripts.run_autonomous_cycle import _pull_next_candidate
+    ledger = FirstTimeLedger()
+    ig = InstagramPublisher(access_token="", account_id="123", dry_run=True)
+
+    failed_url = "https://www.youtube.com/watch?v=qSyo5d-dVzA"
+    ev = _pull_next_candidate(
+        ledger,
+        ig,
+        skipped_keys=set(),
+        allow_scavenge=False,
+        attempted_ids=set(),
+        failed_urls={failed_url},
+    )
+    assert ev is not None
+    assert ev["stream_url"] != failed_url
+
+
+def test_live_worker_prefers_wireproxy_http_with_android_client(monkeypatch, tmp_path):
+    """When wireproxy HTTP bridge (127.0.0.1:8080) is active, yt-dlp runs android first with HTTP_PROXY set."""
+    from pathlib import Path
+    from src.ingest.live_worker import LiveIngestWorker
+
+    worker = LiveIngestWorker()
+    worker.ytdlp_bin = "yt-dlp"
+    captured = []
+
+    def fake_run(cmd, **kwargs):
+        captured.append((cmd, kwargs.get("env")))
+        out_path = Path(cmd[cmd.index("-o") + 1])
+        out_path.write_bytes(b"0" * 600_000)
+
+        class Res:
+            returncode = 0
+            stdout = ""
+            stderr = ""
+
+        return Res()
+
+    monkeypatch.setattr("os.path.exists", lambda p: True if p == "yt-dlp" else False)
+    monkeypatch.setattr("src.ingest.live_worker.get_candidate_proxies", lambda: ["http://127.0.0.1:8080"])
+    monkeypatch.setattr("subprocess.run", fake_run)
+    monkeypatch.setattr(worker.probe, "probe", lambda p: {"has_video": True, "duration_ms": 60_000})
+
+    res = worker.fetch_stream_sample("https://www.youtube.com/watch?v=E07OTlhncP0", tmp_path, "*00:02:10-00:03:20")
+    assert res.exists()
+    cmd0, env0 = captured[0]
+    assert "--proxy" in cmd0 and "http://127.0.0.1:8080" in cmd0
+    assert "youtube:player_client=android" in cmd0
+    assert "--js-runtimes" not in cmd0
+    assert env0 is not None and env0.get("HTTP_PROXY") == "http://127.0.0.1:8080"

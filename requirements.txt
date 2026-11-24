@@ -10,3 +10,4 @@ yt-dlp>=2024.0.0
 pytest>=8.0.0
 click>=8.0.0
 jsonschema>=4.20.0
+cryptography>=42.0.0
