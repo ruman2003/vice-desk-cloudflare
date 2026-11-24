@@ -13,6 +13,20 @@
       "metadata_json": {}
     },
     {
+      "headline": "IShowSpeed & Kai Cenat Race To $1 Million Live In GTA 6",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_KAI_LIVE_MILLION",
+      "stream_url": "https://www.youtube.com/watch?v=91c96JtcIFg",
+      "stream_timestamp_offset": "LIVE",
+      "section_range": "LIVE:65",
+      "viral_hook": "SPEED x KAI CENAT LIVE $1M GTA 6 RACE 🔴🔥",
+      "priority": 99,
+      "status": "FAILED",
+      "metadata_json": {
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "IShowSpeed Gets 5 Stars In 30 Seconds In Vice City & Barks At SWAT",
       "creator": "IShowSpeed",
       "event_category": "SPEED_COP_CHASE",
@@ -24,6 +38,20 @@
       "status": "PUBLISHED",
       "metadata_json": {
         "media_id": "18117506438136679"
+      }
+    },
+    {
+      "headline": "IShowSpeed Wrecks Supercars Across Vice City Bridge In 38M View Stream",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_38M_FIRST_DRIVE",
+      "stream_url": "https://www.youtube.com/watch?v=hwSg39yIBGU",
+      "stream_timestamp_offset": "00:45:10",
+      "section_range": "*00:45:10-00:46:20",
+      "viral_hook": "SPEED LOST CONTROL IN VICE CITY (38M VIEWS) 🤯🚨",
+      "priority": 98,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "media_id": "18162498085514159"
       }
     },
     {
