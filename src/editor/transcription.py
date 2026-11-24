@@ -71,7 +71,12 @@ class GroqTranscriptionEngine:
             logger.warning("[TRANSCRIPTION] FFmpeg audio extraction failed: %s", e)
             return False
 
-    def transcribe_audio_file(self, audio_path: str, language: Optional[str] = None) -> Dict[str, Any]:
+    def transcribe_audio_file(
+        self,
+        audio_path: str,
+        language: Optional[str] = None,
+        duration_ms: int = 40000,
+    ) -> Dict[str, Any]:
         """
         Sends audio file to Cloudflare Workers AI Whisper (@cf/openai/whisper) or Groq Whisper API
         and returns words with exact timestamps.
@@ -83,7 +88,7 @@ class GroqTranscriptionEngine:
         # Priority 1: Cloudflare Workers AI Whisper (100% Free under 10k daily neurons)
         if cloudflare_ai.is_configured:
             try:
-                cf_res = cloudflare_ai.transcribe_audio(audio_path)
+                cf_res = cloudflare_ai.transcribe_audio(audio_path, duration_ms=duration_ms)
                 if cf_res.get("text"):
                     words = cf_res.get("words", [])
                     has_devanagari = any(
@@ -264,12 +269,16 @@ class GroqTranscriptionEngine:
         duration_sec: float,
         language: Optional[str] = None,
     ) -> Dict[str, Any]:
-        """Convenience method: extracts slice audio, transcribes, and cleans up."""
-        temp_audio = Path(settings.media_dir) / "temp" / f"audio_{uuid.uuid4().hex[:8]}.m4a"
+        """Convenience method: extracts slice WAV audio, transcribes, and cleans up."""
+        temp_audio = Path(settings.media_dir) / "temp" / f"audio_{uuid.uuid4().hex[:8]}.wav"
         try:
             ok = self.extract_audio_slice(video_path, start_sec, duration_sec, str(temp_audio))
             if not ok:
                 return {"text": "", "words": []}
-            return self.transcribe_audio_file(str(temp_audio), language=language)
+            return self.transcribe_audio_file(
+                str(temp_audio),
+                language=language,
+                duration_ms=int(duration_sec * 1000),
+            )
         finally:
             temp_audio.unlink(missing_ok=True)

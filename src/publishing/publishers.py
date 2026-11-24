@@ -434,7 +434,7 @@ class InstagramPublisher:
                     status_code = data.get("status_code", "").upper()
                     if status_code == "FINISHED":
                         return "FINISHED"
-                    elif status_code == "ERROR":
+                    elif status_code in ("ERROR", "EXPIRED"):
                         raise PublishingError(f"Meta container processing failed: {data}")
                     elif status_code in ("IN_PROGRESS", ""):
                         time.sleep(delay_sec)

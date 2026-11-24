@@ -2,8 +2,8 @@ name: 24/7 Autonomous GTA 6 Reel Publisher
 
 on:
   schedule:
-    # Runs every hour at minute 15 and 45 (or customize frequency)
-    - cron: '15,45 * * * *'
+    # Off-peak minutes to avoid top-of-hour/:15/:45 GitHub cron queue delays (48 runs/day, under Meta 50/day cap)
+    - cron: '11,41 * * * *'
   workflow_dispatch:
     inputs:
       reels_count:
@@ -33,17 +33,27 @@ jobs:
       - name: Check out Repository
         uses: actions/checkout@v4
 
+      - name: Set up Cloudflare WARP (System-Wide IPv4 Tunnel)
+        uses: viperadnan-git/setup-warp@v1
+        with:
+          mode: client
+          stack: ipv4
+
       - name: Set up Python 3.13
         uses: actions/setup-python@v5
         with:
           python-version: '3.13'
           cache: 'pip'
 
-      - name: Install System Binaries (FFmpeg, Fonts, PO Token Provider, Node.js, Cloudflare WARP)
+      - name: Install System Binaries (FFmpeg, Fonts, PO Token Provider, Node.js, yt-dlp)
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-liberation fonts-dejavu-core fontconfig curl unzip nodejs lsb-release gpg
+          sudo apt-get install -y ffmpeg libass-dev fonts-liberation fonts-dejavu-core fontconfig curl unzip nodejs
           sudo fc-cache -f -v
+          # Install latest standalone yt-dlp binary
+          sudo curl -fsSL https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -o /usr/local/bin/yt-dlp
+          sudo chmod a+rx /usr/local/bin/yt-dlp
+          /usr/local/bin/yt-dlp --version
           # Install bgutil-pot for YouTube PO Token extraction
           curl -fsSL -o /tmp/bgutil-pot https://github.com/jim60105/bgutil-ytdlp-pot-provider-rs/releases/download/v0.8.1/bgutil-pot-linux-x86_64
           chmod +x /tmp/bgutil-pot
@@ -53,16 +63,9 @@ jobs:
           curl -fsSL -o /tmp/plugin.zip https://github.com/jim60105/bgutil-ytdlp-pot-provider-rs/releases/download/v0.8.1/bgutil-ytdlp-pot-provider-rs.zip
           unzip -o /tmp/plugin.zip -d ~/.config/yt-dlp/plugins/ || true
           rm -f /tmp/plugin.zip
-          # Install and start free Cloudflare WARP bridge to bypass datacenter IP block
-          curl -fsSL https://pkg.cloudflareclient.com/pubkey.gpg | sudo gpg --yes --dearmor --output /usr/share/keyrings/cloudflare-warp-archive-keyring.gpg
-          echo "deb [signed-by=/usr/share/keyrings/cloudflare-warp-archive-keyring.gpg] https://pkg.cloudflareclient.com/ $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/cloudflare-client.list
-          sudo apt-get update && sudo apt-get install -y cloudflare-warp || true
-          warp-cli --accept-tos registration new || true
-          warp-cli --accept-tos mode proxy || true
-          warp-cli --accept-tos proxy port 1080 || true
-          warp-cli --accept-tos connect || true
-          sleep 8
-          warp-cli --accept-tos status || true
+          # Verify WARP egress
+          curl -fsSL --max-time 8 https://cloudflare.com/cdn-cgi/trace | grep -E "^(ip|warp|loc)=" || true
+
       - name: Install Python Dependencies
         run: |
           python -m pip install --upgrade pip
@@ -95,8 +98,6 @@ jobs:
           R2_PUBLIC_DOMAIN: ${{ secrets.R2_PUBLIC_DOMAIN }}
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID || '17841467596649798' }}
-          ENABLE_WARP_PROXY: '1'
-          ENABLE_WEBSHARE_FALLBACK: '1'
         run: |
           python scripts/run_autonomous_cycle.py --audit-only
 
@@ -114,21 +115,21 @@ jobs:
           R2_PUBLIC_DOMAIN: ${{ secrets.R2_PUBLIC_DOMAIN }}
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID || '17841467596649798' }}
-          ENABLE_WARP_PROXY: '1'
-          ENABLE_WEBSHARE_FALLBACK: '1'
         run: |
           COUNT=${{ inputs.reels_count || '1' }}
           python scripts/run_autonomous_cycle.py --count "$COUNT"
 
-      - name: Commit & Persist Updated Ledger
+      - name: Clean Temporary Media & Persist Updated Ledger
         if: always()
         run: |
+          rm -rf data/media/ingest/* data/rendered/*.mp4 data/rendered/*.ass data/temp/* data/youtube_cookies.txt /tmp/youtube_cookies.txt || true
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/platform.db* || true
+          git add data/ledger_state.json || true
           if git diff --staged --quiet; then
             echo "No ledger state changes to commit."
           else
             git commit -m "chore(ledger): update autonomous publish records [skip ci]"
+            git pull --rebase origin main || true
             git push origin main || true
           fi

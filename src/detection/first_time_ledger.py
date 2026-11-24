@@ -5,7 +5,7 @@ first supercar top-speed test, first strip club visit, etc.) to ensure high-inte
 historic moments are prioritized, published once, and never duplicated.
 """
 import logging
-from typing import List, Dict, Any, Optional
+from typing import List, Dict, Any, Optional, Set
 from datetime import datetime, timezone, timedelta
 from src.db.database import get_db_session, init_db
 from src.db.models import FirstTimeEvent
@@ -331,8 +331,6 @@ class FirstTimeLedger:
                         ev.priority = item["priority"]
                     if item.get("already_published"):
                         ev.status = "PUBLISHED"
-                    elif ev.status == "FAILED":
-                        ev.status = "SCHEDULED"
                 else:
                     status = "PUBLISHED" if item.get("already_published") else "SCHEDULED"
                     ev = FirstTimeEvent(
@@ -410,12 +408,13 @@ class FirstTimeLedger:
 
     MAX_CONSECUTIVE_FAILURES = 5  # After this many failures, event goes to FAILED_PERMANENT
 
-    def get_next_scheduled_event(self) -> Optional[Dict[str, Any]]:
+    def get_next_scheduled_event(self, exclude_ids: Optional[Set[str]] = None) -> Optional[Dict[str, Any]]:
         """Pulls the highest-priority SCHEDULED event from the database.
         Atomically transitions the event to PROCESSING to prevent duplicate worker pickup.
         Automatically retries failed events ONLY if failure count < MAX_CONSECUTIVE_FAILURES.
         Guarantees already published events are never picked up.
         CIRCUIT BREAKER: Events that fail 5+ times consecutively are permanently parked."""
+        skip_ids = exclude_ids or set()
         with get_db_session() as session:
             # Self-healing: Unstick stale PROCESSING events where processing started > 15 minutes ago
             try:
@@ -448,6 +447,8 @@ class FirstTimeLedger:
 
             candidates = session.query(FirstTimeEvent).filter_by(status="SCHEDULED").order_by(FirstTimeEvent.priority.desc(), FirstTimeEvent.created_at_utc.asc()).all()
             for cand in candidates:
+                if cand.id in skip_ids:
+                    continue
                 # If already published has media_id in metadata, mark published and skip
                 if cand.metadata_json and cand.metadata_json.get("media_id"):
                     cand.status = "PUBLISHED"
@@ -482,6 +483,8 @@ class FirstTimeLedger:
                 FirstTimeEvent.status == "FAILED"
             ).order_by(FirstTimeEvent.priority.desc(), FirstTimeEvent.created_at_utc.asc()).all()
             for cand in failed_candidates:
+                if cand.id in skip_ids:
+                    continue
                 if cand.metadata_json and cand.metadata_json.get("media_id"):
                     cand.status = "PUBLISHED"
                     continue
@@ -516,8 +519,14 @@ class FirstTimeLedger:
                 }
         return None
 
-    def update_event_status(self, event_id: str, status: str, clip_path: Optional[str] = None):
-        """Updates event status in database (e.g. RENDERED, PUBLISHED).
+    def update_event_status(
+        self,
+        event_id: str,
+        status: str,
+        clip_path: Optional[str] = None,
+        extra_metadata: Optional[Dict[str, Any]] = None,
+    ):
+        """Updates event status in database (e.g. RENDERED, PUBLISHED, SKIPPED_DEDUP).
         Tracks consecutive failures for the circuit breaker."""
         with get_db_session() as session:
             ev = session.query(FirstTimeEvent).filter_by(id=event_id).first()
@@ -525,16 +534,108 @@ class FirstTimeLedger:
                 ev.status = status
                 if clip_path:
                     ev.rendered_clip_path = clip_path
-                # Track consecutive failures for circuit breaker
                 meta = dict(ev.metadata_json or {})
+                if extra_metadata:
+                    meta.update(extra_metadata)
                 if status == "FAILED":
                     meta["_consecutive_failures"] = meta.get("_consecutive_failures", 0) + 1
                     ev.metadata_json = meta
                     fail_count = meta["_consecutive_failures"]
                     logger.info(f"[FIRST_TIME_LEDGER] Event {event_id} failed (attempt #{fail_count}). Circuit breaker triggers at {self.MAX_CONSECUTIVE_FAILURES}.")
-                elif status == "PUBLISHED":
-                    # Reset failure counter on success
+                elif status in ("PUBLISHED", "SKIPPED_DEDUP"):
                     meta.pop("_consecutive_failures", None)
                     meta.pop("_perm_failed", None)
                     ev.metadata_json = meta
+                elif extra_metadata:
+                    ev.metadata_json = meta
                 logger.info(f"[FIRST_TIME_LEDGER] Event {event_id} status updated to {status}")
+
+    def import_state(self, state_path) -> int:
+        """Restores persisted publish/failure/discovery state from JSON ledger across CI runs."""
+        import json
+        from pathlib import Path
+        p = Path(state_path)
+        if not p.exists():
+            return 0
+        try:
+            payload = json.loads(p.read_text(encoding="utf-8"))
+        except Exception as exc:
+            logger.warning(f"[FIRST_TIME_LEDGER] Failed to read state file {p}: {exc}")
+            return 0
+
+        entries = payload.get("events", []) if isinstance(payload, dict) else []
+        restored = 0
+        with get_db_session() as session:
+            by_headline = {e.headline: e for e in session.query(FirstTimeEvent).all()}
+            for rec in entries:
+                hl = rec.get("headline")
+                if not hl:
+                    continue
+                status = rec.get("status", "SCHEDULED")
+                meta = dict(rec.get("metadata_json") or {})
+                if hl in by_headline:
+                    ev = by_headline[hl]
+                    # Only apply non-default or failure/publish metadata so catalog defaults still work
+                    if status in ("PUBLISHED", "FAILED", "FAILED_PERMANENT", "SKIPPED_DEDUP"):
+                        ev.status = status
+                    existing_meta = dict(ev.metadata_json or {})
+                    for k in ("_consecutive_failures", "_perm_failed", "media_id", "permalink"):
+                        if k in meta:
+                            existing_meta[k] = meta[k]
+                    ev.metadata_json = existing_meta
+                    restored += 1
+                else:
+                    # Restore scavenger-discovered event
+                    ev = FirstTimeEvent(
+                        creator=rec.get("creator", "Streamer"),
+                        event_category=rec.get("event_category", "AUTONOMOUS_DISCOVERY"),
+                        headline=hl,
+                        stream_url=rec.get("stream_url", ""),
+                        stream_timestamp_offset=rec.get("stream_timestamp_offset", "00:05:00"),
+                        section_range=rec.get("section_range", "*00:05:00-00:06:05"),
+                        viral_hook=rec.get("viral_hook"),
+                        priority=rec.get("priority", 10),
+                        metadata_json=meta,
+                        status=status if status != "PROCESSING" else "SCHEDULED",
+                    )
+                    session.add(ev)
+                    by_headline[hl] = ev
+                    restored += 1
+        logger.info(f"[FIRST_TIME_LEDGER] Imported {restored} persisted state entries from {p}")
+        return restored
+
+    def export_state(self, state_path) -> int:
+        """Exports publish/failure/scavenger state to JSON so GitHub Actions persists history without binary DB churn."""
+        import json
+        from pathlib import Path
+        p = Path(state_path)
+        p.parent.mkdir(parents=True, exist_ok=True)
+        seeded_headlines = {e["headline"] for e in SEEDED_FIRST_TIME_EVENTS}
+        records = []
+        with get_db_session() as session:
+            events = session.query(FirstTimeEvent).order_by(FirstTimeEvent.headline.asc()).all()
+            for ev in events:
+                meta = dict(ev.metadata_json or {})
+                # Normalize PROCESSING back to SCHEDULED if a run crashed mid-flight
+                out_status = "SCHEDULED" if ev.status == "PROCESSING" else ev.status
+                is_discovered = ev.headline not in seeded_headlines
+                is_non_default = out_status in ("PUBLISHED", "FAILED", "FAILED_PERMANENT", "SKIPPED_DEDUP")
+                if not is_discovered and not is_non_default:
+                    continue
+                rec = {
+                    "headline": ev.headline,
+                    "creator": ev.creator,
+                    "event_category": ev.event_category,
+                    "stream_url": ev.stream_url,
+                    "stream_timestamp_offset": ev.stream_timestamp_offset,
+                    "section_range": ev.section_range,
+                    "viral_hook": ev.viral_hook,
+                    "priority": ev.priority,
+                    "status": out_status,
+                    "metadata_json": meta if is_discovered else {
+                        k: meta[k] for k in ("_consecutive_failures", "_perm_failed", "media_id", "permalink") if k in meta
+                    },
+                }
+                records.append(rec)
+        p.write_text(json.dumps({"events": records}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        return len(records)

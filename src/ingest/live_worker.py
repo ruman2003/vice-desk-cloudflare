@@ -245,12 +245,12 @@ class LiveIngestWorker:
 
                 node_bin = shutil.which("node") or ("/usr/bin/node" if os.path.exists("/usr/bin/node") else None)
 
-                # Client strategy ladder: auto-negotiation (visionos/ios/web), ios+web, tv+android_creator, android
+                # Client strategy ladder: auto-negotiation (1080p HD), android (Nov 21 fast cookie-less bypass), tv+android_creator, ios+web
                 client_variants = [
                     [],
-                    ["--extractor-args", "youtube:player_client=ios,web"],
-                    ["--extractor-args", "youtube:player_client=tv,android_creator"],
                     ["--extractor-args", "youtube:player_client=android"],
+                    ["--extractor-args", "youtube:player_client=tv,android_creator"],
+                    ["--extractor-args", "youtube:player_client=ios,web"],
                 ]
 
                 for c_args in client_variants:
@@ -383,11 +383,17 @@ class LiveIngestWorker:
                             if _proxy_is_dead(stderr_out):
                                 dead_proxy_count += 1
                                 logger.warning(f"[INGEST] Proxy #{p_idx+1} is dead (402/ConnErr). Dead count: {dead_proxy_count}/{len(candidate_proxies[:4])}")
+                                if "402 payment required" in stderr_out.lower() and dead_proxy_count >= 2:
+                                    logger.warning("[INGEST] Multiple Webshare 402 responses — aborting remaining proxy retries.")
+                                    break
                             # Break to next proxy
                             break
                     except Exception as en:
                         logger.warning(f"[INGEST] yt-dlp slice error on proxy {current_proxy.split('@')[-1]}: {en}")
                         break
+
+                if dead_proxy_count >= 2:
+                    break
 
             # 3b. ALL-PROXY-DEAD FALLBACK: If all proxies returned 402, try direct (Railway's own IP)
             # Railway IPs are US datacenter — YouTube allows them without proxy for non-geo-restricted content
@@ -432,22 +438,28 @@ class LiveIngestWorker:
                         logger.warning(f"[INGEST][DIRECT] Direct download exception: {de}")
                         break
 
-            # 4. Fallback Method: yt-dlp -g + FFmpeg direct slice with residential proxy
-            for current_proxy in candidate_proxies[:2]:
+            # 4. Fallback Method: yt-dlp -g + FFmpeg direct slice (supports WARP TUN direct or HTTP proxy; never pass socks5 to ffmpeg)
+            http_candidates = [p for p in candidate_proxies if not p.startswith("socks5")]
+            fallback_proxies: List[Optional[str]] = http_candidates[:2] if http_candidates else [None]
+            for current_proxy in fallback_proxies:
+                proxy_desc = current_proxy.split('@')[-1] if current_proxy else "direct/WARP"
                 try:
-                    logger.info(f"Fallback: Extracting live stream URLs for {url} [{start_str} +{duration_sec}s] via proxy {current_proxy.split('@')[-1]}...")
+                    logger.info(f"Fallback: Extracting live stream URLs for {url} [{start_str} +{duration_sec}s] via {proxy_desc}...")
                     cmd_g = [
                         self.ytdlp_bin,
                         "-4",
                         "--extractor-args", "youtube:player_client=android",
-                        "--proxy", current_proxy,
+                    ]
+                    if current_proxy:
+                        cmd_g.extend(["--proxy", current_proxy])
+                    cmd_g.extend([
                         "--sleep-interval", "2",
                         "--max-sleep-interval", "5",
                         "-g",
                         "-f", "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best/18/bestvideo*",
                         "--no-warnings",
                         url,
-                    ]
+                    ])
                     with _ytdlp_global_lock:
                         elapsed = time.monotonic() - _ytdlp_last_call_time
                         if elapsed < _YTDLP_MIN_INTERVAL_SEC:
@@ -457,12 +469,13 @@ class LiveIngestWorker:
 
                     if res_g.returncode == 0 and res_g.stdout.strip():
                         stream_urls = res_g.stdout.strip().splitlines()
+                        proxy_ff_args = ["-http_proxy", current_proxy] if current_proxy else []
                         if len(stream_urls) >= 2:
                             v_url, a_url = stream_urls[0], stream_urls[1]
                             cmd_ff = [
                                 self.ffmpeg_bin, "-y",
                                 "-threads", "2",
-                                "-http_proxy", current_proxy,
+                            ] + proxy_ff_args + [
                                 "-protocol_whitelist", "file,http,https,tcp,tls",
                                 "-reconnect", "1",
                                 "-reconnect_at_eof", "1",
@@ -471,7 +484,7 @@ class LiveIngestWorker:
                                 "-user_agent", ua,
                                 "-ss", start_str,
                                 "-i", v_url,
-                                "-http_proxy", current_proxy,
+                            ] + proxy_ff_args + [
                                 "-protocol_whitelist", "file,http,https,tcp,tls",
                                 "-user_agent", ua,
                                 "-ss", start_str,
@@ -486,7 +499,7 @@ class LiveIngestWorker:
                             cmd_ff = [
                                 self.ffmpeg_bin, "-y",
                                 "-threads", "2",
-                                "-http_proxy", current_proxy,
+                            ] + proxy_ff_args + [
                                 "-protocol_whitelist", "file,http,https,tcp,tls",
                                 "-reconnect", "1",
                                 "-reconnect_at_eof", "1",
@@ -516,7 +529,7 @@ class LiveIngestWorker:
                                 logger.warning(f"Fallback probe error: {p_err}")
                                 actual_file.unlink(missing_ok=True)
                         else:
-                            logger.warning(f"Fallback FFmpeg direct slice failed (code {res_ff.returncode}) on proxy {current_proxy.split('@')[-1]}")
+                            logger.warning(f"Fallback FFmpeg direct slice failed (code {res_ff.returncode}) via {proxy_desc}")
                 except Exception as eg:
                     logger.warning(f"Direct stream slice error: {eg}")
 
@@ -536,6 +549,7 @@ class LiveIngestWorker:
         viral_hook: Optional[str] = None,
         caption: Optional[str] = None,
         title: Optional[str] = None,
+        cam_position: Optional[str] = None,
     ) -> Dict[str, Any]:
         """
         Executes complete end-to-end processing pipeline for a stream:
@@ -673,6 +687,8 @@ class LiveIngestWorker:
         # normalize edit plan boundaries to start from 0 to prevent FFmpeg seeking past EOF
         local_dur_ms = meta.get("duration_ms", 0) if isinstance(meta, dict) else 0
         render_boundaries = dict(boundaries)
+        if cam_position:
+            render_boundaries["cam_position"] = cam_position
         if local_dur_ms > 0 and (boundaries.get("window_start_ms", 0) >= local_dur_ms or boundaries.get("window_end_ms", 0) > local_dur_ms):
             logger.info(f"Normalizing pre-sliced stream sample: duration {local_dur_ms}ms (mapping start from 0ms)")
             orig_span = max(15000, boundaries.get("window_end_ms", 60000) - boundaries.get("window_start_ms", 0))

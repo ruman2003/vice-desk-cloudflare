@@ -17,6 +17,7 @@ import urllib.parse
 from pathlib import Path
 from typing import List, Dict, Any, Optional
 from datetime import datetime, timezone
+from src.core.cloudflare_ai import cloudflare_ai
 
 logger = logging.getLogger("stream_scout_agent")
 
@@ -142,8 +143,20 @@ class StreamScoutAgent:
         temperature: float = 0.6,
     ) -> Optional[str]:
         """
-        Executes reasoning using dedicated scout keys with failover.
+        Executes reasoning using Cloudflare Workers AI first (zero-cost) or dedicated Groq scout keys.
         """
+        if cloudflare_ai.is_configured:
+            try:
+                cf_res = cloudflare_ai.generate_chat(
+                    messages=messages,
+                    max_tokens=max_tokens,
+                    temperature=temperature,
+                )
+                if cf_res:
+                    return cf_res
+            except Exception as exc:
+                logger.debug(f"[SCOUT_AGENT] Cloudflare Workers AI fallback to Groq: {exc}")
+
         if not self.keys:
             return None
 
@@ -309,19 +322,26 @@ class StreamScoutAgent:
             }
 
     def _inspect_stream(self, url: str) -> Dict[str, Any]:
-        """Quick inspection of YouTube stream using yt-dlp metadata."""
+        """Quick inspection of YouTube stream using cookie-less yt-dlp metadata first."""
         import subprocess
         try:
-            auth_args = []
-            cookies_cand = Path("/tmp/youtube_cookies.txt")
-            if not cookies_cand.exists() and Path("data/youtube_cookies.txt").exists():
-                cookies_cand = Path("data/youtube_cookies.txt")
-            if cookies_cand.exists() and cookies_cand.stat().st_size > 0:
-                auth_args.extend(["--cookies", str(cookies_cand)])
-
-            cmd = ["yt-dlp", "--extractor-args", "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416", "--extractor-args", "youtube:player_client=android", "--dump-json", "--skip-download", "--no-warnings"] + auth_args + [url]
+            cmd = [
+                "yt-dlp",
+                "--extractor-args", "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416",
+                "--extractor-args", "youtube:player_client=android",
+                "--dump-json",
+                "--skip-download",
+                "--no-warnings",
+                url,
+            ]
             res = subprocess.run(cmd, capture_output=True, text=True, errors="replace", timeout=15)
-            if res.returncode == 0:
+            if res.returncode != 0:
+                cookies_cand = Path("/tmp/youtube_cookies.txt")
+                if not cookies_cand.exists() and Path("data/youtube_cookies.txt").exists():
+                    cookies_cand = Path("data/youtube_cookies.txt")
+                if cookies_cand.exists() and cookies_cand.stat().st_size > 0:
+                    res = subprocess.run(cmd[:-1] + ["--cookies", str(cookies_cand), url], capture_output=True, text=True, errors="replace", timeout=15)
+            if res.returncode == 0 and res.stdout.strip():
                 data = json.loads(res.stdout)
                 return {
                     "is_live": bool(data.get("is_live")),

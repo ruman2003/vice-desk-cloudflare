@@ -22,21 +22,21 @@ from src.detection.first_time_ledger import FirstTimeLedger
 logger = logging.getLogger("youtube_scavenger")
 
 SEARCH_TOPICS = [
-    {"query": "GTA 6 ending emotional scene Lucia Jason", "category": "EMOTIONAL_STORY_ENDING", "priority": 25},
-    {"query": "GTA 6 Jason death ending sacrifice", "category": "EMOTIONAL_STORY_ENDING", "priority": 24},
-    {"query": "GTA 6 ending streamer crying reaction", "category": "EMOTIONAL_STREAMER_REACTION", "priority": 23},
-    {"query": "GTA 6 beat the game in 50 hours ending", "category": "MARATHON_FINALE", "priority": 22},
-    {"query": "GTA 6 what happens after final mission", "category": "POST_GAME_AFTERMATH", "priority": 21},
-    {"query": "GTA 6 SAD ENDING In Hindi Lucia & Jason", "category": "EMOTIONAL_STORY_ENDING_HINDI", "priority": 20},
-    {"query": "GTA 6 plane jump survive without parachute", "category": "SURVIVAL_GLITCH", "priority": 18},
+    {"query": "IShowSpeed GTA 6 live stream best funny moments", "category": "SPEED_STREAM_HIGHLIGHT", "priority": 30},
+    {"query": "IShowSpeed GTA 6 police chase ending reaction", "category": "SPEED_POLICE", "priority": 28},
+    {"query": "CarryMinati CarryisLive GTA 6 funniest moments", "category": "CARRY_VICE_CITY", "priority": 26},
+    {"query": "Mythpat GTA 6 Hindi gameplay funny moments", "category": "MYTHPAT_VICE_CITY", "priority": 25},
+    {"query": "GTA 6 ending emotional scene Lucia Jason", "category": "EMOTIONAL_STORY_ENDING", "priority": 24},
+    {"query": "GTA 6 Jason death ending sacrifice", "category": "EMOTIONAL_STORY_ENDING", "priority": 23},
+    {"query": "GTA 6 ending streamer crying reaction", "category": "EMOTIONAL_STREAMER_REACTION", "priority": 22},
+    {"query": "GTA 6 beat the game in 50 hours ending", "category": "MARATHON_FINALE", "priority": 21},
+    {"query": "Techno Gamerz Live Insaan GTA 6 gameplay", "category": "INDIAN_GAMER_GTA6", "priority": 20},
+    {"query": "Typical Gamer GTA 6 crazy stunts physics", "category": "VEHICLE_PHYSICS", "priority": 18},
     {"query": "GTA 6 secret creature Bigfoot in swamp", "category": "MYTHICAL_CREATURES", "priority": 16},
-    {"query": "IShowSpeed GTA 6 final mission ending", "category": "SPEED_ENDING", "priority": 15},
-    {"query": "CarryMinati GTA 6 Vice City ending", "category": "CARRY_VICE_CITY", "priority": 14},
-    {"query": "GTA 6 airport exploration", "category": "AIRPORT_EXPLORATION", "priority": 10},
-    {"query": "GTA 6 5 star wanted military police chase", "category": "5_STAR_POLICE", "priority": 10},
-    {"query": "GTA 6 car tire blowout rim physics", "category": "VEHICLE_PHYSICS", "priority": 8},
-    {"query": "GTA 6 funny moments glitches Florida man", "category": "FUNNY_GLITCHES", "priority": 8},
-    {"query": "GTA 6 beach water physics alligator attack", "category": "BEACH_ALLIGATOR", "priority": 8},
+    {"query": "GTA 6 5 star wanted military police chase", "category": "5_STAR_POLICE", "priority": 14},
+    {"query": "GTA 6 car tire blowout rim physics", "category": "VEHICLE_PHYSICS", "priority": 12},
+    {"query": "GTA 6 funny moments glitches Florida man", "category": "FUNNY_GLITCHES", "priority": 10},
+    {"query": "GTA 6 beach water physics alligator attack", "category": "BEACH_ALLIGATOR", "priority": 10},
 ]
 
 
@@ -54,15 +54,8 @@ class YouTubeScavenger:
 
     def search_topic(self, query: str, limit: int = 5) -> List[Dict[str, Any]]:
         """
-        Executes flat playlist search via yt-dlp to find videos without consuming Google API quota.
+        Executes cookie-less flat playlist search via yt-dlp to find videos without consuming Google API quota.
         """
-        auth_args = []
-        cookies_cand = Path("/tmp/youtube_cookies.txt")
-        if not cookies_cand.exists() and Path("data/youtube_cookies.txt").exists():
-            cookies_cand = Path("data/youtube_cookies.txt")
-        if cookies_cand.exists():
-            auth_args.extend(["--cookies", str(cookies_cand)])
-
         cmd = [
             self.ytdlp_bin,
             f"ytsearch{limit}:{query}",
@@ -71,10 +64,16 @@ class YouTubeScavenger:
             "--dump-json",
             "--flat-playlist",
             "--no-warnings",
-        ] + auth_args
+        ]
         results = []
         try:
             res = subprocess.run(cmd, capture_output=True, text=True, errors="replace", timeout=30)
+            if res.returncode != 0:
+                cookies_cand = Path("/tmp/youtube_cookies.txt")
+                if not cookies_cand.exists() and Path("data/youtube_cookies.txt").exists():
+                    cookies_cand = Path("data/youtube_cookies.txt")
+                if cookies_cand.exists() and cookies_cand.stat().st_size > 500:
+                    res = subprocess.run(cmd + ["--cookies", str(cookies_cand)], capture_output=True, text=True, errors="replace", timeout=30)
             if res.returncode == 0 and res.stdout.strip():
                 for line in res.stdout.strip().splitlines():
                     if not line.strip():

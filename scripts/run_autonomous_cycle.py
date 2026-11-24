@@ -1,22 +1,25 @@
 """
-24/7 Autonomous Publisher Execution Cycle for Cloudflare + R2 + Instagram.
-Runs on GitHub Actions (scheduled cron) or local server.
+24/7 Autonomous Publisher Execution Cycle for Cloudflare + Supabase + Instagram.
+Runs on GitHub Actions (scheduled cron) or local daemon.
 Executes end-to-end:
 1. System Audit & Credentials Health Check
-2. Ingest & Stream Slicing via yt-dlp & FFmpeg
-3. 100% Free Cloudflare Workers AI Whisper Transcription
-4. 100% Free Cloudflare Workers AI Llama 3.1 8B Viral Copywriting
-5. 1080p 60FPS Video Rendering & Hard QC Gate
-6. Upload to Cloudflare R2 Bucket (Zero Egress Cost)
-7. Instagram Reels Publishing to @hritiksingh_8 via Meta Graph API
-8. Automatic Cleanup & Storage Pruning (< 1 GB Footprint)
+2. Ledger State Persistence & Live Instagram Deduplication
+3. Autonomous YouTube Scavenger Fallback when backlog empties
+4. Ingest & Stream Slicing via yt-dlp & FFmpeg (with WARP TUN egress)
+5. Free Cloudflare Workers AI Whisper Transcription & Llama Copywriting
+6. 1080p 60FPS Video Rendering & Hard QC Gate
+7. Upload to Public Storage (Supabase) + Immediate Post-Publish Cleanup
+8. Instagram Reels Publishing to @hritiksingh_8 via Meta Graph API (50/day limit enforced)
 """
 import os
+import re
 import sys
 import time
+import shutil
 import argparse
 import logging
 from pathlib import Path
+from typing import Optional, Dict, Any, List, Set
 
 # Add project root to path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -24,8 +27,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from src.config import settings
 from src.core.cloudflare_ai import cloudflare_ai
 from src.publishing.r2_storage import r2_storage
-from src.publishing.publishers import InstagramPublisher
+from src.publishing.publishers import InstagramPublisher, QuotaExhaustedError
 from src.detection.first_time_ledger import FirstTimeLedger
+from src.detection.youtube_scavenger import YouTubeScavenger
 from src.ingest.live_worker import LiveIngestWorker
 from src.db.database import init_db
 
@@ -35,9 +39,84 @@ logging.basicConfig(
 )
 logger = logging.getLogger("autonomous_cycle")
 
+LEDGER_STATE_PATH = Path(__file__).resolve().parent.parent / "data" / "ledger_state.json"
+
+CREATORS_WITH_FACECAM = {
+    "IShowSpeed", "Speed", "Mythpat", "CarryisLive", "CarryMinati",
+    "Techno Gamerz", "Typical Gamer", "8bit Goldy", "AS Gaming",
+    "Live Insaan", "RakaZone Gaming", "Dattrax Plays", "Ducky Reloaded",
+    "Kreek", "KreekCraft",
+}
+
+_DEDUP_STOP_WORDS = {
+    "gta", "gta6", "gtavi", "6", "5", "in", "is", "a", "the", "and", "or", "of", "to",
+    "first", "time", "with", "at", "for", "vice", "city", "gameplay", "graphics",
+    "unreal", "next", "gen", "level", "shorts", "reels", "video", "new", "vs", "live",
+    "reaction", "part", "was", "not", "ready", "wait", "ending", "end", "he", "she",
+    "they", "bro", "see", "look", "what", "happens", "all", "outcomes", "scene", "true",
+    "secret", "good", "sad", "here", "got", "make", "made", "man", "day", "one", "two",
+    "three", "get", "gets", "go", "goes", "out", "up", "down", "just", "even", "did",
+    "does", "this", "that", "from", "by", "on", "about", "into", "over", "after", "moment",
+    "ever", "found", "finds", "best", "clean", "escape", "himself", "herself", "saves",
+    "breaks", "reveals", "truth", "die", "dies", "crying", "cries", "beating", "survived",
+    "hours", "climax", "final", "mission", "bhai", "ye", "kya", "hua", "hai", "ka", "ki",
+    "ke", "ko", "se", "me", "mein", "par", "bhi", "kar", "karo", "diya", "dekh", "dekho",
+}
+
+_RECENT_REELS_CACHE: Optional[List[Dict[str, Any]]] = None
+_RECENT_REELS_CACHE_TIME: float = 0.0
+
+
+def is_already_on_instagram(
+    ig_pub: InstagramPublisher,
+    hook: str,
+    headline: str,
+    creator: str,
+    force_refresh: bool = False,
+) -> bool:
+    """Checks recent @hritiksingh_8 reels to strictly prevent duplicate publishes."""
+    global _RECENT_REELS_CACHE, _RECENT_REELS_CACHE_TIME
+    if getattr(ig_pub, "dry_run", True):
+        return False
+
+    try:
+        now = time.time()
+        if force_refresh or _RECENT_REELS_CACHE is None or (now - _RECENT_REELS_CACHE_TIME) > 120.0:
+            _RECENT_REELS_CACHE = ig_pub.get_recent_reels(limit=40)
+            _RECENT_REELS_CACHE_TIME = now
+        recent = _RECENT_REELS_CACHE or []
+
+        clean = lambda s: re.sub(r"[^\w\s]", " ", (s or "").lower()).strip()
+        hl_words = set(clean(headline).split()) - _DEDUP_STOP_WORDS
+        raw_creator_words = set(clean(creator).split()) - {"gaming", "plays", "islive", "official", "games"}
+        if "carryislive" in raw_creator_words or "carryminati" in clean(headline):
+            raw_creator_words.update({"carryminati", "carry"})
+        if "live" in clean(creator).lower() and "insaan" in clean(creator).lower():
+            raw_creator_words.update({"insaan", "nischay"})
+        if "goldy" in clean(creator).lower():
+            raw_creator_words.update({"goldy"})
+
+        for r in recent:
+            c_cap = clean(r.get("caption") or "")
+            cap_words = set(c_cap.split())
+
+            # Same creator + distinctive subject overlap
+            if raw_creator_words and raw_creator_words.intersection(cap_words):
+                common_subject = hl_words.intersection(cap_words)
+                if len(common_subject) >= 3 or (hl_words and (len(common_subject) / len(hl_words)) >= 0.6):
+                    return True
+
+            # Strong multi-word topic overlap across any creator
+            if len(hl_words.intersection(cap_words)) >= 4:
+                return True
+        return False
+    except Exception as exc:
+        logger.warning("[DEDUP] Warning checking Instagram reels: %s", exc)
+        return False
+
 
 def audit_system_environment() -> dict:
-    """Verifies that all required zero-cost Cloudflare, R2, and Instagram services are ready."""
+    """Verifies that all required zero-cost Cloudflare, Storage, and Instagram services are ready."""
     logger.info("==================================================")
     logger.info("   VICE DESK CLOUDFLARE ZERO-COST SYSTEM AUDIT   ")
     logger.info("==================================================")
@@ -45,6 +124,7 @@ def audit_system_environment() -> dict:
     audit = {
         "cloudflare_ai": False,
         "cloudflare_r2": False,
+        "storage": False,
         "instagram": False,
         "ffmpeg": False,
         "ytdlp": False,
@@ -75,58 +155,123 @@ def audit_system_environment() -> dict:
     else:
         logger.warning("⚠️ Instagram Graph API: Dry-Run mode (%s)", cred_res.get("message"))
 
-    # 4. Local Binaries & YouTube Ingest Check
+    # 4. Local Binaries Check (Cross-platform without creating stray files)
     worker = LiveIngestWorker()
-    if Path(worker.ffmpeg_bin).exists() or os.system(f"{worker.ffmpeg_bin} -version >nul 2>&1") == 0:
+    if Path(worker.ffmpeg_bin).exists() or shutil.which(worker.ffmpeg_bin):
         logger.info("✅ FFmpeg: Available (%s)", worker.ffmpeg_bin)
         audit["ffmpeg"] = True
     else:
         logger.warning("⚠️ FFmpeg binary not found or not in PATH.")
 
-    logger.info("✅ YouTube Ingest: 100% Cookie-less Android Client bypass active (player_client=android)")
+    if Path(worker.ytdlp_bin).exists() or shutil.which(worker.ytdlp_bin or "yt-dlp"):
+        logger.info("✅ yt-dlp: Available (%s)", worker.ytdlp_bin)
+        audit["ytdlp"] = True
+    else:
+        logger.warning("⚠️ yt-dlp binary not found in PATH.")
 
+    logger.info("✅ YouTube Ingest: Cookie-less multi-client bypass + WARP TUN ready")
     return audit
 
 
-def run_single_cycle(publish_to_instagram: bool = True) -> dict:
+def _next_ledger_event(ledger: FirstTimeLedger, attempted_ids: Set[str]) -> Optional[Dict[str, Any]]:
+    try:
+        return ledger.get_next_scheduled_event(exclude_ids=attempted_ids)
+    except TypeError:
+        return ledger.get_next_scheduled_event()
+
+
+def _pull_next_candidate(
+    ledger: FirstTimeLedger,
+    ig_publisher: InstagramPublisher,
+    skipped_keys: Set[str],
+    allow_scavenge: bool = True,
+    attempted_ids: Optional[Set[str]] = None,
+) -> Optional[Dict[str, Any]]:
+    """Finds the next unique, non-duplicate scheduled event, scavenging YouTube if backlog is empty."""
+    scavenged_once = False
+    attempted_ids = attempted_ids if attempted_ids is not None else set()
+    for _ in range(30):
+        ev = _next_ledger_event(ledger, attempted_ids)
+        if not ev:
+            if allow_scavenge and not scavenged_once:
+                scavenged_once = True
+                logger.info("[SCAVENGER] Backlog exhausted. Scavenging new viral GTA 6 moments from YouTube...")
+                try:
+                    scavenger = YouTubeScavenger()
+                    scavenger.scavenge_and_queue_viral_moments(max_new_events=6)
+                    ev = _next_ledger_event(ledger, attempted_ids)
+                except Exception as exc:
+                    logger.warning("[SCAVENGER] Scavenge failed: %s", exc)
+            if not ev:
+                return None
+
+        ev_id = ev.get("id")
+        if ev_id:
+            attempted_ids.add(ev_id)
+
+        item_key = f"{ev.get('creator')}:{ev.get('stream_url')}:{ev.get('section_range', '')}"
+        if item_key in skipped_keys:
+            # Skip already-tried item in this session without inflating failure count
+            if ev_id:
+                ledger.update_event_status(ev_id, "FAILED", None)
+            continue
+
+        hook = ev.get("viral_hook") or ""
+        headline = ev.get("headline", "")
+        creator = ev.get("creator", "")
+        if is_already_on_instagram(ig_publisher, hook, headline, creator):
+            logger.info("[DEDUP] Skipping '%s' (%s) — already posted on @hritiksingh_8.", headline, creator)
+            skipped_keys.add(item_key)
+            if ev_id:
+                ledger.update_event_status(ev_id, "SKIPPED_DEDUP", None)
+            continue
+
+        return ev
+    return None
+
+
+def run_single_cycle(
+    publish_to_instagram: bool = True,
+    ledger: Optional[FirstTimeLedger] = None,
+    ig_publisher: Optional[InstagramPublisher] = None,
+    worker: Optional[LiveIngestWorker] = None,
+    skipped_keys: Optional[Set[str]] = None,
+    allow_scavenge: bool = True,
+    attempted_ids: Optional[Set[str]] = None,
+) -> dict:
     """Executes a single end-to-end viral moment publish cycle."""
     init_db()
-    ledger = FirstTimeLedger()
-    worker = LiveIngestWorker()
-    ig_publisher = InstagramPublisher()
+    ledger = ledger or FirstTimeLedger()
+    worker = worker or LiveIngestWorker()
+    ig_publisher = ig_publisher or InstagramPublisher()
+    skipped_keys = skipped_keys if skipped_keys is not None else set()
+    attempted_ids = attempted_ids if attempted_ids is not None else set()
 
-    # Step 1: Pick Next Event from Ledger
-    ev = ledger.get_next_scheduled_event()
+    # Step 1: Pick Next Non-Duplicate Event from Ledger (or Scavenger)
+    ev = _pull_next_candidate(
+        ledger,
+        ig_publisher,
+        skipped_keys,
+        allow_scavenge=allow_scavenge,
+        attempted_ids=attempted_ids,
+    )
     if not ev:
-        logger.info("[CYCLE] No scheduled event in ledger. Seeding default moments...")
-        ev = {
-            "id": 999,
-            "creator": "Typical Gamer",
-            "stream_url": "https://www.youtube.com/watch?v=3QjXNSf6keg",
-            "section_range": "*00:15:00-00:16:15",
-            "viral_hook": "GTA 6 NEXT-GEN VICE CITY IMMERSION 🔥",
-            "headline": "Typical Gamer Explores Vice City Open World",
-            "metadata": {"caption": "The immersion in GTA 6 Vice City is completely unmatched! 🌴🔥 #GTA6 #GamingReels"},
-        }
+        logger.warning("[CYCLE] No unposted events available in ledger or scavenger.")
+        return {"status": "NO_CANDIDATE", "error": "No unposted candidate events available"}
 
     creator = ev["creator"]
     url = ev["stream_url"]
     section = ev.get("section_range", "*00:15:00-00:16:15")
     headline = ev.get("headline", "GTA 6 Viral Moment")
     event_id = ev.get("id")
+    meta = ev.get("metadata", {}) or {}
+    item_key = f"{creator}:{url}:{section}"
+    skipped_keys.add(item_key)
 
     logger.info("[CYCLE] Starting Reel for: '%s' by %s", headline, creator)
 
-    CREATORS_WITH_FACECAM = {
-        "IShowSpeed", "Speed", "Mythpat", "CarryisLive", "CarryMinati",
-        "Techno Gamerz", "Typical Gamer", "8bit Goldy", "AS Gaming",
-        "Live Insaan", "RakaZone Gaming", "Dattrax Plays", "Ducky Reloaded",
-        "Kreek", "KreekCraft"
-    }
-
     # Dynamic Framing: Use split layout (33% facecam / 67% gameplay) when gamer facecam is present;
     # Use blur_fill (16:9 centered + blurred background) when pure gameplay / no streamer face
-    meta = ev.get("metadata", {}) or {}
     if creator in CREATORS_WITH_FACECAM or meta.get("has_facecam", False):
         chosen_layout = "split"
     else:
@@ -143,6 +288,10 @@ def run_single_cycle(publish_to_instagram: bool = True) -> dict:
             layout_mode=chosen_layout,
             section_range=section,
             publish_to_youtube=False,
+            viral_hook=ev.get("viral_hook"),
+            caption=meta.get("caption"),
+            title=meta.get("title") or headline,
+            cam_position=meta.get("cam_position"),
         )
     except Exception as e:
         logger.error("[CYCLE] Video render failed: %s", e, exc_info=True)
@@ -151,20 +300,32 @@ def run_single_cycle(publish_to_instagram: bool = True) -> dict:
         return {"status": "FAILED", "error": str(e)}
 
     video_path = render_res.get("output_path")
-    if not video_path or not Path(video_path).exists():
-        logger.error("[CYCLE] Output video path missing or unrendered.")
+    if not video_path or not Path(video_path).exists() or not render_res.get("qc_passed", False):
+        err_reason = render_res.get("error") or "QC failed or render output missing"
+        logger.error("[CYCLE] Render unusable (%s).", err_reason)
         if event_id:
             ledger.update_event_status(event_id, "FAILED", None)
-        return {"status": "FAILED", "error": "Render output missing"}
+        if video_path and Path(video_path).exists():
+            Path(video_path).unlink(missing_ok=True)
+        return {"status": "FAILED", "error": err_reason}
 
     logger.info("[CYCLE] ✅ Rendered 1080p 60FPS Video: %s", video_path)
 
-    # Step 3: Upload Video to Cloudflare R2 Bucket
+    # Step 3: Upload Video to Public Storage (Supabase / Cloudinary / R2)
     public_video_url = None
+    uploaded_object_name: Optional[str] = None
     if r2_storage.is_configured:
         public_video_url = r2_storage.upload_reel(video_path)
-    
+        if public_video_url:
+            uploaded_object_name = Path(video_path).name
+
     if not public_video_url:
+        if publish_to_instagram and not ig_publisher.dry_run:
+            logger.error("[CYCLE] Storage upload failed; cannot publish without reachable public URL.")
+            if event_id:
+                ledger.update_event_status(event_id, "FAILED", None)
+            Path(video_path).unlink(missing_ok=True)
+            return {"status": "FAILED", "error": "Public video upload failed"}
         fallback_base = os.environ.get("PUBLIC_VIDEO_BASE_URL", "https://pub-r2.dev")
         public_video_url = f"{fallback_base}/{Path(video_path).name}"
 
@@ -172,55 +333,69 @@ def run_single_cycle(publish_to_instagram: bool = True) -> dict:
 
     # Step 4: Publish to Instagram Reels via Meta Graph API
     remote_media_id = None
-    if publish_to_instagram:
-        try:
-            caption = render_res.get("caption") or ev.get("metadata", {}).get("caption", f"{headline} in GTA 6!")
-            if f"Streamer: {creator}" not in caption:
-                caption += f"\n\nStreamer: {creator}"
-            if "#GTA6" not in caption:
-                caption += "\n\n#GTA6 #ViceCity #GTA6Gameplay #NextGenGaming #GamingReels"
+    final_status = "COMPLETED"
+    try:
+        if publish_to_instagram:
+            try:
+                caption = meta.get("caption") or render_res.get("caption") or f"{headline} in GTA 6!"
+                if f"Streamer: {creator}" not in caption:
+                    caption += f"\n\nStreamer: {creator}"
+                if "#GTA6" not in caption:
+                    caption += "\n\n#GTA6 #ViceCity #GTA6Gameplay #NextGenGaming #GamingReels"
 
-            container_id = ig_publisher.create_reel_container(
-                video_url=public_video_url,
-                caption=caption,
-                account_ref=ig_publisher.account_id,
-            )
-            status = ig_publisher.poll_container_status(container_id)
-            if status == "FINISHED":
-                publish_res = ig_publisher.publish_container(
-                    container_id=container_id,
+                container_id = ig_publisher.create_reel_container(
+                    video_url=public_video_url,
+                    caption=caption,
                     account_ref=ig_publisher.account_id,
                 )
-                remote_media_id = publish_res.get("remote_id")
-                logger.info("[CYCLE] 🚀 Instagram Reel PUBLISHED successfully! Remote ID: %s", remote_media_id)
+                status = ig_publisher.poll_container_status(container_id, max_attempts=30, delay_sec=8.0)
+                if status == "FINISHED":
+                    publish_res = ig_publisher.publish_container(
+                        container_id=container_id,
+                        account_ref=ig_publisher.account_id,
+                    )
+                    remote_media_id = publish_res.get("remote_id")
+                    logger.info("[CYCLE] 🚀 Instagram Reel PUBLISHED successfully! Remote ID: %s", remote_media_id)
+                    if event_id:
+                        ledger.update_event_status(
+                            event_id,
+                            "PUBLISHED",
+                            video_path,
+                            extra_metadata={"media_id": remote_media_id},
+                        )
+                    global _RECENT_REELS_CACHE
+                    _RECENT_REELS_CACHE = None
+                else:
+                    logger.warning("[CYCLE] Instagram container status failed: %s", status)
+                    if event_id:
+                        ledger.update_event_status(event_id, "FAILED", None)
+                    final_status = "FAILED"
+            except QuotaExhaustedError as qe:
+                logger.warning("[CYCLE] Meta 24h publishing cap reached (%s). Parking cleanly until headroom opens.", qe)
                 if event_id:
-                    ledger.update_event_status(event_id, "PUBLISHED", video_path)
-                
-                # Zero-Storage Guarantee: Delete from Supabase Storage as soon as Instagram ingests it
-                try:
-                    r2_storage.delete_reel(Path(video_path).name)
-                except Exception as _del_e:
-                    logger.debug("[CYCLE] Remote delete cleanup: %s", _del_e)
-            else:
-                logger.warning("[CYCLE] Instagram container status failed: %s", status)
+                    ledger.update_event_status(event_id, "SCHEDULED", None)
+                final_status = "QUOTA_PAUSED"
+            except Exception as ig_err:
+                logger.error("[CYCLE] Instagram publishing exception: %s", ig_err, exc_info=True)
                 if event_id:
                     ledger.update_event_status(event_id, "FAILED", None)
-        except Exception as ig_err:
-            logger.error("[CYCLE] Instagram publishing exception: %s", ig_err, exc_info=True)
-            if event_id:
-                ledger.update_event_status(event_id, "FAILED", None)
-
-    # Step 5: Clean Local Slices
-    try:
-        vp = Path(video_path)
-        if vp.exists() and "rendered" in str(vp):
-            # Retain rendered, delete temp chunks
-            pass
-    except Exception:
-        pass
+                final_status = "FAILED"
+    finally:
+        # Zero-Storage Guarantee: always clean up remote temporary MP4 after publish attempt
+        if uploaded_object_name:
+            try:
+                r2_storage.delete_reel(uploaded_object_name)
+            except Exception as _del_e:
+                logger.debug("[CYCLE] Remote delete cleanup: %s", _del_e)
+        # Clean local rendered artifact in cloud runs so runner stays slim
+        if publish_to_instagram:
+            try:
+                Path(video_path).unlink(missing_ok=True)
+            except Exception:
+                pass
 
     return {
-        "status": "COMPLETED",
+        "status": final_status,
         "creator": creator,
         "headline": headline,
         "video_path": video_path,
@@ -235,26 +410,72 @@ def main():
     parser.add_argument("--count", type=int, default=1, help="Number of reels to render and publish")
     parser.add_argument("--daemon", action="store_true", help="Run continuously forever in daemon loop")
     parser.add_argument("--interval", type=int, default=900, help="Daemon sleep interval in seconds")
-    parser.add_argument("--no-publish", action="store_true", help="Skip social publishing (render & R2 only)")
+    parser.add_argument("--no-publish", action="store_true", help="Skip social publishing (render & storage only)")
     args = parser.parse_args()
 
-    audit_res = audit_system_environment()
+    audit_system_environment()
     if args.audit_only:
         sys.exit(0)
+
+    init_db()
+    ledger = FirstTimeLedger()
+    ledger.import_state(LEDGER_STATE_PATH)
+    ig_publisher = InstagramPublisher()
+    worker = LiveIngestWorker()
 
     if args.daemon:
         logger.info("[DAEMON] Starting 24/7 autonomous loop (Interval: %ds)...", args.interval)
         while True:
             try:
-                run_single_cycle(publish_to_instagram=not args.no_publish)
+                res = run_single_cycle(
+                    publish_to_instagram=not args.no_publish,
+                    ledger=ledger,
+                    ig_publisher=ig_publisher,
+                    worker=worker,
+                )
+                ledger.export_state(LEDGER_STATE_PATH)
+                if res.get("status") == "QUOTA_PAUSED":
+                    logger.info("[DAEMON] Quota cap active; sleeping 1800s before retry...")
+                    time.sleep(1800)
+                    continue
             except Exception as e:
                 logger.error("[DAEMON] Error during cycle execution: %s", e)
             logger.info("[DAEMON] Sleeping for %ds...", args.interval)
             time.sleep(args.interval)
     else:
-        for i in range(args.count):
-            logger.info("--- Running Cycle %d of %d ---", i + 1, args.count)
-            run_single_cycle(publish_to_instagram=not args.no_publish)
+        published = 0
+        quota_paused = False
+        skipped_keys: Set[str] = set()
+        attempted_ids: Set[str] = set()
+        max_attempts = max(3, args.count * 3)
+        attempt = 0
+
+        try:
+            while published < args.count and attempt < max_attempts:
+                attempt += 1
+                logger.info("--- Running Cycle %d (published %d/%d) ---", attempt, published, args.count)
+                res = run_single_cycle(
+                    publish_to_instagram=not args.no_publish,
+                    ledger=ledger,
+                    ig_publisher=ig_publisher,
+                    worker=worker,
+                    skipped_keys=skipped_keys,
+                    attempted_ids=attempted_ids,
+                )
+                status = res.get("status")
+                if status == "COMPLETED":
+                    published += 1
+                elif status == "QUOTA_PAUSED":
+                    quota_paused = True
+                    break
+                elif status == "NO_CANDIDATE":
+                    break
+        finally:
+            ledger.export_state(LEDGER_STATE_PATH)
+
+        if args.count > 0 and published == 0 and not quota_paused:
+            logger.error("[EXIT] 0 reels published after %d attempts.", attempt)
+            sys.exit(1)
 
 
 if __name__ == "__main__":

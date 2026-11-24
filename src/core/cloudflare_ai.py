@@ -34,6 +34,7 @@ class CloudflareWorkersAI:
         self,
         audio_path: str,
         model: str = "@cf/openai/whisper",
+        duration_ms: int = 40000,
     ) -> Dict[str, Any]:
         """
         Transcribes audio file using Cloudflare Workers AI Whisper.
@@ -79,8 +80,8 @@ class CloudflareWorkersAI:
                 elif text:
                     # Parse approximate timestamps if words array is not directly populated
                     tokens = text.split()
-                    duration_ms = 40000  # default 40s approx
-                    step_ms = duration_ms // max(1, len(tokens))
+                    est_duration_ms = max(2000, int(duration_ms or 40000))
+                    step_ms = est_duration_ms // max(1, len(tokens))
                     for idx, token in enumerate(tokens):
                         words.append({
                             "word": token,

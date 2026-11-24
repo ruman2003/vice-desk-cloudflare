@@ -72,25 +72,31 @@ class UniversalMediaStorage:
 
         logger.info("[Storage:Supabase] Uploading %s (%.2f MB) to bucket '%s'...", filename, file_path.stat().st_size / (1024 * 1024), self.supabase_bucket)
 
-        try:
-            file_bytes = file_path.read_bytes()
-            headers = {
-                "Authorization": f"Bearer {self.supabase_key}",
-                "apikey": self.supabase_key,
-                "Content-Type": "video/mp4",
-                "x-upsert": "true",
-            }
-            req = urllib.request.Request(upload_endpoint, data=file_bytes, headers=headers, method="POST")
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                if resp.status in (200, 201):
-                    public_url = f"{self.supabase_url}/storage/v1/object/public/{self.supabase_bucket}/{object_key}"
-                    logger.info("[Storage:Supabase] ✅ Uploaded! Public URL: %s", public_url)
-                    return public_url
-        except urllib.error.HTTPError as he:
-            err_body = he.read().decode("utf-8", errors="ignore")
-            logger.error("[Storage:Supabase] Upload failed HTTP %s: %s", he.code, err_body[:200])
-        except Exception as e:
-            logger.error("[Storage:Supabase] Upload error: %s", e)
+        for attempt in range(2):
+            try:
+                file_bytes = file_path.read_bytes()
+                headers = {
+                    "Authorization": f"Bearer {self.supabase_key}",
+                    "apikey": self.supabase_key,
+                    "Content-Type": "video/mp4",
+                    "x-upsert": "true",
+                }
+                req = urllib.request.Request(upload_endpoint, data=file_bytes, headers=headers, method="POST")
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    if resp.status in (200, 201):
+                        public_url = f"{self.supabase_url}/storage/v1/object/public/{self.supabase_bucket}/{object_key}"
+                        logger.info("[Storage:Supabase] ✅ Uploaded! Public URL: %s", public_url)
+                        return public_url
+            except urllib.error.HTTPError as he:
+                err_body = he.read().decode("utf-8", errors="ignore")
+                logger.error("[Storage:Supabase] Upload attempt %d failed HTTP %s: %s", attempt + 1, he.code, err_body[:200])
+                if he.code < 500 or attempt == 1:
+                    break
+            except Exception as e:
+                logger.error("[Storage:Supabase] Upload attempt %d error: %s", attempt + 1, e)
+                if attempt == 1:
+                    break
+            time.sleep(2)
 
         return None
 

@@ -207,7 +207,7 @@ class GroqPool:
         except Exception:
             return f"{creator_name.upper()} UNBELIEVABLE PLAY"
 
-    def generate_reels_metadata(self, creator_name: str, game: str, hook: str) -> Dict[str, str]:
+    def generate_reels_metadata(self, creator_name: str, game: str, hook: str, context_notes: str = "") -> Dict[str, str]:
         """A08 Agent: Generates high-converting Instagram caption, viral hashtags, and Shorts title."""
         system_prompt = (
             "You are a social media manager for top gaming creators. "
@@ -215,6 +215,8 @@ class GroqPool:
             "Respond in JSON format: {\"caption\": \"...\", \"hashtags\": \"...\", \"title\": \"...\"}"
         )
         user_prompt = f"Creator: {creator_name}, Game: {game}, Hook: {hook}"
+        if context_notes and context_notes.strip():
+            user_prompt += f", Transcript Snippet: {context_notes.strip()[:250]}"
         try:
             res = self.generate_chat(
                 messages=[
