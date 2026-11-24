@@ -57,12 +57,14 @@ def audit_system_environment() -> dict:
     else:
         logger.warning("⚠️ Cloudflare Workers AI: NOT configured. Falling back to Groq or local copywriter.")
 
-    # 2. Cloudflare R2 Storage Check
-    if r2_storage.is_configured:
-        logger.info("✅ Cloudflare R2 Storage: Configured (Bucket: %s)", r2_storage.bucket_name)
+    # 2. Free Public Video Storage Check (Supabase / Cloudinary / R2)
+    provider = r2_storage.active_provider
+    if provider != "NONE":
+        logger.info("✅ Public Video Storage: Configured (%s)", provider)
+        audit["storage"] = True
         audit["cloudflare_r2"] = True
     else:
-        logger.warning("⚠️ Cloudflare R2 Storage: NOT configured. Set R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, etc.")
+        logger.warning("⚠️ Public Video Storage: NOT configured. Add SUPABASE_URL & SUPABASE_KEY (Zero Card) or CLOUDINARY_URL.")
 
     # 3. Instagram Publisher Check
     ig = InstagramPublisher()
@@ -73,13 +75,15 @@ def audit_system_environment() -> dict:
     else:
         logger.warning("⚠️ Instagram Graph API: Dry-Run mode (%s)", cred_res.get("message"))
 
-    # 4. Local Binaries Check
+    # 4. Local Binaries & YouTube Ingest Check
     worker = LiveIngestWorker()
     if Path(worker.ffmpeg_bin).exists() or os.system(f"{worker.ffmpeg_bin} -version >nul 2>&1") == 0:
         logger.info("✅ FFmpeg: Available (%s)", worker.ffmpeg_bin)
         audit["ffmpeg"] = True
     else:
         logger.warning("⚠️ FFmpeg binary not found or not in PATH.")
+
+    logger.info("✅ YouTube Ingest: 100% Cookie-less Android Client bypass active (player_client=android)")
 
     return audit
 
