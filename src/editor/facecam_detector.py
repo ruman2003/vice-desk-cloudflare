@@ -20,10 +20,33 @@ _CASCADE_NAMES = (
 )
 
 
-def _load_cascades() -> List[cv2.CascadeClassifier]:
+def _resolve_cascade_cls():
+    cls = getattr(cv2, "CascadeClassifier", None)
+    if cls is None and hasattr(cv2, "objdetect"):
+        cls = getattr(cv2.objdetect, "CascadeClassifier", None)
+    return cls
+
+
+def _resolve_haar_dir() -> Path:
+    data_mod = getattr(cv2, "data", None)
+    haar_path = getattr(data_mod, "haarcascades", None) if data_mod is not None else None
+    if haar_path:
+        return Path(haar_path)
+    return Path(cv2.__file__).resolve().parent / "data"
+
+
+def _load_cascades() -> List[Any]:
+    cascade_cls = _resolve_cascade_cls()
+    if cascade_cls is None:
+        logger.warning("[FACECAM] OpenCV CascadeClassifier unavailable in cv2=%s", getattr(cv2, "__version__", "unknown"))
+        return []
+    haar_dir = _resolve_haar_dir()
     cascades = []
     for name in _CASCADE_NAMES:
-        c = cv2.CascadeClassifier(cv2.data.haarcascades + name)
+        xml_path = haar_dir / name
+        if not xml_path.exists():
+            continue
+        c = cascade_cls(str(xml_path))
         if not c.empty():
             cascades.append(c)
     return cascades

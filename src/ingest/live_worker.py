@@ -224,6 +224,8 @@ class LiveIngestWorker:
                 return env
             return None
 
+        node_bin = shutil.which("node") or ("/usr/bin/node" if os.path.exists("/usr/bin/node") else None)
+
         # 3. Primary Method: Prefer verified local wireproxy HTTP WARP bridge if active, then direct + fallbacks (VOD slice mode)
         if not is_live_request and os.path.exists(self.ytdlp_bin) and (url.startswith("http://") or url.startswith("https://")):
             local_warp = [p for p in candidate_proxies if "127.0.0.1" in p]
@@ -257,8 +259,6 @@ class LiveIngestWorker:
                     s_pot.close()
                 except Exception:
                     pass
-
-                node_bin = shutil.which("node") or ("/usr/bin/node" if os.path.exists("/usr/bin/node") else None)
 
                 # Client strategy ladder: mediaconnect (1080p60 HD without cookies), android (fast MP4 bypass), default (node+pot), tv+android_creator, ios+web
                 mediaconnect_args = ["--extractor-args", "youtube:player_client=mediaconnect"]
@@ -346,7 +346,7 @@ class LiveIngestWorker:
         all_proxies_dead = False
         dead_proxy_count = 0
         if os.path.exists(self.ytdlp_bin) and (url.startswith("http://") or url.startswith("https://")):
-            for p_idx, current_proxy in enumerate(candidate_proxies):
+            for p_idx, current_proxy in enumerate([] if is_live_request else candidate_proxies):
                 # Determine auth strategies for this proxy: first with cookies (if any), then without cookies
                 strategies = []
                 if has_cookies and temp_cookies:
@@ -421,7 +421,7 @@ class LiveIngestWorker:
 
             # 3b. ALL-PROXY-DEAD FALLBACK: If all proxies returned 402, try direct (Railway's own IP)
             # Railway IPs are US datacenter — YouTube allows them without proxy for non-geo-restricted content
-            if dead_proxy_count >= min(2, len(candidate_proxies[:4])):
+            if not is_live_request and dead_proxy_count >= min(2, len(candidate_proxies[:4])):
                 logger.warning(f"[INGEST] All {dead_proxy_count} tried proxies are dead (402). Attempting DIRECT download (no proxy) as self-healing fallback...")
                 for auth_args_direct in ([["--cookies", str(temp_cookies)]] if (has_cookies and temp_cookies and temp_cookies.exists()) else []) + [[]]:
                     try:
@@ -465,110 +465,119 @@ class LiveIngestWorker:
             # 4. Live Capture & Fallback Method: yt-dlp -g + FFmpeg slice/live capture (supports wireproxy HTTP or direct; never pass socks5 to ffmpeg)
             http_candidates = [p for p in candidate_proxies if not p.startswith("socks5")]
             fallback_proxies: List[Optional[str]] = (http_candidates[:2] + [None]) if http_candidates else [None]
+            whitelist = "file,http,https,tcp,tls,hls,crypto,data,httpproxy"
             for current_proxy in fallback_proxies:
                 proxy_desc = current_proxy.split('@')[-1] if current_proxy else "direct"
                 sub_env_fb = _build_proxy_env(current_proxy)
-                for fb_client in (["android", "mediaconnect"] if is_live_request else ["android"]):
-                    try:
-                        mode_lbl = f"LIVE +{duration_sec}s" if is_live_request else f"[{start_str} +{duration_sec}s]"
-                        logger.info(f"Fallback: Extracting stream URLs ({fb_client}) for {url} {mode_lbl} via {proxy_desc}...")
-                        cmd_g = [
-                            self.ytdlp_bin,
-                            "-4",
-                            "--extractor-args", f"youtube:player_client={fb_client}",
-                        ]
-                        if current_proxy:
-                            cmd_g.extend(["--proxy", current_proxy])
-                        cmd_g.extend([
-                            "--sleep-interval", "1" if is_live_request else "2",
-                            "--max-sleep-interval", "3" if is_live_request else "5",
-                            "-g",
-                            "-f", "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best/18/bestvideo*",
-                            "--no-warnings",
-                            url,
-                        ])
-                        with _ytdlp_global_lock:
-                            elapsed = time.monotonic() - _ytdlp_last_call_time
-                            if elapsed < _YTDLP_MIN_INTERVAL_SEC:
-                                time.sleep(_YTDLP_MIN_INTERVAL_SEC - elapsed)
-                            _ytdlp_last_call_time = time.monotonic()
-                            g_kwargs: Dict[str, Any] = {"capture_output": True, "text": True, "errors": "replace", "timeout": 30}
-                            if sub_env_fb is not None:
-                                g_kwargs["env"] = sub_env_fb
-                            res_g = subprocess.run(cmd_g, **g_kwargs)
+                fb_clients = ["android", "mediaconnect", "tv,android_creator"] if is_live_request else ["android"]
+                for fb_client in fb_clients:
+                    use_cookie_opts = [False, True] if (has_cookies and temp_cookies and temp_cookies.exists()) else [False]
+                    for fb_use_cookies in use_cookie_opts:
+                        try:
+                            mode_lbl = f"LIVE +{duration_sec}s" if is_live_request else f"[{start_str} +{duration_sec}s]"
+                            logger.info(f"Fallback: Extracting stream URLs ({fb_client}, cookies={'yes' if fb_use_cookies else 'no'}) for {url} {mode_lbl} via {proxy_desc}...")
+                            cmd_g = [
+                                self.ytdlp_bin,
+                                "-4",
+                                "--extractor-args", f"youtube:player_client={fb_client}",
+                            ]
+                            if current_proxy:
+                                cmd_g.extend(["--proxy", current_proxy])
+                            if fb_use_cookies and temp_cookies and temp_cookies.exists():
+                                cmd_g.extend(["--cookies", str(temp_cookies)])
+                            cmd_g.extend([
+                                "--sleep-interval", "1" if is_live_request else "2",
+                                "--max-sleep-interval", "3" if is_live_request else "5",
+                                "-g",
+                                "-f", "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best/18/bestvideo*",
+                                "--no-warnings",
+                                url,
+                            ])
+                            with _ytdlp_global_lock:
+                                elapsed = time.monotonic() - _ytdlp_last_call_time
+                                if elapsed < _YTDLP_MIN_INTERVAL_SEC:
+                                    time.sleep(_YTDLP_MIN_INTERVAL_SEC - elapsed)
+                                _ytdlp_last_call_time = time.monotonic()
+                                g_kwargs: Dict[str, Any] = {"capture_output": True, "text": True, "errors": "replace", "timeout": 30}
+                                if sub_env_fb is not None:
+                                    g_kwargs["env"] = sub_env_fb
+                                res_g = subprocess.run(cmd_g, **g_kwargs)
 
-                        if res_g.returncode == 0 and res_g.stdout.strip():
-                            stream_urls = res_g.stdout.strip().splitlines()
-                            is_hls_live = is_live_request or ("manifest.googlevideo.com" in stream_urls[0])
-                            seek_args = [] if is_hls_live else ["-ss", start_str]
-                            proxy_ff_args = ["-http_proxy", current_proxy] if current_proxy else []
-                            if len(stream_urls) >= 2:
-                                v_url, a_url = stream_urls[0], stream_urls[1]
-                                cmd_ff = [
-                                    self.ffmpeg_bin, "-y",
-                                    "-threads", "2",
-                                ] + proxy_ff_args + [
-                                    "-protocol_whitelist", "file,http,https,tcp,tls",
-                                    "-reconnect", "1",
-                                    "-reconnect_at_eof", "1",
-                                    "-reconnect_streamed", "1",
-                                    "-reconnect_delay_max", "5",
-                                    "-user_agent", ua,
-                                ] + seek_args + [
-                                    "-i", v_url,
-                                ] + proxy_ff_args + [
-                                    "-protocol_whitelist", "file,http,https,tcp,tls",
-                                    "-user_agent", ua,
-                                ] + seek_args + [
-                                    "-i", a_url,
-                                    "-t", str(duration_sec),
-                                    "-c:v", "copy",
-                                    "-c:a", "aac",
-                                    str(target_file),
-                                ]
-                            else:
-                                v_url = stream_urls[0]
-                                cmd_ff = [
-                                    self.ffmpeg_bin, "-y",
-                                    "-threads", "2",
-                                ] + proxy_ff_args + [
-                                    "-protocol_whitelist", "file,http,https,tcp,tls",
-                                    "-reconnect", "1",
-                                    "-reconnect_at_eof", "1",
-                                    "-reconnect_streamed", "1",
-                                    "-reconnect_delay_max", "5",
-                                    "-user_agent", ua,
-                                ] + seek_args + [
-                                    "-i", v_url,
-                                    "-t", str(duration_sec),
-                                    "-c", "copy",
-                                    str(target_file),
-                                ]
+                            if res_g.returncode == 0 and res_g.stdout.strip():
+                                stream_urls = res_g.stdout.strip().splitlines()
+                                is_hls_live = is_live_request or ("manifest.googlevideo.com" in stream_urls[0])
+                                seek_args = [] if is_hls_live else ["-ss", start_str]
+                                proxy_ff_args = ["-http_proxy", current_proxy] if current_proxy else []
+                                reconn_args = (
+                                    ["-reconnect", "1", "-reconnect_delay_max", "5"]
+                                    if is_hls_live
+                                    else ["-reconnect", "1", "-reconnect_at_eof", "1", "-reconnect_streamed", "1", "-reconnect_delay_max", "5"]
+                                )
+                                if len(stream_urls) >= 2:
+                                    v_url, a_url = stream_urls[0], stream_urls[1]
+                                    cmd_ff = [
+                                        self.ffmpeg_bin, "-y",
+                                        "-threads", "2",
+                                    ] + proxy_ff_args + [
+                                        "-protocol_whitelist", whitelist,
+                                    ] + reconn_args + [
+                                        "-user_agent", ua,
+                                    ] + seek_args + [
+                                        "-i", v_url,
+                                    ] + proxy_ff_args + [
+                                        "-protocol_whitelist", whitelist,
+                                        "-user_agent", ua,
+                                    ] + seek_args + [
+                                        "-i", a_url,
+                                        "-t", str(duration_sec),
+                                        "-c:v", "copy",
+                                        "-c:a", "aac",
+                                        str(target_file),
+                                    ]
+                                else:
+                                    v_url = stream_urls[0]
+                                    cmd_ff = [
+                                        self.ffmpeg_bin, "-y",
+                                        "-threads", "2",
+                                    ] + proxy_ff_args + [
+                                        "-protocol_whitelist", whitelist,
+                                    ] + reconn_args + [
+                                        "-user_agent", ua,
+                                    ] + seek_args + [
+                                        "-i", v_url,
+                                        "-t", str(duration_sec),
+                                        "-c:v", "copy",
+                                        "-c:a", "aac",
+                                        str(target_file),
+                                    ]
 
-                            ff_kwargs: Dict[str, Any] = {"capture_output": True, "text": True, "errors": "replace", "timeout": 150}
-                            if sub_env_fb is not None:
-                                ff_kwargs["env"] = sub_env_fb
-                            res_ff = subprocess.run(cmd_ff, **ff_kwargs)
-                            actual_file = _find_actual_output(target_file)
-                            if res_ff.returncode == 0 and actual_file:
-                                try:
-                                    probe_check = self.probe.probe(str(actual_file))
-                                    if probe_check.get("has_video") and probe_check.get("duration_ms", 0) > 10_000:
-                                        logger.info(f"Fallback stream footage verified: {actual_file} ({actual_file.stat().st_size / (1024*1024):.2f} MB)")
-                                        if temp_cookies and temp_cookies.exists():
-                                            temp_cookies.unlink(missing_ok=True)
-                                        return actual_file
-                                    else:
+                                ff_kwargs: Dict[str, Any] = {"capture_output": True, "text": True, "errors": "replace", "timeout": 150}
+                                if sub_env_fb is not None:
+                                    ff_kwargs["env"] = sub_env_fb
+                                res_ff = subprocess.run(cmd_ff, **ff_kwargs)
+                                actual_file = _find_actual_output(target_file)
+                                if res_ff.returncode == 0 and actual_file:
+                                    try:
+                                        probe_check = self.probe.probe(str(actual_file))
+                                        if probe_check.get("has_video") and probe_check.get("duration_ms", 0) > 10_000:
+                                            logger.info(f"Fallback stream footage verified: {actual_file} ({actual_file.stat().st_size / (1024*1024):.2f} MB)")
+                                            if temp_cookies and temp_cookies.exists():
+                                                temp_cookies.unlink(missing_ok=True)
+                                            return actual_file
+                                        else:
+                                            actual_file.unlink(missing_ok=True)
+                                    except Exception as p_err:
+                                        logger.warning(f"Fallback probe error: {p_err}")
                                         actual_file.unlink(missing_ok=True)
-                                except Exception as p_err:
-                                    logger.warning(f"Fallback probe error: {p_err}")
-                                    actual_file.unlink(missing_ok=True)
+                                else:
+                                    logger.warning(f"Fallback FFmpeg direct slice failed (code {res_ff.returncode}) via {proxy_desc}: {(res_ff.stderr or '')[-250:]}")
                             else:
-                                logger.warning(f"Fallback FFmpeg direct slice failed (code {res_ff.returncode}) via {proxy_desc}: {(res_ff.stderr or '')[-250:]}")
-                        else:
-                            logger.warning(f"Fallback -g extraction failed (code {res_g.returncode}) via {proxy_desc}: {(res_g.stderr or '')[-250:]}")
-                    except Exception as eg:
-                        logger.warning(f"Direct stream slice error: {eg}")
+                                err_g = res_g.stderr or ""
+                                logger.warning(f"Fallback -g extraction failed (code {res_g.returncode}) via {proxy_desc}: {err_g[-250:]}")
+                                if fb_use_cookies and any(sig in err_g.lower() for sig in ["cookies are no longer valid", "login_required", "how-do-i-pass-cookies"]):
+                                    has_cookies = False
+                        except Exception as eg:
+                            logger.warning(f"Direct stream slice error: {eg}")
 
         # CRITICAL HARD QUALITY GATE: Never return dummy sample footage for social media publishing
         if temp_cookies and temp_cookies.exists():
