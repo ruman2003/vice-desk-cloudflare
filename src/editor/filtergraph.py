@@ -47,18 +47,32 @@ class FiltergraphGenerator:
                 top_h -= 1
             bottom_h = canvas_h - top_h
 
-            cam_pos = crop_op.parameters.get("cam_position", "top_right") if crop_op else "top_right"
-            if cam_pos == "top_left":
-                cam_crop_expr = "crop=iw*0.38:ih*0.48:0:0"
-            elif cam_pos == "center":
-                cam_crop_expr = "crop=iw*0.48:ih*0.48:(iw-iw*0.48)/2:0"
-            else:  # top_right is the default for Speed, Mythpat, Typical Gamer, Carry
-                cam_crop_expr = "crop=iw*0.38:ih*0.48:iw*0.62:0"
+            cam_rect = crop_op.parameters.get("cam_rect") if crop_op else None
+            if isinstance(cam_rect, dict) and all(k in cam_rect for k in ("x", "y", "w", "h")):
+                cx = max(0.0, min(0.95, float(cam_rect["x"])))
+                cy = max(0.0, min(0.95, float(cam_rect["y"])))
+                cw = max(0.10, min(1.0 - cx, float(cam_rect["w"])))
+                ch = max(0.10, min(1.0 - cy, float(cam_rect["h"])))
+                cam_crop_expr = f"crop=iw*{cw:.4f}:ih*{ch:.4f}:iw*{cx:.4f}:ih*{cy:.4f}"
+            else:
+                cam_pos = crop_op.parameters.get("cam_position", "top_right") if crop_op else "top_right"
+                if cam_pos == "top_left":
+                    cam_crop_expr = "crop=iw*0.30:ih*0.36:0:0"
+                elif cam_pos == "mid_left":
+                    cam_crop_expr = "crop=iw*0.24:ih*0.30:0:ih*0.36"
+                elif cam_pos == "bottom_left":
+                    cam_crop_expr = "crop=iw*0.36:ih*0.42:0:ih*0.50"
+                elif cam_pos == "bottom_right":
+                    cam_crop_expr = "crop=iw*0.36:ih*0.42:iw*0.64:ih*0.50"
+                elif cam_pos == "center":
+                    cam_crop_expr = "crop=iw*0.48:ih*0.48:(iw-iw*0.48)/2:0"
+                else:  # top_right fallback (e.g. Live Insaan)
+                    cam_crop_expr = "crop=iw*0.30:ih*0.36:iw*0.70:0"
 
             split_graph = (
                 f"[0:v]split=2[in_cam][in_game];"
-                f"[in_cam]{cam_crop_expr},scale={canvas_w}:{top_h}:force_original_aspect_ratio=increase,crop={canvas_w}:{top_h}[top_cam];"
-                f"[in_game]crop=iw*0.75:ih:(iw-iw*0.75)/2:0,scale={canvas_w}:{bottom_h}:force_original_aspect_ratio=increase,crop={canvas_w}:{bottom_h}[bottom_game];"
+                f"[in_cam]{cam_crop_expr},scale={canvas_w}:{top_h}:force_original_aspect_ratio=increase:flags=lanczos,crop={canvas_w}:{top_h},unsharp=5:5:0.45:3:3:0.0[top_cam];"
+                f"[in_game]crop=iw*0.75:ih:(iw-iw*0.75)/2:0,scale={canvas_w}:{bottom_h}:force_original_aspect_ratio=increase:flags=lanczos,crop={canvas_w}:{bottom_h}[bottom_game];"
                 f"[top_cam][bottom_game]vstack=inputs=2,drawbox=y={top_h-2}:color=0xFF007F@0.85:width=iw:height=4:t=fill[v_base]"
             )
             filters.append(split_graph)

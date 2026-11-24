@@ -1,0 +1,27 @@
+name: Deploy Cloudflare Cron Dispatcher
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'cloudflare_cron/**'
+
+jobs:
+  deploy-worker:
+    name: Deploy Cloudflare Edge Cron Trigger
+    runs-on: ubuntu-latest
+    if: ${{ secrets.GH_DISPATCH_PAT != '' && secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Deploy Cloudflare Cron Worker & Sync Secret
+        working-directory: cloudflare_cron
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GH_DISPATCH_PAT: ${{ secrets.GH_DISPATCH_PAT }}
+        run: |
+          npx wrangler deploy
+          printf "%s" "$GH_DISPATCH_PAT" | npx wrangler secret put GH_DISPATCH_PAT

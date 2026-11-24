@@ -39,30 +39,37 @@ jobs:
           python-version: '3.13'
           cache: 'pip'
 
+      - name: Cache Prebuilt Media Tools
+        uses: actions/cache@v4
+        with:
+          path: |
+            /tmp/vicedesk-bins
+            ~/.config/yt-dlp/plugins
+          key: vicedesk-bins-v2-${{ runner.os }}
+
       - name: Install System Binaries (FFmpeg, Fonts, PO Token Provider, Node.js, yt-dlp, wireproxy)
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg libass-dev fonts-liberation fonts-dejavu-core fontconfig curl unzip nodejs
           sudo fc-cache -f -v
-          # Install latest standalone yt-dlp binary
-          sudo curl -fsSL https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -o /usr/local/bin/yt-dlp
-          sudo chmod a+rx /usr/local/bin/yt-dlp
-          /usr/local/bin/yt-dlp --version
-          # Install bgutil-pot for YouTube PO Token extraction (web/tv fallback clients)
-          curl -fsSL -o /tmp/bgutil-pot https://github.com/jim60105/bgutil-ytdlp-pot-provider-rs/releases/download/v0.8.1/bgutil-pot-linux-x86_64
-          chmod +x /tmp/bgutil-pot
-          sudo mv /tmp/bgutil-pot /usr/local/bin/bgutil-pot
-          # Install yt-dlp plugin for bgutil-pot
-          mkdir -p ~/.config/yt-dlp/plugins
-          curl -fsSL -o /tmp/plugin.zip https://github.com/jim60105/bgutil-ytdlp-pot-provider-rs/releases/download/v0.8.1/bgutil-ytdlp-pot-provider-rs.zip
-          unzip -o /tmp/plugin.zip -d ~/.config/yt-dlp/plugins/ || true
-          rm -f /tmp/plugin.zip
-          # Install wireproxy for isolated per-run Cloudflare WARP HTTP/SOCKS5 bridge
-          curl -fsSL -o /tmp/wireproxy.tar.gz https://github.com/whyvl/wireproxy/releases/latest/download/wireproxy_linux_amd64.tar.gz
-          tar -xzf /tmp/wireproxy.tar.gz -C /tmp wireproxy
-          sudo mv /tmp/wireproxy /usr/local/bin/wireproxy
-          sudo chmod +x /usr/local/bin/wireproxy
-          rm -f /tmp/wireproxy.tar.gz
+          mkdir -p /tmp/vicedesk-bins ~/.config/yt-dlp/plugins
+          if [ ! -x /tmp/vicedesk-bins/bgutil-pot ]; then
+            curl -fsSL -o /tmp/vicedesk-bins/bgutil-pot https://github.com/jim60105/bgutil-ytdlp-pot-provider-rs/releases/download/v0.8.1/bgutil-pot-linux-x86_64
+            chmod +x /tmp/vicedesk-bins/bgutil-pot
+            curl -fsSL -o /tmp/plugin.zip https://github.com/jim60105/bgutil-ytdlp-pot-provider-rs/releases/download/v0.8.1/bgutil-ytdlp-pot-provider-rs.zip
+            unzip -o /tmp/plugin.zip -d ~/.config/yt-dlp/plugins/ || true
+            rm -f /tmp/plugin.zip
+          fi
+          if [ ! -x /tmp/vicedesk-bins/wireproxy ]; then
+            curl -fsSL -o /tmp/wireproxy.tar.gz https://github.com/whyvl/wireproxy/releases/latest/download/wireproxy_linux_amd64.tar.gz
+            tar -xzf /tmp/wireproxy.tar.gz -C /tmp wireproxy
+            mv /tmp/wireproxy /tmp/vicedesk-bins/wireproxy
+            chmod +x /tmp/vicedesk-bins/wireproxy
+            rm -f /tmp/wireproxy.tar.gz
+          fi
+          sudo cp /tmp/vicedesk-bins/bgutil-pot /usr/local/bin/bgutil-pot
+          sudo cp /tmp/vicedesk-bins/wireproxy /usr/local/bin/wireproxy
+          sudo chmod +x /usr/local/bin/bgutil-pot /usr/local/bin/wireproxy
 
       - name: Install Python Dependencies
         run: |
@@ -145,6 +152,6 @@ jobs:
             echo "No ledger state changes to commit."
           else
             git commit -m "chore(ledger): update autonomous publish records [skip ci]"
-            git pull --rebase origin main || true
+            git pull --rebase --autostash origin main || true
             git push origin main || true
           fi

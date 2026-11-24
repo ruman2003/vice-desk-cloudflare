@@ -70,17 +70,20 @@ class EditorialPlanner:
                 )
             )
         elif layout_mode in ("split_cam_game", "split"):
+            split_params: Dict[str, Any] = {
+                "mode": "split",
+                "top_facecam_pct": 0.33,
+                "bottom_game_pct": 0.67,
+                "cam_position": event_candidate.get("cam_position", "top_right"),
+            }
+            if event_candidate.get("cam_rect"):
+                split_params["cam_rect"] = event_candidate["cam_rect"]
             operations.append(
                 EditOperation(
                     type="crop",
                     start_ms=0,
                     end_ms=duration_ms,
-                    parameters={
-                        "mode": "split",
-                        "top_facecam_pct": 0.33,
-                        "bottom_game_pct": 0.67,
-                        "cam_position": event_candidate.get("cam_position", "top_right"),
-                    },
+                    parameters=split_params,
                 )
             )
         elif layout_mode == "pip":

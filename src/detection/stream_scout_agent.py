@@ -30,11 +30,27 @@ SCOUT_MODELS = [
 DEFAULT_STREAM_CANDIDATES = [
     {
         "creator": "IShowSpeed",
-        "url": "https://www.youtube.com/watch?v=qSyo5d-dVzA",
+        "url": "https://www.youtube.com/watch?v=91c96JtcIFg",
         "channel_name": "IShowSpeed",
         "game": "GTA 6",
         "lang": "en",
         "base_priority": 100,
+    },
+    {
+        "creator": "IShowSpeed",
+        "url": "https://www.youtube.com/watch?v=qSyo5d-dVzA",
+        "channel_name": "IShowSpeed",
+        "game": "GTA 6",
+        "lang": "en",
+        "base_priority": 98,
+    },
+    {
+        "creator": "IShowSpeed",
+        "url": "https://www.youtube.com/watch?v=hwSg39yIBGU",
+        "channel_name": "IShowSpeed",
+        "game": "GTA 6",
+        "lang": "en",
+        "base_priority": 96,
     },
     {
         "creator": "CarryisLive",
@@ -322,25 +338,33 @@ class StreamScoutAgent:
             }
 
     def _inspect_stream(self, url: str) -> Dict[str, Any]:
-        """Quick inspection of YouTube stream using cookie-less yt-dlp metadata first."""
+        """Quick inspection of YouTube stream using cookie-less yt-dlp metadata (via wireproxy when active)."""
         import subprocess
         try:
             cmd = [
                 "yt-dlp",
-                "--extractor-args", "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416",
                 "--extractor-args", "youtube:player_client=android",
                 "--dump-json",
                 "--skip-download",
                 "--no-warnings",
-                url,
             ]
-            res = subprocess.run(cmd, capture_output=True, text=True, errors="replace", timeout=15)
-            if res.returncode != 0:
-                cookies_cand = Path("/tmp/youtube_cookies.txt")
-                if not cookies_cand.exists() and Path("data/youtube_cookies.txt").exists():
-                    cookies_cand = Path("data/youtube_cookies.txt")
-                if cookies_cand.exists() and cookies_cand.stat().st_size > 0:
-                    res = subprocess.run(cmd[:-1] + ["--cookies", str(cookies_cand), url], capture_output=True, text=True, errors="replace", timeout=15)
+            run_kw: Dict[str, Any] = {"capture_output": True, "text": True, "errors": "replace", "timeout": 15}
+            try:
+                from src.ingest.live_worker import get_candidate_proxies
+                http_proxies = [p for p in get_candidate_proxies() if p.startswith(("http://", "https://"))]
+                if http_proxies:
+                    p = http_proxies[0]
+                    cmd.extend(["--proxy", p])
+                    env = os.environ.copy()
+                    env["HTTP_PROXY"] = p
+                    env["HTTPS_PROXY"] = p
+                    env["http_proxy"] = p
+                    env["https_proxy"] = p
+                    run_kw["env"] = env
+            except Exception:
+                pass
+            cmd.append(url)
+            res = subprocess.run(cmd, **run_kw)
             if res.returncode == 0 and res.stdout.strip():
                 data = json.loads(res.stdout)
                 return {

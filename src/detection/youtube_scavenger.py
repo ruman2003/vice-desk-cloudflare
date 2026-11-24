@@ -22,28 +22,26 @@ from src.detection.first_time_ledger import FirstTimeLedger
 logger = logging.getLogger("youtube_scavenger")
 
 SEARCH_TOPICS = [
-    {"query": "IShowSpeed GTA 6 live stream best funny moments", "category": "SPEED_STREAM_HIGHLIGHT", "priority": 30},
-    {"query": "IShowSpeed GTA 6 police chase ending reaction", "category": "SPEED_POLICE", "priority": 28},
-    {"query": "CarryMinati CarryisLive GTA 6 funniest moments", "category": "CARRY_VICE_CITY", "priority": 26},
-    {"query": "Mythpat GTA 6 Hindi gameplay funny moments", "category": "MYTHPAT_VICE_CITY", "priority": 25},
-    {"query": "GTA 6 ending emotional scene Lucia Jason", "category": "EMOTIONAL_STORY_ENDING", "priority": 24},
-    {"query": "GTA 6 Jason death ending sacrifice", "category": "EMOTIONAL_STORY_ENDING", "priority": 23},
-    {"query": "GTA 6 ending streamer crying reaction", "category": "EMOTIONAL_STREAMER_REACTION", "priority": 22},
-    {"query": "GTA 6 beat the game in 50 hours ending", "category": "MARATHON_FINALE", "priority": 21},
-    {"query": "Techno Gamerz Live Insaan GTA 6 gameplay", "category": "INDIAN_GAMER_GTA6", "priority": 20},
-    {"query": "Typical Gamer GTA 6 crazy stunts physics", "category": "VEHICLE_PHYSICS", "priority": 18},
-    {"query": "GTA 6 secret creature Bigfoot in swamp", "category": "MYTHICAL_CREATURES", "priority": 16},
-    {"query": "GTA 6 5 star wanted military police chase", "category": "5_STAR_POLICE", "priority": 14},
-    {"query": "GTA 6 car tire blowout rim physics", "category": "VEHICLE_PHYSICS", "priority": 12},
-    {"query": "GTA 6 funny moments glitches Florida man", "category": "FUNNY_GLITCHES", "priority": 10},
-    {"query": "GTA 6 beach water physics alligator attack", "category": "BEACH_ALLIGATOR", "priority": 10},
+    {"query": "IShowSpeed GTA 6 live", "category": "SPEED_LIVE_HIGHLIGHT", "priority": 92},
+    {"query": "IShowSpeed GTA 6 highest views stream", "category": "SPEED_STREAM_HIGHLIGHT", "priority": 90},
+    {"query": "GTA 6 live stream gamers reaction", "category": "LIVE_STREAM_REACTION", "priority": 88},
+    {"query": "CarryMinati CarryisLive GTA 6 gameplay", "category": "CARRY_VICE_CITY", "priority": 86},
+    {"query": "Mythpat Live Insaan GTA 6 gameplay", "category": "INDIAN_GAMER_GTA6", "priority": 84},
+    {"query": "Typical Gamer GTA 6 crazy stunts physics", "category": "VEHICLE_PHYSICS", "priority": 80},
+    {"query": "GTA 6 ending emotional scene Lucia Jason", "category": "EMOTIONAL_STORY_ENDING", "priority": 76},
+    {"query": "GTA 6 5 star wanted military police chase", "category": "5_STAR_POLICE", "priority": 74},
 ]
+
+_FACECAM_HINTS = (
+    "ishowspeed", "speed", "carry", "mythpat", "insaan", "typical gamer",
+    "techno gamerz", "goldy", "as gaming", "rakazone", "dattrax", "ducky", "kreek", "kai cenat",
+)
 
 
 class YouTubeScavenger:
     """
-    Autonomous scavenger that mines YouTube for the most viral GTA 6 content,
-    evaluates curiosity factor with Groq Scout Brain, and queues 60s-80s narrative arcs.
+    Autonomous scavenger that mines YouTube for the freshest LIVE streams and
+    highest-view GTA 6 videos, ranks them by live status + views, and queues them.
     """
 
     def __init__(self, ytdlp_bin: Optional[str] = None):
@@ -52,28 +50,46 @@ class YouTubeScavenger:
         self.ledger = FirstTimeLedger()
         self.last_scavenge_time: Optional[datetime] = None
 
-    def search_topic(self, query: str, limit: int = 5) -> List[Dict[str, Any]]:
+    @staticmethod
+    def _proxy_config() -> tuple[Optional[str], Optional[Dict[str, str]]]:
+        try:
+            from src.ingest.live_worker import get_candidate_proxies
+            http_proxies = [p for p in get_candidate_proxies() if p.startswith(("http://", "https://"))]
+            if http_proxies:
+                p = http_proxies[0]
+                env = os.environ.copy()
+                env["HTTP_PROXY"] = p
+                env["HTTPS_PROXY"] = p
+                env["http_proxy"] = p
+                env["https_proxy"] = p
+                return p, env
+        except Exception:
+            pass
+        return None, None
+
+    def search_topic(self, query: str, limit: int = 6) -> List[Dict[str, Any]]:
         """
-        Executes cookie-less flat playlist search via yt-dlp to find videos without consuming Google API quota.
+        Executes cookie-less flat playlist search via yt-dlp (routed through wireproxy
+        when active) to discover active live streams and high-view GTA 6 videos.
         """
+        proxy_url, sub_env = self._proxy_config()
         cmd = [
             self.ytdlp_bin,
             f"ytsearch{limit}:{query}",
-            "--extractor-args", "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416",
             "--extractor-args", "youtube:player_client=android",
             "--dump-json",
             "--flat-playlist",
             "--no-warnings",
         ]
+        if proxy_url:
+            cmd.extend(["--proxy", proxy_url])
+
         results = []
         try:
-            res = subprocess.run(cmd, capture_output=True, text=True, errors="replace", timeout=30)
-            if res.returncode != 0:
-                cookies_cand = Path("/tmp/youtube_cookies.txt")
-                if not cookies_cand.exists() and Path("data/youtube_cookies.txt").exists():
-                    cookies_cand = Path("data/youtube_cookies.txt")
-                if cookies_cand.exists() and cookies_cand.stat().st_size > 500:
-                    res = subprocess.run(cmd + ["--cookies", str(cookies_cand)], capture_output=True, text=True, errors="replace", timeout=30)
+            run_kw: Dict[str, Any] = {"capture_output": True, "text": True, "errors": "replace", "timeout": 30}
+            if sub_env is not None:
+                run_kw["env"] = sub_env
+            res = subprocess.run(cmd, **run_kw)
             if res.returncode == 0 and res.stdout.strip():
                 for line in res.stdout.strip().splitlines():
                     if not line.strip():
@@ -82,14 +98,16 @@ class YouTubeScavenger:
                         data = json.loads(line)
                         video_id = data.get("id")
                         if video_id:
+                            live_st = str(data.get("live_status") or "")
                             results.append({
                                 "id": video_id,
                                 "url": f"https://www.youtube.com/watch?v={video_id}",
                                 "title": data.get("title", ""),
-                                "uploader": data.get("uploader", "Unknown Streamer"),
+                                "uploader": data.get("uploader") or data.get("channel") or "Unknown Streamer",
                                 "view_count": int(data.get("view_count") or 0),
                                 "duration": int(data.get("duration") or 0),
-                                "live_status": data.get("live_status"),
+                                "live_status": live_st,
+                                "is_live": (live_st == "is_live" or bool(data.get("is_live"))),
                             })
                     except Exception:
                         continue
@@ -97,83 +115,120 @@ class YouTubeScavenger:
             logger.warning(f"[SCAVENGER] Search error for '{query}': {e}")
         return results
 
-    def scavenge_and_queue_viral_moments(self, max_new_events: int = 5) -> List[Dict[str, Any]]:
+    def scavenge_and_queue_viral_moments(
+        self,
+        max_new_events: int = 5,
+        live_only: bool = False,
+    ) -> List[Dict[str, Any]]:
         """
-        Runs comprehensive search across all top topics, evaluates virality,
-        and registers top-scoring 60-80s narrative events into the FirstTimeLedger.
+        Searches across priority topics, preserves active live streams and up-to-48h
+        marathon VODs, sorts candidates by (is_live DESC, view_count DESC), and queues
+        the top viral moments into FirstTimeLedger.
         """
-        logger.info("[SCAVENGER] Commencing YouTube viral scavenging run...")
-        queued = []
+        logger.info("[SCAVENGER] Commencing YouTube live + high-view scavenging run...")
+        collected: Dict[str, Dict[str, Any]] = {}
 
-        for topic in SEARCH_TOPICS:
+        topics = SEARCH_TOPICS[:3] if live_only else SEARCH_TOPICS
+        for topic in topics:
             query = topic["query"]
             category = topic["category"]
             base_prio = topic["priority"]
 
-            items = self.search_topic(query, limit=4)
+            items = self.search_topic(query, limit=6)
             for item in items:
-                video_url = item["url"]
-                title = item["title"]
-                uploader = item["uploader"]
-                views = item["view_count"]
-                duration = item["duration"]
-
-                # Exclude super long videos (> 6 hours) or super short (< 2 min)
-                if duration and (duration < 120 or duration > 28800):
+                vid = item["id"]
+                is_live = bool(item.get("is_live"))
+                duration = item.get("duration") or 0
+                if live_only and not is_live:
                     continue
+                # Allow active live streams (duration=0) and full marathon livestream VODs up to 48h
+                if not is_live and duration and (duration < 90 or duration > 172800):
+                    continue
+                prev = collected.get(vid)
+                if prev is None or item["view_count"] > prev["view_count"] or (is_live and not prev["is_live"]):
+                    collected[vid] = {**item, "category": category, "base_prio": base_prio}
 
-                # Use Groq Scout Brain to evaluate virality and pick a 60-75s narrative section
-                plan = self.scout_agent.generate_viral_plan_for_stream(
-                    creator=uploader,
-                    title=title,
-                    lang="hi" if any(k in title.lower() for k in ["hindi", "carry", "mythpat", "bhai", "live"]) else "en"
-                )
+        # Rank active LIVE streams first, then highest view_count descending
+        ranked = sorted(
+            collected.values(),
+            key=lambda x: (1 if x.get("is_live") else 0, int(x.get("view_count") or 0)),
+            reverse=True,
+        )
 
-                offset_sec = plan.get("section_offset_sec", 120)
-                # Ensure offset fits within video
+        queued: List[Dict[str, Any]] = []
+        for item in ranked:
+            video_url = item["url"]
+            title = item["title"]
+            uploader = item["uploader"]
+            views = int(item.get("view_count") or 0)
+            duration = int(item.get("duration") or 0)
+            is_live = bool(item.get("is_live"))
+            category = item["category"]
+            base_prio = item["base_prio"]
+
+            plan = self.scout_agent.generate_viral_plan_for_stream(
+                creator=uploader,
+                title=title,
+                lang="hi" if any(k in title.lower() for k in ["hindi", "carry", "mythpat", "bhai", "insaan"]) else "en",
+            )
+
+            if is_live:
+                section_range = "LIVE:65"
+                offset_str = "LIVE"
+            else:
+                offset_sec = plan.get("section_offset_sec", 480)
                 if duration and offset_sec + 75 > duration:
                     offset_sec = max(30, duration // 3)
-
-                # Format 60-75s section range for full narrative arc
                 start_m, start_s = divmod(offset_sec, 60)
                 start_h, start_m = divmod(start_m, 60)
-                end_m, end_s = divmod(offset_sec + 65, 60)  # 65-second sweet spot
+                end_m, end_s = divmod(offset_sec + 65, 60)
                 end_h, end_m = divmod(end_m, 60)
-
                 section_range = f"*{start_h:02d}:{start_m:02d}:{start_s:02d}-{end_h:02d}:{end_m:02d}:{end_s:02d}"
                 offset_str = f"{start_h:02d}:{start_m:02d}:{start_s:02d}"
 
-                hook = plan.get("hook", f"{uploader.upper()} IN GTA 6 💀🔥")
-                caption = plan.get("caption", f"Insane GTA 6 exploration with {uploader}!")
+            hook = plan.get("hook", f"{uploader.upper()} IN GTA 6 💀🔥")
+            caption = plan.get("caption", f"Insane GTA 6 moment with {uploader}!")
 
-                # Register into FirstTimeLedger
-                event_dict = {
-                    "creator": uploader,
-                    "event_category": category,
-                    "headline": title[:100],
-                    "stream_url": video_url,
-                    "stream_timestamp_offset": offset_str,
-                    "section_range": section_range,
-                    "viral_hook": hook,
-                    "priority": max(5, min(25, (base_prio // 2) + (3 if views > 100000 else 0))),
-                    "metadata_json": {
-                        "caption": caption,
-                        "title": plan.get("title", f"{title} #Shorts #GTA6"),
-                        "source_views": views,
-                        "duration_sec": 65,
-                    }
-                }
+            if is_live:
+                prio = min(96, max(86, base_prio))
+            elif views >= 5_000_000:
+                prio = min(94, max(82, base_prio))
+            elif views >= 1_000_000:
+                prio = min(88, max(76, base_prio - 4))
+            else:
+                prio = max(55, min(75, base_prio - 12))
 
-                event_id = self.ledger.register_discovered_event(event_dict)
-                if event_id:
-                    logger.info(f"[SCAVENGER] ✅ Queued New Narrative Event: '{title}' ({section_range}) | Hook: {hook}")
-                    queued.append(event_dict)
-                    if len(queued) >= max_new_events:
-                        break
+            has_facecam = any(h in f"{uploader} {title}".lower() for h in _FACECAM_HINTS)
 
-            if len(queued) >= max_new_events:
-                break
+            event_dict = {
+                "creator": uploader,
+                "event_category": category,
+                "headline": title[:100],
+                "stream_url": video_url,
+                "stream_timestamp_offset": offset_str,
+                "section_range": section_range,
+                "viral_hook": hook,
+                "priority": prio,
+                "metadata_json": {
+                    "caption": caption,
+                    "title": plan.get("title", f"{title} #Shorts #GTA6"),
+                    "source_views": views,
+                    "is_live": is_live,
+                    "has_facecam": has_facecam,
+                    "duration_sec": 65,
+                },
+            }
+
+            event_id = self.ledger.register_discovered_event(event_dict)
+            if event_id:
+                logger.info(
+                    "[SCAVENGER] ✅ Queued %s Event: '%s' (views=%s, %s)",
+                    "LIVE" if is_live else "HIGH-VIEW", title, f"{views:,}", section_range,
+                )
+                queued.append(event_dict)
+                if len(queued) >= max_new_events:
+                    break
 
         self.last_scavenge_time = datetime.now(timezone.utc)
-        logger.info(f"[SCAVENGER] Run complete. Queued {len(queued)} high-retention events into DB.")
+        logger.info(f"[SCAVENGER] Run complete. Queued {len(queued)} live/high-view events into DB.")
         return queued

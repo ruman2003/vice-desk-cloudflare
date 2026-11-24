@@ -1,0 +1,6 @@
+name = "vicedesk-cron-dispatcher"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+crons = ["11,41 * * * *"]

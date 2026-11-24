@@ -1,0 +1,120 @@
+name: 24/7 Watchdog Backup Publisher
+
+on:
+  schedule:
+    # Staggered backup cron in case GitHub drops primary :11,:41 cron ticks (48/day cap safe via 25m Instagram cooldown)
+    - cron: '26,56 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: autonomous-publisher
+  cancel-in-progress: false
+
+jobs:
+  watchdog-publish:
+    name: Staggered Watchdog Ingest & Publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Check out Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: 'pip'
+
+      - name: Cache Prebuilt Media Tools
+        id: bin-cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            /tmp/vicedesk-bins
+            ~/.config/yt-dlp/plugins
+          key: vicedesk-bins-v2-${{ runner.os }}
+
+      - name: Install System Binaries (FFmpeg, Fonts, yt-dlp, wireproxy)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libass-dev fonts-liberation fonts-dejavu-core fontconfig curl unzip nodejs
+          sudo fc-cache -f -v
+          mkdir -p /tmp/vicedesk-bins ~/.config/yt-dlp/plugins
+          if [ ! -x /tmp/vicedesk-bins/wireproxy ]; then
+            curl -fsSL -o /tmp/wireproxy.tar.gz https://github.com/whyvl/wireproxy/releases/latest/download/wireproxy_linux_amd64.tar.gz
+            tar -xzf /tmp/wireproxy.tar.gz -C /tmp wireproxy
+            mv /tmp/wireproxy /tmp/vicedesk-bins/wireproxy
+            chmod +x /tmp/vicedesk-bins/wireproxy
+            rm -f /tmp/wireproxy.tar.gz
+          fi
+          if [ ! -x /tmp/vicedesk-bins/bgutil-pot ]; then
+            curl -fsSL -o /tmp/vicedesk-bins/bgutil-pot https://github.com/jim60105/bgutil-ytdlp-pot-provider-rs/releases/download/v0.8.1/bgutil-pot-linux-x86_64
+            chmod +x /tmp/vicedesk-bins/bgutil-pot
+            curl -fsSL -o /tmp/plugin.zip https://github.com/jim60105/bgutil-ytdlp-pot-provider-rs/releases/download/v0.8.1/bgutil-ytdlp-pot-provider-rs.zip
+            unzip -o /tmp/plugin.zip -d ~/.config/yt-dlp/plugins/ || true
+            rm -f /tmp/plugin.zip
+          fi
+          sudo cp /tmp/vicedesk-bins/wireproxy /usr/local/bin/wireproxy
+          sudo cp /tmp/vicedesk-bins/bgutil-pot /usr/local/bin/bgutil-pot
+          sudo chmod +x /usr/local/bin/wireproxy /usr/local/bin/bgutil-pot
+
+      - name: Install Python Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Start Per-Run Wireproxy WARP HTTP Bridge & bgutil-pot
+        run: |
+          mkdir -p data data/warp
+          for i in 1 2 3; do
+            rm -f data/warp/wgcf-profile.conf
+            python scripts/setup_warp.py
+            pkill -f wireproxy || true
+            /usr/local/bin/wireproxy -c data/warp/wgcf-profile.conf > /tmp/wireproxy.log 2>&1 &
+            sleep 3
+            TRACE=$(curl -fsSL --max-time 8 -x http://127.0.0.1:8080 https://cloudflare.com/cdn-cgi/trace || true)
+            if echo "$TRACE" | grep -qE "warp=(on|plus)"; then
+              echo "Wireproxy WARP bridge active (attempt $i):"
+              echo "$TRACE" | grep -E "^(ip|warp|loc)="
+              break
+            fi
+            echo "Wireproxy WARP check failed (attempt $i), retrying..."
+          done
+          /usr/local/bin/bgutil-pot server --host 127.0.0.1 --port 4416 &
+          sleep 2
+
+      - name: Run Watchdog Publish With 25m Cooldown Guard
+        env:
+          ENABLE_WARP_PROXY: '1'
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          CLOUDINARY_URL: ${{ secrets.CLOUDINARY_URL }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+          R2_PUBLIC_DOMAIN: ${{ secrets.R2_PUBLIC_DOMAIN }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID || '17841467596649798' }}
+        run: |
+          python scripts/run_autonomous_cycle.py --count 1 --min-interval-minutes 25
+
+      - name: Clean Temporary Media & Persist Updated Ledger
+        if: always()
+        run: |
+          rm -rf data/media/ingest/* data/rendered/*.mp4 data/rendered/*.ass data/temp/* data/warp/* data/youtube_cookies.txt /tmp/youtube_cookies.txt /tmp/wireproxy.log || true
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ledger_state.json || true
+          if git diff --staged --quiet; then
+            echo "No ledger state changes to commit."
+          else
+            git commit -m "chore(ledger): update autonomous publish records [skip ci]"
+            git pull --rebase --autostash origin main || true
+            git push origin main || true
+          fi

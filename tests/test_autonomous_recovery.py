@@ -187,6 +187,91 @@ def test_live_worker_prefers_wireproxy_http_with_android_client(monkeypatch, tmp
     assert res.exists()
     cmd0, env0 = captured[0]
     assert "--proxy" in cmd0 and "http://127.0.0.1:8080" in cmd0
-    assert "youtube:player_client=android" in cmd0
+    assert any("player_client=android" in a or "player_client=mediaconnect" in a for a in cmd0)
     assert "--js-runtimes" not in cmd0
     assert env0 is not None and env0.get("HTTP_PROXY") == "http://127.0.0.1:8080"
+
+
+def test_filtergraph_uses_exact_cam_rect_and_mid_left():
+    from src.editor.planner import EditorialPlanner
+    from src.editor.filtergraph import FiltergraphGenerator
+
+    planner = EditorialPlanner(1080, 1920, 60.0)
+    plan_rect = planner.create_edit_plan(
+        "p-rect", "t-rect", "r-1", "a-1",
+        {"window_start_ms": 0, "window_end_ms": 20000, "cam_rect": {"x": 0.0, "y": 0.443, "w": 0.2, "h": 0.2088}},
+        layout_mode="split",
+    )
+    cmd_str = " ".join(FiltergraphGenerator.build_render_command("in.mp4", "out.mp4", plan_rect))
+    assert "crop=iw*0.2000:ih*0.2088:iw*0.0000:ih*0.4430" in cmd_str
+
+    plan_mid = planner.create_edit_plan(
+        "p-mid", "t-mid", "r-1", "a-1",
+        {"window_start_ms": 0, "window_end_ms": 20000, "cam_position": "mid_left"},
+        layout_mode="split",
+    )
+    cmd_mid_str = " ".join(FiltergraphGenerator.build_render_command("in.mp4", "out.mp4", plan_mid))
+    assert "crop=iw*0.24:ih*0.30:0:ih*0.36" in cmd_mid_str
+
+
+def test_live_worker_switches_split_to_blur_fill_when_no_facecam_detected(sample_video):
+    from src.ingest.live_worker import LiveIngestWorker
+
+    worker = LiveIngestWorker()
+    with patch("src.editor.facecam_detector.detect_facecam_region", return_value=None):
+        res = worker.process_url_job(url=sample_video, creator_name="IShowSpeed", layout_mode="split")
+    assert res["status"] == "COMPLETED"
+    assert res["qc_passed"] is True
+
+
+def test_live_worker_captures_active_live_stream_without_seek(monkeypatch, tmp_path):
+    from pathlib import Path
+    from src.ingest.live_worker import LiveIngestWorker
+
+    worker = LiveIngestWorker()
+    worker.ytdlp_bin = "yt-dlp"
+    calls = []
+
+    def fake_run(cmd, **kwargs):
+        calls.append((cmd, kwargs.get("env")))
+        class Res:
+            returncode = 0
+            stdout = "https://manifest.googlevideo.com/api/manifest/hls_playlist/live\n"
+            stderr = ""
+        if any("ffmpeg" in str(c) for c in cmd[:1]):
+            Path(cmd[-1]).write_bytes(b"0" * 600_000)
+        return Res()
+
+    monkeypatch.setattr("os.path.exists", lambda p: True if p == "yt-dlp" else False)
+    monkeypatch.setattr("src.ingest.live_worker.get_candidate_proxies", lambda: ["http://127.0.0.1:8080"])
+    monkeypatch.setattr("subprocess.run", fake_run)
+    monkeypatch.setattr(worker.probe, "probe", lambda p: {"has_video": True, "duration_ms": 65_000})
+
+    out = worker.fetch_stream_sample("https://www.youtube.com/watch?v=91c96JtcIFg", tmp_path, "LIVE:65")
+    assert out.exists()
+    assert len(calls) == 2
+    g_cmd, g_env = calls[0]
+    ff_cmd, ff_env = calls[1]
+    assert "-g" in g_cmd and "--download-sections" not in g_cmd
+    assert "-ss" not in ff_cmd and "-t" in ff_cmd and "65" in ff_cmd
+    assert ff_env is not None and ff_env.get("HTTP_PROXY") == "http://127.0.0.1:8080"
+
+
+def test_youtube_scavenger_ranks_live_and_marathon_high_views(monkeypatch):
+    from src.detection.youtube_scavenger import YouTubeScavenger
+
+    scav = YouTubeScavenger(ytdlp_bin="yt-dlp")
+    fake_items = [
+        {"id": "low1", "url": "https://www.youtube.com/watch?v=low1", "title": "Low View", "uploader": "Guy", "view_count": 5000, "duration": 600, "live_status": "", "is_live": False},
+        {"id": "mar1", "url": "https://www.youtube.com/watch?v=mar1", "title": "IShowSpeed 24h Marathon", "uploader": "IShowSpeed", "view_count": 38_000_000, "duration": 85_000, "live_status": "was_live", "is_live": False},
+        {"id": "liv1", "url": "https://www.youtube.com/watch?v=liv1", "title": "IShowSpeed LIVE Now", "uploader": "IShowSpeed", "view_count": 900_000, "duration": 0, "live_status": "is_live", "is_live": True},
+    ]
+    monkeypatch.setattr(scav, "search_topic", lambda q, limit=6: fake_items if "live" in q else [])
+    monkeypatch.setattr(scav.scout_agent, "generate_viral_plan_for_stream", lambda **kw: {"hook": "HOOK", "title": "TITLE", "caption": "CAP", "section_offset_sec": 300})
+    queued = []
+    monkeypatch.setattr(scav.ledger, "register_discovered_event", lambda ev: queued.append(ev) or "id-1")
+
+    res = scav.scavenge_and_queue_viral_moments(max_new_events=3)
+    assert len(res) == 3
+    assert queued[0]["stream_url"].endswith("liv1") and queued[0]["section_range"] == "LIVE:65"
+    assert queued[1]["stream_url"].endswith("mar1")  # >8h VOD no longer dropped!

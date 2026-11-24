@@ -420,6 +420,7 @@ def main():
     parser.add_argument("--count", type=int, default=1, help="Number of reels to render and publish")
     parser.add_argument("--daemon", action="store_true", help="Run continuously forever in daemon loop")
     parser.add_argument("--interval", type=int, default=900, help="Daemon sleep interval in seconds")
+    parser.add_argument("--min-interval-minutes", type=int, default=0, help="Skip run cleanly if latest Instagram Reel is newer than N minutes")
     parser.add_argument("--no-publish", action="store_true", help="Skip social publishing (render & storage only)")
     args = parser.parse_args()
 
@@ -427,10 +428,29 @@ def main():
     if args.audit_only:
         sys.exit(0)
 
+    ig_publisher = InstagramPublisher()
+    if args.min_interval_minutes > 0 and not args.no_publish and not ig_publisher.dry_run:
+        try:
+            from datetime import datetime, timezone
+            recent = ig_publisher.get_recent_reels(limit=3)
+            if recent and recent[0].get("timestamp"):
+                ts_raw = recent[0]["timestamp"].replace("Z", "+00:00")
+                if len(ts_raw) >= 5 and ts_raw[-5] in ("+", "-") and ":" not in ts_raw[-5:]:
+                    ts_raw = ts_raw[:-2] + ":" + ts_raw[-2:]
+                last_dt = datetime.fromisoformat(ts_raw)
+                age_min = (datetime.now(timezone.utc) - last_dt).total_seconds() / 60.0
+                if age_min < args.min_interval_minutes:
+                    logger.info(
+                        "[COOLDOWN] Latest reel on @hritiksingh_8 was published %.1f min ago (< %dm). Skipping cleanly.",
+                        age_min, args.min_interval_minutes,
+                    )
+                    sys.exit(0)
+        except Exception as cd_err:
+            logger.debug("[COOLDOWN] Timestamp check skipped: %s", cd_err)
+
     init_db()
     ledger = FirstTimeLedger()
     ledger.import_state(LEDGER_STATE_PATH)
-    ig_publisher = InstagramPublisher()
     worker = LiveIngestWorker()
 
     if args.daemon:
