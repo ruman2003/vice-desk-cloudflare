@@ -178,6 +178,12 @@ def run_single_cycle(publish_to_instagram: bool = True) -> dict:
                 logger.info("[CYCLE] 🚀 Instagram Reel PUBLISHED successfully! Remote ID: %s", remote_media_id)
                 if event_id:
                     ledger.update_event_status(event_id, "PUBLISHED", video_path)
+                
+                # Zero-Storage Guarantee: Delete from Supabase Storage as soon as Instagram ingests it
+                try:
+                    r2_storage.delete_reel(Path(video_path).name)
+                except Exception as _del_e:
+                    logger.debug("[CYCLE] Remote delete cleanup: %s", _del_e)
             else:
                 logger.warning("[CYCLE] Instagram container status failed: %s", status)
                 if event_id:

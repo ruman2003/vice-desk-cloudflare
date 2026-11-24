@@ -501,6 +501,10 @@ class AutonomousPublisherDaemon:
                     self.ig_published_count += 1
                     self.ledger.update_event_status(event_id, "PUBLISHED", video_path)
                     logger.info(f"[BATCH_BLAST] ✅ [{len(results)+1}/{target_count}] Published {creator} to Instagram: {remote_id}")
+                    try:
+                        r2_storage.delete_reel(video_filename)
+                    except Exception:
+                        pass
                     results.append({
                         "creator": creator,
                         "headline": ev["headline"],

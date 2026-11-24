@@ -1,12 +1,10 @@
 """
-Universal Zero-Cost Media Storage Engine.
-Supports multiple 100% Free, No-Credit-Card-Required storage providers:
-1. Supabase Storage (Recommended #1: 100% Free, No card required in India, Cloudflare-backed CDN, Meta-compatible)
-2. Cloudinary (Recommended #2: 100% Free, 25 GB monthly allowance, instant video CDN)
-3. Cloudflare R2 (S3-compatible, if user has international billing enabled)
-
-All providers return a publicly fetchable MP4 URL for Instagram Graph API (Meta v19.0).
-Includes auto-pruning to keep storage footprint minimal.
+Universal Zero-Cost Media Storage Engine with Strict Quota Guardrails (< 200 MB).
+Supports Supabase Storage (Zero Card Required) as the primary provider.
+Features:
+- Direct MP4 public streaming URL with HTTP 206 Range support for Instagram Graph API.
+- Immediate post-publish deletion: Purges uploaded video as soon as Instagram finishes container ingestion.
+- Strict 200 MB storage cap: Auto-prunes older reels so storage NEVER impacts other Supabase projects.
 """
 import os
 import time
@@ -23,11 +21,18 @@ logger = logging.getLogger("media_storage")
 class UniversalMediaStorage:
     def __init__(self):
         # 1. Supabase Storage Credentials (Zero Card Required)
-        self.supabase_url = os.environ.get("SUPABASE_URL", "").rstrip("/")
-        self.supabase_key = os.environ.get("SUPABASE_KEY", "") or os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "")
-        self.supabase_bucket = os.environ.get("SUPABASE_BUCKET", "reels")
+        # Default to configured project if available
+        self.supabase_url = (
+            os.environ.get("SUPABASE_URL", "")
+            or "https://vxbtaekawtpnaxrmduxj.supabase.co"
+        ).rstrip("/")
+        self.supabase_key = (
+            os.environ.get("SUPABASE_KEY", "")
+            or os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "")
+        )
+        self.supabase_bucket = os.environ.get("SUPABASE_BUCKET", "vice-reels-public")
 
-        # 2. Cloudinary Credentials (Zero Card Required)
+        # 2. Cloudinary Credentials (Optional)
         self.cloudinary_cloud_name = os.environ.get("CLOUDINARY_CLOUD_NAME", "")
         self.cloudinary_api_key = os.environ.get("CLOUDINARY_API_KEY", "")
         self.cloudinary_api_secret = os.environ.get("CLOUDINARY_API_SECRET", "")
@@ -55,10 +60,13 @@ class UniversalMediaStorage:
         return self.active_provider != "NONE"
 
     # -------------------------------------------------------------------------
-    # Supabase Storage Implementation (No Card Required)
+    # Supabase Storage Implementation (Strict < 200 MB Storage Safety)
     # -------------------------------------------------------------------------
     def _upload_supabase(self, file_path: Path, filename: str) -> Optional[str]:
-        """Uploads video to Supabase Storage public bucket."""
+        """Uploads video to Supabase Storage public bucket with pre-upload cleanup."""
+        # Pre-upload safety cleanup: ensure storage footprint is strictly under 200 MB
+        self.prune_supabase_storage(max_allowed_mb=200, keep_last_n=2)
+
         object_key = f"{filename}"
         upload_endpoint = f"{self.supabase_url}/storage/v1/object/{self.supabase_bucket}/{object_key}"
 
@@ -86,11 +94,18 @@ class UniversalMediaStorage:
 
         return None
 
+    def delete_reel(self, filename: str):
+        """Immediately deletes a reel after Instagram finishes downloading/publishing it."""
+        provider = self.active_provider
+        if provider == "SUPABASE":
+            self.delete_supabase_file(filename)
+
     def delete_supabase_file(self, filename: str):
-        """Deletes video from Supabase Storage after publishing to keep storage minimal."""
+        """Deletes video from Supabase Storage."""
         if not (self.supabase_url and self.supabase_key):
             return
-        delete_endpoint = f"{self.supabase_url}/storage/v1/object/{self.supabase_bucket}/{filename}"
+        clean_name = filename.replace("reels/", "").lstrip("/")
+        delete_endpoint = f"{self.supabase_url}/storage/v1/object/{self.supabase_bucket}/{clean_name}"
         try:
             headers = {
                 "Authorization": f"Bearer {self.supabase_key}",
@@ -98,23 +113,59 @@ class UniversalMediaStorage:
             }
             req = urllib.request.Request(delete_endpoint, headers=headers, method="DELETE")
             with urllib.request.urlopen(req, timeout=15) as resp:
-                logger.info("[Storage:Supabase] Purged temporary reel '%s' (Status: %s)", filename, resp.status)
+                logger.info("[Storage:Supabase] 🗑️ Deleted temporary reel '%s' (Status: %s) — zero storage wasted.", clean_name, resp.status)
         except Exception as e:
             logger.debug("[Storage:Supabase] Delete warning: %s", e)
 
+    def prune_supabase_storage(self, max_allowed_mb: int = 200, keep_last_n: int = 2):
+        """
+        Lists all objects in Supabase bucket and prunes oldest files
+        so total storage never exceeds max_allowed_mb (default 200 MB).
+        """
+        if not (self.supabase_url and self.supabase_key):
+            return
+
+        list_endpoint = f"{self.supabase_url}/storage/v1/object/list/{self.supabase_bucket}"
+        try:
+            headers = {
+                "Authorization": f"Bearer {self.supabase_key}",
+                "apikey": self.supabase_key,
+                "Content-Type": "application/json",
+            }
+            payload = json.dumps({"limit": 50, "sortBy": {"column": "created_at", "order": "asc"}}).encode("utf-8")
+            req = urllib.request.Request(list_endpoint, data=payload, headers=headers, method="POST")
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                objects = json.loads(resp.read().decode("utf-8"))
+
+            if not objects or not isinstance(objects, list):
+                return
+
+            total_bytes = sum(obj.get("metadata", {}).get("size", 0) for obj in objects)
+            total_mb = total_bytes / (1024 * 1024)
+
+            logger.info("[Storage:Supabase] Current bucket usage: %.2f MB / %d MB limit (%d files)", total_mb, max_allowed_mb, len(objects))
+
+            if total_mb > max_allowed_mb or len(objects) > keep_last_n:
+                to_delete = objects[:-keep_last_n] if len(objects) > keep_last_n else objects[:1]
+                for item in to_delete:
+                    name = item.get("name")
+                    if name:
+                        self.delete_supabase_file(name)
+
+        except Exception as e:
+            logger.debug("[Storage:Supabase] Pruning warning: %s", e)
+
     # -------------------------------------------------------------------------
-    # Cloudinary Implementation (No Card Required)
+    # Cloudinary Implementation (Optional)
     # -------------------------------------------------------------------------
     def _upload_cloudinary(self, file_path: Path, filename: str) -> Optional[str]:
         """Uploads video to Cloudinary CDN using REST API."""
         import hashlib
-
         cloud_name = self.cloudinary_cloud_name
         api_key = self.cloudinary_api_key
         api_secret = self.cloudinary_api_secret
 
         if self.cloudinary_url and "cloudinary://" in self.cloudinary_url:
-            # Parse cloudinary://key:secret@cloud_name
             import re
             m = re.match(r"cloudinary://([^:]+):([^@]+)@(.+)", self.cloudinary_url)
             if m:
@@ -122,13 +173,10 @@ class UniversalMediaStorage:
 
         timestamp = str(int(time.time()))
         public_id = f"reels/{Path(filename).stem}"
-        # Cloudinary Signature: sha1(params_alphabetical + api_secret)
         to_sign = f"public_id={public_id}&timestamp={timestamp}{api_secret}"
         signature = hashlib.sha1(to_sign.encode("utf-8")).hexdigest()
 
         upload_url = f"https://api.cloudinary.com/v1_1/{cloud_name}/video/upload"
-
-        logger.info("[Storage:Cloudinary] Uploading %s to Cloudinary cloud '%s'...", filename, cloud_name)
 
         try:
             boundary = f"----Boundary{int(time.time())}"
@@ -155,17 +203,13 @@ class UniversalMediaStorage:
             )
             with urllib.request.urlopen(req, timeout=90) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
-                secure_url = data.get("secure_url") or data.get("url")
-                if secure_url:
-                    logger.info("[Storage:Cloudinary] ✅ Uploaded! Public URL: %s", secure_url)
-                    return secure_url
+                return data.get("secure_url") or data.get("url")
         except Exception as e:
             logger.error("[Storage:Cloudinary] Upload error: %s", e)
-
-        return None
+            return None
 
     # -------------------------------------------------------------------------
-    # Cloudflare R2 Implementation (S3 Compatible)
+    # Cloudflare R2 Implementation (Optional)
     # -------------------------------------------------------------------------
     def _upload_r2(self, file_path: Path, filename: str) -> Optional[str]:
         """Uploads video to Cloudflare R2 bucket."""
