@@ -13,20 +13,6 @@
       "metadata_json": {}
     },
     {
-      "headline": "IShowSpeed First Reaction To Seeing Lucia In GTA 6 Story",
-      "creator": "IShowSpeed",
-      "event_category": "SPEED_FIRST_MEETING_LUCIA",
-      "stream_url": "https://www.youtube.com/watch?v=qSyo5d-dVzA",
-      "stream_timestamp_offset": "00:22:15",
-      "section_range": "*00:22:15-00:23:25",
-      "viral_hook": "SPEED FIRST REACTION TO LUCIA IN GTA 6 🤯🔥",
-      "priority": 99,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "_consecutive_failures": 0
-      }
-    },
-    {
       "headline": "IShowSpeed Gets 5 Stars In 30 Seconds In Vice City & Barks At SWAT",
       "creator": "IShowSpeed",
       "event_category": "SPEED_COP_CHASE",
@@ -35,23 +21,9 @@
       "section_range": "*01:15:30-01:16:40",
       "viral_hook": "SPEED GETS 5-STAR SWAT WANTED LEVEL IN GTA 6 💀🚨",
       "priority": 100,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
-        "_consecutive_failures": 0
-      }
-    },
-    {
-      "headline": "IShowSpeed Jumps Out Of Helicopter Over Vice City & Forgets Parachute",
-      "creator": "IShowSpeed",
-      "event_category": "SPEED_HELICOPTER_FAIL",
-      "stream_url": "https://www.youtube.com/watch?v=qSyo5d-dVzA",
-      "stream_timestamp_offset": "02:40:10",
-      "section_range": "*02:40:10-02:41:20",
-      "viral_hook": "SPEED FORGOT HIS PARACHUTE IN GTA 6 💀🪂",
-      "priority": 97,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "_consecutive_failures": 0
+        "media_id": "18117506438136679"
       }
     },
     {
