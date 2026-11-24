@@ -61,6 +61,8 @@ jobs:
           warp-cli --accept-tos mode proxy || true
           warp-cli --accept-tos proxy port 1080 || true
           warp-cli --accept-tos connect || true
+          sleep 8
+          warp-cli --accept-tos status || true
       - name: Install Python Dependencies
         run: |
           python -m pip install --upgrade pip
@@ -94,6 +96,7 @@ jobs:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID || '17841467596649798' }}
           ENABLE_WARP_PROXY: '1'
+          ENABLE_WEBSHARE_FALLBACK: '1'
         run: |
           python scripts/run_autonomous_cycle.py --audit-only
 
@@ -112,6 +115,7 @@ jobs:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID || '17841467596649798' }}
           ENABLE_WARP_PROXY: '1'
+          ENABLE_WEBSHARE_FALLBACK: '1'
         run: |
           COUNT=${{ inputs.reels_count || '1' }}
           python scripts/run_autonomous_cycle.py --count "$COUNT"
