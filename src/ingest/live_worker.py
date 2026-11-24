@@ -243,68 +243,79 @@ class LiveIngestWorker:
                 except Exception:
                     pass
 
-                cmd_cookie_direct = [
-                    self.ytdlp_bin,
-                    "-4",
-                ]
-                if has_pot_srv:
-                    cmd_cookie_direct.extend(["--extractor-args", "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416"])
-                cmd_cookie_direct.extend([
-                    "--extractor-args", "youtube:player_client=android",
-                    "--socket-timeout", "30",
-                    "--sleep-interval", "1",
-                    "--max-sleep-interval", "3",
-                    "-f", "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best/18/bestvideo*",
-                    "--merge-output-format", "mp4",
-                    "--download-sections", section_range,
-                    "--force-overwrites",
-                    "--no-playlist",
-                    "--no-warnings",
-                ])
-                cmd_cookie_direct += auth_args_primary + [
-                    "-o", str(target_file),
-                    url,
-                ]
-                try:
-                    with _ytdlp_global_lock:
-                        elapsed = time.monotonic() - _ytdlp_last_call_time
-                        if elapsed < _YTDLP_MIN_INTERVAL_SEC:
-                            wait = _YTDLP_MIN_INTERVAL_SEC - elapsed
-                            time.sleep(wait)
-                        _ytdlp_last_call_time = time.monotonic()
-                        res_cookie = subprocess.run(cmd_cookie_direct, capture_output=True, text=True, errors="replace", timeout=120)
+                node_bin = shutil.which("node") or ("/usr/bin/node" if os.path.exists("/usr/bin/node") else None)
 
-                    actual_file = _find_actual_output(target_file)
-                    if res_cookie.returncode == 0 and actual_file:
-                        probe_check = self.probe.probe(str(actual_file))
-                        if probe_check.get("has_video") and probe_check.get("duration_ms", 0) > 10_000:
-                            logger.info(f"[INGEST] Direct capture SUCCESS ({proxy_str}, cookies={'yes' if is_cookie else 'no'}): {actual_file} ({actual_file.stat().st_size / (1024*1024):.2f} MB)")
-                            if temp_cookies and temp_cookies.exists():
-                                temp_cookies.unlink(missing_ok=True)
-                            return actual_file
+                # Client strategy ladder: auto-negotiation (visionos/ios/web), ios+web, tv+android_creator, android
+                client_variants = [
+                    [],
+                    ["--extractor-args", "youtube:player_client=ios,web"],
+                    ["--extractor-args", "youtube:player_client=tv,android_creator"],
+                    ["--extractor-args", "youtube:player_client=android"],
+                ]
+
+                for c_args in client_variants:
+                    cmd_cookie_direct = [
+                        self.ytdlp_bin,
+                        "-4",
+                        "--socket-timeout", "30",
+                        "--sleep-interval", "1",
+                        "--max-sleep-interval", "3",
+                        "-f", "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best/18/bestvideo*",
+                        "--merge-output-format", "mp4",
+                        "--download-sections", section_range,
+                        "--force-overwrites",
+                        "--no-playlist",
+                        "--no-warnings",
+                    ]
+                    if node_bin:
+                        cmd_cookie_direct.extend(["--js-runtimes", f"node:{node_bin}"])
+                    if has_pot_srv:
+                        cmd_cookie_direct.extend(["--extractor-args", "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416"])
+                    cmd_cookie_direct.extend(c_args)
+                    cmd_cookie_direct += auth_args_primary + [
+                        "-o", str(target_file),
+                        url,
+                    ]
+                    try:
+                        with _ytdlp_global_lock:
+                            elapsed = time.monotonic() - _ytdlp_last_call_time
+                            if elapsed < _YTDLP_MIN_INTERVAL_SEC:
+                                wait = _YTDLP_MIN_INTERVAL_SEC - elapsed
+                                time.sleep(wait)
+                            _ytdlp_last_call_time = time.monotonic()
+                            res_cookie = subprocess.run(cmd_cookie_direct, capture_output=True, text=True, errors="replace", timeout=120)
+
+                        actual_file = _find_actual_output(target_file)
+                        if res_cookie.returncode == 0 and actual_file:
+                            probe_check = self.probe.probe(str(actual_file))
+                            if probe_check.get("has_video") and probe_check.get("duration_ms", 0) > 10_000:
+                                logger.info(f"[INGEST] Direct capture SUCCESS ({proxy_str}, cookies={'yes' if is_cookie else 'no'}, client={c_args or 'default'}): {actual_file} ({actual_file.stat().st_size / (1024*1024):.2f} MB)")
+                                if temp_cookies and temp_cookies.exists():
+                                    temp_cookies.unlink(missing_ok=True)
+                                return actual_file
+                            else:
+                                logger.warning(f"[INGEST] Direct capture file invalid/too short ({probe_check.get('duration_ms', 0)}ms)")
+                                actual_file.unlink(missing_ok=True)
                         else:
-                            logger.warning(f"[INGEST] Direct capture file invalid/too short ({probe_check.get('duration_ms', 0)}ms)")
-                            actual_file.unlink(missing_ok=True)
-                    else:
-                        err_full = res_cookie.stderr or ""
-                        err_snip = err_full[-250:]
-                        logger.warning(f"[INGEST] Direct slice ({proxy_str}, cookies={'yes' if is_cookie else 'no'}) returned code {res_cookie.returncode}: {err_snip}")
-                        auth_sigs = [
-                            "cookies are no longer valid",
-                            "confirm you're not a bot",
-                            "confirm you’re not a bot",
-                            "login_required",
-                            "how-do-i-pass-cookies",
-                            "exporting-youtube-cookies",
-                            "sign in to confirm",
-                            "use --cookies",
-                        ]
-                        if is_cookie and any(sig in err_full.lower() for sig in auth_sigs):
-                            logger.warning(f"[INGEST] YouTube challenged or invalidated cookies. Dropping cookies for subsequent attempts.")
-                            has_cookies = False
-                            continue
-                except Exception as ce:
-                    logger.warning(f"[INGEST] Direct slice exception: {ce}")
+                            err_full = res_cookie.stderr or ""
+                            err_snip = err_full[-250:]
+                            logger.warning(f"[INGEST] Direct slice ({proxy_str}, cookies={'yes' if is_cookie else 'no'}, client={c_args or 'default'}) returned code {res_cookie.returncode}: {err_snip}")
+                            auth_sigs = [
+                                "cookies are no longer valid",
+                                "confirm you're not a bot",
+                                "confirm you’re not a bot",
+                                "login_required",
+                                "how-do-i-pass-cookies",
+                                "exporting-youtube-cookies",
+                                "sign in to confirm",
+                                "use --cookies",
+                            ]
+                            if is_cookie and any(sig in err_full.lower() for sig in auth_sigs):
+                                logger.warning(f"[INGEST] YouTube challenged or invalidated cookies. Dropping cookies for subsequent attempts.")
+                                has_cookies = False
+                                break
+                    except Exception as ce:
+                        logger.warning(f"[INGEST] Direct slice exception ({c_args or 'default'}): {ce}")
 
         # 3b. Secondary Method: Multi-proxy failover & auto-drop expired cookies (used if no cookies or as fallback)
         # Sentinel: if all proxies are dead (402), we try without proxy as last resort
@@ -324,7 +335,6 @@ class LiveIngestWorker:
                         cmd_native = [
                             self.ytdlp_bin,
                             "-4",
-                            "--extractor-args", "youtube:player_client=android",
                             "--sleep-interval", "2",
                             "--max-sleep-interval", "5",
                             "-f", "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best/18/bestvideo*",
@@ -334,7 +344,10 @@ class LiveIngestWorker:
                             "--no-playlist",
                             "--no-warnings",
                             "-o", str(target_file),
-                        ] + auth_args + [url]
+                        ]
+                        if node_bin:
+                            cmd_native.extend(["--js-runtimes", f"node:{node_bin}"])
+                        cmd_native += auth_args + [url]
 
                         with _ytdlp_global_lock:
                             elapsed = time.monotonic() - _ytdlp_last_call_time

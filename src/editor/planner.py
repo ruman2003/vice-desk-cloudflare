@@ -69,7 +69,7 @@ class EditorialPlanner:
                     parameters={"mode": "blur_fill"},
                 )
             )
-        elif layout_mode == "split_cam_game":
+        elif layout_mode in ("split_cam_game", "split"):
             operations.append(
                 EditOperation(
                     type="crop",
@@ -77,8 +77,9 @@ class EditorialPlanner:
                     end_ms=duration_ms,
                     parameters={
                         "mode": "split",
-                        "top_facecam_pct": 0.35,
-                        "bottom_game_pct": 0.65,
+                        "top_facecam_pct": 0.33,
+                        "bottom_game_pct": 0.67,
+                        "cam_position": event_candidate.get("cam_position", "top_right"),
                     },
                 )
             )

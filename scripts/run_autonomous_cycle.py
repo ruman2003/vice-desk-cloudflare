@@ -117,13 +117,30 @@ def run_single_cycle(publish_to_instagram: bool = True) -> dict:
 
     logger.info("[CYCLE] Starting Reel for: '%s' by %s", headline, creator)
 
+    CREATORS_WITH_FACECAM = {
+        "IShowSpeed", "Speed", "Mythpat", "CarryisLive", "CarryMinati",
+        "Techno Gamerz", "Typical Gamer", "8bit Goldy", "AS Gaming",
+        "Live Insaan", "RakaZone Gaming", "Dattrax Plays", "Ducky Reloaded",
+        "Kreek", "KreekCraft"
+    }
+
+    # Dynamic Framing: Use split layout (33% facecam / 67% gameplay) when gamer facecam is present;
+    # Use blur_fill (16:9 centered + blurred background) when pure gameplay / no streamer face
+    meta = ev.get("metadata", {}) or {}
+    if creator in CREATORS_WITH_FACECAM or meta.get("has_facecam", False):
+        chosen_layout = "split"
+    else:
+        chosen_layout = "blur_fill"
+
+    logger.info("[CYCLE] Selected layout mode '%s' for creator '%s'", chosen_layout, creator)
+
     # Step 2: Ingest, Transcribe (Cloudflare Whisper), and Render (FFmpeg)
     try:
         render_res = worker.process_url_job(
             url=url,
             creator_name=creator,
             game="GTA 6",
-            layout_mode="blur_fill",
+            layout_mode=chosen_layout,
             section_range=section,
             publish_to_youtube=False,
         )

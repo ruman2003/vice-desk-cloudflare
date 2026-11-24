@@ -40,19 +40,26 @@ class FiltergraphGenerator:
 
         filters = []
 
-        if mode == "split":
-            # Split layout: top facecam (35%), bottom gameplay (65%)
-            top_h = int(canvas_h * 0.35)
+        if mode in ("split", "split_cam_game"):
+            # Split layout: top facecam reaction (~33%), bottom gameplay (~67%) with Vice City neon divider
+            top_h = int(canvas_h * 0.33)
             if top_h % 2 != 0:
                 top_h -= 1
             bottom_h = canvas_h - top_h
 
+            cam_pos = crop_op.parameters.get("cam_position", "top_right") if crop_op else "top_right"
+            if cam_pos == "top_left":
+                cam_crop_expr = "crop=iw*0.38:ih*0.48:0:0"
+            elif cam_pos == "center":
+                cam_crop_expr = "crop=iw*0.48:ih*0.48:(iw-iw*0.48)/2:0"
+            else:  # top_right is the default for Speed, Mythpat, Typical Gamer, Carry
+                cam_crop_expr = "crop=iw*0.38:ih*0.48:iw*0.62:0"
+
             split_graph = (
-                f"[0:v]scale={canvas_w}:{canvas_h}:force_original_aspect_ratio=increase,crop={canvas_w}:{canvas_h}[v_scaled];"
-                f"[v_scaled]split=2[cam_in][game_in];"
-                f"[cam_in]crop={canvas_w}:{top_h}:0:0[top_cam];"
-                f"[game_in]crop={canvas_w}:{bottom_h}:0:{top_h}[bottom_game];"
-                f"[top_cam][bottom_game]vstack=inputs=2[v_base]"
+                f"[0:v]split=2[in_cam][in_game];"
+                f"[in_cam]{cam_crop_expr},scale={canvas_w}:{top_h}:force_original_aspect_ratio=increase,crop={canvas_w}:{top_h}[top_cam];"
+                f"[in_game]crop=iw*0.75:ih:(iw-iw*0.75)/2:0,scale={canvas_w}:{bottom_h}:force_original_aspect_ratio=increase,crop={canvas_w}:{bottom_h}[bottom_game];"
+                f"[top_cam][bottom_game]vstack=inputs=2,drawbox=y={top_h-2}:color=0xFF007F@0.85:width=iw:height=4:t=fill[v_base]"
             )
             filters.append(split_graph)
             last_v = "v_base"

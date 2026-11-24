@@ -39,10 +39,10 @@ jobs:
           python-version: '3.13'
           cache: 'pip'
 
-      - name: Install System Binaries (FFmpeg, Fonts, PO Token Provider)
+      - name: Install System Binaries (FFmpeg, Fonts, PO Token Provider, Node.js)
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-liberation fonts-dejavu-core fontconfig curl unzip
+          sudo apt-get install -y ffmpeg fonts-liberation fonts-dejavu-core fontconfig curl unzip nodejs
           sudo fc-cache -f -v
           # Install bgutil-pot for YouTube PO Token extraction
           curl -fsSL -o /tmp/bgutil-pot https://github.com/jim60105/bgutil-ytdlp-pot-provider-rs/releases/download/v0.8.1/bgutil-pot-linux-x86_64
