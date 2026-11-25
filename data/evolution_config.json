@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "clip_duration_target_sec": 48,
+  "hook_style_preset": "viral_gold",
+  "hook_font_size": 54,
+  "hook_duration_ms": 5500,
+  "zoom_factor": 1.15,
+  "top_facecam_pct": 0.30,
+  "subtitles_mode": "verified_lip_sync_only",
+  "caption_tone": "hinglish_story_curiosity",
+  "creator_boosts": {
+    "CarryisLive": 4,
+    "IShowSpeed": 5,
+    "Mythpat": 2
+  },
+  "winning_hooks": [],
+  "avoid_patterns": [
+    "tried to hold up",
+    "tried to ",
+    "witnesses ",
+    "discovers ",
+    "punches florida man",
+    "in ycd",
+    "clipped by vicedesk"
+  ],
+  "last_mutation_reason": "initial_baseline",
+  "adaptation_history": []
+}

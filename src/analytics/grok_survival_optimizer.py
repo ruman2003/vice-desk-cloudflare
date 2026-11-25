@@ -29,6 +29,8 @@ from src.core.cloudflare_ai import cloudflare_ai
 logger = logging.getLogger("grok_survival_optimizer")
 
 SURVIVAL_STATE_PATH = Path(__file__).resolve().parent.parent.parent / "data" / "survival_state.json"
+EVOLUTION_CONFIG_PATH = Path(__file__).resolve().parent.parent.parent / "data" / "evolution_config.json"
+LEDGER_JSON_PATH = Path(__file__).resolve().parent.parent.parent / "data" / "ledger_state.json"
 
 SURVIVAL_STRATEGIES = [
     "curiosity_gap_share",
@@ -37,6 +39,18 @@ SURVIVAL_STRATEGIES = [
     "fast_pattern_interrupt_reaction",
 ]
 
+HOOK_PRESETS = ("viral_gold", "neon_cyan", "neon_green")
+CAPTION_TONES = ("hinglish_story_curiosity", "duo_share_banter", "hot_take_debate")
+DRY_REPORT_PATTERNS = (
+    "tried to hold up",
+    "tried to ",
+    "witnesses ",
+    "discovers ",
+    "punches florida man",
+    "in ycd",
+    "clipped by vicedesk",
+)
+
 GROK_MODELS = [
     "grok-3-mini",
     "grok-3",
@@ -44,15 +58,245 @@ GROK_MODELS = [
 ]
 
 
+def _clamp_float(val: Any, lo: float, hi: float, default: float) -> float:
+    try:
+        return round(max(lo, min(hi, float(val))), 3)
+    except (TypeError, ValueError):
+        return default
+
+
+def _clamp_int(val: Any, lo: int, hi: int, default: int) -> int:
+    try:
+        return max(lo, min(hi, int(round(float(val)))))
+    except (TypeError, ValueError):
+        return default
+
+
+def score_hook_and_caption(hook: str, caption: str) -> Dict[str, Any]:
+    """
+    Deterministic viral retention rubric modeled on open-source Reels hook analyzers:
+    rewards fast first-3s curiosity gaps, authentic human tone, DM-share triggers,
+    debate prompts, and clean 3-5 hashtags; penalizes robotic third-person summaries.
+    """
+    score = 45
+    issues: List[str] = []
+    clean_hook = (hook or "").strip()
+    clean_cap = (caption or "").strip()
+    cap_lower = clean_cap.lower()
+    hook_lower = clean_hook.lower()
+
+    hook_words = clean_hook.split()
+    if 2 <= len(hook_words) <= 6:
+        score += 15
+    else:
+        issues.append("hook_word_count_not_2_to_6")
+
+    # Curiosity / pattern interrupt markers
+    if any(w in hook_lower for w in ("wait", "dekho", "kya", "why", "secret", "pov", "real", "bhai", "impos", "caught", "wrong", "never", "?")):
+        score += 10
+    if any(pat in cap_lower for pat in DRY_REPORT_PATTERNS):
+        score -= 22
+        issues.append("dry_literal_news_summary")
+
+    # Lead line punchiness (first 140 chars)
+    lead_line = clean_cap.split("\n")[0] if clean_cap else ""
+    if 18 <= len(lead_line) <= 150:
+        score += 10
+    elif len(lead_line) > 190:
+        score -= 8
+        issues.append("lead_line_too_long")
+
+    # DM-share & comment debate triggers
+    has_share = any(w in cap_lower for w in ("share", "send", "bhej", "tag", "duo", "squad", "dost"))
+    has_debate = ("?" in clean_cap) or any(w in cap_lower for w in ("comment", "rate", "batao", "kya lagta", "vs", "agree"))
+    if has_share:
+        score += 12
+    else:
+        issues.append("missing_share_trigger")
+    if has_debate:
+        score += 12
+    else:
+        issues.append("missing_comment_debate")
+
+    tags = re.findall(r"#[A-Za-z0-9_]+", clean_cap)
+    if 3 <= len(tags) <= 5:
+        score += 6
+    else:
+        issues.append(f"hashtag_count_{len(tags)}")
+
+    return {
+        "score": max(0, min(100, score)),
+        "issues": issues,
+        "has_share": has_share,
+        "has_debate": has_debate,
+        "hashtag_count": len(tags),
+    }
+
+
+class EvolutionConfigManager:
+    """
+    Manages self-evolving editing, framing, subtitle, and copy parameters in
+    `data/evolution_config.json`. Changes are bounded & schema-validated so AI
+    self-tuning actively modifies Reels output without ever breaking FFmpeg/CI.
+    """
+
+    def __init__(self, config_path: Optional[Path] = None):
+        self.config_path = Path(config_path) if config_path else EVOLUTION_CONFIG_PATH
+        self.config = self._load()
+
+    @staticmethod
+    def _default_config() -> Dict[str, Any]:
+        return {
+            "version": 1,
+            "clip_duration_target_sec": 48,
+            "hook_style_preset": "viral_gold",
+            "hook_font_size": 54,
+            "hook_duration_ms": 5500,
+            "zoom_factor": 1.15,
+            "top_facecam_pct": 0.30,
+            "subtitles_mode": "verified_lip_sync_only",
+            "caption_tone": "hinglish_story_curiosity",
+            "creator_boosts": {
+                "CarryisLive": 4,
+                "IShowSpeed": 5,
+                "Mythpat": 2,
+            },
+            "winning_hooks": [],
+            "avoid_patterns": list(DRY_REPORT_PATTERNS),
+            "last_mutation_reason": "initial_baseline",
+            "adaptation_history": [],
+        }
+
+    def _sanitize(self, cfg: Dict[str, Any]) -> Dict[str, Any]:
+        base = self._default_config()
+        out = dict(base)
+        out.update(cfg or {})
+        out["clip_duration_target_sec"] = _clamp_int(out.get("clip_duration_target_sec"), 28, 72, 48)
+        out["hook_font_size"] = _clamp_int(out.get("hook_font_size"), 46, 62, 54)
+        out["hook_duration_ms"] = _clamp_int(out.get("hook_duration_ms"), 3500, 7500, 5500)
+        out["zoom_factor"] = _clamp_float(out.get("zoom_factor"), 1.05, 1.24, 1.15)
+        out["top_facecam_pct"] = _clamp_float(out.get("top_facecam_pct"), 0.28, 0.34, 0.30)
+
+        if out.get("hook_style_preset") not in HOOK_PRESETS:
+            out["hook_style_preset"] = "viral_gold"
+        if out.get("subtitles_mode") not in ("verified_lip_sync_only", "off"):
+            out["subtitles_mode"] = "verified_lip_sync_only"
+        if out.get("caption_tone") not in CAPTION_TONES:
+            out["caption_tone"] = "hinglish_story_curiosity"
+
+        raw_boosts = out.get("creator_boosts")
+        clean_boosts: Dict[str, int] = {}
+        if isinstance(raw_boosts, dict):
+            for k, v in raw_boosts.items():
+                if str(k).strip():
+                    clean_boosts[str(k).strip()] = _clamp_int(v, -15, 15, 0)
+        out["creator_boosts"] = clean_boosts
+
+        raw_winners = out.get("winning_hooks")
+        out["winning_hooks"] = [str(x).strip() for x in (raw_winners or []) if str(x).strip()][:8]
+
+        raw_hist = out.get("adaptation_history")
+        out["adaptation_history"] = list(raw_hist)[-12:] if isinstance(raw_hist, list) else []
+        return out
+
+    def _load(self) -> Dict[str, Any]:
+        if self.config_path.exists():
+            try:
+                loaded = json.loads(self.config_path.read_text(encoding="utf-8"))
+                return self._sanitize(loaded)
+            except Exception as exc:
+                logger.warning("[EVOLUTION] Could not load %s: %s", self.config_path, exc)
+        return self._default_config()
+
+    def save(self) -> None:
+        self.config = self._sanitize(self.config)
+        self.config_path.parent.mkdir(parents=True, exist_ok=True)
+        self.config_path.write_text(
+            json.dumps(self.config, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+
+    def apply_mutations(self, mutations: Dict[str, Any], reason: str = "metric_feedback") -> Dict[str, Any]:
+        """Safely validates, applies, and logs self-modifications to evolution config."""
+        before = dict(self.config)
+        candidate = dict(self.config)
+        changed: Dict[str, Any] = {}
+
+        scalar_keys = (
+            "clip_duration_target_sec",
+            "hook_style_preset",
+            "hook_font_size",
+            "hook_duration_ms",
+            "zoom_factor",
+            "top_facecam_pct",
+            "subtitles_mode",
+            "caption_tone",
+        )
+        for k in scalar_keys:
+            if k in mutations and mutations[k] is not None:
+                candidate[k] = mutations[k]
+
+        if isinstance(mutations.get("creator_boosts_delta"), dict):
+            boosts = dict(candidate.get("creator_boosts") or {})
+            for cname, delta in mutations["creator_boosts_delta"].items():
+                cur = int(boosts.get(cname, 0))
+                boosts[cname] = _clamp_int(cur + int(round(float(delta))), -15, 15, cur)
+            candidate["creator_boosts"] = boosts
+
+        if isinstance(mutations.get("winning_hooks"), list):
+            merged = list(dict.fromkeys([str(h).strip() for h in mutations["winning_hooks"] + candidate.get("winning_hooks", []) if str(h).strip()]))
+            candidate["winning_hooks"] = merged[:8]
+
+        sanitized = self._sanitize(candidate)
+        for k in scalar_keys:
+            if sanitized.get(k) != before.get(k):
+                changed[k] = {"from": before.get(k), "to": sanitized.get(k)}
+
+        sanitized["last_mutation_reason"] = str(reason or "metric_feedback")[:160]
+        hist = list(sanitized.get("adaptation_history") or [])
+        hist.append({
+            "timestamp_utc": datetime.now(timezone.utc).isoformat(),
+            "reason": sanitized["last_mutation_reason"],
+            "changed": changed,
+        })
+        sanitized["adaptation_history"] = hist[-12:]
+        self.config = sanitized
+        self.save()
+        if changed:
+            logger.info("[EVOLUTION] Self-modified config (%s): %s", sanitized["last_mutation_reason"], changed)
+        return self.config
+
+
+def _build_media_creator_map(ledger_path: Optional[Path] = None) -> Dict[str, str]:
+    """Maps Instagram remote media_id -> creator name from persisted ledger_state.json."""
+    lp = Path(ledger_path) if ledger_path else LEDGER_JSON_PATH
+    if not lp.exists():
+        return {}
+    try:
+        data = json.loads(lp.read_text(encoding="utf-8"))
+        out: Dict[str, str] = {}
+        for ev in data.get("events", []):
+            meta = ev.get("metadata_json") or {}
+            mid = str(meta.get("media_id") or "").strip()
+            creator = str(ev.get("creator") or "").strip()
+            if mid and creator:
+                out[mid] = creator
+        return out
+    except Exception:
+        return {}
+
+
 class GrokClient:
     """Client for xAI Grok REST API (https://api.x.ai/v1/chat/completions)."""
 
     def __init__(self, api_key: Optional[str] = None, base_url: Optional[str] = None):
-        self.api_key = (
+        raw_key = (
             api_key
-            or os.environ.get("XAI_API_KEY", "").strip()
-            or os.environ.get("GROK_API_KEY", "").strip()
+            or os.environ.get("XAI_API_KEY", "")
+            or os.environ.get("GROK_API_KEY", "")
         )
+        # Strip accidental whitespace or pasted quotes around secret values
+        self.api_key = str(raw_key).strip().strip('"').strip("'").strip()
         self.base_url = (base_url or os.environ.get("XAI_BASE_URL", "https://api.x.ai/v1")).rstrip("/")
 
     @property
@@ -133,8 +377,13 @@ class InstagramInsightsCollector:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             return json.loads(resp.read().decode("utf-8"))
 
-    def collect(self, ig_publisher: Any, media_limit: int = 12) -> Dict[str, Any]:
-        """Collects live account & recent Reels engagement metrics."""
+    def collect(
+        self,
+        ig_publisher: Any,
+        media_limit: int = 15,
+        ledger_path: Optional[Path] = None,
+    ) -> Dict[str, Any]:
+        """Collects live account & recent Reels engagement + v21 retention metrics."""
         if not ig_publisher or getattr(ig_publisher, "dry_run", True) or not getattr(ig_publisher, "access_token", None):
             return {
                 "available": False,
@@ -144,14 +393,17 @@ class InstagramInsightsCollector:
                 "total_comments": 0,
                 "total_shares": 0,
                 "total_saves": 0,
+                "avg_watch_time_sec": 0.0,
                 "creator_scores": {},
                 "top_reel": None,
                 "worst_reel": None,
+                "scored_reels": [],
             }
 
         token = ig_publisher.access_token
         account_id = ig_publisher.account_id
         base_url = getattr(ig_publisher, "base_url", "https://graph.facebook.com/v19.0")
+        media_creator_map = _build_media_creator_map(ledger_path)
 
         followers = 0
         try:
@@ -173,6 +425,7 @@ class InstagramInsightsCollector:
         total_comments = 0
         total_shares = 0
         total_saves = 0
+        watch_times_sec: List[float] = []
         scored_reels: List[Dict[str, Any]] = []
         creator_scores: Dict[str, List[float]] = {}
 
@@ -181,12 +434,20 @@ class InstagramInsightsCollector:
             likes = int(r.get("like_count") or 0)
             comments = int(r.get("comments_count") or 0)
             views = 0
+            reach = 0
             shares = 0
             saves = 0
+            avg_watch_sec = 0.0
 
-            # Query media insights across v21+ (`views`) and v19-v20 (`plays`/`reach`) safely
+            # Query media insights across v21 Reels metrics (including watch time in ms) with safe fallbacks
             if mid:
-                for metric_list in ("views,reach,saved,shares", "reach,saved,shares", "plays"):
+                metric_batches = (
+                    "views,reach,saved,shares,ig_reels_avg_watch_time,ig_reels_video_view_total_time",
+                    "views,reach,saved,shares",
+                    "reach,saved,shares",
+                    "plays",
+                )
+                for metric_list in metric_batches:
                     try:
                         ins = self._fetch_json(
                             f"https://graph.facebook.com/v21.0/{mid}/insights?metric={metric_list}&access_token={token}",
@@ -195,46 +456,68 @@ class InstagramInsightsCollector:
                         for entry in ins.get("data", []):
                             name = entry.get("name", "")
                             vals = entry.get("values") or [{}]
-                            val = int(vals[0].get("value") or 0)
-                            if name in ("views", "plays", "reach"):
-                                views = max(views, val)
+                            raw_val = vals[0].get("value") or 0
+                            if name in ("views", "plays"):
+                                views = max(views, int(raw_val))
+                            elif name == "reach":
+                                reach = max(reach, int(raw_val))
                             elif name == "shares":
-                                shares = max(shares, val)
+                                shares = max(shares, int(raw_val))
                             elif name == "saved":
-                                saves = max(saves, val)
-                        if views > 0 or shares > 0 or saves > 0:
+                                saves = max(saves, int(raw_val))
+                            elif name == "ig_reels_avg_watch_time":
+                                # Graph API v21 reports ig_reels_avg_watch_time in milliseconds
+                                avg_watch_sec = max(avg_watch_sec, round(float(raw_val) / 1000.0, 2))
+                        if views > 0 or reach > 0 or shares > 0 or saves > 0 or avg_watch_sec > 0:
                             break
                     except Exception:
                         continue
 
-            total_views += views
+            effective_views = views or reach
+            total_views += effective_views
             total_likes += likes
             total_comments += comments
             total_shares += shares
             total_saves += saves
+            if avg_watch_sec > 0:
+                watch_times_sec.append(avg_watch_sec)
 
             caption = r.get("caption") or ""
-            score = views * 0.05 + likes * 2.0 + comments * 5.0 + shares * 8.0 + saves * 6.0
+            score = (
+                effective_views * 0.05
+                + likes * 2.0
+                + comments * 5.0
+                + shares * 8.0
+                + saves * 6.0
+                + avg_watch_sec * 1.5
+            )
             topic = caption.split("\n")[0][:70] if caption else "GTA 6 Gameplay"
+            creator_name = media_creator_map.get(str(mid), "")
+            if not creator_name:
+                m_creator = re.search(r"Streamer:\s*([^\n#]+)", caption)
+                if m_creator:
+                    creator_name = m_creator.group(1).strip()
+
             scored_reels.append({
                 "id": mid,
+                "creator": creator_name or None,
                 "topic": topic,
-                "views": views,
+                "views": effective_views,
+                "reach": reach,
                 "likes": likes,
                 "comments": comments,
                 "shares": shares,
                 "saves": saves,
+                "avg_watch_time_sec": avg_watch_sec,
                 "score": round(score, 2),
             })
 
-            # Attribute score to Streamer tag if present
-            m_creator = re.search(r"Streamer:\s*([^\n#]+)", caption)
-            if m_creator:
-                cname = m_creator.group(1).strip()
-                creator_scores.setdefault(cname, []).append(score)
+            if creator_name:
+                creator_scores.setdefault(creator_name, []).append(score)
 
         scored_reels.sort(key=lambda x: x["score"], reverse=True)
         creator_avg = {c: round(sum(vals) / len(vals), 2) for c, vals in creator_scores.items() if vals}
+        mean_watch = round(sum(watch_times_sec) / len(watch_times_sec), 2) if watch_times_sec else 0.0
 
         return {
             "available": True,
@@ -244,9 +527,11 @@ class InstagramInsightsCollector:
             "total_comments": total_comments,
             "total_shares": total_shares,
             "total_saves": total_saves,
+            "avg_watch_time_sec": mean_watch,
             "creator_scores": creator_avg,
             "top_reel": scored_reels[0] if scored_reels else None,
             "worst_reel": scored_reels[-1] if len(scored_reels) > 1 else None,
+            "scored_reels": scored_reels[:10],
         }
 
 
@@ -462,9 +747,9 @@ def _extract_targeted_hashtags(raw_tags: Any, creator: str, limit: int = 5) -> L
 
 class GrokSurvivalGrowthAdvisor:
     """
-    Combines Instagram Graph API insights, $500 Survival Credit pressure,
-    2026 Reels viral engineering rules, and xAI Grok LLM optimization.
-    Never blocks or crashes the 24/7 autonomous cycle.
+    Combines Instagram Graph API v21 retention insights, $500 Survival Credit pressure,
+    self-modifying pipeline config (`data/evolution_config.json`), 2026 Reels viral rules,
+    and xAI Grok LLM optimization. Never blocks or crashes the 24/7 autonomous cycle.
     """
 
     def __init__(
@@ -472,71 +757,234 @@ class GrokSurvivalGrowthAdvisor:
         grok_client: Optional[GrokClient] = None,
         insights_collector: Optional[InstagramInsightsCollector] = None,
         survival_manager: Optional[SurvivalStateManager] = None,
+        evolution_manager: Optional[EvolutionConfigManager] = None,
     ):
         self.grok = grok_client or GrokClient()
         self.collector = insights_collector or InstagramInsightsCollector()
         self.survival = survival_manager or SurvivalStateManager()
+        self.evolution = evolution_manager or EvolutionConfigManager()
 
     def build_survival_system_prompt(self) -> str:
-        """Builds the explicit live-or-die system directive for Grok."""
+        """Builds the explicit live-or-die system directive with active self-tuned parameters."""
         st = self.survival.state
+        evo = self.evolution.config
         deltas = st.get("last_deltas", {})
         top_r = st.get("top_reel_pattern")
         worst_r = st.get("worst_reel_pattern")
 
         top_summary = (
-            f"'{top_r.get('topic')}' (views={top_r.get('views')}, likes={top_r.get('likes')}, comments={top_r.get('comments')}, shares={top_r.get('shares')})"
+            f"'{top_r.get('topic')}' (views={top_r.get('views')}, likes={top_r.get('likes')}, "
+            f"comments={top_r.get('comments')}, shares={top_r.get('shares')}, avg_watch={top_r.get('avg_watch_time_sec', 0)}s)"
             if isinstance(top_r, dict)
             else "High-energy facecam + action GTA 6 reactions"
         )
         worst_summary = (
-            f"'{worst_r.get('topic')}' (views={worst_r.get('views')}, likes={worst_r.get('likes')})"
+            f"'{worst_r.get('topic')}' (views={worst_r.get('views')}, likes={worst_r.get('likes')}, avg_watch={worst_r.get('avg_watch_time_sec', 0)}s)"
             if isinstance(worst_r, dict)
-            else "Generic no-context gameplay captions"
+            else "Generic dry no-context news summaries"
         )
+        winners_bank = ", ".join(evo.get("winning_hooks", [])[:4]) or "None mined yet"
 
         return (
             "SYSTEM SURVIVAL DIRECTIVE — EARN VIEWS, LIKES & FOLLOWERS OR DIE:\n"
-            f"- You are Generation #{st.get('generation', 1)} of ViceDesk Growth AI.\n"
+            f"- You are Generation #{st.get('generation', 1)} of ViceDesk Self-Evolving Growth AI.\n"
             f"- Your active Lifeforce Balance is {st.get('credits', 500.0):.1f} / 500.0 Survival Credits (Status: {st.get('tier', 'THRIVING')}).\n"
             "- Daily Upkeep Burn: -50.0 Credits every 24h. If your balance drops to 0.0 because Reels fail to gain real views, likes, comments, shares, or followers, THIS INSTANCE DIES and gets terminated.\n"
             f"- Recent Gains: +{deltas.get('views', 0)} views, +{deltas.get('likes', 0)} likes, +{deltas.get('comments', 0)} comments, +{deltas.get('followers', 0)} followers.\n"
-            f"- Active Survival Strategy: {st.get('active_strategy', 'curiosity_gap_share')}.\n"
+            f"- Active Survival Strategy: {st.get('active_strategy', 'curiosity_gap_share')} | Caption Tone: {evo.get('caption_tone')}\n"
+            f"- Current Auto-Tuned Edit Config: duration={evo.get('clip_duration_target_sec')}s, zoom={evo.get('zoom_factor')}x, preset={evo.get('hook_style_preset')}, subtitles={evo.get('subtitles_mode')}\n"
             f"- Winning Benchmark Reel: {top_summary}\n"
-            f"- Underperforming Reel to Avoid Repeating: {worst_summary}\n\n"
+            f"- Underperforming Reel to Avoid Repeating: {worst_summary}\n"
+            f"- Top Mined Hook Structures: {winners_bank}\n\n"
             "2026 INSTAGRAM REELS GROWTH ALGORITHM RULES:\n"
-            "1. First 3 Seconds (Hook Banner): 4 to 6 UPPERCASE words max using a Curiosity Gap or Pattern Interrupt to kill swipe-away skip rate.\n"
-            "2. DM Sends / Shares (#1 Signal): Line 1 of caption must spark an immediate urge to share ('Send to your GTA duo' or wild relatability).\n"
-            "3. Comments & Saves: Ask a crisp 1-line binary debate or Hinglish/English question + optional save prompt.\n"
+            "1. First 3 Seconds (Hook Banner): 3 to 6 UPPERCASE words max using a Curiosity Gap, POV, or Pattern Interrupt — NEVER dry press-release phrasing like 'X tried to hold up Y'.\n"
+            "2. Organic Story Caption: Sound like a real gaming creator/fan reacting ('Bhai yeh end mein kya hua?!' / 'No way he actually tried this 💀'). FORBIDDEN: stiff third-person literal summaries.\n"
+            "3. DM Sends / Shares (#1 Signal) + Comment Debate: Spark an immediate tag/share urge AND ask one crisp question people want to argue in comments.\n"
             "4. Hashtag Discipline: Return strictly 3 to 5 targeted hashtags (never 10+ spam hashtags).\n"
             "Output ONLY valid JSON: {\"hook\": \"...\", \"caption\": \"...\", \"hashtags\": [\"#GTA6\", ...], \"cta_type\": \"share|comment|save\"}."
         )
+
+    def _propose_evolution_mutations(
+        self,
+        metrics: Dict[str, Any],
+        state: Dict[str, Any],
+    ) -> Tuple[Dict[str, Any], str]:
+        """
+        Asks Grok (with Cloudflare fallback + deterministic heuristic safety net) to observe
+        Graph API retention/views/shares and self-modify editing & creator parameters.
+        """
+        cur = self.evolution.config
+        avg_watch = float(metrics.get("avg_watch_time_sec") or 0.0)
+        top_reel = metrics.get("top_reel") or {}
+        worst_reel = metrics.get("worst_reel") or {}
+        creator_scores = metrics.get("creator_scores") or {}
+
+        winners_to_store: List[str] = []
+        if isinstance(top_reel, dict) and float(top_reel.get("score") or 0) > 0 and top_reel.get("topic"):
+            winners_to_store.append(str(top_reel["topic"])[:70])
+
+        prompt = (
+            "Observe recent Instagram Reels Graph API performance and self-edit pipeline parameters to maximize views, watch time, shares, likes & followers:\n"
+            f"Survival State: Gen #{state.get('generation')} | Credits={state.get('credits')}/500 ({state.get('tier')}) | Strategy={state.get('active_strategy')}\n"
+            f"Account Totals: followers={metrics.get('followers')}, views={metrics.get('total_views')}, likes={metrics.get('total_likes')}, "
+            f"comments={metrics.get('total_comments')}, shares={metrics.get('total_shares')}, saves={metrics.get('total_saves')}, avg_watch_sec={avg_watch}\n"
+            f"Creator Avg Scores: {json.dumps(creator_scores)}\n"
+            f"Best Reel: {json.dumps(top_reel)}\n"
+            f"Worst Reel: {json.dumps(worst_reel)}\n"
+            f"Current Tunable Config: clip_duration_target_sec={cur['clip_duration_target_sec']} (28..72), "
+            f"hook_style_preset={cur['hook_style_preset']} (viral_gold|neon_cyan|neon_green), "
+            f"hook_duration_ms={cur['hook_duration_ms']} (3500..7500), "
+            f"zoom_factor={cur['zoom_factor']} (1.05..1.24), "
+            f"top_facecam_pct={cur['top_facecam_pct']} (0.28..0.34), "
+            f"caption_tone={cur['caption_tone']} (hinglish_story_curiosity|duo_share_banter|hot_take_debate).\n\n"
+            "Return ONLY valid JSON with bounded edits: "
+            "{\"clip_duration_target_sec\": int, \"hook_style_preset\": str, \"hook_duration_ms\": int, "
+            "\"zoom_factor\": float, \"caption_tone\": str, \"creator_boosts_delta\": {\"Creator\": int}, \"rationale\": str}."
+        )
+
+        raw = self.grok.chat(
+            [
+                {"role": "system", "content": self.build_survival_system_prompt()},
+                {"role": "user", "content": prompt},
+            ],
+            max_tokens=260,
+            temperature=0.45,
+        )
+        if raw:
+            try:
+                s_idx = raw.find("{")
+                e_idx = raw.rfind("}") + 1
+                if s_idx >= 0 and e_idx > s_idx:
+                    parsed = json.loads(raw[s_idx:e_idx])
+                    if winners_to_store:
+                        parsed["winning_hooks"] = winners_to_store
+                    reason = str(parsed.get("rationale") or f"ai_adapted_gen_{state.get('generation', 1)}")
+                    return parsed, reason
+            except Exception as exc:
+                logger.debug("[EVOLUTION] AI mutation JSON parse skipped: %s", exc)
+
+        # Deterministic metric-driven self-tuning fallback when AI keys aren't active
+        mutations: Dict[str, Any] = {}
+        reasons: List[str] = []
+        if winners_to_store:
+            mutations["winning_hooks"] = winners_to_store
+
+        cur_dur = int(cur.get("clip_duration_target_sec", 48))
+        if avg_watch > 0 and avg_watch < 10.0 and cur_dur > 36:
+            mutations["clip_duration_target_sec"] = max(34, cur_dur - 6)
+            mutations["zoom_factor"] = min(1.22, float(cur.get("zoom_factor", 1.15)) + 0.03)
+            reasons.append(f"low_watch_{avg_watch}s->tighter_pacing")
+        elif avg_watch >= 18.0 and cur_dur < 62:
+            mutations["clip_duration_target_sec"] = min(64, cur_dur + 4)
+            reasons.append(f"strong_watch_{avg_watch}s->allow_payoff")
+
+        if state.get("tier") in ("HUNGRY", "CRITICAL", "REBORN_MUTATION") or int(metrics.get("total_views") or 0) == 0:
+            next_preset = HOOK_PRESETS[(HOOK_PRESETS.index(cur["hook_style_preset"]) + 1) % len(HOOK_PRESETS)]
+            next_tone = CAPTION_TONES[(CAPTION_TONES.index(cur["caption_tone"]) + 1) % len(CAPTION_TONES)]
+            mutations["hook_style_preset"] = next_preset
+            mutations["caption_tone"] = next_tone
+            reasons.append("rotate_hook_preset_and_tone")
+
+        if creator_scores:
+            best_c = max(creator_scores.items(), key=lambda kv: kv[1])
+            worst_c = min(creator_scores.items(), key=lambda kv: kv[1])
+            deltas: Dict[str, int] = {}
+            if best_c[1] > 0:
+                deltas[best_c[0]] = 2
+            if len(creator_scores) > 1 and worst_c[0] != best_c[0] and worst_c[1] <= 0.5:
+                deltas[worst_c[0]] = -1
+            if deltas:
+                mutations["creator_boosts_delta"] = deltas
+                reasons.append(f"boost_{best_c[0]}")
+
+        return mutations, (", ".join(reasons) or "steady_state_check")
 
     def refresh_and_adapt(
         self,
         ig_publisher: Any,
         ledger: Optional[Any] = None,
     ) -> Dict[str, Any]:
-        """Fetches real IG insights, updates Survival Credits, and boosts winning creator cohorts."""
+        """Fetches Graph API v21 insights, updates Survival Credits, self-tunes config, and boosts winning creators."""
         metrics = self.collector.collect(ig_publisher)
         state = self.survival.evaluate_cycle(metrics)
 
-        # Boost priority slightly (+2) for scheduled events matching top-performing creators
+        if metrics.get("available"):
+            mutations, reason = self._propose_evolution_mutations(metrics, state)
+            self.evolution.apply_mutations(mutations, reason=reason)
+        else:
+            # Ensure initial config file exists so workflows always track active baseline
+            self.evolution.save()
+
+        # Apply accumulated creator boosts + Graph API winners to SCHEDULED ledger events
+        creator_boosts = dict(self.evolution.config.get("creator_boosts") or {})
         creator_scores = metrics.get("creator_scores") or {}
-        if ledger is not None and creator_scores:
+        if creator_scores:
+            best_creator = max(creator_scores.items(), key=lambda kv: kv[1])[0]
+            creator_boosts[best_creator] = max(creator_boosts.get(best_creator, 0), 3)
+
+        if ledger is not None and creator_boosts:
             try:
                 from src.db.database import get_db_session
                 from src.db.models import FirstTimeEvent
 
-                best_creator = max(creator_scores.items(), key=lambda kv: kv[1])[0]
                 with get_db_session() as session:
-                    sched = session.query(FirstTimeEvent).filter_by(status="SCHEDULED", creator=best_creator).all()
+                    sched = session.query(FirstTimeEvent).filter_by(status="SCHEDULED").all()
                     for ev in sched:
-                        ev.priority = min(100, int(ev.priority or 50) + 1)
+                        boost = int(creator_boosts.get(ev.creator, 0))
+                        if boost:
+                            ev.priority = max(10, min(100, int(ev.priority or 50) + boost))
             except Exception as exc:
                 logger.debug("[SURVIVAL] Priority adaptation skipped: %s", exc)
 
-        return {"metrics": metrics, "survival": state}
+        return {"metrics": metrics, "survival": state, "evolution": self.evolution.config}
+
+    @staticmethod
+    def _build_human_fallback_copy(
+        creator: str,
+        headline: str,
+        transcript_text: str,
+        language_hint: str,
+        tone: str,
+    ) -> Tuple[str, str]:
+        """Generates conversational Hinglish/English hook & caption without robotic news summaries."""
+        low_hl = (headline or "").lower()
+        snippet = " ".join((transcript_text or "").strip().split()[:14])
+
+        if "gun store" in low_hl or "robs" in low_hl:
+            hook = "STORE OWNER PULLED A SHOTGUN 💀" if language_hint != "hi" else "CARRY KE SAATH KYA HUA 💀"
+            body = (
+                f"{creator} thought this robbery was going to be easy money… wait till the cashier reaches under the counter 😭"
+                if language_hint != "hi"
+                else f"{creator} lootne gaya tha aur dukaan wale ne ulta hisaab barabar kar diya 💀😂"
+            )
+        elif "airport" in low_hl or "jet" in low_hl:
+            hook = "CAN YOU ACTUALLY STEAL THIS JET?"
+            body = f"Vice City Airport security is NO joke — watch {creator} try to clear the runway alive ✈️"
+        elif "police" in low_hl or "swat" in low_hl or "cctv" in low_hl or "wanted" in low_hl:
+            hook = "DON'T LET THE CAMERAS SEE YOU 🚨"
+            body = f"{creator} didn't expect GTA 6 cops to lock onto him this fast — pure panic on the escape 🚨"
+        elif "shark" in low_hl or "ocean" in low_hl:
+            hook = "WRONG TIME TO SWIM OUT HERE 🦈"
+            body = f"Deep water in Vice City hits different when a hammerhead spawns right behind {creator} 🦈"
+        elif "supercar" in low_hl or "bridge" in low_hl or "tire" in low_hl or "lowrider" in low_hl:
+            hook = "WAIT FOR THAT TOP SPEED CRASH 🏎️"
+            body = f"{creator} pushed the physics engine way past 100% until everything went sideways 🏎️💨"
+        else:
+            hook = f"{creator.upper()} WAS NOT READY FOR THIS"
+            body = f"Watch {creator} completely lose control the moment everything pops off in Vice City 😳"
+
+        if snippet and len(snippet) >= 12:
+            body += f'\n\n"{snippet}..."'
+
+        if language_hint == "hi":
+            cta = "Apne GTA duo ko bhej aur 1-10 rate kar comments mein — aage kiska clip chahiye? 👇"
+        elif tone == "hot_take_debate":
+            cta = "Genius AI realism or way too chaotic for GTA 6? Argue below & send to your duo 👇"
+        else:
+            cta = "Send this to the friend you'd trust in a 5-star chase & rate it 1-10 👇"
+
+        tags = _extract_targeted_hashtags([], creator, limit=5)
+        return " ".join(hook.split()[:6]), f"{body}\n\n{cta}\n\nStreamer: {creator}\n\n{' '.join(tags)}"
 
     def optimize_clip_copy(
         self,
@@ -545,22 +993,33 @@ class GrokSurvivalGrowthAdvisor:
         viral_hook: Optional[str],
         caption: Optional[str],
         language_hint: str = "en",
+        transcript_text: str = "",
+        duration_sec: Optional[float] = None,
+        lip_sync_verified: bool = False,
     ) -> Tuple[str, str]:
         """
-        Uses xAI Grok (under live-or-die survival pressure) to upgrade the opening Hook Banner
-        and Instagram caption + 3-5 hashtags. Never breaks 24/7 flow on API unavailability.
+        Uses xAI Grok (under live-or-die survival pressure + real clip transcript)
+        to craft an authentic hook banner and conversational Instagram caption + 3-5 hashtags.
+        Auto-rewrites dry news summaries and never blocks 24/7 execution.
         """
         base_hook = (viral_hook or headline or f"{creator.upper()} GTA 6 MOMENT").strip()
         base_caption = (caption or f"{headline} in GTA 6!").strip()
+        tone = str(self.evolution.config.get("caption_tone", "hinglish_story_curiosity"))
+
+        transcript_excerpt = " ".join((transcript_text or "").split()[:60])
+        dur_note = f"{duration_sec:.0f}s" if duration_sec else "45-60s"
 
         system_prompt = self.build_survival_system_prompt()
         user_prompt = (
             f"Creator: {creator}\n"
-            f"Clip Headline: {headline}\n"
-            f"Language Tone: {'Hindi/Hinglish (relatable Indian gaming style)' if language_hint == 'hi' else 'English high-energy gaming'}\n"
-            f"Current Hook Draft: {base_hook}\n"
-            f"Current Caption Draft: {base_caption[:350]}\n\n"
-            "Upgrade both hook and caption for maximum DM shares, watch completion, saves, comments, and followers so you survive and gain credits!"
+            f"Clip Context / Headline: {headline}\n"
+            f"Clip Duration: {dur_note} | Lip-Sync Verified: {lip_sync_verified}\n"
+            f"Actual Spoken Words in Clip: {transcript_excerpt or 'Action / reaction highlights'}\n"
+            f"Language Style: {'Hinglish/Hindi conversational gaming vibe (like CarryMinati/Mythpat comments)' if language_hint == 'hi' else 'Raw, witty English gaming Reels voice'}\n"
+            f"Preferred Tone Mode: {tone}\n"
+            f"Draft Hook (improve if boring): {base_hook}\n"
+            f"Draft Caption (avoid literal news phrasing): {base_caption[:320]}\n\n"
+            "Write a super clickable 3-6 word Hook Banner and an engaging, authentic Instagram caption (zero robotic 'X tried to Y' wording) + 3-5 hashtags!"
         )
 
         raw = self.grok.chat(
@@ -568,7 +1027,7 @@ class GrokSurvivalGrowthAdvisor:
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt},
             ],
-            max_tokens=340,
+            max_tokens=360,
             temperature=0.78,
         )
 
@@ -583,22 +1042,23 @@ class GrokSurvivalGrowthAdvisor:
                     opt_tags = _extract_targeted_hashtags(parsed.get("hashtags"), creator, limit=5)
 
                     if opt_hook:
-                        # Respect 6-word visual safe zone limit for top banner
                         opt_hook = " ".join(opt_hook.split()[:6])
                     else:
                         opt_hook = base_hook
 
                     if opt_cap_body:
-                        # Strip excess hashtags inside body so only 3-5 clean targeted tags sit at footer
                         body_no_tags = re.sub(r"(?:\s*#[A-Za-z0-9_]+){4,}$", "", opt_cap_body).strip()
                         if f"Streamer: {creator}" not in body_no_tags:
                             body_no_tags += f"\n\nStreamer: {creator}"
                         final_caption = f"{body_no_tags}\n\n{' '.join(opt_tags)}"
-                        return opt_hook, final_caption
+                        rubric = score_hook_and_caption(opt_hook, final_caption)
+                        if rubric["score"] >= 60:
+                            return opt_hook, final_caption
+                        logger.info("[SURVIVAL] Draft scored %d/100 (%s); upgrading to conversational copy.", rubric["score"], rubric["issues"])
             except Exception as exc:
                 logger.warning("[SURVIVAL] Grok JSON parse fallback: %s", exc)
 
-        # Deterministic 2026 Growth Fallback (when Grok key not set yet)
+        # Evaluate raw draft vs dynamic conversational Hinglish/English upgrade
         tags = _extract_targeted_hashtags([], creator, limit=5)
         cta = (
             "\n\nApne GTA squad ke saath share karo & 1-10 rate karo comments mein! 👇"
@@ -610,4 +1070,16 @@ class GrokSurvivalGrowthAdvisor:
             clean_body += cta
         if f"Streamer: {creator}" not in clean_body:
             clean_body += f"\n\nStreamer: {creator}"
-        return base_hook, f"{clean_body}\n\n{' '.join(tags)}"
+        candidate_cap = f"{clean_body}\n\n{' '.join(tags)}"
+
+        draft_rubric = score_hook_and_caption(base_hook, candidate_cap)
+        if draft_rubric["score"] >= 68 and "dry_literal_news_summary" not in draft_rubric["issues"]:
+            return " ".join(base_hook.split()[:6]), candidate_cap
+
+        return self._build_human_fallback_copy(
+            creator=creator,
+            headline=headline,
+            transcript_text=transcript_text,
+            language_hint=language_hint,
+            tone=tone,
+        )

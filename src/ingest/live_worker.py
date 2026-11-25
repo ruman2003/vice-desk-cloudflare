@@ -682,6 +682,8 @@ class LiveIngestWorker:
         caption: Optional[str] = None,
         title: Optional[str] = None,
         cam_position: Optional[str] = None,
+        evolution_params: Optional[Dict[str, Any]] = None,
+        copy_optimizer: Optional[Any] = None,
     ) -> Dict[str, Any]:
         """
         Executes complete end-to-end processing pipeline for a stream:
@@ -711,9 +713,20 @@ class LiveIngestWorker:
             }
 
         # 2. Multi-Signal Detection
+        evo = evolution_params or {}
+        target_dur_sec = max(28, min(80, int(evo.get("clip_duration_target_sec", 55) or 55)))
+        pre_roll_ms = int(target_dur_sec * 420)
+        post_roll_ms = int(target_dur_sec * 580)
+        max_clip_ms = max(35000, min(85000, int(target_dur_sec * 1150)))
+
         audio_det = AudioDetector(ffmpeg_binary=self.ffmpeg_bin)
         visual_det = VisualDetector(ffmpeg_binary=self.ffmpeg_bin)
-        boundary_engine = NarrativeBoundaryEngine()
+        boundary_engine = NarrativeBoundaryEngine(
+            default_pre_roll_ms=pre_roll_ms,
+            default_post_roll_ms=post_roll_ms,
+            min_duration_ms=min(28000, pre_roll_ms + 4000),
+            max_duration_ms=max_clip_ms,
+        )
         fp_filter = FalsePositiveFilter()
 
         audio_timeline = audio_det.analyze_audio(str(source_media_path))
@@ -741,9 +754,9 @@ class LiveIngestWorker:
             visual_activity=0.80,
         )
 
-        # 5. Transcription via Groq Whisper with exact word-level millisecond timestamps
+        # 5. Transcription via Whisper + strict lip-sync verification
         transcription_engine = GroqTranscriptionEngine(ffmpeg_bin=self.ffmpeg_bin)
-        lang_hint = "hi" if creator_name in ("Mythpat", "CarryisLive", "CarryMinati", "Dattrax Plays", "RakaZone Gaming", "AS Gaming", "8bit Goldy") else None
+        lang_hint = "hi" if creator_name in ("Mythpat", "CarryisLive", "CarryMinati", "Dattrax Plays", "RakaZone Gaming", "AS Gaming", "8bit Goldy", "Live Insaan") else None
 
         start_sec = boundaries["window_start_ms"] / 1000.0
         duration_sec = boundaries["duration_ms"] / 1000.0
@@ -756,8 +769,26 @@ class LiveIngestWorker:
         )
         words = trans_res.get("words", [])
         transcript_text = trans_res.get("text", "")
+        lip_sync_verified = bool(trans_res.get("lip_sync_verified", False))
+        lip_sync_reason = trans_res.get("lip_sync_reason", "no_words")
 
-        # 6. Editorial Copy (Viral Hook, Title, Storytelling Caption)
+        # 6. Editorial Copy (informed by REAL speech transcript + peak timing before subtitle/hook burn)
+        if copy_optimizer is not None:
+            try:
+                opt_res = copy_optimizer({
+                    "creator": creator_name,
+                    "headline": title or "",
+                    "viral_hook": viral_hook,
+                    "caption": caption,
+                    "transcript_text": transcript_text,
+                    "duration_sec": duration_sec,
+                    "lip_sync_verified": lip_sync_verified,
+                })
+                if isinstance(opt_res, (tuple, list)) and len(opt_res) >= 2:
+                    viral_hook, caption = opt_res[0], opt_res[1]
+            except Exception as opt_err:
+                logger.warning("[LIVE_WORKER] copy_optimizer hook fallback: %s", opt_err)
+
         if viral_hook and viral_hook.strip():
             ai_hook = viral_hook.strip()
             ai_caption = caption or f"{ai_hook} in GTA 6!"
@@ -775,43 +806,24 @@ class LiveIngestWorker:
                 ai_caption = fb_meta["caption"]
                 ai_title = fb_meta["title"]
 
-        # 7. Subtitle Generation (Hormozi Kinetic ASS)
+        # 7. Subtitle Generation — ONLY burn speech captions if lip-sync timestamps are verified;
+        # otherwise omit bottom speech subtitles completely (never burn out-of-sync or fake canned lines).
         ass_sub_path = settings.rendered_dir / f"subs_{trace_id[:8]}.ass"
-        fallback_cues = []
-        if not words:
-            hi_cues = [
-                "BHAI KYA SCENE HAI! 😂",
-                "5-STAR WANTED LEVEL ESCAPE! 🚨",
-                "SECRET LOCATION MIL GAYI! 🤯",
-                "NEXT LEVEL PHYSICS! 😱",
-                "CHALAN KATEGA BHAI! 🤣",
-                "UNREAL VICE CITY GRAPHICS! ✨",
-            ]
-            en_cues = [
-                "5-STAR POLICE ESCAPE! 🚨",
-                "NEXT-GEN GRAPHICS ARE UNREAL! 🔥",
-                "SECRET LOCATION DISCOVERED! 🤯",
-                "HIGH SPEED PURSUIT! ⚡",
-                "INSANE RAGDOLL PHYSICS! 💀",
-                "VICE CITY IS MASSIVE! 🌴",
-            ]
-            cues_list = hi_cues if lang_hint == "hi" else en_cues
-            cut_start = boundaries["window_start_ms"]
-            for idx, cut_t in enumerate(scene_cuts):
-                if cut_start + 1500 <= cut_t <= boundaries["window_end_ms"] - 1500:
-                    rel_ms = cut_t - cut_start
-                    fallback_cues.append({
-                        "start_ms": rel_ms,
-                        "end_ms": rel_ms + 2500,
-                        "text": cues_list[idx % len(cues_list)],
-                    })
+        subtitles_mode = str(evo.get("subtitles_mode", "verified_lip_sync_only"))
+        subtitles_burned = bool(words and lip_sync_verified and subtitles_mode != "off")
+        if subtitles_burned:
+            logger.info("[SUBTITLES] Burning %d lip-sync verified words (%s).", len(words), lip_sync_reason)
+        else:
+            logger.info("[SUBTITLES] Skipping bottom speech captions (reason=%s, mode=%s) so out-of-sync text never overlaps video.", lip_sync_reason, subtitles_mode)
 
         SubtitleGenerator().generate_ass(
-            words=words,
+            words=words if subtitles_burned else [],
             output_ass_path=str(ass_sub_path),
             hook_text=ai_hook,
-            fallback_cues=fallback_cues,
-            hook_duration_ms=7000,
+            style_preset=str(evo.get("hook_style_preset", "viral_gold")),
+            hook_duration_ms=int(evo.get("hook_duration_ms", 5500)),
+            hook_font_size=int(evo.get("hook_font_size", 54)),
+            fallback_cues=None,
         )
 
         # 8. Editorial Planning & Dynamic OpenCV Facecam Recognition
@@ -828,14 +840,16 @@ class LiveIngestWorker:
             render_boundaries["window_end_ms"] = min(local_dur_ms, orig_span)
 
         effective_layout = layout_mode
+        top_cam_pct = max(0.28, min(0.34, float(evo.get("top_facecam_pct", 0.30))))
         if effective_layout in ("split", "split_cam_game"):
             try:
                 from src.editor.facecam_detector import detect_facecam_region
+                top_h_px = max(480, int(1920 * top_cam_pct))
                 detected_cam = detect_facecam_region(
                     str(source_media_path),
                     start_ms=render_boundaries.get("window_start_ms"),
                     end_ms=render_boundaries.get("window_end_ms"),
-                    top_aspect_ratio=1080.0 / 576.0,
+                    top_aspect_ratio=1080.0 / float(top_h_px),
                 )
             except Exception as fc_err:
                 logger.warning(f"[FACECAM] Detector error (falling back cleanly): {fc_err}")
@@ -845,12 +859,13 @@ class LiveIngestWorker:
                 render_boundaries["cam_rect"] = detected_cam
                 try:
                     from src.editor.gameplay_focus import detect_gameplay_focus
+                    bottom_h_px = max(960, 1920 - int(1920 * top_cam_pct))
                     game_focus = detect_gameplay_focus(
                         str(source_media_path),
                         start_ms=render_boundaries.get("window_start_ms"),
                         end_ms=render_boundaries.get("window_end_ms"),
                         cam_rect=detected_cam,
-                        bottom_aspect_ratio=1080.0 / 1344.0,
+                        bottom_aspect_ratio=1080.0 / float(bottom_h_px),
                     )
                     render_boundaries["game_rect"] = {
                         "x": game_focus["x"],
@@ -876,6 +891,7 @@ class LiveIngestWorker:
             event_candidate=render_boundaries,
             platform="instagram",
             layout_mode=effective_layout,
+            evolution_params=evo,
         )
 
         # 9. Render Vertical 9:16 Video
@@ -989,6 +1005,9 @@ class LiveIngestWorker:
             "resolution": f"{render_meta['width']}x{render_meta['height']}",
             "qc_passed": all_hard_pass and is_valid,
             "creator": creator_name,
+            "layout_used": effective_layout,
+            "lip_sync_verified": lip_sync_verified,
+            "subtitles_burned": subtitles_burned,
             "title": ai_title,
             "hook": ai_hook,
             "score": 96 if all_hard_pass else 80,

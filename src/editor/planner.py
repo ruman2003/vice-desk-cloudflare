@@ -29,10 +29,16 @@ class EditorialPlanner:
         event_candidate: Dict[str, Any],
         platform: str = "instagram",
         layout_mode: str = "split_cam_game",  # split_cam_game, center_crop, pip
+        evolution_params: Optional[Dict[str, Any]] = None,
     ) -> EditPlan:
         """
         Generates a validated EditPlan matching contracts/edit_plan.json.
         """
+        evo = evolution_params or {}
+        top_cam_pct = max(0.28, min(0.34, float(evo.get("top_facecam_pct", 0.30))))
+        bottom_game_pct = round(1.0 - top_cam_pct, 4)
+        zoom_factor = max(1.05, min(1.25, float(evo.get("zoom_factor", 1.15))))
+
         start_ms = event_candidate["window_start_ms"]
         end_ms = event_candidate["window_end_ms"]
         stages = event_candidate.get("narrative_stages", {})
@@ -72,8 +78,8 @@ class EditorialPlanner:
         elif layout_mode in ("split_cam_game", "split"):
             split_params: Dict[str, Any] = {
                 "mode": "split",
-                "top_facecam_pct": 0.30,
-                "bottom_game_pct": 0.70,
+                "top_facecam_pct": top_cam_pct,
+                "bottom_game_pct": bottom_game_pct,
                 "cam_position": event_candidate.get("cam_position", "top_right"),
             }
             if event_candidate.get("cam_rect"):
@@ -130,7 +136,7 @@ class EditorialPlanner:
                     type="zoom",
                     start_ms=climax_start,
                     end_ms=climax_end,
-                    parameters={"zoom_factor": 1.15, "easing": "ease_in_out"},
+                    parameters={"zoom_factor": zoom_factor, "easing": "ease_in_out"},
                 )
             )
 

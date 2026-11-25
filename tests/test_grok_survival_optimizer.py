@@ -191,3 +191,141 @@ def test_insights_collector_parses_account_and_media_metrics():
     assert res["total_likes"] == 270
     assert res["total_shares"] == 42
     assert res["creator_scores"]["IShowSpeed"] > res["creator_scores"]["Destin"]
+
+
+def test_cloudflare_vtt_parsing_and_lip_sync_gate(tmp_path):
+    from src.core.cloudflare_ai import CloudflareWorkersAI, _parse_vtt_to_words
+    from src.editor.transcription import verify_lip_sync_alignment
+
+    # 1. Valid WebVTT cues map cleanly inside cue boundaries
+    vtt = "WEBVTT\n\n00:00:01.000 --> 00:00:02.600\nBhai ye kya ho gaya\n\n00:00:04.000 --> 00:00:05.200\nPolice aa gayi\n"
+    vtt_words = _parse_vtt_to_words(vtt)
+    assert len(vtt_words) == 8
+    assert vtt_words[0]["start_ms"] >= 1000
+    assert vtt_words[4]["end_ms"] <= 2700
+    ok, reason = verify_lip_sync_alignment(vtt_words, clip_duration_ms=45000, timestamp_source="vtt")
+    assert ok is True, reason
+
+    # 2. Cloudflare transcribe without VTT or word timestamps MUST NOT fabricate uniform fake words
+    wav = tmp_path / "dummy.wav"
+    wav.write_bytes(b"RIFF" + b"\x00" * 600)
+    cf = CloudflareWorkersAI(account_id="acc", api_token="tok")
+    mock_resp = MagicMock()
+    mock_resp.__enter__.return_value = mock_resp
+    mock_resp.read.return_value = b'{"result": {"text": "Police aa gayi bro"}}'
+    with patch("urllib.request.urlopen", return_value=mock_resp):
+        tr = cf.transcribe_audio(str(wav), duration_ms=60000)
+    assert tr["text"] == "Police aa gayi bro"
+    assert tr["words"] == []
+    assert tr["timestamp_source"] == "none"
+
+    # 3. Lip-sync gate rejects slow drifted captions & repetition hallucinations
+    drifted = [{"word": w, "start_ms": i * 4000, "end_ms": (i + 1) * 4000} for i, w in enumerate(["a", "b", "c", "d"])]
+    bad_ok, bad_reason = verify_lip_sync_alignment(drifted, clip_duration_ms=60000, timestamp_source="vtt")
+    assert bad_ok is False
+
+    loop_words = [{"word": "you", "start_ms": i * 300, "end_ms": i * 300 + 250} for i in range(8)]
+    loop_ok, loop_reason = verify_lip_sync_alignment(loop_words, clip_duration_ms=10000, timestamp_source="word")
+    assert loop_ok is False and "hallucination" in loop_reason
+
+
+def test_evolution_config_self_adaptation_and_anti_dry_copy(tmp_path):
+    from src.analytics.grok_survival_optimizer import (
+        EvolutionConfigManager,
+        score_hook_and_caption,
+    )
+
+    # Dry literal press-release caption scores poorly and gets rewritten to conversational copy
+    dry_rubric = score_hook_and_caption(
+        "CARRYMINATI GUN STORE",
+        "CarryMinati tried to hold up an Ammu-Nation style gun store in YCD. #GTA6",
+    )
+    assert "dry_literal_news_summary" in dry_rubric["issues"]
+
+    evo_file = tmp_path / "evolution_config.json"
+    surv_file = tmp_path / "survival_state.json"
+    evo = EvolutionConfigManager(config_path=evo_file)
+    mgr = SurvivalStateManager(state_path=surv_file)
+    grok = GrokClient(api_key="")
+
+    ig = MagicMock()
+    ig.dry_run = False
+    ig.access_token = "tok"
+    ig.account_id = "17841467596649798"
+    ig.get_recent_reels.return_value = [
+        {"id": "m1", "like_count": 25, "comments_count": 3, "caption": "CarryMinati Clip\nStreamer: CarryisLive"},
+        {"id": "m2", "like_count": 0, "comments_count": 0, "caption": "Other Clip\nStreamer: Destin"},
+    ]
+    collector = InstagramInsightsCollector()
+
+    def fake_fetch(url, timeout=12):
+        if "fields=followers_count" in url:
+            return {"followers_count": 50, "media_count": 10}
+        if "/m1/insights" in url:
+            return {
+                "data": [
+                    {"name": "views", "values": [{"value": 133}]},
+                    {"name": "ig_reels_avg_watch_time", "values": [{"value": 6400}]},
+                ]
+            }
+        return {"data": [{"name": "views", "values": [{"value": 10}]}, {"name": "ig_reels_avg_watch_time", "values": [{"value": 3000}]}]}
+
+    with patch.object(collector, "_fetch_json", side_effect=fake_fetch):
+        with patch("src.analytics.grok_survival_optimizer.cloudflare_ai") as mock_cf:
+            mock_cf.is_configured = False
+            advisor = GrokSurvivalGrowthAdvisor(
+                grok_client=grok,
+                insights_collector=collector,
+                survival_manager=mgr,
+                evolution_manager=evo,
+            )
+            res = advisor.refresh_and_adapt(ig)
+
+            # Tightened pacing automatically from low watch time (< 10s -> shortened clip duration & boosted zoom)
+            assert res["metrics"]["avg_watch_time_sec"] > 0
+            assert evo_file.exists()
+            assert res["evolution"]["clip_duration_target_sec"] < 48
+            assert res["evolution"]["creator_boosts"]["CarryisLive"] >= 4
+
+            hook, cap = advisor.optimize_clip_copy(
+                creator="CarryisLive",
+                headline="CarryMinati Robs Gun Store In GTA 6 - Clerk Reacts Realistically",
+                viral_hook="CARRYMINATI ROBS GUN STORE",
+                caption="CarryMinati tried to hold up an Ammu-Nation gun store in Vice City.",
+                language_hint="hi",
+                transcript_text="Arre bhai dukaan wale ne shotgun nikaal li bhaago!",
+                duration_sec=42.0,
+                lip_sync_verified=False,
+            )
+            assert "tried to hold up" not in cap.lower()
+            assert "Streamer: CarryisLive" in cap
+            assert 3 <= len([t for t in cap.split() if t.startswith("#")]) <= 5
+
+
+def test_facecam_detector_rejects_transient_npc_flicker(tmp_path):
+    import cv2
+    import numpy as np
+    from src.editor import facecam_detector
+
+    vid_path = tmp_path / "transient.mp4"
+    writer = cv2.VideoWriter(str(vid_path), cv2.VideoWriter_fourcc(*"mp4v"), 10.0, (640, 360))
+    assert writer.isOpened()
+    try:
+        for _ in range(15):
+            writer.write(np.zeros((360, 640, 3), dtype=np.uint8))
+    finally:
+        writer.release()
+
+    # Fake only 2 hits (< 4 required frames) -> must reject and return None (blur_fill fallback)
+    class FakeCas:
+        def __init__(self):
+            self.calls = 0
+
+        def detectMultiScale(self, *args, **kwargs):
+            self.calls += 1
+            if self.calls in (1, 5):
+                return [(10, 10, 80, 80)]
+            return []
+
+    with patch.object(facecam_detector, "_load_cascades", return_value=[FakeCas()]):
+        assert facecam_detector.detect_facecam_region(str(vid_path)) is None

@@ -52,6 +52,7 @@ class SubtitleGenerator:
         style_preset: str = "viral_gold",
         words_per_group: int = 3,
         hook_duration_ms: int = 7000,
+        hook_font_size: int = 54,
         fallback_cues: Optional[List[Dict[str, Any]]] = None,
     ) -> str:
         """
@@ -61,6 +62,7 @@ class SubtitleGenerator:
         """
         out_p = Path(output_ass_path)
         out_p.parent.mkdir(parents=True, exist_ok=True)
+        safe_hook_size = max(44, min(64, int(hook_font_size or 54)))
 
         # Style colors in ASS BGR format (&H00BBGGRR)
         if style_preset == "neon_cyan":
@@ -84,7 +86,7 @@ class SubtitleGenerator:
             # ViralActive: Golden popped highlight
             f"Style: ViralActive,DejaVu Sans,Arial Black,88,{active_color},&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,118,118,2,0,1,8,4,2,60,60,420,1",
             # HookBanner: Clean, non-overlapping top curiosity banner (high CTR, never overlaps gameplay HUD or subtitles)
-            f"Style: HookBanner,DejaVu Sans,Arial Black,54,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,6,3,8,60,60,180,1",
+            f"Style: HookBanner,DejaVu Sans,Arial Black,{safe_hook_size},&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,2,0,1,6,3,8,60,60,180,1",
             "",
             "[Events]",
             "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",

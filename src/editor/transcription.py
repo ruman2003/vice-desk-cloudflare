@@ -12,13 +12,84 @@ import subprocess
 import urllib.request
 import urllib.parse
 from pathlib import Path
-from typing import List, Dict, Any, Optional
+from typing import List, Dict, Any, Optional, Tuple
 
 from src.core.groq_pool import load_groq_keys
 from src.core.cloudflare_ai import cloudflare_ai
 from src.config import settings
 
 logger = logging.getLogger("transcription_engine")
+
+
+def verify_lip_sync_alignment(
+    words: List[Dict[str, Any]],
+    clip_duration_ms: int,
+    timestamp_source: str = "word",
+) -> Tuple[bool, str]:
+    """
+    Validates whether transcribed words carry genuine timestamp alignment tight
+    enough for burned-in subtitles without mouth/voice drift or broken text.
+    """
+    if timestamp_source not in ("word", "vtt"):
+        return False, f"unverified_timestamp_source:{timestamp_source}"
+    if not words or len(words) < 3:
+        return False, "insufficient_spoken_words"
+
+    durations: List[int] = []
+    tokens_lower: List[str] = []
+    prev_start = -1
+    unreadable_consonant_clusters = 0
+    long_alpha_words = 0
+
+    for w in words:
+        tok = str(w.get("word") or "").strip()
+        if not tok:
+            continue
+        if any("\u0900" <= ch <= "\u097F" for ch in tok):
+            return False, "untransliterated_devanagari"
+        s_ms = int(w.get("start_ms", -1))
+        e_ms = int(w.get("end_ms", -1))
+        if s_ms < 0 or e_ms <= s_ms or s_ms < prev_start:
+            return False, "non_monotonic_timestamps"
+        prev_start = s_ms
+        durations.append(e_ms - s_ms)
+        tokens_lower.append(tok.lower())
+
+        alpha = "".join(ch for ch in tok.lower() if "a" <= ch <= "z")
+        if len(alpha) >= 4:
+            long_alpha_words += 1
+            if not any(v in alpha for v in "aeiouy"):
+                unreadable_consonant_clusters += 1
+
+    if len(durations) < 3:
+        return False, "insufficient_valid_tokens"
+
+    if clip_duration_ms > 0 and words[-1].get("end_ms", 0) > clip_duration_ms + 2000:
+        return False, "timestamps_exceed_clip_duration"
+
+    sorted_durs = sorted(durations)
+    median_dur = sorted_durs[len(sorted_durs) // 2]
+    if median_dur > 1200:
+        return False, f"median_word_duration_too_slow:{median_dur}ms"
+
+    # Reject synthetic uniform-step guessing across full clip (variance ~ 0)
+    if timestamp_source != "word" and len(durations) >= 6:
+        mean_d = sum(durations) / len(durations)
+        max_dev = max(abs(d - mean_d) for d in durations)
+        span_ms = int(words[-1]["end_ms"]) - int(words[0]["start_ms"])
+        if max_dev <= 20 and clip_duration_ms > 15000 and span_ms > clip_duration_ms * 0.85:
+            return False, "synthetic_uniform_spacing_detected"
+
+    # Reject Whisper hallucination repetition loops ("you you you...")
+    if len(tokens_lower) >= 6:
+        top_freq = max(tokens_lower.count(t) for t in set(tokens_lower))
+        if (top_freq / len(tokens_lower)) >= 0.40:
+            return False, "whisper_repetition_hallucination"
+
+    if long_alpha_words >= 4 and (unreadable_consonant_clusters / long_alpha_words) >= 0.30:
+        return False, "garbled_transliteration"
+
+    return True, "verified_lip_sync"
 
 
 class GroqTranscriptionEngine:
@@ -91,6 +162,7 @@ class GroqTranscriptionEngine:
                 cf_res = cloudflare_ai.transcribe_audio(audio_path, duration_ms=duration_ms)
                 if cf_res.get("text"):
                     words = cf_res.get("words", [])
+                    ts_source = cf_res.get("timestamp_source", "word" if words else "none")
                     has_devanagari = any(
                         any("\u0900" <= c <= "\u097F" for c in w["word"])
                         for w in words
@@ -98,8 +170,20 @@ class GroqTranscriptionEngine:
                     if has_devanagari:
                         words = self.transliterate_to_hinglish(words)
                         cf_res["text"] = " ".join(w["word"] for w in words)
-                    cf_res["words"] = words
-                    logger.info("[TRANSCRIPTION] Cloudflare Workers AI Whisper transcription succeeded.")
+                    synced, sync_reason = verify_lip_sync_alignment(
+                        words,
+                        clip_duration_ms=int(duration_ms or 40000),
+                        timestamp_source=ts_source,
+                    )
+                    cf_res["words"] = words if synced else []
+                    cf_res["lip_sync_verified"] = synced
+                    cf_res["lip_sync_reason"] = sync_reason
+                    cf_res["timestamp_source"] = ts_source
+                    logger.info(
+                        "[TRANSCRIPTION] Cloudflare Workers AI Whisper succeeded (lip_sync=%s: %s).",
+                        synced,
+                        sync_reason,
+                    )
                     return cf_res
             except Exception as e:
                 logger.warning("[TRANSCRIPTION] Cloudflare Workers AI transcription failed, trying Groq: %s", e)
@@ -176,7 +260,18 @@ class GroqTranscriptionEngine:
                         words = self.transliterate_to_hinglish(words)
                         text = " ".join(w["word"] for w in words)
 
-                    return {"text": text, "words": words}
+                    synced, sync_reason = verify_lip_sync_alignment(
+                        words,
+                        clip_duration_ms=int(duration_ms or 40000),
+                        timestamp_source="word",
+                    )
+                    return {
+                        "text": text,
+                        "words": words if synced else [],
+                        "lip_sync_verified": synced,
+                        "lip_sync_reason": sync_reason,
+                        "timestamp_source": "word",
+                    }
 
             except urllib.error.HTTPError as he:
                 logger.warning(

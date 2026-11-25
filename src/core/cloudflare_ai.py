@@ -6,6 +6,7 @@ Provides 100% serverless GPU inference powered by Cloudflare's 10,000 free Neuro
 Includes automatic fallback to Groq or local heuristics if credentials are absent.
 """
 import os
+import re
 import json
 import logging
 import urllib.request
@@ -14,6 +15,73 @@ from pathlib import Path
 from typing import List, Dict, Any, Optional
 
 logger = logging.getLogger("cloudflare_ai")
+
+
+def _parse_vtt_timestamp_ms(ts: str) -> Optional[int]:
+    """Parses WebVTT timestamp (HH:MM:SS.mmm or MM:SS.mmm) into milliseconds."""
+    parts = ts.strip().replace(",", ".").split(":")
+    try:
+        if len(parts) == 3:
+            hrs, mins, secs = int(parts[0]), int(parts[1]), float(parts[2])
+        elif len(parts) == 2:
+            hrs, mins, secs = 0, int(parts[0]), float(parts[1])
+        else:
+            return None
+        return max(0, int(round((hrs * 3600 + mins * 60 + secs) * 1000)))
+    except (TypeError, ValueError):
+        return None
+
+
+def _parse_vtt_to_words(vtt_text: str) -> List[Dict[str, Any]]:
+    """
+    Converts Cloudflare Whisper WebVTT cues into speech-locked word timings.
+    Rejects overly long or abnormal-rate cues so subtitles never drift across silent footage.
+    """
+    if not vtt_text or "-->" not in vtt_text:
+        return []
+
+    words: List[Dict[str, Any]] = []
+    blocks = re.split(r"\r?\n\s*\r?\n", vtt_text.strip())
+    for block in blocks:
+        lines = [ln.strip() for ln in block.splitlines() if ln.strip()]
+        ts_idx = next((i for i, ln in enumerate(lines) if "-->" in ln), None)
+        if ts_idx is None:
+            continue
+        ts_line = lines[ts_idx]
+        m = re.match(r"([0-9:.]+)\s*-->\s*([0-9:.]+)", ts_line)
+        if not m:
+            continue
+        start_ms = _parse_vtt_timestamp_ms(m.group(1))
+        end_ms = _parse_vtt_timestamp_ms(m.group(2))
+        if start_ms is None or end_ms is None or end_ms <= start_ms:
+            continue
+
+        cue_dur_ms = end_ms - start_ms
+        # Reject huge cues > 7.5s where Whisper merges silences into speech
+        if cue_dur_ms > 7500:
+            continue
+
+        cue_text = " ".join(lines[ts_idx + 1 :]).strip()
+        cue_text = re.sub(r"<[^>]+>", "", cue_text).strip()
+        tokens = [t for t in cue_text.split() if t]
+        if not tokens:
+            continue
+
+        wps = len(tokens) / max(0.2, cue_dur_ms / 1000.0)
+        if wps < 0.55 or wps > 7.5:
+            continue
+
+        total_chars = sum(max(1, len(t)) for t in tokens)
+        cursor_ms = float(start_ms)
+        for tok in tokens:
+            share = max(1, len(tok)) / float(total_chars)
+            w_dur = max(90.0, cue_dur_ms * share)
+            w_start = int(round(cursor_ms))
+            w_end = min(end_ms, max(w_start + 90, int(round(cursor_ms + w_dur))))
+            words.append({"word": tok, "start_ms": w_start, "end_ms": w_end})
+            cursor_ms += w_dur
+
+    return words
 
 
 class CloudflareWorkersAI:
@@ -64,6 +132,8 @@ class CloudflareWorkersAI:
                 result = data.get("result", {})
                 text = result.get("text", "").strip()
                 raw_words = result.get("words", [])
+                vtt_text = result.get("vtt", "")
+                timestamp_source = "none"
 
                 words = []
                 if raw_words:
@@ -77,24 +147,21 @@ class CloudflareWorkersAI:
                                 "start_ms": start_ms,
                                 "end_ms": end_ms,
                             })
-                elif text:
-                    # Parse approximate timestamps if words array is not directly populated
-                    tokens = text.split()
-                    est_duration_ms = max(2000, int(duration_ms or 40000))
-                    step_ms = est_duration_ms // max(1, len(tokens))
-                    for idx, token in enumerate(tokens):
-                        words.append({
-                            "word": token,
-                            "start_ms": idx * step_ms,
-                            "end_ms": (idx + 1) * step_ms,
-                        })
+                    if words:
+                        timestamp_source = "word"
+                elif vtt_text:
+                    # Parse real Whisper WebVTT speech cues; NEVER guess uniform word pacing across silent video
+                    words = _parse_vtt_to_words(vtt_text)
+                    if words:
+                        timestamp_source = "vtt"
 
                 logger.info(
-                    "[CloudflareAI] Transcribed audio with Workers AI Whisper: %d words. Snippet: '%s'",
+                    "[CloudflareAI] Transcribed audio with Workers AI Whisper: %d aligned words (source=%s). Snippet: '%s'",
                     len(words),
+                    timestamp_source,
                     text[:60],
                 )
-                return {"text": text, "words": words}
+                return {"text": text, "words": words, "timestamp_source": timestamp_source}
 
         except urllib.error.HTTPError as he:
             err_body = he.read().decode("utf-8", errors="ignore")

@@ -143,7 +143,7 @@ def detect_facecam_region(
     if not hits:
         return None
 
-    # Spatial clustering so a fixed webcam beats random 1-frame game edge silhouettes
+    # Spatial clustering so a fixed OBS webcam beats moving in-game NPC silhouettes
     clusters: List[List[Tuple[int, float, float, float, float]]] = []
     for item in hits:
         _, cx, cy, _, _ = item
@@ -151,7 +151,7 @@ def detect_facecam_region(
         for cl in clusters:
             mcx = sum(x[1] for x in cl) / len(cl)
             mcy = sum(x[2] for x in cl) / len(cl)
-            if abs(cx - mcx) < 0.08 and abs(cy - mcy) < 0.10:
+            if abs(cx - mcx) < 0.055 and abs(cy - mcy) < 0.065:
                 cl.append(item)
                 placed = True
                 break
@@ -160,13 +160,23 @@ def detect_facecam_region(
 
     best = max(clusters, key=lambda cl: (len({x[0] for x in cl}), len(cl)))
     distinct_frames = len({x[0] for x in best})
-    if distinct_frames < 2:
+    if distinct_frames < 4:
         return None
 
     mcx = float(np.median([x[1] for x in best]))
     mcy = float(np.median([x[2] for x in best]))
     mnw = float(np.median([x[3] for x in best]))
     mnh = float(np.median([x[4] for x in best]))
+
+    # Reject jittery / drifting game-scene detections or faces deep inside gameplay viewport
+    std_cx = float(np.std([x[1] for x in best]))
+    std_cy = float(np.std([x[2] for x in best]))
+    if std_cx > 0.045 or std_cy > 0.055:
+        logger.debug("[FACECAM] Rejecting unstable cluster std=(%.3f, %.3f)", std_cx, std_cy)
+        return None
+    if mnw < 0.032 or (0.24 < mcx < 0.76 and 0.16 < mcy < 0.78):
+        logger.debug("[FACECAM] Rejecting non-peripheral or tiny face cx=%.2f cy=%.2f nw=%.3f", mcx, mcy, mnw)
+        return None
 
     # Compute aspect-ratio-matched crop box (~1.70:1 top slot inside 16:9 source -> norm_w/norm_h ≈ 0.958)
     src_ar = w / float(h) if h else (16.0 / 9.0)
@@ -192,7 +202,8 @@ def detect_facecam_region(
         bx = 1.0 - box_w
     bx = max(0.0, min(1.0 - box_w, bx))
 
-    by = (mcy + mnh * 0.12) - box_h * 0.48
+    # Keep top-of-head & shoulders centered cleanly inside top 30% slot
+    by = (mcy - mnh * 0.05) - box_h * 0.44
     if by < 0.04:
         by = 0.0
     if by + box_h > 0.92 and mcy < 0.78:

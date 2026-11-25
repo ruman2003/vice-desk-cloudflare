@@ -290,23 +290,26 @@ def run_single_cycle(
 
     logger.info("[CYCLE] Selected layout mode '%s' for creator '%s'", chosen_layout, creator)
 
-    # Growth & Survival Hook Optimizer (non-blocking viewer-layer enhancement via xAI Grok)
+    # Growth & Survival Hook Optimizer (reads self-tuned evolution_config & runs post-transcript inside worker)
     active_hook = ev.get("viral_hook")
     active_caption = meta.get("caption")
-    try:
-        advisor = GrokSurvivalGrowthAdvisor()
-        lang_hint = "hi" if creator in ("CarryisLive", "CarryMinati", "Mythpat", "AS Gaming", "Live Insaan", "8bit Goldy", "RakaZone Gaming", "Dattrax Plays") else "en"
-        active_hook, active_caption = advisor.optimize_clip_copy(
+    lang_hint = "hi" if creator in ("CarryisLive", "CarryMinati", "Mythpat", "AS Gaming", "Live Insaan", "8bit Goldy", "RakaZone Gaming", "Dattrax Plays") else "en"
+    advisor = GrokSurvivalGrowthAdvisor()
+    evo_cfg = dict(advisor.evolution.config)
+
+    def _transcript_aware_copy_opt(ctx: Dict[str, Any]):
+        return advisor.optimize_clip_copy(
             creator=creator,
             headline=headline,
-            viral_hook=active_hook,
-            caption=active_caption,
+            viral_hook=ctx.get("viral_hook") or active_hook,
+            caption=ctx.get("caption") or active_caption,
             language_hint=lang_hint,
+            transcript_text=ctx.get("transcript_text") or "",
+            duration_sec=ctx.get("duration_sec"),
+            lip_sync_verified=bool(ctx.get("lip_sync_verified", False)),
         )
-    except Exception as _adv_err:
-        logger.debug("[SURVIVAL] Copy optimizer fallback: %s", _adv_err)
 
-    # Step 2: Ingest, Transcribe (Cloudflare Whisper), and Render (FFmpeg)
+    # Step 2: Ingest, Transcribe (Whisper + lip-sync check), Self-Tune Copy, and Render (FFmpeg)
     try:
         render_res = worker.process_url_job(
             url=url,
@@ -319,6 +322,8 @@ def run_single_cycle(
             caption=active_caption,
             title=meta.get("title") or headline,
             cam_position=meta.get("cam_position"),
+            evolution_params=evo_cfg,
+            copy_optimizer=_transcript_aware_copy_opt,
         )
     except Exception as e:
         logger.error("[CYCLE] Video render failed: %s", e, exc_info=True)
@@ -364,11 +369,11 @@ def run_single_cycle(
     try:
         if publish_to_instagram:
             try:
-                caption = active_caption or meta.get("caption") or render_res.get("caption") or f"{headline} in GTA 6!"
+                caption = render_res.get("caption") or active_caption or meta.get("caption") or f"{headline} in GTA 6!"
                 if f"Streamer: {creator}" not in caption:
                     caption += f"\n\nStreamer: {creator}"
                 if "#GTA6" not in caption:
-                    caption += "\n\n#GTA6 #ViceCity #GTA6Gameplay #NextGenGaming #GamingReels"
+                    caption += "\n\n#GTA6 #ViceCity #GamingReels"
 
                 container_id = ig_publisher.create_reel_container(
                     video_url=public_video_url,
