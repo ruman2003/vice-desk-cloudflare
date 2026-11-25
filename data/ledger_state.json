@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "headline": "CarryMinati Robs Gun Store In GTA 6 - Clerk Reacts Realistically",
+      "creator": "CarryisLive",
+      "event_category": "STORE_ROBBERY",
+      "stream_url": "https://www.youtube.com/watch?v=irNhWMG560k",
+      "stream_timestamp_offset": "02:35:00",
+      "section_range": "*02:35:00-02:36:10",
+      "viral_hook": "CARRYMINATI GUN STORE ROBBERY GONE WRONG 🔫💀",
+      "priority": 96,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "media_id": "18343532521273237"
+      }
+    },
+    {
       "headline": "Destin Witnesses Tropical Hurricane & Volumetric Rain Storm In GTA 6",
       "creator": "Destin",
       "event_category": "HURRICANE_WEATHER",
@@ -53,6 +67,18 @@
       "metadata_json": {
         "media_id": "18117506438136679"
       }
+    },
+    {
+      "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_FINAL_MISSION_24M",
+      "stream_url": "https://www.youtube.com/watch?v=OIeLbmyraRQ",
+      "stream_timestamp_offset": "01:18:10",
+      "section_range": "*01:18:10-01:19:20",
+      "viral_hook": "SPEED DURING GTA 6 FINAL MISSION HEIST 💀🔥",
+      "priority": 96,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {}
     },
     {
       "headline": "IShowSpeed Wrecks Supercars Across Vice City Bridge In 38M View Stream",
