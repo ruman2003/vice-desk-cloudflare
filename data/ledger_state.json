@@ -157,9 +157,9 @@
       "section_range": "LIVE:65",
       "viral_hook": "SPEED x KAI CENAT LIVE $1M GTA 6 RACE 🔴🔥",
       "priority": 99,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
-        "_consecutive_failures": 1
+        "media_id": "18072350603784723"
       }
     },
     {
