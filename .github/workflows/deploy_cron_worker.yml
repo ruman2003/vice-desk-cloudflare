@@ -37,7 +37,74 @@ jobs:
             echo "::error::GH_DISPATCH_PAT failed workflow API check (HTTP $HTTP_CODE). Ensure Actions Read & Write scope is enabled on this repository."
             exit 1
           fi
-          npx --yes wrangler@3 deploy
-          printf "%s" "$GH_DISPATCH_PAT" | npx --yes wrangler@3 secret put GH_DISPATCH_PAT
-          npx --yes wrangler@3 secret list
-          npx --yes wrangler@3 deployments list | head -n 20
+          if npx --yes wrangler@4 deploy && printf "%s" "$GH_DISPATCH_PAT" | npx --yes wrangler@4 secret put GH_DISPATCH_PAT; then
+            npx --yes wrangler@4 secret list
+            npx --yes wrangler@4 deployments list | head -n 20
+          else
+            echo "::warning::wrangler@4 failed; attempting direct Cloudflare v4 /workers/scripts API sync..."
+            python3 - <<'PYEOF'
+          import json
+          import os
+          import sys
+          import urllib.error
+          import urllib.request
+          import uuid
+
+          account_id = os.environ["CLOUDFLARE_ACCOUNT_ID"].strip()
+          token = os.environ["CLOUDFLARE_API_TOKEN"].strip()
+          gh_pat = os.environ["GH_DISPATCH_PAT"].strip()
+          script_name = "vicedesk-cron-dispatcher"
+          base = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/workers/scripts/{script_name}"
+          headers = {"Authorization": f"Bearer {token}"}
+
+          def cf_req(method, url, body=None, content_type="application/json"):
+              req_headers = dict(headers)
+              if content_type:
+                  req_headers["Content-Type"] = content_type
+              if isinstance(body, bytes):
+                  data = body
+              elif body is not None:
+                  data = json.dumps(body).encode("utf-8")
+              else:
+                  data = None
+              req = urllib.request.Request(url, data=data, headers=req_headers, method=method)
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as resp:
+                      return resp.status, json.loads(resp.read().decode("utf-8"))
+              except urllib.error.HTTPError as exc:
+                  raw = exc.read().decode("utf-8", errors="replace")
+                  try:
+                      return exc.code, json.loads(raw)
+                  except Exception:
+                      return exc.code, {"raw": raw}
+
+          st_tok, res_tok = cf_req("GET", "https://api.cloudflare.com/client/v4/user/tokens/verify", content_type=None)
+          print(f"Token verify status={st_tok} result={json.dumps(res_tok)}")
+
+          with open("worker.js", "rb") as f:
+              worker_bytes = f.read()
+
+          boundary = f"----cfboundary{uuid.uuid4().hex}"
+          meta = json.dumps({"main_module": "worker.js", "compatibility_date": "2026-11-01"}).encode("utf-8")
+          parts = [
+              f'--{boundary}\r\nContent-Disposition: form-data; name="metadata"\r\nContent-Type: application/json\r\n\r\n'.encode("utf-8") + meta,
+              f'--{boundary}\r\nContent-Disposition: form-data; name="worker.js"; filename="worker.js"\r\nContent-Type: application/javascript+module\r\n\r\n'.encode("utf-8") + worker_bytes,
+              f"--{boundary}--\r\n".encode("utf-8"),
+          ]
+          multipart_body = b"\r\n".join(parts)
+          st_up, res_up = cf_req("PUT", base, body=multipart_body, content_type=f"multipart/form-data; boundary={boundary}")
+          print(f"Script upload status={st_up} success={res_up.get('success')} errors={res_up.get('errors')}")
+
+          st_sch, res_sch = cf_req("PUT", f"{base}/schedules", body=[{"cron": "11,41 * * * *"}])
+          print(f"Schedules sync status={st_sch} success={res_sch.get('success')} result={res_sch.get('result')} errors={res_sch.get('errors')}")
+
+          st_sec, res_sec = cf_req("PUT", f"{base}/secrets", body={"name": "GH_DISPATCH_PAT", "text": gh_pat, "type": "secret_text"})
+          print(f"Secret sync status={st_sec} success={res_sec.get('success')} errors={res_sec.get('errors')}")
+
+          st_lst, res_lst = cf_req("GET", f"{base}/secrets", content_type=None)
+          print(f"Secrets list status={st_lst} names={[s.get('name') for s in (res_lst.get('result') or [])]}")
+
+          if any(st >= 400 or not res.get("success") for st, res in ((st_up, res_up), (st_sch, res_sch), (st_sec, res_sec))):
+              sys.exit(1)
+          PYEOF
+          fi
