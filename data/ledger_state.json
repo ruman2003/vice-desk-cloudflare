@@ -22,6 +22,25 @@
       }
     },
     {
+      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
+      "stream_timestamp_offset": "01:00:00",
+      "section_range": "*01:00:00-01:01:05",
+      "viral_hook": "GTA 6 MOST SHOCKING FREE ROAM MOMENT EVER! 🤯😱",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "You won't believe what just happened in Liberty City! 😲 The streets just got a whole lot crazier! 🚗💥 #GTA6FreeRoam #GTA6Gameplay #GTA6Leak #GTA6Reveal #GTA6News #GTA6Update #GTA6Gaming #GTA6Community #GTA6Fans",
+        "title": "GTA 6 NO SPOILERS! 🚨 #Shorts #GTA6",
+        "source_views": 2824753,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "50 INSANE Details In GTA 6",
       "creator": "T5G",
       "event_category": "VEHICLE_PHYSICS",
@@ -124,9 +143,10 @@
       "section_range": "*03:30:00-03:31:10",
       "viral_hook": "STEALING A BILLIONAIRE YACHT IN GTA 6 🛥️💨",
       "priority": 82,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -210,6 +230,25 @@
       }
     },
     {
+      "headline": "GTA 6 – CRAZY 5-Star Police Chase & Rampage at Vice Ocean Beach!",
+      "creator": "Champs Network",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=8-DRGbQ1IXc",
+      "stream_timestamp_offset": "00:02:54",
+      "section_range": "*00:02:54-00:03:59",
+      "viral_hook": "GTA 6 POLICE CHASE GOES INSANE 🚨💥🔥",
+      "priority": 82,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "You won't believe what just happened in GTA 6! 🤯 The police chase got out of control and now it's a full-blown RAMPAGE! 😲 Watch till the end to see the CRAZY moment! 🤯",
+        "title": "GTA6 Vice Ocean Beach CHAOS! #Shorts #GTA6",
+        "source_views": 7142149,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 🛑 We Back in Vice City Live (Day 2)",
       "creator": "Live Insaan",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -226,8 +265,27 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-25T20:44:54.624243+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-11-25T21:12:47.129124+00:00",
+        "_consecutive_failures": 3
+      }
+    },
+    {
+      "headline": "GTA 6 🛑 We Back in Vice City Live (Day 2)",
+      "creator": "Live Insaan",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=VxChUHDOOqg",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "GTA 6 LIVESTREAMERS CAUGHT CHEATING 🤯😂",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "The moment Vice City's streets turned into a war zone! Live streamers caught cheating in GTA 6. Don't believe the hype, folks! #GTA6 #ViceCity #Gaming #GTA6Leaks #GTA6Release #GTA6Gameplay #GTA6News #GTA6Updates #GTA6Reveal #GTA6Live",
+        "title": "GTA 6 Live: Vice City Chaos #Shorts #GTA6",
+        "source_views": 2715833,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -247,8 +305,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-25T20:53:45.330899+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-11-25T21:18:08.811057+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -487,6 +545,25 @@
       "metadata_json": {}
     },
     {
+      "headline": "TOP 250 WTF & Funny Moments In GTA 6",
+      "creator": "Red Arcade",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=dMfN68hBoc8",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6'S CRAZIEST MOMENT EVER 🤯💥😲",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "You won't believe what happens next! 😱 Chaos erupts in Liberty City! 😲",
+        "title": "GTA 6's WILDEST Moments! #Shorts #GTA6",
+        "source_views": 2445131,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -541,6 +618,25 @@
       }
     },
     {
+      "headline": "iShowSpeed Reacts To GTA 6's SAD ENDING 💔 (CRIES)",
+      "creator": "Speedy Boykins",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=Cz3AaDWQ_Fs",
+      "stream_timestamp_offset": "00:02:52",
+      "section_range": "*00:02:52-00:03:57",
+      "viral_hook": "ISHOWSPEED GTA 6 ENDING LEAKED 🤯😱🔥",
+      "priority": 88,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Speedy Boykins reacts to GTA 6's SHOCKING finale! 😱 IShowSpeed CRIES uncontrollably! 💔 Watch till the end for the CRAZY twist! 😲 #GTA6Leaked #GTA6Ending #GTA6Reveal #GTA6Gameplay #GTA6Story #GTA6Plot #GTA6Game #GTA6News #GTA6Update #GTA6Leaks",
+        "title": "GTA 6's SAD ENDING 🤕 #Shorts #GTA6",
+        "source_views": 2213836,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "🔴 BEATING GTA 6 RIGHT NOW 100% (FINAL MISSION)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -559,6 +655,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T16:13:14.576357+00:00",
         "media_id": "18115683794626681"
+      }
+    },
+    {
+      "headline": "🔴 BEATING GTA 6 RIGHT NOW 100% (FINAL MISSION)",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=OIeLbmyraRQ",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "ISHOWSPEED FINALLY BEATS GTA 6 🔥😱",
+      "priority": 92,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Speed completes the final mission! 🤯 He's been grinding for hours. Can he do it?",
+        "title": "GTA 6 100% COMPLETE #Shorts #GTA6",
+        "source_views": 24778443,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-25T21:23:22.502373+00:00",
+        "_consecutive_failures": 1
       }
     },
     {

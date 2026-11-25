@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 48,
-  "hook_style_preset": "neon_cyan",
+  "hook_style_preset": "neon_green",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.15,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hot_take_debate",
   "creator_boosts": {
     "CarryisLive": 3,
     "IShowSpeed": 4,
@@ -38,22 +38,8 @@
     "in ycd",
     "clipped by vicedesk"
   ],
-  "last_mutation_reason": "ai_adapted_gen_1",
+  "last_mutation_reason": "rotate_hook_preset_and_tone",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-25T15:12:38.276697+00:00",
-      "reason": "rotate_hook_preset_and_tone, boost_TGG",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-25T15:43:00.647912+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_TGG",
@@ -198,6 +184,20 @@
       "timestamp_utc": "2026-11-25T20:42:30.261924+00:00",
       "reason": "ai_adapted_gen_1",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-11-25T21:12:47.097279+00:00",
+      "reason": "rotate_hook_preset_and_tone",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "neon_green"
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hot_take_debate"
+        }
+      }
     }
   ]
 }
