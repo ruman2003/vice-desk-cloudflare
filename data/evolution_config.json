@@ -1,19 +1,23 @@
 {
   "version": 1,
   "clip_duration_target_sec": 48,
-  "hook_style_preset": "viral_gold",
+  "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.15,
-  "top_facecam_pct": 0.30,
+  "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hinglish_story_curiosity",
+  "caption_tone": "duo_share_banter",
   "creator_boosts": {
     "CarryisLive": 4,
     "IShowSpeed": 5,
-    "Mythpat": 2
+    "Mythpat": 2,
+    "Destin": 2,
+    "Kreek": -1
   },
-  "winning_hooks": [],
+  "winning_hooks": [
+    "From IShowSpeed's 38M-view mega stream — Speed tried maxing out a supe"
+  ],
   "avoid_patterns": [
     "tried to hold up",
     "tried to ",
@@ -23,6 +27,21 @@
     "in ycd",
     "clipped by vicedesk"
   ],
-  "last_mutation_reason": "initial_baseline",
-  "adaptation_history": []
+  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_Destin",
+  "adaptation_history": [
+    {
+      "timestamp_utc": "2026-11-25T11:34:26.610979+00:00",
+      "reason": "rotate_hook_preset_and_tone, boost_Destin",
+      "changed": {
+        "hook_style_preset": {
+          "from": "viral_gold",
+          "to": "neon_cyan"
+        },
+        "caption_tone": {
+          "from": "hinglish_story_curiosity",
+          "to": "duo_share_banter"
+        }
+      }
+    }
+  ]
 }

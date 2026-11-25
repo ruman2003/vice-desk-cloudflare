@@ -1,6 +1,18 @@
 {
   "events": [
     {
+      "headline": "8bit Goldy Enters Vice City Underground Nightclub In GTA 6",
+      "creator": "8bit Goldy",
+      "event_category": "NIGHTCLUB_VIP",
+      "stream_url": "https://www.youtube.com/watch?v=NdR6owrFWvA",
+      "stream_timestamp_offset": "02:08:00",
+      "section_range": "*02:08:00-02:09:10",
+      "viral_hook": "GTA 6 UNDERGROUND NIGHTCLUB VIBES 🎧🔥",
+      "priority": 86,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {}
+    },
+    {
       "headline": "CarryMinati Robs Gun Store In GTA 6 - Clerk Reacts Realistically",
       "creator": "CarryisLive",
       "event_category": "STORE_ROBBERY",
@@ -226,6 +238,20 @@
       "status": "PUBLISHED",
       "metadata_json": {
         "media_id": "18081383102723025"
+      }
+    },
+    {
+      "headline": "RakaZone Punches Florida Man NPC - Ragdoll Physics Are Unreal",
+      "creator": "RakaZone Gaming",
+      "event_category": "NPC_RAGDOLL_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=GCkc4t1ZWYs",
+      "stream_timestamp_offset": "01:45:15",
+      "section_range": "*01:45:15-01:46:25",
+      "viral_hook": "GTA 6 RAGDOLL PHYSICS ARE NEXT LEVEL 🥊💀",
+      "priority": 84,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "media_id": "18441968458198111"
       }
     },
     {
