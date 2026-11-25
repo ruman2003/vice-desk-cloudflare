@@ -1,22 +1,24 @@
 {
   "version": 1,
   "clip_duration_target_sec": 48,
-  "hook_style_preset": "neon_green",
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.15,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hot_take_debate",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
-    "CarryisLive": 4,
+    "CarryisLive": 3,
     "IShowSpeed": 7,
     "Mythpat": 2,
     "Destin": 2,
     "Kreek": -1,
-    "RakaZone Gaming": -1
+    "RakaZone Gaming": -1,
+    "TGG": 2
   },
   "winning_hooks": [
+    "Rockstar's next-gen facial recognition tech is so advanced, even in-ga",
     "From IShowSpeed's 38M-view mega stream — Speed tried maxing out a supe"
   ],
   "avoid_patterns": [
@@ -28,7 +30,7 @@
     "in ycd",
     "clipped by vicedesk"
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_IShowSpeed",
+  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_TGG",
   "adaptation_history": [
     {
       "timestamp_utc": "2026-11-25T11:34:26.610979+00:00",
@@ -55,6 +57,20 @@
         "caption_tone": {
           "from": "duo_share_banter",
           "to": "hot_take_debate"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-25T12:12:58.890502+00:00",
+      "reason": "rotate_hook_preset_and_tone, boost_TGG",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_green",
+          "to": "viral_gold"
+        },
+        "caption_tone": {
+          "from": "hot_take_debate",
+          "to": "hinglish_story_curiosity"
         }
       }
     }

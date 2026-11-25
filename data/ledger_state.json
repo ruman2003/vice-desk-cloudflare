@@ -34,7 +34,7 @@
       "stream_timestamp_offset": "01:13:30",
       "section_range": "*01:13:20-01:14:25",
       "viral_hook": "CARRYMINATI STRIP CLUB VIP SCAM IN GTA 6 😭💸",
-      "priority": 80,
+      "priority": 76,
       "status": "PUBLISHED",
       "metadata_json": {
         "media_id": "17955711978046958"
@@ -92,6 +92,20 @@
       "status": "FAILED",
       "metadata_json": {
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "First Florida Alligator Ambush In GTA 6 Everglades",
+      "creator": "Dattrax Plays",
+      "event_category": "ALLIGATOR_ATTACK",
+      "stream_url": "https://www.youtube.com/watch?v=isL0EoUff1A",
+      "stream_timestamp_offset": "02:55:00",
+      "section_range": "*02:55:00-02:56:10",
+      "viral_hook": "FIRST ALLIGATOR ATTACK IN GTA 6 🐊💀",
+      "priority": 80,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "media_id": "17869454691677898"
       }
     },
     {
