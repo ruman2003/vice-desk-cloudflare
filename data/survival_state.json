@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 491.58,
+  "credits": 494.54,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-25T17:42:46.133895+00:00",
+  "last_checkpoint_utc": "2026-11-25T18:12:48.063504+00:00",
   "last_metrics": {
     "followers": 1,
     "total_views": 0,
-    "total_likes": 6,
+    "total_likes": 10,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -17,29 +17,29 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 0,
+    "likes": 4,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18086755583734711",
-    "creator": "IShowSpeed",
-    "topic": "IShowSpeed went completely feral breaking down every high-speed boat c",
+    "id": "17886686331528836",
+    "creator": "Mythpat",
+    "topic": "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai!",
     "views": 0,
     "reach": 0,
-    "likes": 3,
+    "likes": 4,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "avg_watch_time_sec": 0.0,
-    "score": 6.0
+    "score": 8.0
   },
   "worst_reel_pattern": {
-    "id": "18158470150527376",
-    "creator": "Kreek",
-    "topic": "Can you steal a commercial jet or military aircraft in GTA 6? Watch wh",
+    "id": "18441968458198111",
+    "creator": "RakaZone Gaming",
+    "topic": "RakaZone got into a fistfight with a chaotic Florida man outside a din",
     "views": 0,
     "reach": 0,
     "likes": 0,
