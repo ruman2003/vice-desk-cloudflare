@@ -27,6 +27,20 @@
       "metadata_json": {}
     },
     {
+      "headline": "First Attempt To Infiltrate Vice City Airport & Steal Jet",
+      "creator": "Kreek",
+      "event_category": "AIRPORT_JET_HEIST",
+      "stream_url": "https://www.youtube.com/watch?v=dy-oCN2NxfA",
+      "stream_timestamp_offset": "03:19:45",
+      "section_range": "*03:19:45-03:20:55",
+      "viral_hook": "STEALING A JET IN GTA 6 (IMPOSSIBLE) ✈️🔥",
+      "priority": 88,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "media_id": "18158470150527376"
+      }
+    },
+    {
       "headline": "First Fastest Exotic Supercar Highway Speed Test In GTA 6",
       "creator": "AS Gaming",
       "event_category": "SUPERCAR_TOP_SPEED",
