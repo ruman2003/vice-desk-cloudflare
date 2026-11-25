@@ -225,9 +225,9 @@
       "section_range": "*00:02:10-00:03:20",
       "viral_hook": "SPEED LOSES HIS MIND AT GTA 6 ACTION 😱🔥",
       "priority": 94,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
-        "_consecutive_failures": 1
+        "media_id": "18086755583734711"
       }
     },
     {
