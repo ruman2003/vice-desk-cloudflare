@@ -78,6 +78,12 @@ class EditorialPlanner:
             }
             if event_candidate.get("cam_rect"):
                 split_params["cam_rect"] = event_candidate["cam_rect"]
+            if event_candidate.get("game_rect"):
+                split_params["game_rect"] = event_candidate["game_rect"]
+            if "game_cx" in event_candidate:
+                split_params["game_cx"] = event_candidate["game_cx"]
+            if "game_cy" in event_candidate:
+                split_params["game_cy"] = event_candidate["game_cy"]
             operations.append(
                 EditOperation(
                     type="crop",

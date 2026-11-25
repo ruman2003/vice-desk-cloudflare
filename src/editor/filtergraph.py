@@ -8,10 +8,46 @@ Supports:
 - Center ROI layout (tight 9:16 vertical crop)
 - Word-level ASS subtitles with native libass rendering
 - EBU R128 Broadcast Audio Loudness Normalization (-13 LUFS, -0.5 dBTP)
-- Instagram-optimised H.264 High 4.0, 3.5 Mbps CBR, yuv420p, faststart
+- Instagram-optimised H.264 High 4.2, Capped CRF 18, BT.709 color, yuv420p, closed 2s GOP, faststart
 """
-from typing import List, Dict, Any, Optional
+from typing import List, Dict, Any, Optional, Tuple
 from src.core.contracts import EditPlan
+
+
+def _clamp_norm_rect(rect: Any, min_size: float = 0.10) -> Optional[Tuple[float, float, float, float]]:
+    """Safely clamps normalized {x, y, w, h} crop coordinates to [0.0, 1.0]."""
+    if not isinstance(rect, dict) or not all(k in rect for k in ("x", "y", "w", "h")):
+        return None
+    rx = max(0.0, min(0.95, float(rect["x"])))
+    ry = max(0.0, min(0.95, float(rect["y"])))
+    rw = max(min_size, min(1.0 - rx, float(rect["w"])))
+    rh = max(min_size, min(1.0 - ry, float(rect["h"])))
+    return (rx, ry, rw, rh)
+
+
+def _compute_subject_game_rect(
+    params: Optional[Dict[str, Any]],
+    canvas_w: int,
+    bottom_h: int,
+    src_ar: float = 16.0 / 9.0,
+) -> Tuple[float, float, float, float]:
+    """
+    Resolves exact aspect-matched normalized gameplay crop (gx, gy, gw, gh).
+    Uses explicit `game_rect` from OpenCV focus detection when present, or falls
+    back to centering a 70%-panel aspect box around `(game_cx, game_cy)`.
+    """
+    explicit = _clamp_norm_rect(params.get("game_rect") if params else None, min_size=0.25)
+    if explicit is not None:
+        return explicit
+
+    game_cx = float(params.get("game_cx", 0.50)) if params else 0.50
+    game_cy = float(params.get("game_cy", 0.54)) if params else 0.54
+    slot_ar = canvas_w / float(max(1, bottom_h))
+    gh = 0.94
+    gw = min(0.75, max(0.32, gh * (slot_ar / src_ar)))
+    gx = max(0.0, min(1.0 - gw, game_cx - gw / 2.0))
+    gy = max(0.0, min(1.0 - gh, game_cy - gh / 2.0))
+    return (gx, gy, gw, gh)
 
 
 class FiltergraphGenerator:
@@ -37,26 +73,26 @@ class FiltergraphGenerator:
 
         # Inspect layout mode from operations
         crop_op = next((op for op in edit_plan.operations if op.type == "crop"), None)
-        mode = crop_op.parameters.get("mode", "center_roi") if crop_op else "center_roi"
+        crop_params = crop_op.parameters if crop_op else {}
+        mode = crop_params.get("mode", "center_roi")
 
         filters = []
 
         if mode in ("split", "split_cam_game"):
-            # Split layout: top facecam reaction (30%), bottom gameplay (70%) with Vice City neon divider
-            top_h = int(canvas_h * 0.30)
+            # Split layout: top facecam reaction (30% = 576px), bottom gameplay (70% = 1344px)
+            top_pct = float(crop_params.get("top_facecam_pct", 0.30))
+            top_pct = max(0.25, min(0.40, top_pct))
+            top_h = int(canvas_h * top_pct)
             if top_h % 2 != 0:
                 top_h -= 1
             bottom_h = canvas_h - top_h
 
-            cam_rect = crop_op.parameters.get("cam_rect") if crop_op else None
-            if isinstance(cam_rect, dict) and all(k in cam_rect for k in ("x", "y", "w", "h")):
-                cx = max(0.0, min(0.95, float(cam_rect["x"])))
-                cy = max(0.0, min(0.95, float(cam_rect["y"])))
-                cw = max(0.10, min(1.0 - cx, float(cam_rect["w"])))
-                ch = max(0.10, min(1.0 - cy, float(cam_rect["h"])))
+            cam_bounds = _clamp_norm_rect(crop_params.get("cam_rect"), min_size=0.10)
+            if cam_bounds is not None:
+                cx, cy, cw, ch = cam_bounds
                 cam_crop_expr = f"crop=iw*{cw:.4f}:ih*{ch:.4f}:iw*{cx:.4f}:ih*{cy:.4f}"
             else:
-                cam_pos = crop_op.parameters.get("cam_position", "top_right") if crop_op else "top_right"
+                cam_pos = crop_params.get("cam_position", "top_right")
                 if cam_pos == "top_left":
                     cam_crop_expr = "crop=iw*0.30:ih*0.36:0:0"
                 elif cam_pos == "mid_left":
@@ -70,31 +106,17 @@ class FiltergraphGenerator:
                 else:  # top_right fallback (e.g. IShowSpeed, Live Insaan)
                     cam_crop_expr = "crop=iw*0.30:ih*0.36:iw*0.70:0"
 
-            # Subject-aware gameplay crop: GTA6 third-person view places the main character
-            # roughly at the lower-center of the 16:9 frame (cx≈0.50, cy≈0.55–0.65).
-            # We read game_cx / game_cy hints written by NarrativeBoundaryEngine + VisualDetector
-            # when available; fallback is 75%-wide centre crop biased toward cy=0.60 (excludes
-            # top HUD bar and keeps the character and their immediate action prominent).
-            game_cx: float = float(crop_op.parameters.get("game_cx", 0.5)) if crop_op else 0.5
-            game_cy: float = float(crop_op.parameters.get("game_cy", 0.60)) if crop_op else 0.60
-            # Clamp so the 75%-wide strip never overshoots frame edges
-            game_cx = max(0.375, min(0.625, game_cx))
-            game_cy = max(0.30, min(0.70, game_cy))
-            # Vertical offset within the scaled strip: shift down by (game_cy - 0.35)*bottom_h
-            # so the character stays centred rather than being cut off at the top
-            game_vert_offset = max(0, int((game_cy - 0.35) * bottom_h))
-            if game_vert_offset % 2 != 0:
-                game_vert_offset -= 1
-
+            gx, gy, gw, gh = _compute_subject_game_rect(crop_params, canvas_w, bottom_h)
             game_crop_expr = (
-                f"crop=iw*0.75:ih:iw*{game_cx - 0.375:.4f}:0,"
-                f"scale={canvas_w}:{bottom_h + game_vert_offset * 2}:force_original_aspect_ratio=increase:flags=lanczos,"
-                f"crop={canvas_w}:{bottom_h}:0:{game_vert_offset}"
+                f"crop=iw*{gw:.4f}:ih*{gh:.4f}:iw*{gx:.4f}:ih*{gy:.4f},"
+                f"scale={canvas_w}:{bottom_h}:force_original_aspect_ratio=increase:flags=lanczos,"
+                f"crop={canvas_w}:{bottom_h}:(in_w-{canvas_w})/2:(in_h-{bottom_h})/2,"
+                f"unsharp=5:5:0.35:3:3:0.0"
             )
 
             split_graph = (
                 f"[0:v]split=2[in_cam][in_game];"
-                f"[in_cam]{cam_crop_expr},scale={canvas_w}:{top_h}:force_original_aspect_ratio=increase:flags=lanczos,crop={canvas_w}:{top_h},unsharp=5:5:0.45:3:3:0.0[top_cam];"
+                f"[in_cam]{cam_crop_expr},scale={canvas_w}:{top_h}:force_original_aspect_ratio=increase:flags=lanczos,crop={canvas_w}:{top_h}:(in_w-{canvas_w})/2:(in_h-{top_h})/2,unsharp=5:5:0.45:3:3:0.0[top_cam];"
                 f"[in_game]{game_crop_expr}[bottom_game];"
                 f"[top_cam][bottom_game]vstack=inputs=2,drawbox=y={top_h-2}:color=0xFF007F@0.85:width=iw:height=4:t=fill[v_base]"
             )
@@ -108,9 +130,9 @@ class FiltergraphGenerator:
                 fg_h += 1
             blur_graph = (
                 f"[0:v]split=2[v_bg_in][v_fg_in];"
-                f"[v_bg_in]scale={canvas_w}:{canvas_h}:force_original_aspect_ratio=increase,"
+                f"[v_bg_in]scale={canvas_w}:{canvas_h}:force_original_aspect_ratio=increase:flags=lanczos,"
                 f"crop={canvas_w}:{canvas_h},boxblur=15:3,eq=brightness=-0.25[v_bg];"
-                f"[v_fg_in]scale={canvas_w}:{fg_h}[v_fg];"
+                f"[v_fg_in]scale={canvas_w}:{fg_h}:flags=lanczos,unsharp=5:5:0.35:3:3:0.0[v_fg];"
                 f"[v_bg][v_fg]overlay=(W-w)/2:(H-h)/2[v_base]"
             )
             filters.append(blur_graph)
@@ -119,8 +141,9 @@ class FiltergraphGenerator:
         else:
             # Centered 9:16 vertical crop with aspect-ratio-safe scale and center crop
             crop_graph = (
-                f"[0:v]scale={canvas_w}:{canvas_h}:force_original_aspect_ratio=increase,"
-                f"crop={canvas_w}:{canvas_h}:(in_w-{canvas_w})/2:(in_h-{canvas_h})/2[v_base]"
+                f"[0:v]scale={canvas_w}:{canvas_h}:force_original_aspect_ratio=increase:flags=lanczos,"
+                f"crop={canvas_w}:{canvas_h}:(in_w-{canvas_w})/2:(in_h-{canvas_h})/2,"
+                f"unsharp=5:5:0.35:3:3:0.0[v_base]"
             )
             filters.append(crop_graph)
             last_v = "v_base"
@@ -141,6 +164,14 @@ class FiltergraphGenerator:
 
         complex_filter = ";".join(filters)
 
+        # Capped CRF-18 quality ceiling tuned per duration so reels achieve maximum visual fidelity
+        # while staying safely under Supabase's 50 MB upload cap and Meta Graph API limits.
+        safe_dur = max(10.0, float(duration_sec or 60.0))
+        maxrate_k = max(5500, min(12000, int((43.0 * 8192.0) / safe_dur)))
+        bufsize_k = maxrate_k * 2
+        gop_frames = max(30, int(fps * 2))
+        keyint_min = max(15, int(fps))
+
         cmd = [
             ffmpeg_bin,
             "-y",  # Overwrite output
@@ -152,24 +183,26 @@ class FiltergraphGenerator:
             "-map", f"[{last_v}]",
             "-map", "0:a?",
             "-af", audio_filter,
-            # Instagram-optimised H.264 encoding (High profile, CBR, yuv420p, faststart)
-            # Instagram re-encodes all uploads but their pipeline preserves quality
-            # best when we provide: H.264 High 4.0, yuv420p, 3.5 Mbps CBR, 60fps,
-            # mov faststart (progressive download), AAC-LC 192k 48kHz.
+            # Instagram Reels optimal spec: H.264 High Level 4.2 (1080p60), BT.709 yuv420p, closed 2s GOP, faststart
             "-c:v", "libx264",
             "-profile:v", "high",
-            "-level", "4.0",
+            "-level", "4.2",
             "-threads:v", "2",
             "-x264-params", "threads=2:lookahead_threads=1",
-            "-preset", "veryfast",
-            "-pix_fmt", "yuv420p",
-            "-b:v", "3500k",
-            "-maxrate", "3500k",
-            "-bufsize", "7000k",
-            "-g", str(int(fps)),        # 1 keyframe per second for Instagram seekability
-            "-keyint_min", str(int(fps // 2)),
+            "-preset", "fast",
+            "-crf", "18",
+            "-maxrate", f"{maxrate_k}k",
+            "-bufsize", f"{bufsize_k}k",
+            "-g", str(gop_frames),
+            "-keyint_min", str(keyint_min),
             "-sc_threshold", "0",
+            "-bf", "2",
             "-r", str(int(fps)),
+            "-pix_fmt", "yuv420p",
+            "-colorspace", "bt709",
+            "-color_primaries", "bt709",
+            "-color_trc", "bt709",
+            "-color_range", "tv",
             "-c:a", "aac",
             "-b:a", "192k",
             "-ar", "48000",

@@ -97,6 +97,79 @@ def _proxy_is_dead(stderr: str) -> bool:
     ]
     return any(sig.lower() in stderr.lower() for sig in dead_signals)
 
+def _is_auth_challenge(stderr: str) -> bool:
+    """Returns True when YouTube responds with a bot-verification or cookie challenge."""
+    low = (stderr or "").lower()
+    auth_sigs = (
+        "cookies are no longer valid",
+        "confirm you're not a bot",
+        "confirm you’re not a bot",
+        "login_required",
+        "how-do-i-pass-cookies",
+        "exporting-youtube-cookies",
+        "sign in to confirm",
+        "use --cookies",
+    )
+    return any(sig in low for sig in auth_sigs)
+
+
+def _rotate_warp_proxy(max_wait_sec: float = 8.0) -> Optional[str]:
+    """
+    Registers a fresh Cloudflare WARP WireGuard keypair and restarts wireproxy
+    so CI gets a clean unflagged 104.28.x.x exit IP instead of retrying a blocked IP.
+    Returns 'http://127.0.0.1:8080' on success, else None.
+    """
+    if os.getenv("ENABLE_WARP_PROXY", "").lower() not in ("1", "true"):
+        return None
+    wireproxy_bin = shutil.which("wireproxy") or ("/usr/local/bin/wireproxy" if os.path.exists("/usr/local/bin/wireproxy") else None)
+    setup_script = Path(__file__).resolve().parent.parent.parent / "scripts" / "setup_warp.py"
+    if not wireproxy_bin or not setup_script.exists():
+        return None
+
+    import socket
+    import sys as _sys
+
+    conf_path = Path("/app/data/warp/wgcf-profile.conf")
+    if not conf_path.parent.exists():
+        conf_path = Path("data/warp/wgcf-profile.conf")
+
+    try:
+        subprocess.run(["pkill", "-f", "wireproxy"], capture_output=True, timeout=5)
+        conf_path.unlink(missing_ok=True)
+        res = subprocess.run(
+            [_sys.executable, str(setup_script)],
+            capture_output=True,
+            text=True,
+            timeout=20,
+        )
+        if res.returncode != 0 or not conf_path.exists():
+            logger.warning("[WARP_ROTATE] setup_warp.py failed (code %s)", res.returncode)
+            return None
+
+        subprocess.Popen(
+            [wireproxy_bin, "-c", str(conf_path)],
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+            start_new_session=True,
+        )
+        deadline = time.monotonic() + max_wait_sec
+        while time.monotonic() < deadline:
+            time.sleep(0.5)
+            try:
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+                s.settimeout(0.4)
+                ok = s.connect_ex(("127.0.0.1", 8080)) == 0
+                s.close()
+                if ok:
+                    logger.info("[WARP_ROTATE] Switched to fresh wireproxy WARP HTTP bridge on 127.0.0.1:8080")
+                    return "http://127.0.0.1:8080"
+            except Exception:
+                pass
+    except Exception as exc:
+        logger.warning("[WARP_ROTATE] Rotation failed: %s", exc)
+    return None
+
+
 # Global rate-limiter: only 1 yt-dlp process runs at a time across all workers
 # Prevents 3 workers simultaneously hammering YouTube's rate-limit detection
 _ytdlp_global_lock = threading.Semaphore(1)
@@ -226,14 +299,15 @@ class LiveIngestWorker:
 
         node_bin = shutil.which("node") or ("/usr/bin/node" if os.path.exists("/usr/bin/node") else None)
 
-        # 3. Primary Method: Prefer verified local wireproxy HTTP WARP bridge if active, then direct + fallbacks (VOD slice mode)
+        # 3. Primary Method: Prefer verified local wireproxy HTTP WARP bridge if active (with automatic IP rotation on bot block), then direct + fallbacks (VOD slice mode)
         if not is_live_request and os.path.exists(self.ytdlp_bin) and (url.startswith("http://") or url.startswith("https://")):
             local_warp = [p for p in candidate_proxies if "127.0.0.1" in p]
             warp_proxy = local_warp[0] if local_warp else None
 
             # Primary strategies ladder:
-            # When wireproxy/WARP local bridge is running (CI/cloud), route through it FIRST so both yt-dlp and ffmpeg use clean WARP egress.
-            primary_strategies = []
+            # First run through local WARP bridge (and rotate WARP IP up to 2x if YouTube bot-flags the exit IP),
+            # then direct runner IP (plus cookie-compatible clients if cookies exist).
+            primary_strategies: List[List[str]] = []
             if warp_proxy:
                 primary_strategies.append(["--proxy", warp_proxy])
                 if has_cookies and temp_cookies:
@@ -242,14 +316,32 @@ class LiveIngestWorker:
             if has_cookies and temp_cookies:
                 primary_strategies.append(["--cookies", str(temp_cookies)])
 
-            for auth_args_primary in primary_strategies:
+            mediaconnect_args = ["--extractor-args", "youtube:player_client=mediaconnect"]
+            android_args = ["--extractor-args", "youtube:player_client=android"]
+            cookieless_variants = [
+                mediaconnect_args,
+                android_args,
+                [],
+                ["--extractor-args", "youtube:player_client=tv,android_creator"],
+                ["--extractor-args", "youtube:player_client=ios,web"],
+            ]
+            cookie_variants = [
+                [],
+                ["--extractor-args", "youtube:player_client=tv,android_creator"],
+                ["--extractor-args", "youtube:player_client=ios,web"],
+            ]
+
+            def _try_primary_strategy(auth_args_primary: List[str]) -> Optional[Path]:
+                nonlocal has_cookies
+                global _ytdlp_last_call_time
                 is_cookie = "--cookies" in auth_args_primary
-                proxy_label = [auth_args_primary[i+1] for i, a in enumerate(auth_args_primary) if a == "--proxy"]
+                if is_cookie and not has_cookies:
+                    return None
+                proxy_label = [auth_args_primary[i + 1] for i, a in enumerate(auth_args_primary) if a == "--proxy"]
                 proxy_str = proxy_label[0] if proxy_label else "direct"
                 sub_env = _build_proxy_env(proxy_label[0] if proxy_label else None)
                 logger.info(f"[INGEST] Downloading stream footage [{section_range}] via yt-dlp ({proxy_str}, cookies={'yes' if is_cookie else 'no'})...")
 
-                # Check if local bgutil-pot service on 4416 is actually listening
                 import socket
                 has_pot_srv = False
                 try:
@@ -260,18 +352,8 @@ class LiveIngestWorker:
                 except Exception:
                     pass
 
-                # Client strategy ladder: mediaconnect (1080p60 HD without cookies), android (fast MP4 bypass), default (node+pot), tv+android_creator, ios+web
-                mediaconnect_args = ["--extractor-args", "youtube:player_client=mediaconnect"]
-                android_args = ["--extractor-args", "youtube:player_client=android"]
-                client_variants = [
-                    mediaconnect_args,
-                    android_args,
-                    [],
-                    ["--extractor-args", "youtube:player_client=tv,android_creator"],
-                    ["--extractor-args", "youtube:player_client=ios,web"],
-                ]
-
-                for c_args in client_variants:
+                variants = cookie_variants if is_cookie else cookieless_variants
+                for c_args in variants:
                     skip_js_pot = (c_args in (mediaconnect_args, android_args))
                     cmd_cookie_direct = [
                         self.ytdlp_bin,
@@ -286,23 +368,18 @@ class LiveIngestWorker:
                         "--no-playlist",
                         "--no-warnings",
                     ]
-                    # Only attach JS runtime & bgutil PO-token provider to JS/web-capable clients; android/mediaconnect use direct API JSON cleanly
                     if not skip_js_pot:
                         if node_bin:
                             cmd_cookie_direct.extend(["--js-runtimes", f"node:{node_bin}"])
                         if has_pot_srv:
                             cmd_cookie_direct.extend(["--extractor-args", "youtubepot-bgutilhttp:base_url=http://127.0.0.1:4416"])
                     cmd_cookie_direct.extend(c_args)
-                    cmd_cookie_direct += auth_args_primary + [
-                        "-o", str(target_file),
-                        url,
-                    ]
+                    cmd_cookie_direct += auth_args_primary + ["-o", str(target_file), url]
                     try:
                         with _ytdlp_global_lock:
                             elapsed = time.monotonic() - _ytdlp_last_call_time
                             if elapsed < _YTDLP_MIN_INTERVAL_SEC:
-                                wait = _YTDLP_MIN_INTERVAL_SEC - elapsed
-                                time.sleep(wait)
+                                time.sleep(_YTDLP_MIN_INTERVAL_SEC - elapsed)
                             _ytdlp_last_call_time = time.monotonic()
                             run_kwargs: Dict[str, Any] = {"capture_output": True, "text": True, "errors": "replace", "timeout": 120}
                             if sub_env is not None:
@@ -317,36 +394,41 @@ class LiveIngestWorker:
                                 if temp_cookies and temp_cookies.exists():
                                     temp_cookies.unlink(missing_ok=True)
                                 return actual_file
-                            else:
-                                logger.warning(f"[INGEST] Direct capture file invalid/too short ({probe_check.get('duration_ms', 0)}ms)")
-                                actual_file.unlink(missing_ok=True)
+                            logger.warning(f"[INGEST] Direct capture file invalid/too short ({probe_check.get('duration_ms', 0)}ms)")
+                            actual_file.unlink(missing_ok=True)
                         else:
                             err_full = res_cookie.stderr or ""
-                            err_snip = err_full[-250:]
+                            err_snip = err_full[-550:]
                             logger.warning(f"[INGEST] Direct slice ({proxy_str}, cookies={'yes' if is_cookie else 'no'}, client={c_args or 'default'}) returned code {res_cookie.returncode}: {err_snip}")
-                            auth_sigs = [
-                                "cookies are no longer valid",
-                                "confirm you're not a bot",
-                                "confirm you’re not a bot",
-                                "login_required",
-                                "how-do-i-pass-cookies",
-                                "exporting-youtube-cookies",
-                                "sign in to confirm",
-                                "use --cookies",
-                            ]
-                            if is_cookie and any(sig in err_full.lower() for sig in auth_sigs):
-                                logger.warning(f"[INGEST] YouTube challenged or invalidated cookies. Dropping cookies for subsequent attempts.")
+                            if is_cookie and _is_auth_challenge(err_full):
+                                logger.warning("[INGEST] YouTube challenged or invalidated cookies on web/tv client. Dropping cookies for subsequent attempts.")
                                 has_cookies = False
                                 break
                     except Exception as ce:
                         logger.warning(f"[INGEST] Direct slice exception ({c_args or 'default'}): {ce}")
+                return None
 
-        # 3b. Secondary Method: Multi-proxy failover & auto-drop expired cookies (used if no cookies or as fallback)
-        # Sentinel: if all proxies are dead (402), we try without proxy as last resort
-        all_proxies_dead = False
+            warp_rotations_left = 2 if warp_proxy else 0
+            for auth_args_primary in primary_strategies:
+                captured = _try_primary_strategy(auth_args_primary)
+                if captured is not None:
+                    return captured
+                # If cookieless WARP failed, rotate WARP IP and retry fast cookieless clients before burning other routes
+                if warp_proxy and "--proxy" in auth_args_primary and "--cookies" not in auth_args_primary:
+                    while warp_rotations_left > 0:
+                        warp_rotations_left -= 1
+                        new_warp = _rotate_warp_proxy()
+                        if not new_warp:
+                            break
+                        captured = _try_primary_strategy(["--proxy", new_warp])
+                        if captured is not None:
+                            return captured
+
+        # 3b. Secondary Method: External proxy failover (skip local 127.0.0.1 WARP already tested above)
         dead_proxy_count = 0
+        external_proxies = [p for p in candidate_proxies if "127.0.0.1" not in p]
         if os.path.exists(self.ytdlp_bin) and (url.startswith("http://") or url.startswith("https://")):
-            for p_idx, current_proxy in enumerate([] if is_live_request else candidate_proxies):
+            for p_idx, current_proxy in enumerate([] if is_live_request else external_proxies):
                 # Determine auth strategies for this proxy: first with cookies (if any), then without cookies
                 strategies = []
                 if has_cookies and temp_cookies:
@@ -466,6 +548,7 @@ class LiveIngestWorker:
             http_candidates = [p for p in candidate_proxies if not p.startswith("socks5")]
             fallback_proxies: List[Optional[str]] = (http_candidates[:2] + [None]) if http_candidates else [None]
             whitelist = "file,http,https,tcp,tls,hls,crypto,data,httpproxy"
+            live_rotated = False
             for current_proxy in fallback_proxies:
                 proxy_desc = current_proxy.split('@')[-1] if current_proxy else "direct"
                 sub_env_fb = _build_proxy_env(current_proxy)
@@ -573,9 +656,12 @@ class LiveIngestWorker:
                                     logger.warning(f"Fallback FFmpeg direct slice failed (code {res_ff.returncode}) via {proxy_desc}: {(res_ff.stderr or '')[-250:]}")
                             else:
                                 err_g = res_g.stderr or ""
-                                logger.warning(f"Fallback -g extraction failed (code {res_g.returncode}) via {proxy_desc}: {err_g[-250:]}")
-                                if fb_use_cookies and any(sig in err_g.lower() for sig in ["cookies are no longer valid", "login_required", "how-do-i-pass-cookies"]):
+                                logger.warning(f"Fallback -g extraction failed (code {res_g.returncode}) via {proxy_desc}: {err_g[-500:]}")
+                                if fb_use_cookies and _is_auth_challenge(err_g):
                                     has_cookies = False
+                                if is_live_request and not live_rotated and current_proxy and "127.0.0.1" in current_proxy and _is_auth_challenge(err_g):
+                                    live_rotated = True
+                                    _rotate_warp_proxy()
                         except Exception as eg:
                             logger.warning(f"Direct stream slice error: {eg}")
 
@@ -749,6 +835,7 @@ class LiveIngestWorker:
                     str(source_media_path),
                     start_ms=render_boundaries.get("window_start_ms"),
                     end_ms=render_boundaries.get("window_end_ms"),
+                    top_aspect_ratio=1080.0 / 576.0,
                 )
             except Exception as fc_err:
                 logger.warning(f"[FACECAM] Detector error (falling back cleanly): {fc_err}")
@@ -756,8 +843,27 @@ class LiveIngestWorker:
 
             if detected_cam:
                 render_boundaries["cam_rect"] = detected_cam
+                try:
+                    from src.editor.gameplay_focus import detect_gameplay_focus
+                    game_focus = detect_gameplay_focus(
+                        str(source_media_path),
+                        start_ms=render_boundaries.get("window_start_ms"),
+                        end_ms=render_boundaries.get("window_end_ms"),
+                        cam_rect=detected_cam,
+                        bottom_aspect_ratio=1080.0 / 1344.0,
+                    )
+                    render_boundaries["game_rect"] = {
+                        "x": game_focus["x"],
+                        "y": game_focus["y"],
+                        "w": game_focus["w"],
+                        "h": game_focus["h"],
+                    }
+                    render_boundaries["game_cx"] = game_focus["cx"]
+                    render_boundaries["game_cy"] = game_focus["cy"]
+                except Exception as gf_err:
+                    logger.warning(f"[GAMEPLAY_FOCUS] Focus detection warning (using third-person center): {gf_err}")
             else:
-                logger.info(f"[FACECAM] No stable peripheral gamer facecam detected for '{creator_name}'; switching to blur_fill so top 33% never shows zoomed gameplay.")
+                logger.info(f"[FACECAM] No stable peripheral gamer facecam detected for '{creator_name}'; switching to blur_fill so top 30% never shows zoomed gameplay.")
                 effective_layout = "blur_fill"
 
         planner = EditorialPlanner(canvas_width=1080, canvas_height=1920, fps=60.0)

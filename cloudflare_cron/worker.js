@@ -5,6 +5,22 @@
  * Requires Cloudflare Worker secrets: GH_DISPATCH_PAT, GH_REPO (default ruman2003/vice-desk-cloudflare).
  */
 export default {
+  async fetch(request, env) {
+    return new Response(
+      JSON.stringify({
+        service: "vicedesk-cron-dispatcher",
+        cron: "11,41 * * * *",
+        repo: env.GH_REPO || "ruman2003/vice-desk-cloudflare",
+        workflow: env.GH_WORKFLOW || "autonomous_247_publisher.yml",
+        configured: Boolean(env.GH_DISPATCH_PAT),
+      }),
+      {
+        status: 200,
+        headers: { "content-type": "application/json; charset=utf-8" },
+      }
+    );
+  },
+
   async scheduled(event, env, ctx) {
     const repo = env.GH_REPO || "ruman2003/vice-desk-cloudflare";
     const workflow = env.GH_WORKFLOW || "autonomous_247_publisher.yml";

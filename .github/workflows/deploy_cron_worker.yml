@@ -14,7 +14,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
       - name: Deploy Cloudflare Cron Worker & Sync Secret
         working-directory: cloudflare_cron
         env:
@@ -26,5 +26,18 @@ jobs:
             echo "Skipping Cloudflare Cron Worker deploy: add GH_DISPATCH_PAT secret in GitHub repo settings to enable Cloudflare edge cron."
             exit 0
           fi
+          # Verify GH_DISPATCH_PAT can access GitHub Actions workflow endpoint before deploying
+          HTTP_CODE=$(curl -sS -o /tmp/gh_check.json -w "%{http_code}" \
+            -H "Authorization: Bearer $GH_DISPATCH_PAT" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/autonomous_247_publisher.yml")
+          echo "GitHub workflow API check status: HTTP $HTTP_CODE"
+          if [ "$HTTP_CODE" != "200" ]; then
+            cat /tmp/gh_check.json
+            echo "::error::GH_DISPATCH_PAT failed workflow API check (HTTP $HTTP_CODE). Ensure Actions Read & Write scope is enabled on this repository."
+            exit 1
+          fi
           npx --yes wrangler@3 deploy
           printf "%s" "$GH_DISPATCH_PAT" | npx --yes wrangler@3 secret put GH_DISPATCH_PAT
+          npx --yes wrangler@3 secret list
+          npx --yes wrangler@3 deployments list | head -n 20

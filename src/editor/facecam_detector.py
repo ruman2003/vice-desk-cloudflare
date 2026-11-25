@@ -2,7 +2,7 @@
 Dynamic Gamer Facecam Detector using OpenCV.
 Scans multiple frames across the clipped stream interval, rejects center-screen
 in-game NPCs, clusters stable peripheral webcam face detections, and computes
-an exact aspect-matched normalized crop rectangle for the top 33% Reel panel.
+an exact aspect-matched normalized crop rectangle for the top 30% Reel panel.
 """
 import logging
 from pathlib import Path
@@ -56,7 +56,7 @@ def detect_facecam_region(
     video_path: str,
     start_ms: Optional[int] = None,
     end_ms: Optional[int] = None,
-    top_aspect_ratio: float = 1080.0 / 634.0,
+    top_aspect_ratio: float = 1080.0 / 576.0,
 ) -> Optional[Dict[str, float]]:
     """
     Recognizes where the gamer's facecam sits inside a 16:9 stream clip.
