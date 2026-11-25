@@ -8,15 +8,17 @@
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 LIFELONG PLAYER FIRST TIME IN 💀🔥",
-      "priority": 72,
-      "status": "SCHEDULED",
+      "priority": 68,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Typical Gamer's epic first 60 minutes! 😲 Watch as he explores the open world, causing chaos and destruction. 💥 Who will be the first to take him down? 🚨",
         "title": "GTA 6 NO SPOILERS #Shorts #GTA6",
         "source_views": 2818704,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-25T19:42:58.554137+00:00",
+        "media_id": "18403014493206720"
       }
     },
     {

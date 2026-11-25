@@ -1,17 +1,17 @@
 {
   "version": 1,
   "clip_duration_target_sec": 48,
-  "hook_style_preset": "neon_green",
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.15,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hot_take_debate",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 3,
     "IShowSpeed": 4,
-    "Mythpat": 6,
+    "Mythpat": 8,
     "Destin": 2,
     "Kreek": -1,
     "RakaZone Gaming": -1,
@@ -21,7 +21,7 @@
     "Typical Gamer": -4,
     "T5G": -1,
     "LazarBeam": -1,
-    "Unknown Streamer": -1
+    "Unknown Streamer": -2
   },
   "winning_hooks": [
     "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai!",
@@ -40,20 +40,6 @@
   ],
   "last_mutation_reason": "rotate_hook_preset_and_tone, boost_Mythpat",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-25T13:42:48.171546+00:00",
-      "reason": "rotate_hook_preset_and_tone, boost_TGG",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-25T14:12:50.164499+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_TGG",
@@ -205,6 +191,20 @@
         "caption_tone": {
           "from": "duo_share_banter",
           "to": "hot_take_debate"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-25T19:42:58.547596+00:00",
+      "reason": "rotate_hook_preset_and_tone, boost_Mythpat",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_green",
+          "to": "viral_gold"
+        },
+        "caption_tone": {
+          "from": "hot_take_debate",
+          "to": "hinglish_story_curiosity"
         }
       }
     }

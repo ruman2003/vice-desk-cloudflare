@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 492.45,
+  "credits": 491.42,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-25T19:13:13.215004+00:00",
+  "last_checkpoint_utc": "2026-11-25T19:42:57.684351+00:00",
   "last_metrics": {
     "followers": 1,
     "total_views": 0,
