@@ -34,7 +34,7 @@
       "stream_timestamp_offset": "07:44:00",
       "section_range": "*07:44:00-07:45:15",
       "viral_hook": "CARRYMINATI 5-STAR BEACH RAMPAGE IN GTA 6 💀🚨",
-      "priority": 77,
+      "priority": 74,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {}
     },
@@ -90,6 +90,20 @@
       "status": "PUBLISHED",
       "metadata_json": {
         "media_id": "18158470150527376"
+      }
+    },
+    {
+      "headline": "First Car Tire Detachment & Rim Grinding Physics In GTA 6",
+      "creator": "Typical Gamer",
+      "event_category": "TIRE_BLOWOUT_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=3QjXNSf6keg",
+      "stream_timestamp_offset": "01:52:00",
+      "section_range": "*01:52:00-01:53:10",
+      "viral_hook": "FIRST TIME A TIRE POPPED OFF IN GTA 6 😱💨",
+      "priority": 70,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "media_id": "18101485124108682"
       }
     },
     {
@@ -288,7 +302,7 @@
       "stream_timestamp_offset": "01:28:15",
       "section_range": "*01:28:15-01:29:20",
       "viral_hook": "MASSIVE SECRET MAP FOUND IN GTA 6 🗺️🤯",
-      "priority": 74,
+      "priority": 72,
       "status": "PUBLISHED",
       "metadata_json": {
         "media_id": "18082003949715589"
