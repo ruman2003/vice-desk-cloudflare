@@ -38,22 +38,8 @@
     "in ycd",
     "clipped by vicedesk"
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_Mythpat",
+  "last_mutation_reason": "ai_adapted_gen_1",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-25T14:43:28.925775+00:00",
-      "reason": "rotate_hook_preset_and_tone, boost_TGG",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-25T15:12:38.276697+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_TGG",
@@ -207,6 +193,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-25T20:42:30.261924+00:00",
+      "reason": "ai_adapted_gen_1",
+      "changed": {}
     }
   ]
 }

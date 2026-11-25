@@ -126,7 +126,7 @@
       "priority": 82,
       "status": "FAILED",
       "metadata_json": {
-        "_consecutive_failures": 4
+        "_consecutive_failures": 5
       }
     },
     {
@@ -226,8 +226,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-25T19:16:11.459833+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-11-25T20:44:54.624243+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -247,8 +247,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-25T19:21:02.332406+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-11-25T20:53:45.330899+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
