@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 491.79,
+  "credits": 490.74,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-25T15:12:37.395490+00:00",
+  "last_checkpoint_utc": "2026-11-25T15:42:59.633198+00:00",
   "last_metrics": {
     "followers": 1,
     "total_views": 0,
@@ -37,9 +37,9 @@
     "score": 4.0
   },
   "worst_reel_pattern": {
-    "id": "18343532521273237",
-    "creator": "CarryisLive",
-    "topic": "CarryMinati tried to hold up an Ammu-Nation style gun store in Vice Ci",
+    "id": "18133224424697773",
+    "creator": "IShowSpeed",
+    "topic": "Speed jumped from 5,000 feet over Ocean Drive thinking he had a parach",
     "views": 0,
     "reach": 0,
     "likes": 0,

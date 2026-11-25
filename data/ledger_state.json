@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "headline": "50 INSANE Details In GTA 6",
+      "creator": "T5G",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=jdaixJMV7L8",
+      "stream_timestamp_offset": "00:04:30",
+      "section_range": "*00:04:30-00:05:35",
+      "viral_hook": "GTA 6 LEAKED WITH CRAZY NEW FEATURES 🤯🔥😱",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "You won't believe the new GTA 6 features! From insane stunts to game-changing graphics, we're diving into the craziest moments in the game! #GTA6Leaks #GamingNews #GTA6ReleaseDate #GTA6Gameplay #GTA6Story #GTA6Features #GTA6GameplayReveal #GTA6News #GTA6Update #GTA6Gaming",
+        "title": "50 INSANE GTA 6 Details! #Shorts #GTA6",
+        "source_views": 3723552,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "8bit Goldy Enters Vice City Underground Nightclub In GTA 6",
       "creator": "8bit Goldy",
       "event_category": "NIGHTCLUB_VIP",
@@ -11,6 +30,25 @@
       "priority": 86,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {}
+    },
+    {
+      "headline": "CARRYMINATI PLAYS GTA VI | NO PROMOTIONS",
+      "creator": "CarryisLive",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=irNhWMG560k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "CARRYMINATI GTA 6 FIRST IMPRESSION 😱🔥",
+      "priority": 86,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Kya hoga? Kya dekhenge? CarryMinati ne GTA 6 ki pehli baar dekhi! 🤯",
+        "title": "GTA 6 First Look | CarryMinati #Shorts #GTA6",
+        "source_views": 18753789,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
     },
     {
       "headline": "CarryMinati Robs Gun Store In GTA 6 - Clerk Reacts Realistically",
@@ -63,7 +101,7 @@
       "priority": 82,
       "status": "FAILED",
       "metadata_json": {
-        "_consecutive_failures": 1
+        "_consecutive_failures": 2
       }
     },
     {
@@ -115,10 +153,8 @@
       "section_range": "*03:44:45-03:45:55",
       "viral_hook": "FASTEST SUPERCAR IN GTA 6 (UNREAL SOUND) 🏎️🔊",
       "priority": 92,
-      "status": "FAILED",
-      "metadata_json": {
-        "_consecutive_failures": 1
-      }
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {}
     },
     {
       "headline": "First Florida Alligator Ambush In GTA 6 Everglades",
@@ -363,6 +399,25 @@
       "metadata_json": {}
     },
     {
+      "headline": "Testing Everything In GTA 6",
+      "creator": "LazarBeam",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=NwQKirh2dxE",
+      "stream_timestamp_offset": "00:04:40",
+      "section_range": "*00:04:40-00:05:45",
+      "viral_hook": "LAZARBEAM PUSHES GTA 6 LIMITS 🤯💥😲",
+      "priority": 82,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "LazarBeam's insane GTA 6 experiment! 🤯 He's testing every limit in the game! 😲 What will he discover?",
+        "title": "GTA 6 CRAZINESS 🚨 #Shorts #GTA6",
+        "source_views": 8578610,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Typical Gamer Finds Custom Lowrider With Working Hydraulics In GTA 6",
       "creator": "Typical Gamer",
       "event_category": "CAR_HYDRAULICS",
@@ -373,6 +428,65 @@
       "priority": 50,
       "status": "PUBLISHED",
       "metadata_json": {}
+    },
+    {
+      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "MYTHPAT FIRST TIME IN GTA6 CITY 🤯😱🔥",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai! #GTA6 #GamingIndia #GTA6LIVE #MythpatGTA6 #GTA6India #GamingCommunity #GTA6Gameplay #GTA6Highlights #GTA6ViceCity #GamingLovers",
+        "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
+        "source_views": 18924406,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
+      "headline": "🔴 BEATING GTA 6 RIGHT NOW 100% (FINAL MISSION)",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=OIeLbmyraRQ",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "ISHOWSPEED GTA 6 FINAL MISSION SHOCKER 🤯🔥💀",
+      "priority": 92,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just when you thought it was over... IShowSpeed pulls off an insane 100% in GTA 6! Mind-blowing gameplay ahead! #GTA6 #Gaming #IShowSpeed #GTA6NoCheat #GTA6SpeedRun #GTA6Challenge #GTA6NoFail #GTA6100Percent #GTA6FinalMission #GTA6BestPlayer",
+        "title": "GTA 6 100% IN 1 TRY?! #Shorts #GTA6",
+        "source_views": 24724137,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
+      "headline": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=qSyo5d-dVzA",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "SPEED BROKE GTA 6 REALITY 🤯😱🔥",
+      "priority": 92,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "You won't believe what just happened! Speed's insane driving skills took GTA 6 to the limit! 😲",
+        "title": "GTA 6 Early Access Gameplay! #Shorts #GTA6",
+        "source_views": 71031183,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-25T15:45:45.433416+00:00",
+        "media_id": "18162219343511199"
+      }
     }
   ]
 }
