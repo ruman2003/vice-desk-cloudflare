@@ -18,7 +18,7 @@ jobs:
       - name: Deploy Cloudflare Cron Worker & Sync Secret
         working-directory: cloudflare_cron
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_API_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           GH_DISPATCH_PAT: ${{ secrets.GH_DISPATCH_PAT }}
         run: |

@@ -135,10 +135,16 @@ class CloudflareWorkersAI:
             req = urllib.request.Request(url, data=payload, headers=headers, method="POST")
             with urllib.request.urlopen(req, timeout=30) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
-                res_content = data.get("result", {}).get("response", "")
-                if not res_content and "result" in data and isinstance(data["result"], str):
-                    res_content = data["result"]
-                return res_content.strip()
+                raw_res = data.get("result", {})
+                if isinstance(raw_res, dict):
+                    res_content = raw_res.get("response", "")
+                elif isinstance(raw_res, list):
+                    res_content = json.dumps(raw_res, ensure_ascii=False)
+                else:
+                    res_content = str(raw_res)
+                if isinstance(res_content, (list, dict)):
+                    res_content = json.dumps(res_content, ensure_ascii=False)
+                return str(res_content).strip()
 
         except urllib.error.HTTPError as he:
             err_body = he.read().decode("utf-8", errors="ignore")

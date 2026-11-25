@@ -109,3 +109,13 @@ def test_system_audit_runs_cleanly():
     assert isinstance(audit, dict)
     assert "cloudflare_ai" in audit
     assert "instagram" in audit
+
+
+def test_cloudflare_ai_generate_chat_handles_list_response():
+    cf = CloudflareWorkersAI(account_id="acc", api_token="tok")
+    mock_resp = MagicMock()
+    mock_resp.__enter__.return_value = mock_resp
+    mock_resp.read.return_value = b'{"result": {"response": ["NAHI", "BHAI"]}}'
+    with patch("urllib.request.urlopen", return_value=mock_resp):
+        out = cf.generate_chat([{"role": "user", "content": "hi"}])
+        assert out == '["NAHI", "BHAI"]'
