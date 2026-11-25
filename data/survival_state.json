@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 494.54,
+  "credits": 493.5,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-25T18:12:48.063504+00:00",
+  "last_checkpoint_utc": "2026-11-25T18:42:53.770505+00:00",
   "last_metrics": {
     "followers": 1,
     "total_views": 0,
@@ -17,7 +17,7 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 4,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
@@ -37,9 +37,9 @@
     "score": 8.0
   },
   "worst_reel_pattern": {
-    "id": "18441968458198111",
-    "creator": "RakaZone Gaming",
-    "topic": "RakaZone got into a fistfight with a chaotic Florida man outside a din",
+    "id": "18098546780158404",
+    "creator": "Ducky Reloaded",
+    "topic": "Watch Ducky Reloaded completely lose control the moment everything pop",
     "views": 0,
     "reach": 0,
     "likes": 0,

@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LIFELONG PLAYER FIRST TIME IN 💀🔥",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Typical Gamer's epic first 60 minutes! 😲 Watch as he explores the open world, causing chaos and destruction. 💥 Who will be the first to take him down? 🚨",
+        "title": "GTA 6 NO SPOILERS #Shorts #GTA6",
+        "source_views": 2818704,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "50 INSANE Details In GTA 6",
       "creator": "T5G",
       "event_category": "VEHICLE_PHYSICS",
@@ -105,7 +124,7 @@
       "priority": 82,
       "status": "FAILED",
       "metadata_json": {
-        "_consecutive_failures": 3
+        "_consecutive_failures": 4
       }
     },
     {
@@ -186,6 +205,44 @@
       "status": "PUBLISHED",
       "metadata_json": {
         "media_id": "18098546780158404"
+      }
+    },
+    {
+      "headline": "GTA 6 🛑 We Back in Vice City Live (Day 2)",
+      "creator": "Live Insaan",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=VxChUHDOOqg",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "LIVE INSAAN GTA 6 EXPLOSION 🔥🤯🔴",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "INSANE moment in Vice City! Live reaction to GTA 6 gameplay! 😱 What's next for Live Insaan? 🤔",
+        "title": "GTA 6 Vice City Chaos #Shorts #GTA6",
+        "source_views": 2707621,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
+      "headline": "I Stole The RAREST FERRARI in GTA 6",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=BgIISP2mi3o",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "MYTHPAT JUST STOLE THE RAREST FERRARI 🚨💥🔥😱",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I just pulled off the craziest heist in GTA 6! Stole the rarest Ferrari and I'm still shaking 🤯. The adrenaline rush is REAL! 💥",
+        "title": "GTA 6 RAREST FERRARI HEIST! #Shorts #GTA6",
+        "source_views": 2033902,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -323,6 +380,25 @@
       }
     },
     {
+      "headline": "ITS GANG WARS TIME | NO PROMOTIONS",
+      "creator": "CarryisLive",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=CNsD2wIlzwM",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "GTA 6 CHAOS ERUPTS IN LITTLE VALENTINE 💥😱🔥",
+      "priority": 82,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Gang wars are heating up in Little Valentine! Speed is taking no prisoners. Who will come out on top?",
+        "title": "GTA 6 Gang Wars Unleashed! #Shorts #GTA6",
+        "source_views": 1885712,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Mythpat 5-Star Police Chase With SWAT Helicopters & Spike Strips",
       "creator": "Mythpat",
       "event_category": "5_STAR_POLICE_CHASE",
@@ -457,6 +533,25 @@
       }
     },
     {
+      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "MYTHPAT ENTERS VICE CITY FOR FIRST TIME 🤯🔥😱",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Mythpat ka Vice City mein pehla entry! 🤯 Kya hoga ab? 🤔",
+        "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
+        "source_views": 18946080,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "🔴 BEATING GTA 6 RIGHT NOW 100% (FINAL MISSION)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -475,6 +570,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T16:13:14.576357+00:00",
         "media_id": "18115683794626681"
+      }
+    },
+    {
+      "headline": "🔴 LIVE❗️ GTA 6 is running on PC, Witcher 4 Updates, and Reactions",
+      "creator": "Unknown Streamer",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=Xe5RQZVv9bs",
+      "stream_timestamp_offset": "LIVE",
+      "section_range": "LIVE:65",
+      "viral_hook": "GTA 6 CHEATER UNCOVERED 🤯😱🔥💥",
+      "priority": 88,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Streamer gets EXPOSED for cheating in GTA 6! 🤯 Watch as the community reacts to the shocking news! 😂 #GTA6Cheater #GTA6Livestream #GTA6Cheating #GTA6Community #GTA6Reactions #GTA6Scandal #GTA6Gamers #GTA6News #GTA6Updates #GTA6Leaks",
+        "title": "GTA 6 LIVESTREAM REACTIONS #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": true,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-25T18:55:19.943185+00:00",
+        "media_id": "18034779146683189"
       }
     },
     {
