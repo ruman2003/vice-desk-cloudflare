@@ -39,7 +39,7 @@
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "CARRYMINATI GTA 6 FIRST IMPRESSION 😱🔥",
-      "priority": 86,
+      "priority": 89,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Kya hoga? Kya dekhenge? CarryMinati ne GTA 6 ki pehli baar dekhi! 🤯",
@@ -437,7 +437,7 @@
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "MYTHPAT FIRST TIME IN GTA6 CITY 🤯😱🔥",
-      "priority": 84,
+      "priority": 85,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai! #GTA6 #GamingIndia #GTA6LIVE #MythpatGTA6 #GTA6India #GamingCommunity #GTA6Gameplay #GTA6Highlights #GTA6ViceCity #GamingLovers",
@@ -456,15 +456,17 @@
       "stream_timestamp_offset": "00:30:00",
       "section_range": "*00:30:00-00:31:05",
       "viral_hook": "ISHOWSPEED GTA 6 FINAL MISSION SHOCKER 🤯🔥💀",
-      "priority": 92,
-      "status": "SCHEDULED",
+      "priority": 96,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just when you thought it was over... IShowSpeed pulls off an insane 100% in GTA 6! Mind-blowing gameplay ahead! #GTA6 #Gaming #IShowSpeed #GTA6NoCheat #GTA6SpeedRun #GTA6Challenge #GTA6NoFail #GTA6100Percent #GTA6FinalMission #GTA6BestPlayer",
         "title": "GTA 6 100% IN 1 TRY?! #Shorts #GTA6",
         "source_views": 24724137,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-25T16:13:14.576357+00:00",
+        "media_id": "18115683794626681"
       }
     },
     {

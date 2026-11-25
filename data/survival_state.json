@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 490.74,
+  "credits": 492.69,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-25T15:42:59.633198+00:00",
+  "last_checkpoint_utc": "2026-11-25T16:13:13.654175+00:00",
   "last_metrics": {
     "followers": 1,
     "total_views": 0,
-    "total_likes": 3,
+    "total_likes": 6,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -17,16 +17,16 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 0,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18081383102723025",
-    "creator": "TGG",
-    "topic": "Rockstar's next-gen facial recognition tech is so advanced, even in-ga",
+    "id": "18086755583734711",
+    "creator": "IShowSpeed",
+    "topic": "IShowSpeed went completely feral breaking down every high-speed boat c",
     "views": 0,
     "reach": 0,
     "likes": 2,
@@ -37,9 +37,9 @@
     "score": 4.0
   },
   "worst_reel_pattern": {
-    "id": "18133224424697773",
-    "creator": "IShowSpeed",
-    "topic": "Speed jumped from 5,000 feet over Ocean Drive thinking he had a parach",
+    "id": "18027250091925618",
+    "creator": "Live Insaan",
+    "topic": "LIVE INSAAN GTA 6 FIRST REACTION 🛑🤯",
     "views": 0,
     "reach": 0,
     "likes": 0,

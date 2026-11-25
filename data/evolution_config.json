@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 48,
-  "hook_style_preset": "neon_cyan",
+  "hook_style_preset": "neon_green",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.15,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hot_take_debate",
   "creator_boosts": {
     "CarryisLive": 3,
     "IShowSpeed": 4,
@@ -18,9 +18,10 @@
     "TGG": 15,
     "Dattrax Plays": -1,
     "Ducky Reloaded": -1,
-    "Typical Gamer": -1
+    "Typical Gamer": -2
   },
   "winning_hooks": [
+    "IShowSpeed went completely feral breaking down every high-speed boat c",
     "Rockstar's next-gen facial recognition tech is so advanced, even in-ga",
     "From IShowSpeed's 38M-view mega stream — Speed tried maxing out a supe"
   ],
@@ -172,6 +173,20 @@
         "caption_tone": {
           "from": "hinglish_story_curiosity",
           "to": "duo_share_banter"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-25T16:13:14.570932+00:00",
+      "reason": "rotate_hook_preset_and_tone, boost_TGG",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "neon_green"
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hot_take_debate"
         }
       }
     }
