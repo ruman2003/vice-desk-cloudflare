@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 491.64,
+  "credits": 492.62,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-25T16:43:35.577109+00:00",
+  "last_checkpoint_utc": "2026-11-25T17:12:55.720393+00:00",
   "last_metrics": {
     "followers": 1,
     "total_views": 0,
-    "total_likes": 6,
+    "total_likes": 8,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -17,7 +17,7 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 0,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0
@@ -29,17 +29,17 @@
     "topic": "IShowSpeed went completely feral breaking down every high-speed boat c",
     "views": 0,
     "reach": 0,
-    "likes": 2,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "avg_watch_time_sec": 0.0,
-    "score": 4.0
+    "score": 6.0
   },
   "worst_reel_pattern": {
-    "id": "17926297962221215",
-    "creator": "Mythpat",
-    "topic": "Mythpat pushed Vice City's fastest supercar to top speed on the ocean ",
+    "id": "18158470150527376",
+    "creator": "Kreek",
+    "topic": "Can you steal a commercial jet or military aircraft in GTA 6? Watch wh",
     "views": 0,
     "reach": 0,
     "likes": 0,
