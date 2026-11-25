@@ -1,19 +1,20 @@
 {
   "version": 1,
   "clip_duration_target_sec": 48,
-  "hook_style_preset": "neon_cyan",
+  "hook_style_preset": "neon_green",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.15,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hot_take_debate",
   "creator_boosts": {
     "CarryisLive": 4,
-    "IShowSpeed": 5,
+    "IShowSpeed": 7,
     "Mythpat": 2,
     "Destin": 2,
-    "Kreek": -1
+    "Kreek": -1,
+    "RakaZone Gaming": -1
   },
   "winning_hooks": [
     "From IShowSpeed's 38M-view mega stream — Speed tried maxing out a supe"
@@ -27,7 +28,7 @@
     "in ycd",
     "clipped by vicedesk"
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_Destin",
+  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_IShowSpeed",
   "adaptation_history": [
     {
       "timestamp_utc": "2026-11-25T11:34:26.610979+00:00",
@@ -40,6 +41,20 @@
         "caption_tone": {
           "from": "hinglish_story_curiosity",
           "to": "duo_share_banter"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-25T11:43:12.211405+00:00",
+      "reason": "rotate_hook_preset_and_tone, boost_IShowSpeed",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "neon_green"
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hot_take_debate"
         }
       }
     }

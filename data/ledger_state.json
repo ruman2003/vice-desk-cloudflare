@@ -27,6 +27,34 @@
       }
     },
     {
+      "headline": "CarryMinati VIP Private Room Strip Club Experience In GTA 6",
+      "creator": "CarryisLive",
+      "event_category": "STRIP_CLUB_NIGHTLIFE",
+      "stream_url": "https://www.youtube.com/watch?v=irNhWMG560k",
+      "stream_timestamp_offset": "01:13:30",
+      "section_range": "*01:13:20-01:14:25",
+      "viral_hook": "CARRYMINATI STRIP CLUB VIP SCAM IN GTA 6 😭💸",
+      "priority": 80,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "media_id": "17955711978046958"
+      }
+    },
+    {
+      "headline": "Dattrax Steals Multimillion Dollar Yacht & Escapes On Jet Ski",
+      "creator": "Dattrax Plays",
+      "event_category": "YACHT_HEIST",
+      "stream_url": "https://www.youtube.com/watch?v=isL0EoUff1A",
+      "stream_timestamp_offset": "03:30:00",
+      "section_range": "*03:30:00-03:31:10",
+      "viral_hook": "STEALING A BILLIONAIRE YACHT IN GTA 6 🛥️💨",
+      "priority": 82,
+      "status": "FAILED",
+      "metadata_json": {
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "Destin Witnesses Tropical Hurricane & Volumetric Rain Storm In GTA 6",
       "creator": "Destin",
       "event_category": "HURRICANE_WEATHER",
