@@ -32,6 +32,7 @@ from src.detection.first_time_ledger import FirstTimeLedger
 from src.detection.youtube_scavenger import YouTubeScavenger
 from src.ingest.live_worker import LiveIngestWorker
 from src.db.database import init_db
+from src.analytics.grok_survival_optimizer import GrokSurvivalGrowthAdvisor
 
 logging.basicConfig(
     level=logging.INFO,
@@ -289,6 +290,22 @@ def run_single_cycle(
 
     logger.info("[CYCLE] Selected layout mode '%s' for creator '%s'", chosen_layout, creator)
 
+    # Growth & Survival Hook Optimizer (non-blocking viewer-layer enhancement via xAI Grok)
+    active_hook = ev.get("viral_hook")
+    active_caption = meta.get("caption")
+    try:
+        advisor = GrokSurvivalGrowthAdvisor()
+        lang_hint = "hi" if creator in ("CarryisLive", "CarryMinati", "Mythpat", "AS Gaming", "Live Insaan", "8bit Goldy", "RakaZone Gaming", "Dattrax Plays") else "en"
+        active_hook, active_caption = advisor.optimize_clip_copy(
+            creator=creator,
+            headline=headline,
+            viral_hook=active_hook,
+            caption=active_caption,
+            language_hint=lang_hint,
+        )
+    except Exception as _adv_err:
+        logger.debug("[SURVIVAL] Copy optimizer fallback: %s", _adv_err)
+
     # Step 2: Ingest, Transcribe (Cloudflare Whisper), and Render (FFmpeg)
     try:
         render_res = worker.process_url_job(
@@ -298,8 +315,8 @@ def run_single_cycle(
             layout_mode=chosen_layout,
             section_range=section,
             publish_to_youtube=False,
-            viral_hook=ev.get("viral_hook"),
-            caption=meta.get("caption"),
+            viral_hook=active_hook,
+            caption=active_caption,
             title=meta.get("title") or headline,
             cam_position=meta.get("cam_position"),
         )
@@ -347,7 +364,7 @@ def run_single_cycle(
     try:
         if publish_to_instagram:
             try:
-                caption = meta.get("caption") or render_res.get("caption") or f"{headline} in GTA 6!"
+                caption = active_caption or meta.get("caption") or render_res.get("caption") or f"{headline} in GTA 6!"
                 if f"Streamer: {creator}" not in caption:
                     caption += f"\n\nStreamer: {creator}"
                 if "#GTA6" not in caption:
@@ -452,6 +469,12 @@ def main():
     ledger = FirstTimeLedger()
     ledger.import_state(LEDGER_STATE_PATH)
     worker = LiveIngestWorker()
+
+    if not args.no_publish and not ig_publisher.dry_run:
+        try:
+            GrokSurvivalGrowthAdvisor().refresh_and_adapt(ig_publisher, ledger=ledger)
+        except Exception as _surv_err:
+            logger.debug("[SURVIVAL] Insights refresh note: %s", _surv_err)
 
     if args.daemon:
         logger.info("[DAEMON] Starting 24/7 autonomous loop (Interval: %ds)...", args.interval)
