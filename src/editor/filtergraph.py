@@ -3,11 +3,12 @@ Strict Typed FFmpeg Filtergraph Generator.
 Constructs complex FFmpeg filter graphs in pure Python without shell interpolation,
 eliminating shell-injection vulnerabilities.
 Supports:
-- Split layout (Facecam top 35% + Gameplay bottom 65%) with clean divider
+- Split layout (Facecam top 30% + Gameplay bottom 70%) with subject-aware gameplay crop and Vice City neon divider
 - Blur-Fill layout (16:9 gameplay centered + 25px Gaussian blurred background)
 - Center ROI layout (tight 9:16 vertical crop)
 - Word-level ASS subtitles with native libass rendering
-- EBU R128 Broadcast Audio Loudness Normalization (-14 LUFS, -1.0 dBTP)
+- EBU R128 Broadcast Audio Loudness Normalization (-13 LUFS, -0.5 dBTP)
+- Instagram-optimised H.264 High 4.0, 3.5 Mbps CBR, yuv420p, faststart
 """
 from typing import List, Dict, Any, Optional
 from src.core.contracts import EditPlan
@@ -41,8 +42,8 @@ class FiltergraphGenerator:
         filters = []
 
         if mode in ("split", "split_cam_game"):
-            # Split layout: top facecam reaction (~33%), bottom gameplay (~67%) with Vice City neon divider
-            top_h = int(canvas_h * 0.33)
+            # Split layout: top facecam reaction (30%), bottom gameplay (70%) with Vice City neon divider
+            top_h = int(canvas_h * 0.30)
             if top_h % 2 != 0:
                 top_h -= 1
             bottom_h = canvas_h - top_h
@@ -66,13 +67,35 @@ class FiltergraphGenerator:
                     cam_crop_expr = "crop=iw*0.36:ih*0.42:iw*0.64:ih*0.50"
                 elif cam_pos == "center":
                     cam_crop_expr = "crop=iw*0.48:ih*0.48:(iw-iw*0.48)/2:0"
-                else:  # top_right fallback (e.g. Live Insaan)
+                else:  # top_right fallback (e.g. IShowSpeed, Live Insaan)
                     cam_crop_expr = "crop=iw*0.30:ih*0.36:iw*0.70:0"
+
+            # Subject-aware gameplay crop: GTA6 third-person view places the main character
+            # roughly at the lower-center of the 16:9 frame (cx≈0.50, cy≈0.55–0.65).
+            # We read game_cx / game_cy hints written by NarrativeBoundaryEngine + VisualDetector
+            # when available; fallback is 75%-wide centre crop biased toward cy=0.60 (excludes
+            # top HUD bar and keeps the character and their immediate action prominent).
+            game_cx: float = float(crop_op.parameters.get("game_cx", 0.5)) if crop_op else 0.5
+            game_cy: float = float(crop_op.parameters.get("game_cy", 0.60)) if crop_op else 0.60
+            # Clamp so the 75%-wide strip never overshoots frame edges
+            game_cx = max(0.375, min(0.625, game_cx))
+            game_cy = max(0.30, min(0.70, game_cy))
+            # Vertical offset within the scaled strip: shift down by (game_cy - 0.35)*bottom_h
+            # so the character stays centred rather than being cut off at the top
+            game_vert_offset = max(0, int((game_cy - 0.35) * bottom_h))
+            if game_vert_offset % 2 != 0:
+                game_vert_offset -= 1
+
+            game_crop_expr = (
+                f"crop=iw*0.75:ih:iw*{game_cx - 0.375:.4f}:0,"
+                f"scale={canvas_w}:{bottom_h + game_vert_offset * 2}:force_original_aspect_ratio=increase:flags=lanczos,"
+                f"crop={canvas_w}:{bottom_h}:0:{game_vert_offset}"
+            )
 
             split_graph = (
                 f"[0:v]split=2[in_cam][in_game];"
                 f"[in_cam]{cam_crop_expr},scale={canvas_w}:{top_h}:force_original_aspect_ratio=increase:flags=lanczos,crop={canvas_w}:{top_h},unsharp=5:5:0.45:3:3:0.0[top_cam];"
-                f"[in_game]crop=iw*0.75:ih:(iw-iw*0.75)/2:0,scale={canvas_w}:{bottom_h}:force_original_aspect_ratio=increase:flags=lanczos,crop={canvas_w}:{bottom_h}[bottom_game];"
+                f"[in_game]{game_crop_expr}[bottom_game];"
                 f"[top_cam][bottom_game]vstack=inputs=2,drawbox=y={top_h-2}:color=0xFF007F@0.85:width=iw:height=4:t=fill[v_base]"
             )
             filters.append(split_graph)
@@ -129,16 +152,24 @@ class FiltergraphGenerator:
             "-map", f"[{last_v}]",
             "-map", "0:a?",
             "-af", audio_filter,
+            # Instagram-optimised H.264 encoding (High profile, CBR, yuv420p, faststart)
+            # Instagram re-encodes all uploads but their pipeline preserves quality
+            # best when we provide: H.264 High 4.0, yuv420p, 3.5 Mbps CBR, 60fps,
+            # mov faststart (progressive download), AAC-LC 192k 48kHz.
             "-c:v", "libx264",
+            "-profile:v", "high",
+            "-level", "4.0",
             "-threads:v", "2",
             "-x264-params", "threads=2:lookahead_threads=1",
             "-preset", "veryfast",
-            "-crf", "20",
-            "-b:v", "8M",
-            "-maxrate", "10M",
-            "-bufsize", "16M",
-            "-r", str(int(fps)),
             "-pix_fmt", "yuv420p",
+            "-b:v", "3500k",
+            "-maxrate", "3500k",
+            "-bufsize", "7000k",
+            "-g", str(int(fps)),        # 1 keyframe per second for Instagram seekability
+            "-keyint_min", str(int(fps // 2)),
+            "-sc_threshold", "0",
+            "-r", str(int(fps)),
             "-c:a", "aac",
             "-b:a", "192k",
             "-ar", "48000",
