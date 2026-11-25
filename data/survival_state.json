@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 496.02,
+  "credits": 494.98,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-25T12:12:57.771400+00:00",
+  "last_checkpoint_utc": "2026-11-25T12:42:54.036237+00:00",
   "last_metrics": {
     "followers": 1,
     "total_views": 0,
@@ -17,7 +17,7 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 1,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
@@ -37,9 +37,9 @@
     "score": 2.0
   },
   "worst_reel_pattern": {
-    "id": "17959372206317609",
-    "creator": null,
-    "topic": "Most players got the sad ending, but watch how they both survive! 🚀🔥 D",
+    "id": "18025904600948238",
+    "creator": "Live Insaan",
+    "topic": "LIVE INSAAN GTA 6 FIRST REACTION 🛑🤯",
     "views": 0,
     "reach": 0,
     "likes": 0,
