@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 48,
-  "hook_style_preset": "neon_green",
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.15,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hot_take_debate",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 3,
     "IShowSpeed": 4,
@@ -18,7 +18,7 @@
     "TGG": 15,
     "Dattrax Plays": -1,
     "Ducky Reloaded": -1,
-    "Typical Gamer": -2
+    "Typical Gamer": -3
   },
   "winning_hooks": [
     "IShowSpeed went completely feral breaking down every high-speed boat c",
@@ -187,6 +187,20 @@
         "caption_tone": {
           "from": "duo_share_banter",
           "to": "hot_take_debate"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-25T16:43:36.529314+00:00",
+      "reason": "rotate_hook_preset_and_tone, boost_TGG",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_green",
+          "to": "viral_gold"
+        },
+        "caption_tone": {
+          "from": "hot_take_debate",
+          "to": "hinglish_story_curiosity"
         }
       }
     }

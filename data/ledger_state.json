@@ -39,15 +39,17 @@
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "CARRYMINATI GTA 6 FIRST IMPRESSION 😱🔥",
-      "priority": 89,
-      "status": "SCHEDULED",
+      "priority": 92,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Kya hoga? Kya dekhenge? CarryMinati ne GTA 6 ki pehli baar dekhi! 🤯",
         "title": "GTA 6 First Look | CarryMinati #Shorts #GTA6",
         "source_views": 18753789,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-25T16:43:36.534465+00:00",
+        "media_id": "17934309816424899"
       }
     },
     {
@@ -437,7 +439,7 @@
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "MYTHPAT FIRST TIME IN GTA6 CITY 🤯😱🔥",
-      "priority": 85,
+      "priority": 86,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai! #GTA6 #GamingIndia #GTA6LIVE #MythpatGTA6 #GTA6India #GamingCommunity #GTA6Gameplay #GTA6Highlights #GTA6ViceCity #GamingLovers",
