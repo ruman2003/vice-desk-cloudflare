@@ -135,6 +135,18 @@
       "metadata_json": {}
     },
     {
+      "headline": "IShowSpeed Screams Over Vice City Launch Visuals & Ocean Drive",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_LAUNCH_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:05",
+      "section_range": "*00:01:05-00:02:15",
+      "viral_hook": "SPEED REACTS TO GTA 6 LAUNCH GRAPHICS 🤯🌴",
+      "priority": 91,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {}
+    },
+    {
       "headline": "IShowSpeed Stunned By Vice City Highway Drift & Police AI Chase",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FULLGAME_CHASE",
@@ -173,6 +185,20 @@
       "priority": 98,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {}
+    },
+    {
+      "headline": "Mythpat Tests Fastest Supercars Across Full Vice City Map (3.7M Views)",
+      "creator": "Mythpat",
+      "event_category": "MYTHPAT_SUPERCARS_3M",
+      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
+      "stream_timestamp_offset": "00:52:20",
+      "section_range": "*00:52:20-00:53:30",
+      "viral_hook": "MYTHPAT FOUND FASTEST GTA 6 SUPERCAR 🏎️😂",
+      "priority": 90,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "media_id": "17926297962221215"
+      }
     },
     {
       "headline": "TGG Goes Deep Sea Scuba Diving & Gets Attacked By Hammerhead Shark",
