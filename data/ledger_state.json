@@ -69,6 +69,20 @@
       }
     },
     {
+      "headline": "IShowSpeed Jumps Out Of Helicopter Over Vice City & Forgets Parachute",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_HELICOPTER_FAIL",
+      "stream_url": "https://www.youtube.com/watch?v=qSyo5d-dVzA",
+      "stream_timestamp_offset": "02:40:10",
+      "section_range": "*02:40:10-02:41:20",
+      "viral_hook": "SPEED FORGOT HIS PARACHUTE IN GTA 6 💀🪂",
+      "priority": 95,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "media_id": "18133224424697773"
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
