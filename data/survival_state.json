@@ -1,0 +1,46 @@
+{
+  "generation": 1,
+  "credits": 498.0,
+  "max_credits": 500.0,
+  "tier": "THRIVING",
+  "active_strategy": "curiosity_gap_share",
+  "total_deaths": 0,
+  "last_checkpoint_utc": "2026-11-25T10:18:01.105686+00:00",
+  "last_metrics": {
+    "followers": 1,
+    "total_views": 0,
+    "total_likes": 1,
+    "total_comments": 0,
+    "total_shares": 0,
+    "total_saves": 0
+  },
+  "last_deltas": {
+    "followers": 0,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+  },
+  "deaths_history": [],
+  "top_reel_pattern": {
+    "id": "18162498085514159",
+    "topic": "From IShowSpeed's 38M-view mega stream — Speed tried maxing out a supe",
+    "views": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "score": 2.0
+  },
+  "worst_reel_pattern": {
+    "id": "18108782777369683",
+    "topic": "VICE CITY UNDERGROUND CLUB IN GTA 6 🪩✨",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "score": 0.0
+  }
+}
