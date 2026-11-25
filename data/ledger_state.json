@@ -263,9 +263,9 @@
       "section_range": "*01:12:00-01:13:10",
       "viral_hook": "SPEED INSANE HIGHWAY DRIFT ESCAPE IN GTA 6 🚓💨",
       "priority": 93,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
-        "_consecutive_failures": 1
+        "media_id": "18148557394589091"
       }
     },
     {
