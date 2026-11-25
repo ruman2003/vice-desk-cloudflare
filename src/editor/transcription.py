@@ -156,7 +156,9 @@ class GroqTranscriptionEngine:
         if not p.exists() or p.stat().st_size < 500:
             return {"text": "", "words": []}
 
-        # Priority 1: Cloudflare Workers AI Whisper (100% Free under 10k daily neurons)
+        # Priority 1: Groq Whisper (word-level millisecond precision) when gsk_ key available,
+        # OR Cloudflare Workers AI Whisper VTT/word timings; never fall back to unsynced bottom captions.
+        cf_fallback: Optional[Dict[str, Any]] = None
         if cloudflare_ai.is_configured:
             try:
                 cf_res = cloudflare_ai.transcribe_audio(audio_path, duration_ms=duration_ms)
@@ -179,12 +181,18 @@ class GroqTranscriptionEngine:
                     cf_res["lip_sync_verified"] = synced
                     cf_res["lip_sync_reason"] = sync_reason
                     cf_res["timestamp_source"] = ts_source
+                    if synced or not self._get_next_key():
+                        logger.info(
+                            "[TRANSCRIPTION] Cloudflare Workers AI Whisper succeeded (lip_sync=%s: %s).",
+                            synced,
+                            sync_reason,
+                        )
+                        return cf_res
                     logger.info(
-                        "[TRANSCRIPTION] Cloudflare Workers AI Whisper succeeded (lip_sync=%s: %s).",
-                        synced,
+                        "[TRANSCRIPTION] Cloudflare Whisper lacked synced word/VTT timings (%s); trying Groq whisper-large-v3-turbo for exact word timestamps.",
                         sync_reason,
                     )
-                    return cf_res
+                    cf_fallback = cf_res
             except Exception as e:
                 logger.warning("[TRANSCRIPTION] Cloudflare Workers AI transcription failed, trying Groq: %s", e)
 
@@ -284,7 +292,7 @@ class GroqTranscriptionEngine:
                     self.current_key_idx, str(e)[:150]
                 )
 
-        return {"text": "", "words": []}
+        return cf_fallback if cf_fallback is not None else {"text": "", "words": []}
 
     def transliterate_to_hinglish(self, words: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
         """

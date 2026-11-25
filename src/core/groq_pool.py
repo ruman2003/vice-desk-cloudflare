@@ -18,10 +18,27 @@ logger = logging.getLogger("groq_pool")
 
 
 def load_groq_keys() -> List[str]:
-    """Loads Groq API keys from environment variables or .env file."""
+    """Loads Groq API keys (`gsk_...`) from environment variables or .env file."""
+    found: List[str] = []
+
+    def _add(raw_val: str) -> None:
+        for item in raw_val.split(","):
+            k = item.strip().strip('"').strip("'").strip()
+            if k and k not in found:
+                found.append(k)
+
     keys_env = os.environ.get("GROQ_API_KEYS", "")
     if keys_env:
-        return [k.strip() for k in keys_env.split(",") if k.strip()]
+        _add(keys_env)
+
+    # Support Groq gsk_ keys configured in single-key vars (including GROK_API_KEY)
+    for var_name in ("GROQ_API_KEY", "GROK_API_KEY", "XAI_API_KEY"):
+        val = os.environ.get(var_name, "").strip().strip('"').strip("'").strip()
+        if val.startswith("gsk_") and val not in found:
+            found.append(val)
+
+    if found:
+        return found
 
     # Fallback to .env in project root
     env_file = Path(__file__).resolve().parent.parent.parent / ".env"
@@ -29,10 +46,13 @@ def load_groq_keys() -> List[str]:
         for line in env_file.read_text().splitlines():
             line = line.strip()
             if line.startswith("GROQ_API_KEYS="):
-                val = line.split("=", 1)[1].strip(' "\'')
-                return [k.strip() for k in val.split(",") if k.strip()]
+                _add(line.split("=", 1)[1])
+            elif line.startswith(("GROQ_API_KEY=", "GROK_API_KEY=")):
+                val = line.split("=", 1)[1].strip().strip('"').strip("'").strip()
+                if val.startswith("gsk_") and val not in found:
+                    found.append(val)
 
-    return []
+    return found
 
 
 # Dedicated 14-agent-to-key affinity with automatic failover

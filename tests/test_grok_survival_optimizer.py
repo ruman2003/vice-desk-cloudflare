@@ -329,3 +329,37 @@ def test_facecam_detector_rejects_transient_npc_flicker(tmp_path):
 
     with patch.object(facecam_detector, "_load_cascades", return_value=[FakeCas()]):
         assert facecam_detector.detect_facecam_region(str(vid_path)) is None
+
+
+def test_grok_client_and_pool_route_gsk_keys_to_groq(monkeypatch):
+    from src.core.groq_pool import load_groq_keys
+
+    monkeypatch.delenv("GROQ_API_KEYS", raising=False)
+    monkeypatch.delenv("GROQ_API_KEY", raising=False)
+    monkeypatch.setenv("GROK_API_KEY", '"gsk_test_secret_123"')
+
+    keys = load_groq_keys()
+    assert keys == ["gsk_test_secret_123"]
+
+    captured = {}
+
+    def fake_urlopen(req, timeout=25):
+        captured["url"] = req.full_url
+        captured["auth"] = req.get_header("Authorization")
+        captured["body"] = json.loads(req.data.decode("utf-8"))
+        resp = MagicMock()
+        resp.__enter__.return_value = resp
+        resp.read.return_value = json.dumps({
+            "choices": [{"message": {"content": "{\"hook\":\"WAIT FOR THIS\",\"caption\":\"Real talk!\",\"hashtags\":[\"#GTA6\"]}"}}]
+        }).encode("utf-8")
+        return resp
+
+    client = GrokClient()
+    assert client.is_groq is True
+    with patch("urllib.request.urlopen", side_effect=fake_urlopen):
+        out = client.chat([{"role": "user", "content": "hi"}])
+
+    assert "WAIT FOR THIS" in out
+    assert captured["url"] == "https://api.groq.com/openai/v1/chat/completions"
+    assert captured["auth"] == "Bearer gsk_test_secret_123"
+    assert captured["body"]["model"] == "llama-3.3-70b-versatile"

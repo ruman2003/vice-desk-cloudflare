@@ -286,18 +286,36 @@ def _build_media_creator_map(ledger_path: Optional[Path] = None) -> Dict[str, st
         return {}
 
 
+GROQ_CHAT_MODELS = [
+    "llama-3.3-70b-versatile",
+    "openai/gpt-oss-120b",
+    "llama-3.1-8b-instant",
+]
+
+
 class GrokClient:
-    """Client for xAI Grok REST API (https://api.x.ai/v1/chat/completions)."""
+    """
+    Unified Growth LLM Client supporting both xAI Grok (`xai-...`) and
+    Groq Cloud (`gsk_...`) OpenAI-compatible endpoints, with safe fallback to
+    Cloudflare Workers AI.
+    """
 
     def __init__(self, api_key: Optional[str] = None, base_url: Optional[str] = None):
         raw_key = (
             api_key
             or os.environ.get("XAI_API_KEY", "")
             or os.environ.get("GROK_API_KEY", "")
+            or os.environ.get("GROQ_API_KEY", "")
         )
         # Strip accidental whitespace or pasted quotes around secret values
         self.api_key = str(raw_key).strip().strip('"').strip("'").strip()
-        self.base_url = (base_url or os.environ.get("XAI_BASE_URL", "https://api.x.ai/v1")).rstrip("/")
+        self.is_groq = self.api_key.startswith("gsk_")
+        if base_url:
+            self.base_url = base_url.rstrip("/")
+        elif self.is_groq:
+            self.base_url = os.environ.get("GROQ_BASE_URL", "https://api.groq.com/openai/v1").rstrip("/")
+        else:
+            self.base_url = os.environ.get("XAI_BASE_URL", "https://api.x.ai/v1").rstrip("/")
 
     @property
     def is_configured(self) -> bool:
@@ -310,13 +328,20 @@ class GrokClient:
         temperature: float = 0.75,
     ) -> str:
         """
-        Calls xAI Grok API if configured, gracefully falling back to Cloudflare
-        Workers AI if Grok key is missing or unreachable so 24/7 publishing never blocks.
+        Calls Groq Cloud (`gsk_...`) or xAI Grok (`xai-...`) API if configured,
+        gracefully falling back to Cloudflare Workers AI if unreachable.
         """
         if self.is_configured:
             env_model = os.environ.get("GROK_MODEL", "").strip()
-            models = [env_model] + [m for m in GROK_MODELS if m != env_model] if env_model else list(GROK_MODELS)
+            default_models = GROQ_CHAT_MODELS if self.is_groq else GROK_MODELS
+            models = [env_model] + [m for m in default_models if m != env_model] if env_model else list(default_models)
             endpoint = f"{self.base_url}/chat/completions"
+            provider_tag = "GROQ" if self.is_groq else "GROK"
+            ua = (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                if self.is_groq
+                else "ViceDesk-GrokSurvival/1.0"
+            )
 
             for model in models:
                 payload = json.dumps({
@@ -329,7 +354,7 @@ class GrokClient:
                 headers = {
                     "Authorization": f"Bearer {self.api_key}",
                     "Content-Type": "application/json",
-                    "User-Agent": "ViceDesk-GrokSurvival/1.0",
+                    "User-Agent": ua,
                 }
                 req = urllib.request.Request(endpoint, data=payload, headers=headers, method="POST")
                 try:
@@ -337,17 +362,20 @@ class GrokClient:
                         data = json.loads(resp.read().decode("utf-8"))
                         choices = data.get("choices") or []
                         if choices:
-                            content = (choices[0].get("message", {}).get("content") or "").strip()
+                            msg = choices[0].get("message", {})
+                            content = (msg.get("content") or "").strip()
+                            if not content and "reasoning" in msg:
+                                content = (msg.get("reasoning") or "").strip()
                             if content:
-                                logger.info("[GROK] Generated growth optimization via model '%s'", model)
+                                logger.info("[%s] Generated growth optimization via model '%s'", provider_tag, model)
                                 return content
                 except urllib.error.HTTPError as he:
                     err_txt = he.read().decode("utf-8", errors="ignore")
-                    logger.warning("[GROK] Model %s HTTP %s: %s", model, he.code, err_txt[:180])
+                    logger.warning("[%s] Model %s HTTP %s: %s", provider_tag, model, he.code, err_txt[:180])
                     if he.code in (401, 403):
                         break
                 except Exception as exc:
-                    logger.warning("[GROK] Request error on %s: %s", model, str(exc)[:180])
+                    logger.warning("[%s] Request error on %s: %s", provider_tag, model, str(exc)[:180])
 
         # Safe fallback to zero-cost Cloudflare Workers AI
         if cloudflare_ai.is_configured:
