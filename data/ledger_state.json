@@ -27,6 +27,18 @@
       }
     },
     {
+      "headline": "CarryMinati Truck Rampage On Beach & 5-Star Police Shootout Until Wasted",
+      "creator": "CarryisLive",
+      "event_category": "5_STAR_POLICE_CHASE",
+      "stream_url": "https://www.youtube.com/watch?v=irNhWMG560k",
+      "stream_timestamp_offset": "07:44:00",
+      "section_range": "*07:44:00-07:45:15",
+      "viral_hook": "CARRYMINATI 5-STAR BEACH RAMPAGE IN GTA 6 💀🚨",
+      "priority": 77,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {}
+    },
+    {
       "headline": "CarryMinati VIP Private Room Strip Club Experience In GTA 6",
       "creator": "CarryisLive",
       "event_category": "STRIP_CLUB_NIGHTLIFE",
@@ -267,6 +279,20 @@
       "priority": 98,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {}
+    },
+    {
+      "headline": "Mythpat Discovers Secret Underground Passages & GPS Mechanics In GTA 6",
+      "creator": "Mythpat",
+      "event_category": "GPS_CAR_TRACKER",
+      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
+      "stream_timestamp_offset": "01:28:15",
+      "section_range": "*01:28:15-01:29:20",
+      "viral_hook": "MASSIVE SECRET MAP FOUND IN GTA 6 🗺️🤯",
+      "priority": 74,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "media_id": "18082003949715589"
+      }
     },
     {
       "headline": "Mythpat Tests Fastest Supercars Across Full Vice City Map (3.7M Views)",
