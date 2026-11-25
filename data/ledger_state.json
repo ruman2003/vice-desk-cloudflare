@@ -394,7 +394,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "GTA 6 CHAOS ERUPTS IN LITTLE VALENTINE 💥😱🔥",
       "priority": 85,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Gang wars are heating up in Little Valentine! Speed is taking no prisoners. Who will come out on top?",
         "title": "GTA 6 Gang Wars Unleashed! #Shorts #GTA6",
@@ -402,8 +402,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-25T19:13:14.152298+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-11-25T20:12:44.563730+00:00",
+        "media_id": "18113836652216031"
       }
     },
     {

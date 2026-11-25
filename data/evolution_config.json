@@ -1,24 +1,24 @@
 {
   "version": 1,
   "clip_duration_target_sec": 48,
-  "hook_style_preset": "viral_gold",
+  "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.15,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hinglish_story_curiosity",
+  "caption_tone": "duo_share_banter",
   "creator_boosts": {
     "CarryisLive": 3,
     "IShowSpeed": 4,
-    "Mythpat": 8,
+    "Mythpat": 10,
     "Destin": 2,
     "Kreek": -1,
     "RakaZone Gaming": -1,
     "TGG": 15,
     "Dattrax Plays": 1,
     "Ducky Reloaded": -1,
-    "Typical Gamer": -4,
+    "Typical Gamer": -5,
     "T5G": -1,
     "LazarBeam": -1,
     "Unknown Streamer": -2
@@ -40,20 +40,6 @@
   ],
   "last_mutation_reason": "rotate_hook_preset_and_tone, boost_Mythpat",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-25T14:12:50.164499+00:00",
-      "reason": "rotate_hook_preset_and_tone, boost_TGG",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-25T14:43:28.925775+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_TGG",
@@ -205,6 +191,20 @@
         "caption_tone": {
           "from": "hot_take_debate",
           "to": "hinglish_story_curiosity"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-25T20:12:44.557890+00:00",
+      "reason": "rotate_hook_preset_and_tone, boost_Mythpat",
+      "changed": {
+        "hook_style_preset": {
+          "from": "viral_gold",
+          "to": "neon_cyan"
+        },
+        "caption_tone": {
+          "from": "hinglish_story_curiosity",
+          "to": "duo_share_banter"
         }
       }
     }
