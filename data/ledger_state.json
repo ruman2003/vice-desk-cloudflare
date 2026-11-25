@@ -227,8 +227,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-25T21:48:13.365091+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-11-25T22:19:25.463035+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -248,8 +248,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-25T21:12:47.129124+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-11-25T22:28:57.552072+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -600,8 +600,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-25T21:43:17.533607+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-11-25T22:12:44.640521+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -613,7 +613,7 @@
       "section_range": "*00:30:00-00:31:05",
       "viral_hook": "ISHOWSPEED GTA 6 FINAL MISSION SHOCKER 🤯🔥💀",
       "priority": 96,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just when you thought it was over... IShowSpeed pulls off an insane 100% in GTA 6! Mind-blowing gameplay ahead! #GTA6 #Gaming #IShowSpeed #GTA6NoCheat #GTA6SpeedRun #GTA6Challenge #GTA6NoFail #GTA6100Percent #GTA6FinalMission #GTA6BestPlayer",
         "title": "GTA 6 100% IN 1 TRY?! #Shorts #GTA6",
