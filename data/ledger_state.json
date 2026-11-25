@@ -27,6 +27,20 @@
       "metadata_json": {}
     },
     {
+      "headline": "First Fastest Exotic Supercar Highway Speed Test In GTA 6",
+      "creator": "AS Gaming",
+      "event_category": "SUPERCAR_TOP_SPEED",
+      "stream_url": "https://www.youtube.com/watch?v=u1OGXGfOEI0",
+      "stream_timestamp_offset": "03:44:45",
+      "section_range": "*03:44:45-03:45:55",
+      "viral_hook": "FASTEST SUPERCAR IN GTA 6 (UNREAL SOUND) 🏎️🔊",
+      "priority": 92,
+      "status": "FAILED",
+      "metadata_json": {
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "IShowSpeed & Kai Cenat Race To $1 Million Live In GTA 6",
       "creator": "IShowSpeed",
       "event_category": "SPEED_KAI_LIVE_MILLION",
@@ -39,6 +53,18 @@
       "metadata_json": {
         "_consecutive_failures": 1
       }
+    },
+    {
+      "headline": "IShowSpeed Discovers Creepy Vice City Easter Egg In 10M View Stream",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_EASTER_EGGS_10M",
+      "stream_url": "https://www.youtube.com/watch?v=izXcd-bU72k",
+      "stream_timestamp_offset": "01:05:15",
+      "section_range": "*01:05:15-01:06:25",
+      "viral_hook": "SPEED FOUND SECRET GTA 6 EASTER EGG (10M VIEWS) 👻🔥",
+      "priority": 92,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {}
     },
     {
       "headline": "IShowSpeed First Reaction To Seeing Lucia In GTA 6 Story",
@@ -83,6 +109,20 @@
       }
     },
     {
+      "headline": "IShowSpeed Loses His Mind Seeing Vice City Police & Boat Chases",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_TRAILER2_HYPE",
+      "stream_url": "https://www.youtube.com/watch?v=E07OTlhncP0",
+      "stream_timestamp_offset": "00:02:10",
+      "section_range": "*00:02:10-00:03:20",
+      "viral_hook": "SPEED LOSES HIS MIND AT GTA 6 ACTION 😱🔥",
+      "priority": 94,
+      "status": "FAILED",
+      "metadata_json": {
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -93,6 +133,20 @@
       "priority": 96,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {}
+    },
+    {
+      "headline": "IShowSpeed Stunned By Vice City Highway Drift & Police AI Chase",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_FULLGAME_CHASE",
+      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
+      "stream_timestamp_offset": "01:12:00",
+      "section_range": "*01:12:00-01:13:10",
+      "viral_hook": "SPEED INSANE HIGHWAY DRIFT ESCAPE IN GTA 6 🚓💨",
+      "priority": 93,
+      "status": "FAILED",
+      "metadata_json": {
+        "_consecutive_failures": 1
+      }
     },
     {
       "headline": "IShowSpeed Wrecks Supercars Across Vice City Bridge In 38M View Stream",
@@ -117,6 +171,18 @@
       "section_range": "*02:18:20-02:19:30",
       "viral_hook": "MYTHPAT 5-STAR SWAT HELICOPTER ESCAPE 🚁🚨",
       "priority": 98,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {}
+    },
+    {
+      "headline": "TGG Goes Deep Sea Scuba Diving & Gets Attacked By Hammerhead Shark",
+      "creator": "TGG",
+      "event_category": "OCEAN_SHARK_ENCOUNTER",
+      "stream_url": "https://www.youtube.com/watch?v=xMXp80Cntxw",
+      "stream_timestamp_offset": "03:42:00",
+      "section_range": "*03:42:00-03:43:10",
+      "viral_hook": "HAMMERHEAD SHARK ATTACK IN GTA 6 🦈🌊",
+      "priority": 94,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {}
     },
