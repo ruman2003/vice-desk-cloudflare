@@ -9,14 +9,16 @@
       "section_range": "*00:04:30-00:05:35",
       "viral_hook": "GTA 6 LEAKED WITH CRAZY NEW FEATURES 🤯🔥😱",
       "priority": 76,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "You won't believe the new GTA 6 features! From insane stunts to game-changing graphics, we're diving into the craziest moments in the game! #GTA6Leaks #GamingNews #GTA6ReleaseDate #GTA6Gameplay #GTA6Story #GTA6Features #GTA6GameplayReveal #GTA6News #GTA6Update #GTA6Gaming",
         "title": "50 INSANE GTA 6 Details! #Shorts #GTA6",
         "source_views": 3723552,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-25T17:44:39.972572+00:00",
+        "media_id": "18104862299638225"
       }
     },
     {
@@ -409,14 +411,16 @@
       "section_range": "*00:04:40-00:05:45",
       "viral_hook": "LAZARBEAM PUSHES GTA 6 LIMITS 🤯💥😲",
       "priority": 82,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "LazarBeam's insane GTA 6 experiment! 🤯 He's testing every limit in the game! 😲 What will he discover?",
         "title": "GTA 6 CRAZINESS 🚨 #Shorts #GTA6",
         "source_views": 8578610,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-25T17:42:47.133373+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
