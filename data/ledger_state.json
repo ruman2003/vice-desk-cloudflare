@@ -796,7 +796,7 @@
       "section_range": "*00:10:00-00:11:05",
       "viral_hook": "ISHOWSPEED GTA 6 CRASHES IN 10 MINUTES 😱😂",
       "priority": 100,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "GTA 6 is CRAZY! Speed crashes in 10 minutes! Don't miss this epic fail! #GTA6 #Gaming #GTA6Gameplay #GTA6Leaks #GTA6News #GTA6Release #GTA6Game #GTA6Gaming #GTA6Update #GTA6NewGame",
         "title": "GTA 6 Gameplay #Shorts #GTA6",
@@ -804,7 +804,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T03:12:31.548921+00:00"
+        "_processing_started_at": "2026-11-26T10:12:30.074294+00:00",
+        "media_id": "18269313685307465"
       }
     }
   ]
