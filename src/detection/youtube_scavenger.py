@@ -18,6 +18,8 @@ from datetime import datetime, timezone
 
 from src.detection.stream_scout_agent import StreamScoutAgent
 from src.detection.first_time_ledger import FirstTimeLedger
+from src.analytics.niche_intelligence import extract_heatmap_peak_sec
+from src.core.resilience import redact_secrets
 
 logger = logging.getLogger("youtube_scavenger")
 
@@ -70,65 +72,77 @@ class YouTubeScavenger:
     def search_topic(self, query: str, limit: int = 6) -> List[Dict[str, Any]]:
         """
         Executes cookie-less flat playlist search via yt-dlp (routed through wireproxy
-        when active) to discover active live streams and high-view GTA 6 videos.
+        when active) across multi-client fallbacks to discover active live streams and high-view GTA 6 videos.
         """
         proxy_url, sub_env = self._proxy_config()
-        cmd = [
-            self.ytdlp_bin,
-            f"ytsearch{limit}:{query}",
-            "--extractor-args", "youtube:player_client=android",
-            "--dump-json",
-            "--flat-playlist",
-            "--no-warnings",
-        ]
-        if proxy_url:
-            cmd.extend(["--proxy", proxy_url])
+        results: List[Dict[str, Any]] = []
+        for client_arg in ("android", "mediaconnect", "ios"):
+            cmd = [
+                self.ytdlp_bin,
+                f"ytsearch{limit}:{query}",
+                "--extractor-args", f"youtube:player_client={client_arg}",
+                "--dump-json",
+                "--flat-playlist",
+                "--no-warnings",
+            ]
+            if proxy_url:
+                cmd.extend(["--proxy", proxy_url])
 
-        results = []
-        try:
-            run_kw: Dict[str, Any] = {"capture_output": True, "text": True, "errors": "replace", "timeout": 30}
-            if sub_env is not None:
-                run_kw["env"] = sub_env
-            res = subprocess.run(cmd, **run_kw)
-            if res.returncode == 0 and res.stdout.strip():
-                for line in res.stdout.strip().splitlines():
-                    if not line.strip():
-                        continue
-                    try:
-                        data = json.loads(line)
-                        video_id = data.get("id")
-                        if video_id:
-                            live_st = str(data.get("live_status") or "")
-                            results.append({
-                                "id": video_id,
-                                "url": f"https://www.youtube.com/watch?v={video_id}",
-                                "title": data.get("title", ""),
-                                "uploader": data.get("uploader") or data.get("channel") or "Unknown Streamer",
-                                "view_count": int(data.get("view_count") or 0),
-                                "duration": int(data.get("duration") or 0),
-                                "live_status": live_st,
-                                "is_live": (live_st == "is_live" or bool(data.get("is_live"))),
-                            })
-                    except Exception:
-                        continue
-        except Exception as e:
-            logger.warning(f"[SCAVENGER] Search error for '{query}': {e}")
+            try:
+                run_kw: Dict[str, Any] = {"capture_output": True, "text": True, "errors": "replace", "timeout": 25}
+                if sub_env is not None:
+                    run_kw["env"] = sub_env
+                res = subprocess.run(cmd, **run_kw)
+                if res.returncode == 0 and res.stdout.strip():
+                    for line in res.stdout.strip().splitlines():
+                        if not line.strip():
+                            continue
+                        try:
+                            data = json.loads(line)
+                            video_id = data.get("id")
+                            if video_id:
+                                live_st = str(data.get("live_status") or "")
+                                results.append({
+                                    "id": video_id,
+                                    "url": f"https://www.youtube.com/watch?v={video_id}",
+                                    "title": data.get("title", ""),
+                                    "uploader": data.get("uploader") or data.get("channel") or "Unknown Streamer",
+                                    "view_count": int(data.get("view_count") or 0),
+                                    "duration": int(data.get("duration") or 0),
+                                    "live_status": live_st,
+                                    "is_live": (live_st == "is_live" or bool(data.get("is_live"))),
+                                    "heatmap": data.get("heatmap"),
+                                })
+                        except Exception:
+                            continue
+                    if results:
+                        return results
+            except Exception as e:
+                logger.warning("[SCAVENGER] Search error for '%s' (%s): %s", query, client_arg, redact_secrets(e))
         return results
 
     def scavenge_and_queue_viral_moments(
         self,
         max_new_events: int = 5,
         live_only: bool = False,
+        learned_queries: Optional[List[str]] = None,
     ) -> List[Dict[str, Any]]:
         """
-        Searches across priority topics, preserves active live streams and up-to-48h
-        marathon VODs, sorts candidates by (is_live DESC, view_count DESC), and queues
-        the top viral moments into FirstTimeLedger.
+        Searches across priority + self-learned niche topics, preserves active live streams
+        and up-to-48h marathon VODs, locks onto YouTube 'heatmap' most-replayed climaxes
+        when available, and queues top viral moments into FirstTimeLedger.
         """
         logger.info("[SCAVENGER] Commencing YouTube live + high-view scavenging run...")
         collected: Dict[str, Dict[str, Any]] = {}
 
-        topics = SEARCH_TOPICS[:3] if live_only else SEARCH_TOPICS
+        dynamic_topics: List[Dict[str, Any]] = []
+        if not live_only and learned_queries:
+            for lq in learned_queries[:4]:
+                clean_q = str(lq or "").strip()
+                if clean_q:
+                    dynamic_topics.append({"query": clean_q, "category": "LEARNED_NICHE_WINNER", "priority": 94})
+
+        topics = SEARCH_TOPICS[:3] if live_only else (dynamic_topics + SEARCH_TOPICS)
         for topic in topics:
             query = topic["query"]
             category = topic["category"]
@@ -141,7 +155,6 @@ class YouTubeScavenger:
                 duration = item.get("duration") or 0
                 if live_only and not is_live:
                     continue
-                # Allow active live streams (duration=0) and full marathon livestream VODs up to 48h
                 if not is_live and duration and (duration < 90 or duration > 172800):
                     continue
                 prev = collected.get(vid)
@@ -176,9 +189,12 @@ class YouTubeScavenger:
                 section_range = "LIVE:65"
                 offset_str = "LIVE"
             else:
-                offset_sec = plan.get("section_offset_sec", 480)
-                if duration and offset_sec + 75 > duration:
-                    offset_sec = max(30, duration // 3)
+                if item.get("heatmap"):
+                    offset_sec = extract_heatmap_peak_sec(item, default_sec=int(plan.get("section_offset_sec", 480) or 480))
+                else:
+                    offset_sec = int(plan.get("section_offset_sec", 480) or 480)
+                    if duration and offset_sec + 75 > duration:
+                        offset_sec = max(30, duration // 3)
                 start_m, start_s = divmod(offset_sec, 60)
                 start_h, start_m = divmod(start_m, 60)
                 end_m, end_s = divmod(offset_sec + 65, 60)

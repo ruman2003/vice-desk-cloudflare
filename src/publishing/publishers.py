@@ -14,8 +14,17 @@ import urllib.error
 import urllib.parse
 from typing import Dict, Any, Optional, List
 from src.config import settings
+from src.core.resilience import redact_secrets
 
 logger = logging.getLogger("publishers")
+
+_REQUIRED_IG_SCOPES = (
+    "instagram_basic",
+    "instagram_content_publish",
+    "instagram_manage_insights",
+    "pages_show_list",
+    "pages_read_engagement",
+)
 
 
 class PublishingError(Exception):
@@ -63,17 +72,19 @@ def classify_meta_error(err_body: str, http_code: int = 400, context: str = "Met
         pass
 
     low = f"{msg} {err_body}".lower()
+    safe_msg = redact_secrets(msg)
+    safe_body = redact_secrets(err_body)
     if code == 190:
-        return TokenInvalidError(f"Instagram access token has expired or is invalid (Error 190): {msg}")
+        return TokenInvalidError(f"Instagram access token has expired or is invalid (Error 190): {safe_msg}")
     if subcode == 5258005 or "api access blocked" in low or (code == 200 and "blocked" in low):
         return PlatformBlockedError(
-            f"{context}: Meta API access blocked (code={code}, subcode={subcode}): {msg}",
+            f"{context}: Meta API access blocked (code={code}, subcode={subcode}): {safe_msg}",
             subcode=subcode,
             fbtrace_id=fbtrace_id,
         )
     if http_code == 429 or code in (4, 17, 32, 613) or "request limit reached" in low or "rate limit" in low:
-        return RateLimitError(f"{context}: Meta API rate limited (code={code}): {msg}")
-    return PublishingError(f"{context}: {err_body}")
+        return RateLimitError(f"{context}: Meta API rate limited (code={code}): {safe_msg}")
+    return PublishingError(f"{context}: {safe_body}")
 
 
 class YouTubePublisher:
@@ -251,10 +262,91 @@ class InstagramPublisher:
         self.api_version = "v19.0"
         self.base_url = f"https://graph.facebook.com/{self.api_version}"
 
+    def _graph_get(self, path_and_query: str, token: str, timeout: int = 12) -> Dict[str, Any]:
+        sep = "&" if "?" in path_and_query else "?"
+        url = f"{self.base_url}/{path_and_query.lstrip('/')}{sep}access_token={token}"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}, method="GET")
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+
+    def _discover_permissions(self, token: str) -> List[str]:
+        """Returns sorted list of Meta permissions granted to this token (best effort)."""
+        try:
+            pdata = self._graph_get("me/permissions", token, timeout=10)
+            granted = [
+                str(p.get("permission"))
+                for p in (pdata.get("data") or [])
+                if str(p.get("status", "")).lower() == "granted" and p.get("permission")
+            ]
+            return sorted(set(granted))
+        except Exception:
+            return []
+
+    def _discover_ig_from_system_assets(self, user_id: Optional[str], token: str) -> Optional[Dict[str, Any]]:
+        """Checks Facebook Pages, System User assigned pages, and Business assets for linked IG Professional account."""
+        page_endpoints = [
+            "me/accounts?fields=id,name,instagram_business_account{id,username,name,profile_picture_url},connected_instagram_account{id,username,name,profile_picture_url}",
+        ]
+        if user_id:
+            page_endpoints.append(
+                f"{user_id}/assigned_pages?fields=id,name,instagram_business_account{{id,username,name,profile_picture_url}},connected_instagram_account{{id,username,name,profile_picture_url}}"
+            )
+
+        best_page_count = 0
+        for ep in page_endpoints:
+            try:
+                pages_data = self._graph_get(ep, token, timeout=12)
+                pages = pages_data.get("data", []) if isinstance(pages_data, dict) else []
+                best_page_count = max(best_page_count, len(pages))
+                for page in pages:
+                    ig_acc = page.get("instagram_business_account") or page.get("connected_instagram_account")
+                    if ig_acc and ig_acc.get("id"):
+                        return {
+                            "page_id": page.get("id"),
+                            "page_name": page.get("name"),
+                            "ig_acc": ig_acc,
+                            "page_count": len(pages),
+                        }
+            except Exception:
+                continue
+
+        # Business Portfolio fallback for System Users assigned directly to Instagram Assets
+        for ig_ep in (
+            ([f"{user_id}/assigned_instagram_accounts?fields=id,username,name,profile_picture_url"] if user_id else [])
+            + ["me/businesses?fields=id,name,owned_instagram_accounts{id,username,name,profile_picture_url},client_instagram_accounts{id,username,name,profile_picture_url}"]
+        ):
+            try:
+                bdata = self._graph_get(ig_ep, token, timeout=12)
+                rows = bdata.get("data", []) if isinstance(bdata, dict) else []
+                for row in rows:
+                    if "owned_instagram_accounts" in row or "client_instagram_accounts" in row:
+                        accounts = (row.get("owned_instagram_accounts", {}).get("data") or []) + (
+                            row.get("client_instagram_accounts", {}).get("data") or []
+                        )
+                        for ig_acc in accounts:
+                            if ig_acc and ig_acc.get("id"):
+                                return {
+                                    "page_id": None,
+                                    "page_name": row.get("name") or "Business Portfolio",
+                                    "ig_acc": ig_acc,
+                                    "page_count": best_page_count,
+                                }
+                    elif row.get("id"):
+                        return {
+                            "page_id": None,
+                            "page_name": "System User Asset",
+                            "ig_acc": row,
+                            "page_count": best_page_count,
+                        }
+            except Exception:
+                continue
+
+        return {"page_count": best_page_count}
+
     def verify_credentials(self, token: Optional[str] = None) -> Dict[str, Any]:
         """
-        Validates token directly against Meta Graph API.
-        Discovers linked Instagram Professional / Business Accounts.
+        Validates token directly against Meta Graph API, auto-discovers linked Instagram
+        Professional / System User assets, audits granted scopes, and fails over cleanly.
         """
         tok = token or self.access_token
         if not tok:
@@ -266,9 +358,9 @@ class InstagramPublisher:
 
         headers = {"User-Agent": "Mozilla/5.0"}
 
-        # 1. Direct Instagram Account Check (for tokens generated directly for Instagram accounts)
+        # 1. Direct Instagram Account Check (for tokens generated directly or via System User)
         candidate_ids = [self.account_id, getattr(settings, "instagram_account_id", None), "17841467596649798"]
-        candidate_ids = [c for c in candidate_ids if c]
+        candidate_ids = list(dict.fromkeys([c for c in candidate_ids if c]))
         last_err_info: Dict[str, Any] = {}
         for acc_id in candidate_ids:
             try:
@@ -277,6 +369,7 @@ class InstagramPublisher:
                 with urllib.request.urlopen(req, timeout=12) as resp:
                     acc_data = json.loads(resp.read().decode("utf-8"))
                     if acc_data.get("id"):
+                        self.account_id = acc_data.get("id")
                         return {
                             "status": "CONNECTED",
                             "valid": True,
@@ -295,17 +388,16 @@ class InstagramPublisher:
                         "code": int(ej.get("code") or 0),
                         "subcode": ej.get("error_subcode"),
                         "fbtrace_id": ej.get("fbtrace_id"),
-                        "error": str(ej.get("message") or raw_e),
+                        "error": redact_secrets(str(ej.get("message") or raw_e)),
                     }
                 except Exception:
-                    last_err_info = {"code": he.code, "error": raw_e[:200]}
-                # Short-circuit redundant loop if Meta already rejected token or blocked API access
+                    last_err_info = {"code": he.code, "error": redact_secrets(raw_e[:200])}
                 if last_err_info.get("code") == 190 or last_err_info.get("subcode") == 5258005:
                     break
             except Exception as exc:
-                last_err_info = {"error": str(exc)}
+                last_err_info = {"error": redact_secrets(str(exc))}
 
-        # Automatic backup Instagram token failover if primary token is blocked/expired
+        # Automatic backup Instagram token failover if primary token failed or lacked permissions
         if token is None:
             backup_tok = (os.environ.get("INSTAGRAM_ACCESS_TOKEN_BACKUP") or "").strip()
             if backup_tok and backup_tok != tok:
@@ -331,7 +423,7 @@ class InstagramPublisher:
                 "message": "Meta Authentication Rejected: API access blocked (subcode 5258005).",
             }
 
-        # 2. Verify User Identity via Facebook Graph API
+        # 2. Verify User / System User Identity via Facebook Graph API
         me_url = f"{self.base_url}/me?fields=id,name&access_token={tok}"
         try:
             req = urllib.request.Request(me_url, headers=headers, method="GET")
@@ -343,12 +435,12 @@ class InstagramPublisher:
             fbtrace = None
             try:
                 err_json = json.loads(err_body).get("error", {})
-                msg = err_json.get("message", err_body)
+                msg = redact_secrets(err_json.get("message", err_body))
                 code = int(err_json.get("code", 0) or 0)
                 subcode = err_json.get("error_subcode")
                 fbtrace = err_json.get("fbtrace_id")
             except Exception:
-                msg = err_body
+                msg = redact_secrets(err_body)
                 code = 0
             st = "TOKEN_INVALID" if code == 190 else ("API_ACCESS_BLOCKED" if subcode == 5258005 else "AUTH_ERROR")
             return {
@@ -364,51 +456,52 @@ class InstagramPublisher:
             return {
                 "status": "NETWORK_ERROR",
                 "valid": False,
-                "error": str(e),
-                "message": f"Network error contacting Meta Graph API: {str(e)}"
+                "error": redact_secrets(str(e)),
+                "message": f"Network error contacting Meta Graph API: {redact_secrets(str(e))}",
             }
 
+        user_id = me_data.get("id") if isinstance(me_data, dict) else None
         user_name = me_data.get("name") if isinstance(me_data, dict) else "Meta User"
 
-        # 3. Discover Linked Instagram Business Accounts via Facebook Pages
-        pages_url = f"{self.base_url}/me/accounts?fields=id,name,instagram_business_account{{id,username,name,profile_picture_url}}&access_token={tok}"
-        try:
-            req = urllib.request.Request(pages_url, headers=headers, method="GET")
-            with urllib.request.urlopen(req, timeout=12) as resp:
-                pages_data = json.loads(resp.read().decode("utf-8"))
-                pages = pages_data.get("data", []) if isinstance(pages_data, dict) else []
-                
-                for page in pages:
-                    ig_acc = page.get("instagram_business_account")
-                    if ig_acc and ig_acc.get("id"):
-                        return {
-                            "status": "CONNECTED",
-                            "valid": True,
-                            "user_name": user_name,
-                            "page_id": page.get("id"),
-                            "page_name": page.get("name"),
-                            "instagram_account_id": ig_acc.get("id"),
-                            "username": ig_acc.get("username", "verified_user"),
-                            "display_name": ig_acc.get("name", ig_acc.get("username")),
-                            "profile_picture_url": ig_acc.get("profile_picture_url"),
-                            "message": f"Connected to @{ig_acc.get('username')} via {page.get('name')}",
-                        }
-
-                return {
-                    "status": "NO_INSTAGRAM_LINKED",
-                    "valid": True,
-                    "user_name": user_name,
-                    "page_count": len(pages),
-                    "message": "Token is valid for Meta user, but no Instagram Professional account is linked to your Facebook Pages. Please link your Instagram account to a Facebook Page in Meta Business Suite.",
-                }
-        except Exception as e:
+        # 3. Discover Linked Instagram Business Account via Pages / System User Assigned Assets / Business Portfolio
+        discovered = self._discover_ig_from_system_assets(user_id, tok)
+        if discovered and discovered.get("ig_acc"):
+            ig_acc = discovered["ig_acc"]
+            self.account_id = ig_acc.get("id")
             return {
-                "status": "CONNECTED_PARTIAL",
+                "status": "CONNECTED",
                 "valid": True,
                 "user_name": user_name,
-                "error": str(e),
-                "message": "Meta User authenticated, but unable to query linked Pages.",
+                "page_id": discovered.get("page_id"),
+                "page_name": discovered.get("page_name"),
+                "instagram_account_id": ig_acc.get("id"),
+                "username": ig_acc.get("username", "verified_user"),
+                "display_name": ig_acc.get("name", ig_acc.get("username")),
+                "profile_picture_url": ig_acc.get("profile_picture_url"),
+                "message": f"Connected to @{ig_acc.get('username')} via {discovered.get('page_name')}",
             }
+
+        # 4. Diagnose exact missing permissions/assets cleanly (never falsely return valid=True!)
+        granted = self._discover_permissions(tok)
+        missing_scopes = [s for s in _REQUIRED_IG_SCOPES if s not in granted]
+        page_count = int((discovered or {}).get("page_count") or 0)
+        return {
+            "status": "MISSING_ASSET_PERMISSIONS",
+            "valid": False,
+            "code": last_err_info.get("code"),
+            "error_subcode": last_err_info.get("subcode"),
+            "fbtrace_id": last_err_info.get("fbtrace_id"),
+            "user_name": user_name,
+            "page_count": page_count,
+            "granted_permissions": granted,
+            "missing_permissions": missing_scopes,
+            "error": last_err_info.get("error") or "No linked Instagram Professional account visible to token.",
+            "message": (
+                f"Meta user '{user_name}' authenticated, but IG ID {self.account_id} is inaccessible "
+                f"(pages_visible={page_count}, granted={granted}, missing_scopes={missing_scopes}). "
+                "Assign BOTH the linked Facebook Page + Instagram Account + App to System User and generate token with all required scopes."
+            ),
+        }
 
     def get_recent_reels(self, limit: int = 50) -> List[Dict[str, Any]]:
         """
@@ -424,11 +517,11 @@ class InstagramPublisher:
                 data = json.loads(resp.read().decode("utf-8"))
                 return data.get("data", [])
         except urllib.error.HTTPError as e:
-            err_body = e.read().decode("utf-8", errors="ignore")
+            err_body = redact_secrets(e.read().decode("utf-8", errors="ignore"))
             logger.warning("[INSTAGRAM] Failed to fetch recent reels (HTTP %s): %s", e.code, err_body[:240])
             return []
         except Exception as e:
-            logger.warning(f"[INSTAGRAM] Failed to fetch recent reels for deduplication: {e}")
+            logger.warning("[INSTAGRAM] Failed to fetch recent reels for deduplication: %s", redact_secrets(e))
             return []
 
     def get_recent_performance(self, limit: int = 25) -> List[Dict[str, Any]]:

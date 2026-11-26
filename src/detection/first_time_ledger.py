@@ -766,5 +766,14 @@ class FirstTimeLedger:
                     },
                 }
                 records.append(rec)
-        p.write_text(json.dumps({"events": records}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        atomic_write_json = None
+        try:
+            from src.core.resilience import atomic_write_json as _awj
+            atomic_write_json = _awj
+        except Exception:
+            pass
+        if atomic_write_json is not None:
+            atomic_write_json(p, {"events": records})
+        else:
+            p.write_text(json.dumps({"events": records}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         return len(records)

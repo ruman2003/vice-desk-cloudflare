@@ -22,9 +22,10 @@ from src.core.cloudflare_ai import cloudflare_ai
 logger = logging.getLogger("stream_scout_agent")
 
 SCOUT_MODELS = [
-    "qwen/qwen3.8-27b",
     "openai/gpt-oss-120b",
+    "llama-3.1-8b-instant",
     "openai/gpt-oss-20b",
+    "qwen/qwen3.8-27b",
 ]
 
 DEFAULT_STREAM_CANDIDATES = [
@@ -289,9 +290,9 @@ class StreamScoutAgent:
             f"Language: {'Hindi' if lang == 'hi' else 'English'}\n"
             f"Platform: Instagram Reels & YouTube Shorts\n\n"
             "Requirements:\n"
-            "1. 'hook': 4-8 words in ALL CAPS, packed with curiosity/shock emojis (e.g. 'IShowSpeed FIRST TIME IN GTA 6 💀🔥' or 'SPEED BROKE GTA 6 PHYSICS 😭😂').\n"
+            "1. 'hook': 3-6 words in ALL CAPS with curiosity gap (NEVER dry press-release style).\n"
             "2. 'title': Under 70 chars with #Shorts #GTA6.\n"
-            "3. 'caption': 2-3 high-retention lines highlighting the crazy moment + 10 viral GTA6 hashtags.\n"
+            "3. 'caption': Authentic gamer reaction + DM share/comment debate trigger + 3 to 5 targeted hashtags (never 10+ spam tags).\n"
             "4. 'section_offset_sec': Integer recommended offset in seconds (e.g. 900 for 15 min mark).\n"
             "Respond ONLY with valid JSON."
         )

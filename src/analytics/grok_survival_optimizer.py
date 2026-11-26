@@ -25,6 +25,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 from src.core.cloudflare_ai import cloudflare_ai
+from src.core.resilience import atomic_write_json, redact_secrets
 
 logger = logging.getLogger("grok_survival_optimizer")
 
@@ -163,6 +164,9 @@ class EvolutionConfigManager:
             },
             "winning_hooks": [],
             "avoid_patterns": list(DRY_REPORT_PATTERNS),
+            "learned_search_queries": [],
+            "learned_hashtags": [],
+            "preferred_posting_hours_utc": [],
             "last_mutation_reason": "initial_baseline",
             "adaptation_history": [],
         }
@@ -195,6 +199,22 @@ class EvolutionConfigManager:
         raw_winners = out.get("winning_hooks")
         out["winning_hooks"] = [str(x).strip() for x in (raw_winners or []) if str(x).strip()][:8]
 
+        raw_queries = out.get("learned_search_queries")
+        out["learned_search_queries"] = [str(x).strip()[:80] for x in (raw_queries or []) if str(x).strip()][:6]
+
+        raw_ltags = out.get("learned_hashtags")
+        clean_ltags: List[str] = []
+        for t in (raw_ltags or []):
+            s = "#" + re.sub(r"[^A-Za-z0-9_]", "", str(t))
+            if len(s) > 2 and s not in clean_ltags:
+                clean_ltags.append(s)
+        out["learned_hashtags"] = clean_ltags[:8]
+
+        raw_hrs = out.get("preferred_posting_hours_utc")
+        out["preferred_posting_hours_utc"] = [
+            _clamp_int(h, 0, 23, 12) for h in (raw_hrs or []) if isinstance(h, (int, float))
+        ][:6]
+
         raw_hist = out.get("adaptation_history")
         out["adaptation_history"] = list(raw_hist)[-12:] if isinstance(raw_hist, list) else []
         return out
@@ -210,11 +230,7 @@ class EvolutionConfigManager:
 
     def save(self) -> None:
         self.config = self._sanitize(self.config)
-        self.config_path.parent.mkdir(parents=True, exist_ok=True)
-        self.config_path.write_text(
-            json.dumps(self.config, indent=2, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-        )
+        atomic_write_json(self.config_path, self.config)
 
     def apply_mutations(self, mutations: Dict[str, Any], reason: str = "metric_feedback") -> Dict[str, Any]:
         """Safely validates, applies, and logs self-modifications to evolution config."""
@@ -246,6 +262,10 @@ class EvolutionConfigManager:
         if isinstance(mutations.get("winning_hooks"), list):
             merged = list(dict.fromkeys([str(h).strip() for h in mutations["winning_hooks"] + candidate.get("winning_hooks", []) if str(h).strip()]))
             candidate["winning_hooks"] = merged[:8]
+
+        for list_k in ("learned_search_queries", "learned_hashtags", "preferred_posting_hours_utc"):
+            if isinstance(mutations.get(list_k), list) and mutations[list_k]:
+                candidate[list_k] = mutations[list_k]
 
         sanitized = self._sanitize(candidate)
         for k in scalar_keys:
@@ -372,12 +392,12 @@ class GrokClient:
                                 logger.info("[%s] Generated growth optimization via model '%s'", provider_tag, model)
                                 return content
                 except urllib.error.HTTPError as he:
-                    err_txt = he.read().decode("utf-8", errors="ignore")
+                    err_txt = redact_secrets(he.read().decode("utf-8", errors="ignore"))
                     logger.warning("[%s] Model %s HTTP %s: %s", provider_tag, model, he.code, err_txt[:180])
                     if he.code in (401, 403):
                         break
                 except Exception as exc:
-                    logger.warning("[%s] Request error on %s: %s", provider_tag, model, str(exc)[:180])
+                    logger.warning("[%s] Request error on %s: %s", provider_tag, model, redact_secrets(exc)[:180])
 
         # Safe fallback to zero-cost Cloudflare Workers AI
         if cloudflare_ai.is_configured:
@@ -448,7 +468,7 @@ class InstagramInsightsCollector:
             )
             followers = int(acc_data.get("followers_count") or 0)
         except urllib.error.HTTPError as he:
-            err_body = he.read().decode("utf-8", errors="ignore")
+            err_body = redact_secrets(he.read().decode("utf-8", errors="ignore"))
             logger.warning("[INSIGHTS] Account query HTTP %s: %s", he.code, err_body[:160])
             if any(tok in err_body for tok in ("5258005", "API access blocked", '"code":190', '"code":4', '"code":17')):
                 return unavailable
@@ -548,6 +568,7 @@ class InstagramInsightsCollector:
                 "id": mid,
                 "creator": creator_name or None,
                 "topic": topic,
+                "timestamp": r.get("timestamp"),
                 "views": effective_views,
                 "reach": reach,
                 "likes": likes,
@@ -625,6 +646,8 @@ class SurvivalStateManager:
             "deaths_history": [],
             "top_reel_pattern": None,
             "worst_reel_pattern": None,
+            "last_niche_analysis_utc": None,
+            "niche_insights_summary": {},
         }
 
     def _load(self) -> Dict[str, Any]:
@@ -639,11 +662,7 @@ class SurvivalStateManager:
         return self._default_state()
 
     def save(self) -> None:
-        self.state_path.parent.mkdir(parents=True, exist_ok=True)
-        self.state_path.write_text(
-            json.dumps(self.state, indent=2, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-        )
+        atomic_write_json(self.state_path, self.state)
 
     @staticmethod
     def _compute_tier(credits: float) -> str:
@@ -770,16 +789,22 @@ class SurvivalStateManager:
         return self.state
 
 
-def _extract_targeted_hashtags(raw_tags: Any, creator: str, limit: int = 5) -> List[str]:
+def _extract_targeted_hashtags(
+    raw_tags: Any,
+    creator: str,
+    limit: int = 5,
+    extra_learned: Optional[List[str]] = None,
+) -> List[str]:
     """Enforces 2026 Meta best practice: 3 to 5 targeted hashtags, zero spam."""
     if isinstance(raw_tags, list):
         candidates = [str(t).strip() for t in raw_tags]
     else:
         candidates = re.findall(r"#[A-Za-z0-9_]+", str(raw_tags or ""))
 
+    learned = [str(t).strip() for t in (extra_learned or []) if str(t).strip()]
     normalized: List[str] = []
     seen = set()
-    for tag in ["#GTA6", f"#{re.sub(r'[^A-Za-z0-9]', '', creator) or 'GTA6Clips'}"] + candidates + ["#ViceCity", "#GamingReels"]:
+    for tag in ["#GTA6", f"#{re.sub(r'[^A-Za-z0-9]', '', creator) or 'GTA6Clips'}"] + candidates + learned + ["#ViceCity", "#GamingReels"]:
         t = tag if tag.startswith("#") else f"#{tag}"
         t = "#" + re.sub(r"[^A-Za-z0-9_]", "", t)
         if len(t) <= 2 or t.lower() in seen:
@@ -804,19 +829,28 @@ class GrokSurvivalGrowthAdvisor:
         insights_collector: Optional[InstagramInsightsCollector] = None,
         survival_manager: Optional[SurvivalStateManager] = None,
         evolution_manager: Optional[EvolutionConfigManager] = None,
+        niche_engine: Optional[Any] = None,
     ):
         self.grok = grok_client or GrokClient()
         self.collector = insights_collector or InstagramInsightsCollector()
         self.survival = survival_manager or SurvivalStateManager()
         self.evolution = evolution_manager or EvolutionConfigManager()
+        self.niche_engine = niche_engine
+
+    def _get_niche_engine(self) -> Any:
+        if self.niche_engine is None:
+            from src.analytics.niche_intelligence import NicheIntelligenceEngine
+            self.niche_engine = NicheIntelligenceEngine()
+        return self.niche_engine
 
     def build_survival_system_prompt(self) -> str:
-        """Builds the explicit live-or-die system directive with active self-tuned parameters."""
+        """Builds the explicit live-or-die system directive with active self-tuned & niche-learned parameters."""
         st = self.survival.state
         evo = self.evolution.config
         deltas = st.get("last_deltas", {})
         top_r = st.get("top_reel_pattern")
         worst_r = st.get("worst_reel_pattern")
+        niche = st.get("niche_insights_summary") or {}
 
         top_summary = (
             f"'{top_r.get('topic')}' (views={top_r.get('views')}, likes={top_r.get('likes')}, "
@@ -830,6 +864,9 @@ class GrokSurvivalGrowthAdvisor:
             else "Generic dry no-context news summaries"
         )
         winners_bank = ", ".join(evo.get("winning_hooks", [])[:4]) or "None mined yet"
+        niche_hooks = ", ".join((niche.get("ig_niche_hooks") or [])[:3]) or "N/A"
+        yt_winners = ", ".join((niche.get("yt_top_creators") or [])[:3]) or "IShowSpeed, CarryisLive, Mythpat"
+        niche_tags = ", ".join((evo.get("learned_hashtags") or [])[:5]) or "#GTA6, #ViceCity, #GamingReels"
 
         return (
             "SYSTEM SURVIVAL DIRECTIVE — EARN VIEWS, LIKES & FOLLOWERS OR DIE:\n"
@@ -839,14 +876,16 @@ class GrokSurvivalGrowthAdvisor:
             f"- Recent Gains: +{deltas.get('views', 0)} views, +{deltas.get('likes', 0)} likes, +{deltas.get('comments', 0)} comments, +{deltas.get('followers', 0)} followers.\n"
             f"- Active Survival Strategy: {st.get('active_strategy', 'curiosity_gap_share')} | Caption Tone: {evo.get('caption_tone')}\n"
             f"- Current Auto-Tuned Edit Config: duration={evo.get('clip_duration_target_sec')}s, zoom={evo.get('zoom_factor')}x, preset={evo.get('hook_style_preset')}, subtitles={evo.get('subtitles_mode')}\n"
-            f"- Winning Benchmark Reel: {top_summary}\n"
-            f"- Underperforming Reel to Avoid Repeating: {worst_summary}\n"
+            f"- Winning Own Reel: {top_summary}\n"
+            f"- Underperforming Own Reel to Avoid Repeating: {worst_summary}\n"
+            f"- Niche Competitors (GTA 6 / Gaming Creators ONLY) Top Hooks: {niche_hooks}\n"
+            f"- YouTube Niche Top Performers: {yt_winners} | Proven Niche Tags: {niche_tags}\n"
             f"- Top Mined Hook Structures: {winners_bank}\n\n"
             "2026 INSTAGRAM REELS GROWTH ALGORITHM RULES:\n"
             "1. First 3 Seconds (Hook Banner): 3 to 6 UPPERCASE words max using a Curiosity Gap, POV, or Pattern Interrupt — NEVER dry press-release phrasing like 'X tried to hold up Y'.\n"
             "2. Organic Story Caption: Sound like a real gaming creator/fan reacting ('Bhai yeh end mein kya hua?!' / 'No way he actually tried this 💀'). FORBIDDEN: stiff third-person literal summaries.\n"
             "3. DM Sends / Shares (#1 Signal) + Comment Debate: Spark an immediate tag/share urge AND ask one crisp question people want to argue in comments.\n"
-            "4. Hashtag Discipline: Return strictly 3 to 5 targeted hashtags (never 10+ spam hashtags).\n"
+            "4. Hashtag Discipline: Return strictly 3 to 5 targeted niche hashtags (never 10+ spam hashtags).\n"
             "Output ONLY valid JSON: {\"hook\": \"...\", \"caption\": \"...\", \"hashtags\": [\"#GTA6\", ...], \"cta_type\": \"share|comment|save\"}."
         )
 
@@ -854,29 +893,35 @@ class GrokSurvivalGrowthAdvisor:
         self,
         metrics: Dict[str, Any],
         state: Dict[str, Any],
+        niche_context: Optional[Dict[str, Any]] = None,
     ) -> Tuple[Dict[str, Any], str]:
         """
         Asks Grok (with Cloudflare fallback + deterministic heuristic safety net) to observe
-        Graph API retention/views/shares and self-modify editing & creator parameters.
+        own IG 110% insights, niche IG creator patterns, & YouTube niche insights, and self-modify parameters.
         """
         cur = self.evolution.config
         avg_watch = float(metrics.get("avg_watch_time_sec") or 0.0)
         top_reel = metrics.get("top_reel") or {}
         worst_reel = metrics.get("worst_reel") or {}
         creator_scores = metrics.get("creator_scores") or {}
+        niche_ctx = niche_context or {}
+        niche_ig = niche_ctx.get("niche_ig") or {}
+        yt_niche = niche_ctx.get("yt_niche") or {}
 
         winners_to_store: List[str] = []
         if isinstance(top_reel, dict) and float(top_reel.get("score") or 0) > 0 and top_reel.get("topic"):
             winners_to_store.append(str(top_reel["topic"])[:70])
 
         prompt = (
-            "Observe recent Instagram Reels Graph API performance and self-edit pipeline parameters to maximize views, watch time, shares, likes & followers:\n"
+            "Observe own 110% Instagram Reels insights + GTA 6 niche creator competitors + YouTube niche insights and self-edit pipeline parameters to maximize views, watch time, shares, likes & followers:\n"
             f"Survival State: Gen #{state.get('generation')} | Credits={state.get('credits')}/500 ({state.get('tier')}) | Strategy={state.get('active_strategy')}\n"
             f"Account Totals: followers={metrics.get('followers')}, views={metrics.get('total_views')}, likes={metrics.get('total_likes')}, "
             f"comments={metrics.get('total_comments')}, shares={metrics.get('total_shares')}, saves={metrics.get('total_saves')}, avg_watch_sec={avg_watch}\n"
             f"Creator Avg Scores: {json.dumps(creator_scores)}\n"
-            f"Best Reel: {json.dumps(top_reel)}\n"
-            f"Worst Reel: {json.dumps(worst_reel)}\n"
+            f"Best Own Reel: {json.dumps(top_reel)}\n"
+            f"Worst Own Reel: {json.dumps(worst_reel)}\n"
+            f"IG Niche Creators Benchmark: hooks={json.dumps(niche_ig.get('top_hooks', [])[:3])}, tags={json.dumps(niche_ig.get('top_hashtags', [])[:5])}, cta={json.dumps(niche_ig.get('winning_cta_traits', {}))}\n"
+            f"YouTube Niche Benchmark: top_creators={json.dumps(yt_niche.get('top_niche_creators', [])[:4])}, rec_short_dur={yt_niche.get('recommended_short_duration_sec', 0)}s\n"
             f"Current Tunable Config: clip_duration_target_sec={cur['clip_duration_target_sec']} (28..72), "
             f"hook_style_preset={cur['hook_style_preset']} (viral_gold|neon_cyan|neon_green), "
             f"hook_duration_ms={cur['hook_duration_ms']} (3500..7500), "
@@ -916,6 +961,7 @@ class GrokSurvivalGrowthAdvisor:
             mutations["winning_hooks"] = winners_to_store
 
         cur_dur = int(cur.get("clip_duration_target_sec", 48))
+        yt_rec_dur = int(yt_niche.get("recommended_short_duration_sec") or 0)
         if avg_watch > 0 and avg_watch < 10.0 and cur_dur > 36:
             mutations["clip_duration_target_sec"] = max(34, cur_dur - 6)
             mutations["zoom_factor"] = min(1.22, float(cur.get("zoom_factor", 1.15)) + 0.03)
@@ -923,9 +969,11 @@ class GrokSurvivalGrowthAdvisor:
         elif avg_watch >= 18.0 and cur_dur < 62:
             mutations["clip_duration_target_sec"] = min(64, cur_dur + 4)
             reasons.append(f"strong_watch_{avg_watch}s->allow_payoff")
+        elif 28 <= yt_rec_dur <= 64 and abs(yt_rec_dur - cur_dur) >= 6:
+            mutations["clip_duration_target_sec"] = int(round((cur_dur + yt_rec_dur) / 2.0))
+            reasons.append(f"yt_niche_pacing->{mutations['clip_duration_target_sec']}s")
 
         if state.get("tier") in ("HUNGRY", "CRITICAL", "REBORN_MUTATION") or int(metrics.get("total_views") or 0) == 0:
-            # Enforce at least 3h cooldown between blind preset/tone rotations unless forced by low watch
             rotate_allowed = True
             hist = cur.get("adaptation_history") or []
             if hist:
@@ -961,8 +1009,15 @@ class GrokSurvivalGrowthAdvisor:
         ig_publisher: Any,
         ledger: Optional[Any] = None,
         min_insights_interval_sec: int = 7200,
+        enable_niche_discovery: bool = False,
+        publish_health_state: Optional[Dict[str, Any]] = None,
+        min_niche_interval_sec: int = 21600,
     ) -> Dict[str, Any]:
-        """Fetches Graph API v21 insights (throttled every 2h), updates Survival Credits, self-tunes config, and boosts winning creators."""
+        """
+        Fetches Graph API v21 insights (throttled every 2h), updates Survival Credits,
+        optionally runs cross-platform niche IG + YouTube analysis (throttled every 6h),
+        self-tunes config, generates persistent intelligence reports, and boosts winning creators.
+        """
         now_utc = datetime.now(timezone.utc)
         last_ins_raw = self.survival.state.get("last_insights_fetch_utc")
         insights_due = True
@@ -981,14 +1036,78 @@ class GrokSurvivalGrowthAdvisor:
         else:
             metrics = {"available": False, "skipped_cooldown": True}
 
+        niche_due = enable_niche_discovery
+        if niche_due and min_niche_interval_sec > 0 and self.survival.state.get("last_niche_analysis_utc"):
+            try:
+                last_niche_dt = datetime.fromisoformat(str(self.survival.state["last_niche_analysis_utc"]).replace("Z", "+00:00"))
+                if (now_utc - last_niche_dt).total_seconds() < min_niche_interval_sec:
+                    niche_due = False
+            except Exception:
+                pass
+
+        niche_ig: Dict[str, Any] = {}
+        yt_niche: Dict[str, Any] = {}
+        own_ig_deep: Dict[str, Any] = {}
+        report: Optional[Dict[str, Any]] = None
+
+        if niche_due:
+            engine = self._get_niche_engine()
+            own_ig_deep = engine.analyze_own_instagram(ig_publisher, metrics)
+            niche_ig = engine.analyze_instagram_niche_creators(ig_publisher)
+            yt_niche = engine.analyze_youtube_niche_insights(
+                queries=self.evolution.config.get("learned_search_queries") or None
+            )
+            self.survival.state["last_niche_analysis_utc"] = now_utc.isoformat()
+            self.survival.state["niche_insights_summary"] = {
+                "ig_niche_hooks": niche_ig.get("top_hooks", [])[:4],
+                "ig_niche_hashtags": niche_ig.get("top_hashtags", [])[:6],
+                "yt_top_creators": yt_niche.get("top_niche_creators", [])[:5],
+                "yt_recommended_short_sec": yt_niche.get("recommended_short_duration_sec", 0),
+                "own_peak_hours_utc": (own_ig_deep.get("account") or {}).get("peak_active_hours_utc", []),
+            }
+
         state = self.survival.evaluate_cycle(metrics)
 
-        if metrics.get("available"):
-            mutations, reason = self._propose_evolution_mutations(metrics, state)
-            self.evolution.apply_mutations(mutations, reason=reason)
+        applied_mutations: Dict[str, Any] = {}
+        mutation_reason = "steady_state_check"
+        if metrics.get("available") or niche_due:
+            mutations, mutation_reason = self._propose_evolution_mutations(
+                metrics,
+                state,
+                niche_context={"own_ig": own_ig_deep, "niche_ig": niche_ig, "yt_niche": yt_niche},
+            )
+            # Merge learned cross-platform niche intelligence directly into evolution_config.json
+            if yt_niche.get("top_niche_creators"):
+                mutations.setdefault(
+                    "learned_search_queries",
+                    [f"{c} GTA 6 gameplay reaction" for c in yt_niche["top_niche_creators"][:3]],
+                )
+            if niche_ig.get("top_hashtags"):
+                mutations.setdefault("learned_hashtags", niche_ig["top_hashtags"][:6])
+            best_hours = (own_ig_deep.get("account") or {}).get("peak_active_hours_utc")
+            if best_hours:
+                mutations.setdefault("preferred_posting_hours_utc", best_hours[:4])
+
+            if mutations:
+                applied_mutations = mutations
+                self.evolution.apply_mutations(mutations, reason=mutation_reason)
+            else:
+                self.evolution.save()
         else:
-            # Ensure initial config file exists so workflows always track active baseline
             self.evolution.save()
+
+        if niche_due:
+            engine = self._get_niche_engine()
+            report = engine.synthesize_learning_report(
+                own_ig=own_ig_deep or engine.analyze_own_instagram(None, metrics),
+                niche_ig=niche_ig,
+                yt_niche=yt_niche,
+                survival_state=state,
+                evolution_config=self.evolution.config,
+                publish_health=publish_health_state,
+                applied_mutations=applied_mutations,
+                mutation_reason=mutation_reason,
+            )
 
         # Apply accumulated creator boosts + Graph API winners to SCHEDULED ledger events
         creator_boosts = dict(self.evolution.config.get("creator_boosts") or {})
@@ -1011,7 +1130,64 @@ class GrokSurvivalGrowthAdvisor:
             except Exception as exc:
                 logger.debug("[SURVIVAL] Priority adaptation skipped: %s", exc)
 
-        return {"metrics": metrics, "survival": state, "evolution": self.evolution.config}
+        return {
+            "metrics": metrics,
+            "survival": state,
+            "evolution": self.evolution.config,
+            "report": report,
+        }
+
+    def generate_offline_niche_report(
+        self,
+        publish_health_state: Optional[Dict[str, Any]] = None,
+        run_youtube_discovery: bool = True,
+        min_niche_interval_sec: int = 21600,
+    ) -> Optional[Dict[str, Any]]:
+        """
+        Safely updates YouTube niche insights (throttled) and persists the
+        self-healing & self-learning report even when Instagram publishing is paused.
+        """
+        now_utc = datetime.now(timezone.utc)
+        yt_due = run_youtube_discovery
+        if yt_due and min_niche_interval_sec > 0 and self.survival.state.get("last_niche_analysis_utc"):
+            try:
+                last_niche_dt = datetime.fromisoformat(str(self.survival.state["last_niche_analysis_utc"]).replace("Z", "+00:00"))
+                if (now_utc - last_niche_dt).total_seconds() < min_niche_interval_sec:
+                    yt_due = False
+            except Exception:
+                pass
+
+        engine = self._get_niche_engine()
+        yt_niche: Dict[str, Any] = {}
+        applied_mutations: Dict[str, Any] = {}
+        reason = "platform_paused_health_report"
+        if yt_due:
+            yt_niche = engine.analyze_youtube_niche_insights(
+                queries=self.evolution.config.get("learned_search_queries") or None
+            )
+            self.survival.state["last_niche_analysis_utc"] = now_utc.isoformat()
+            summary = dict(self.survival.state.get("niche_insights_summary") or {})
+            if yt_niche.get("top_niche_creators"):
+                summary["yt_top_creators"] = yt_niche["top_niche_creators"][:5]
+                summary["yt_recommended_short_sec"] = yt_niche.get("recommended_short_duration_sec", 0)
+                applied_mutations["learned_search_queries"] = [
+                    f"{c} GTA 6 gameplay reaction" for c in yt_niche["top_niche_creators"][:3]
+                ]
+                reason = "youtube_niche_learning_while_ig_paused"
+                self.evolution.apply_mutations(applied_mutations, reason=reason)
+            self.survival.state["niche_insights_summary"] = summary
+            self.survival.save()
+
+        return engine.synthesize_learning_report(
+            own_ig={"available": False, "creator_scores": {}},
+            niche_ig={"available": False},
+            yt_niche=yt_niche or {"available": False},
+            survival_state=self.survival.state,
+            evolution_config=self.evolution.config,
+            publish_health=publish_health_state,
+            applied_mutations=applied_mutations,
+            mutation_reason=reason,
+        )
 
     @staticmethod
     def _build_human_fallback_copy(
@@ -1114,7 +1290,12 @@ class GrokSurvivalGrowthAdvisor:
                     parsed = json.loads(raw[start:end])
                     opt_hook = str(parsed.get("hook") or "").strip().upper()
                     opt_cap_body = str(parsed.get("caption") or "").strip()
-                    opt_tags = _extract_targeted_hashtags(parsed.get("hashtags"), creator, limit=5)
+                    opt_tags = _extract_targeted_hashtags(
+                        parsed.get("hashtags"),
+                        creator,
+                        limit=5,
+                        extra_learned=self.evolution.config.get("learned_hashtags"),
+                    )
 
                     if opt_hook:
                         opt_hook = " ".join(opt_hook.split()[:6])
@@ -1134,7 +1315,7 @@ class GrokSurvivalGrowthAdvisor:
                 logger.warning("[SURVIVAL] Grok JSON parse fallback: %s", exc)
 
         # Evaluate raw draft vs dynamic conversational Hinglish/English upgrade
-        tags = _extract_targeted_hashtags([], creator, limit=5)
+        tags = _extract_targeted_hashtags([], creator, limit=5, extra_learned=self.evolution.config.get("learned_hashtags"))
         cta = (
             "\n\nApne GTA squad ke saath share karo & 1-10 rate karo comments mein! 👇"
             if language_hint == "hi"

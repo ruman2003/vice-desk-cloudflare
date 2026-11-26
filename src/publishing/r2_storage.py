@@ -107,21 +107,26 @@ class UniversalMediaStorage:
             self.delete_supabase_file(filename)
 
     def delete_supabase_file(self, filename: str):
-        """Deletes video from Supabase Storage."""
+        """Deletes video from Supabase Storage (retried once so zero stray files leak)."""
         if not (self.supabase_url and self.supabase_key):
             return
         clean_name = filename.replace("reels/", "").lstrip("/")
         delete_endpoint = f"{self.supabase_url}/storage/v1/object/{self.supabase_bucket}/{clean_name}"
-        try:
-            headers = {
-                "Authorization": f"Bearer {self.supabase_key}",
-                "apikey": self.supabase_key,
-            }
-            req = urllib.request.Request(delete_endpoint, headers=headers, method="DELETE")
-            with urllib.request.urlopen(req, timeout=15) as resp:
-                logger.info("[Storage:Supabase] 🗑️ Deleted temporary reel '%s' (Status: %s) — zero storage wasted.", clean_name, resp.status)
-        except Exception as e:
-            logger.debug("[Storage:Supabase] Delete warning: %s", e)
+        headers = {
+            "Authorization": f"Bearer {self.supabase_key}",
+            "apikey": self.supabase_key,
+        }
+        for attempt in range(2):
+            try:
+                req = urllib.request.Request(delete_endpoint, headers=headers, method="DELETE")
+                with urllib.request.urlopen(req, timeout=15) as resp:
+                    logger.info("[Storage:Supabase] 🗑️ Deleted temporary reel '%s' (Status: %s) — zero storage wasted.", clean_name, resp.status)
+                    return
+            except Exception as e:
+                if attempt == 0:
+                    time.sleep(1.0)
+                    continue
+                logger.debug("[Storage:Supabase] Delete warning: %s", e)
 
     def prune_supabase_storage(self, max_allowed_mb: int = 200, keep_last_n: int = 2):
         """

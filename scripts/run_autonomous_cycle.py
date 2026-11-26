@@ -26,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from src.config import settings
 from src.core.cloudflare_ai import cloudflare_ai
+from src.core.resilience import cleanup_stale_workspace_files, redact_secrets
 from src.publishing.r2_storage import r2_storage
 from src.publishing.publishers import (
     InstagramPublisher,
@@ -201,6 +202,7 @@ def _pull_next_candidate(
     allow_scavenge: bool = True,
     attempted_ids: Optional[Set[str]] = None,
     failed_urls: Optional[Set[str]] = None,
+    learned_queries: Optional[List[str]] = None,
 ) -> Optional[Dict[str, Any]]:
     """Finds the next unique, non-duplicate scheduled event, scavenging YouTube if backlog is empty."""
     scavenged_once = False
@@ -214,10 +216,13 @@ def _pull_next_candidate(
                 logger.info("[SCAVENGER] Backlog exhausted. Scavenging new viral GTA 6 moments from YouTube...")
                 try:
                     scavenger = YouTubeScavenger()
-                    scavenger.scavenge_and_queue_viral_moments(max_new_events=6)
+                    scavenger.scavenge_and_queue_viral_moments(
+                        max_new_events=6,
+                        learned_queries=learned_queries,
+                    )
                     ev = _next_ledger_event(ledger, attempted_ids)
                 except Exception as exc:
-                    logger.warning("[SCAVENGER] Scavenge failed: %s", exc)
+                    logger.warning("[SCAVENGER] Scavenge failed: %s", redact_secrets(exc))
             if not ev:
                 return None
 
@@ -232,9 +237,6 @@ def _pull_next_candidate(
 
         item_key = f"{ev.get('creator')}:{ev.get('stream_url')}:{ev.get('section_range', '')}"
         if item_key in skipped_keys:
-            # Skip already-tried item in this session without inflating failure count
-            if ev_id:
-                ledger.update_event_status(ev_id, "FAILED", None)
             continue
 
         hook = ev.get("viral_hook") or ""
@@ -271,6 +273,8 @@ def run_single_cycle(
     failed_urls = failed_urls if failed_urls is not None else set()
 
     # Step 1: Pick Next Non-Duplicate Event from Ledger (or Scavenger)
+    advisor = GrokSurvivalGrowthAdvisor()
+    evo_cfg = dict(advisor.evolution.config)
     ev = _pull_next_candidate(
         ledger,
         ig_publisher,
@@ -278,6 +282,7 @@ def run_single_cycle(
         allow_scavenge=allow_scavenge,
         attempted_ids=attempted_ids,
         failed_urls=failed_urls,
+        learned_queries=evo_cfg.get("learned_search_queries") or None,
     )
     if not ev:
         logger.warning("[CYCLE] No unposted events available in ledger or scavenger.")
@@ -307,8 +312,6 @@ def run_single_cycle(
     active_hook = ev.get("viral_hook")
     active_caption = meta.get("caption")
     lang_hint = "hi" if creator in ("CarryisLive", "CarryMinati", "Mythpat", "AS Gaming", "Live Insaan", "8bit Goldy", "RakaZone Gaming", "Dattrax Plays") else "en"
-    advisor = GrokSurvivalGrowthAdvisor()
-    evo_cfg = dict(advisor.evolution.config)
 
     def _transcript_aware_copy_opt(ctx: Dict[str, Any]):
         return advisor.optimize_clip_copy(
@@ -419,7 +422,10 @@ def run_single_cycle(
                     global _RECENT_REELS_CACHE
                     _RECENT_REELS_CACHE = None
                     try:
-                        PublishHealthManager().record_healthy(published=True)
+                        PublishHealthManager().record_healthy(
+                            published=True,
+                            current_token=ig_publisher.access_token,
+                        )
                     except Exception:
                         pass
                 else:
@@ -497,13 +503,14 @@ def _preflight_meta_gate(
     Runs a single lightweight pre-flight Meta health & quota gate BEFORE downloading or rendering.
     Returns pause status string if publishing should pause safely, or None when healthy.
     """
+    tok = getattr(ig_publisher, "access_token", None)
     cred_res = audit.get("ig_health") or ig_publisher.verify_credentials()
     if not cred_res.get("valid"):
         st_raw = cred_res.get("status", "AUTH_ERROR")
         subcode = cred_res.get("error_subcode")
         code = cred_res.get("code")
         fbtrace = cred_res.get("fbtrace_id")
-        msg = cred_res.get("message") or cred_res.get("error") or "Instagram Graph API unavailable"
+        msg = redact_secrets(cred_res.get("message") or cred_res.get("error") or "Instagram Graph API unavailable")
         if subcode == 5258005 or st_raw == "API_ACCESS_BLOCKED" or "blocked" in str(msg).lower():
             publish_health.record_pause(
                 "PAUSED_META_BLOCKED",
@@ -512,8 +519,24 @@ def _preflight_meta_gate(
                 error_subcode=subcode or 5258005,
                 fbtrace_id=fbtrace,
                 recovery_hint="Open Meta Developer App Dashboard / Business Support Home or rotate INSTAGRAM_ACCESS_TOKEN / INSTAGRAM_ACCESS_TOKEN_BACKUP.",
+                current_token=tok,
             )
             return "PAUSED_META_BLOCKED"
+        if st_raw in ("MISSING_ASSET_PERMISSIONS", "NO_INSTAGRAM_LINKED"):
+            publish_health.record_pause(
+                "PAUSED_MISSING_PERMISSIONS",
+                msg,
+                error_code=code,
+                error_subcode=subcode,
+                fbtrace_id=fbtrace,
+                recovery_hint=(
+                    "In Meta Business Settings -> System Users -> Assign Assets: attach BOTH your Facebook Page AND "
+                    "Instagram Account (@hritiksingh_8) AND App with Full Control, then regenerate never-expiring token with "
+                    "instagram_basic, instagram_content_publish, instagram_manage_insights, pages_show_list, pages_read_engagement."
+                ),
+                current_token=tok,
+            )
+            return "PAUSED_MISSING_PERMISSIONS"
         if st_raw == "TOKEN_INVALID" or code == 190:
             publish_health.record_pause(
                 "PAUSED_TOKEN_INVALID",
@@ -521,30 +544,39 @@ def _preflight_meta_gate(
                 error_code=190,
                 fbtrace_id=fbtrace,
                 recovery_hint="Update INSTAGRAM_ACCESS_TOKEN in GitHub Secrets.",
+                current_token=tok,
             )
             return "PAUSED_TOKEN_INVALID"
-        publish_health.record_pause("PAUSED_TRANSIENT", msg, error_code=code, error_subcode=subcode, fbtrace_id=fbtrace, backoff_minutes=30)
+        publish_health.record_pause(
+            "PAUSED_TRANSIENT",
+            msg,
+            error_code=code,
+            error_subcode=subcode,
+            fbtrace_id=fbtrace,
+            backoff_minutes=30,
+            current_token=tok,
+        )
         return "PAUSED_TRANSIENT"
 
     try:
         ig_publisher.check_publishing_limit()
     except QuotaExhaustedError as qe:
-        publish_health.record_pause("PAUSED_QUOTA", str(qe), recovery_hint="Wait for 24h Meta quota window.")
+        publish_health.record_pause("PAUSED_QUOTA", str(qe), recovery_hint="Wait for 24h Meta quota window.", current_token=tok)
         return "PAUSED_QUOTA"
     except PlatformBlockedError as pb:
-        publish_health.record_pause("PAUSED_META_BLOCKED", str(pb), error_code=200, error_subcode=pb.subcode or 5258005, fbtrace_id=pb.fbtrace_id)
+        publish_health.record_pause("PAUSED_META_BLOCKED", str(pb), error_code=200, error_subcode=pb.subcode or 5258005, fbtrace_id=pb.fbtrace_id, current_token=tok)
         return "PAUSED_META_BLOCKED"
     except TokenInvalidError as ti:
-        publish_health.record_pause("PAUSED_TOKEN_INVALID", str(ti), error_code=190)
+        publish_health.record_pause("PAUSED_TOKEN_INVALID", str(ti), error_code=190, current_token=tok)
         return "PAUSED_TOKEN_INVALID"
     except RateLimitError as rl:
-        publish_health.record_pause("PAUSED_RATE_LIMIT", str(rl), backoff_minutes=45)
+        publish_health.record_pause("PAUSED_RATE_LIMIT", str(rl), backoff_minutes=45, current_token=tok)
         return "PAUSED_RATE_LIMIT"
     except PublishingError as pe:
-        publish_health.record_pause("PAUSED_TRANSIENT", str(pe), backoff_minutes=30)
+        publish_health.record_pause("PAUSED_TRANSIENT", str(pe), backoff_minutes=30, current_token=tok)
         return "PAUSED_TRANSIENT"
 
-    publish_health.record_healthy()
+    publish_health.record_healthy(current_token=tok)
     return None
 
 
@@ -558,15 +590,22 @@ def main():
     parser.add_argument("--no-publish", action="store_true", help="Skip social publishing (render & storage only)")
     parser.add_argument("--force-probe", action="store_true", help="Bypass publish_health cooldown to probe Meta immediately")
     parser.add_argument("--strict-exit", action="store_true", help="Exit non-zero even when paused by external Meta block/quota")
+    parser.add_argument("--max-wall-seconds", type=int, default=1800, help="Hard wall-clock budget so state & reports always persist")
     args = parser.parse_args()
+
+    project_root = Path(__file__).resolve().parent.parent
+    cleanup_stale_workspace_files(project_root, max_age_minutes=90)
 
     ig_publisher = InstagramPublisher()
     publish_health = PublishHealthManager()
 
-    # Check pre-flight cooldown BEFORE calling Meta API so blocked apps cool off without hammering
+    # Check pre-flight cooldown BEFORE calling Meta API (automatically bypassed if secret token rotated!)
     should_check_ig = True
     if not args.audit_only and not args.no_publish and not ig_publisher.dry_run:
-        can_probe, probe_reason = publish_health.can_attempt_probe(force_probe=args.force_probe)
+        can_probe, probe_reason = publish_health.can_attempt_probe(
+            force_probe=args.force_probe,
+            current_token=ig_publisher.access_token,
+        )
         if not can_probe:
             logger.warning("[PUBLISH_GATE] %s. Exiting cleanly to protect quota & ledger.", probe_reason)
             should_check_ig = False
@@ -576,6 +615,10 @@ def main():
         sys.exit(0)
 
     if not should_check_ig:
+        try:
+            GrokSurvivalGrowthAdvisor().generate_offline_niche_report(publish_health_state=publish_health.state)
+        except Exception as rep_err:
+            logger.debug("[REPORT] Offline report note: %s", rep_err)
         sys.exit(1 if args.strict_exit else 0)
 
     if args.min_interval_minutes > 0 and not args.no_publish and not ig_publisher.dry_run:
@@ -614,6 +657,10 @@ def main():
                 publish_health.state.get("last_error"),
                 publish_health.state.get("recovery_hint"),
             )
+            try:
+                GrokSurvivalGrowthAdvisor().generate_offline_niche_report(publish_health_state=publish_health.state)
+            except Exception as rep_err:
+                logger.debug("[REPORT] Offline report note: %s", rep_err)
             sys.exit(1 if args.strict_exit else 0)
 
     init_db()
@@ -627,6 +674,8 @@ def main():
                 ig_publisher,
                 ledger=ledger,
                 min_insights_interval_sec=7200,
+                enable_niche_discovery=True,
+                publish_health_state=publish_health.state,
             )
         except Exception as _surv_err:
             logger.debug("[SURVIVAL] Insights refresh note: %s", _surv_err)
@@ -642,12 +691,13 @@ def main():
                     worker=worker,
                 )
                 ledger.export_state(LEDGER_STATE_PATH)
+                cleanup_stale_workspace_files(project_root, max_age_minutes=90)
                 if res.get("status") in ("QUOTA_PAUSED", "PLATFORM_PAUSED"):
                     logger.info("[DAEMON] Platform/Quota pause active; sleeping 1800s before retry...")
                     time.sleep(1800)
                     continue
             except Exception as e:
-                logger.error("[DAEMON] Error during cycle execution: %s", e)
+                logger.error("[DAEMON] Error during cycle execution: %s", redact_secrets(e))
             logger.info("[DAEMON] Sleeping for %ds...", args.interval)
             time.sleep(args.interval)
     else:
@@ -658,9 +708,14 @@ def main():
         failed_urls: Set[str] = set()
         max_attempts = max(6, args.count * 5)
         attempt = 0
+        start_wall = time.monotonic()
 
         try:
             while published < args.count and attempt < max_attempts:
+                if (time.monotonic() - start_wall) >= args.max_wall_seconds:
+                    logger.warning("[WALL_GUARD] Reached %ds execution budget; exiting cleanly to persist state.", args.max_wall_seconds)
+                    paused_cleanly = True
+                    break
                 attempt += 1
                 logger.info("--- Running Cycle %d (published %d/%d) ---", attempt, published, args.count)
                 res = run_single_cycle(
@@ -684,6 +739,7 @@ def main():
                     failed_urls.add(res["stream_url"])
         finally:
             ledger.export_state(LEDGER_STATE_PATH)
+            cleanup_stale_workspace_files(project_root, max_age_minutes=90)
 
         if args.count > 0 and published == 0 and not paused_cleanly:
             logger.error("[EXIT] 0 reels published after %d attempts.", attempt)

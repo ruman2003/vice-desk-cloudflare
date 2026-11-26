@@ -1,7 +1,7 @@
 """
 Pre-flight Publish Health & Circuit-Breaker State Manager (`data/publish_health.json`).
 Protects 24/7 cloud workflows from wasting runner minutes, spamming blocked Meta Graph
-endpoints, or poisoning valid video events during temporary Meta API blocks / quotas.
+endpoints, leaking tokens, or poisoning valid video events during temporary Meta outages.
 """
 import json
 import logging
@@ -9,13 +9,15 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, Optional, Tuple
 
+from src.core.resilience import atomic_write_json, redact_secrets, token_fingerprint
+
 logger = logging.getLogger("publish_health")
 
 PUBLISH_HEALTH_PATH = Path(__file__).resolve().parent.parent.parent / "data" / "publish_health.json"
 
 
 class PublishHealthManager:
-    """Persists platform health & exponential probe backoff across ephemeral CI runs."""
+    """Persists platform health, token fingerprints, & exponential probe backoff across ephemeral CI runs."""
 
     def __init__(self, health_path: Optional[Path] = None):
         self.health_path = Path(health_path) if health_path else PUBLISH_HEALTH_PATH
@@ -29,6 +31,7 @@ class PublishHealthManager:
             "last_checked_utc": None,
             "last_published_utc": None,
             "next_probe_utc": None,
+            "token_fingerprint": None,
             "error_code": None,
             "error_subcode": None,
             "fbtrace_id": None,
@@ -49,11 +52,9 @@ class PublishHealthManager:
         return self._default_state()
 
     def save(self) -> None:
-        self.health_path.parent.mkdir(parents=True, exist_ok=True)
-        self.health_path.write_text(
-            json.dumps(self.state, indent=2, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-        )
+        if self.state.get("last_error"):
+            self.state["last_error"] = redact_secrets(self.state["last_error"])[:300]
+        atomic_write_json(self.health_path, self.state)
 
     @staticmethod
     def _parse_iso(ts: Optional[str]) -> Optional[datetime]:
@@ -65,10 +66,23 @@ class PublishHealthManager:
         except Exception:
             return None
 
-    def can_attempt_probe(self, force_probe: bool = False, now_utc: Optional[datetime] = None) -> Tuple[bool, str]:
-        """Returns whether pre-flight should contact Meta Graph API or stay in cool-off sleep."""
+    def can_attempt_probe(
+        self,
+        force_probe: bool = False,
+        now_utc: Optional[datetime] = None,
+        current_token: Optional[str] = None,
+    ) -> Tuple[bool, str]:
+        """
+        Returns whether pre-flight should contact Meta Graph API or stay in cool-off sleep.
+        Self-healing: automatically bypasses cooldown if the configured access token changed.
+        """
         if force_probe or self.state.get("status") == "HEALTHY":
             return True, "ready"
+
+        cur_fp = token_fingerprint(current_token)
+        saved_fp = self.state.get("token_fingerprint")
+        if cur_fp and cur_fp != saved_fp:
+            return True, "token_rotated_probe_now"
 
         now = now_utc or datetime.now(timezone.utc)
         next_probe = self._parse_iso(self.state.get("next_probe_utc"))
@@ -97,6 +111,7 @@ class PublishHealthManager:
         backoff_minutes: Optional[int] = None,
         recovery_hint: Optional[str] = None,
         now_utc: Optional[datetime] = None,
+        current_token: Optional[str] = None,
     ) -> Dict[str, Any]:
         """Records an external platform block/quota/token pause with clean exponential backoff."""
         now = now_utc or datetime.now(timezone.utc)
@@ -105,26 +120,32 @@ class PublishHealthManager:
             if status == "PAUSED_META_BLOCKED":
                 # 60m -> 90m -> 120m -> 180m cap so Meta auto-locks cool down cleanly
                 backoff_minutes = min(180, 45 + pauses * 15)
-            elif status == "PAUSED_TOKEN_INVALID":
-                backoff_minutes = 120
+            elif status in ("PAUSED_TOKEN_INVALID", "PAUSED_MISSING_PERMISSIONS"):
+                backoff_minutes = 60
             else:
-                backoff_minutes = 45
+                backoff_minutes = 30
 
         self.state.update({
             "status": status,
             "consecutive_pauses": pauses,
             "last_checked_utc": now.isoformat(),
             "next_probe_utc": (now + timedelta(minutes=backoff_minutes)).isoformat(),
+            "token_fingerprint": token_fingerprint(current_token) or self.state.get("token_fingerprint"),
             "error_code": error_code,
             "error_subcode": error_subcode,
             "fbtrace_id": fbtrace_id,
-            "last_error": str(error_msg)[:300],
+            "last_error": redact_secrets(error_msg)[:300],
             "recovery_hint": recovery_hint,
         })
         self.save()
         return self.state
 
-    def record_healthy(self, published: bool = False, now_utc: Optional[datetime] = None) -> Dict[str, Any]:
+    def record_healthy(
+        self,
+        published: bool = False,
+        now_utc: Optional[datetime] = None,
+        current_token: Optional[str] = None,
+    ) -> Dict[str, Any]:
         """Marks Meta Graph publishing healthy and optionally records latest publish timestamp."""
         now = now_utc or datetime.now(timezone.utc)
         self.state.update({
@@ -132,6 +153,7 @@ class PublishHealthManager:
             "consecutive_pauses": 0,
             "last_checked_utc": now.isoformat(),
             "next_probe_utc": None,
+            "token_fingerprint": token_fingerprint(current_token) or self.state.get("token_fingerprint"),
             "error_code": None,
             "error_subcode": None,
             "fbtrace_id": None,

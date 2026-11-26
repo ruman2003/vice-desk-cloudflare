@@ -152,11 +152,13 @@ class VideoRenderer:
                     if res3.returncode == 0 and out_file.exists() and out_file.stat().st_size > 0:
                         render_ok = True
             except subprocess.TimeoutExpired:
+                out_file.unlink(missing_ok=True)
                 raise RenderError(f"Rendering timed out after {timeout_sec} seconds during recovery")
             finally:
                 clean_temp.unlink(missing_ok=True)
 
         if not render_ok or not out_file.exists() or out_file.stat().st_size == 0:
+            out_file.unlink(missing_ok=True)
             raise RenderError(last_err or "Render output file was not created or is empty")
 
         # Probe output media to verify dimensions, duration, and codecs

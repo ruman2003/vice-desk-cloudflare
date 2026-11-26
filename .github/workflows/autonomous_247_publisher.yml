@@ -141,6 +141,11 @@ jobs:
           INSTAGRAM_ACCOUNT_ID_BACKUP: ${{ secrets.INSTAGRAM_ACCOUNT_ID_BACKUP }}
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
           GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_ACCESS_TOKEN: ${{ secrets.YOUTUBE_ACCESS_TOKEN }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
         run: |
           COUNT=${{ inputs.reels_count || '1' }}
           MIN_INT=0
@@ -153,7 +158,7 @@ jobs:
           rm -rf data/media/ingest/* data/rendered/*.mp4 data/rendered/*.ass data/temp/* data/warp/* data/youtube_cookies.txt /tmp/youtube_cookies.txt /tmp/wireproxy.log || true
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ledger_state.json data/survival_state.json data/evolution_config.json data/publish_health.json || true
+          git add data/ledger_state.json data/survival_state.json data/evolution_config.json data/publish_health.json data/intelligence_report.json data/intelligence_report.md || true
           if git diff --staged --quiet; then
             echo "No ledger state changes to commit."
           else

@@ -1,12 +1,13 @@
 {
-  "status": "PAUSED_TRANSIENT",
-  "consecutive_pauses": 2,
-  "last_checked_utc": "2026-11-26T08:42:34.435842+00:00",
+  "status": "HEALTHY",
+  "consecutive_pauses": 0,
+  "last_checked_utc": null,
   "last_published_utc": null,
-  "next_probe_utc": "2026-11-26T09:12:34.435842+00:00",
+  "next_probe_utc": null,
+  "token_fingerprint": null,
   "error_code": null,
   "error_subcode": null,
   "fbtrace_id": null,
-  "last_error": "Failed to check Instagram quota: {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841467596649798' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+  "last_error": null,
   "recovery_hint": null
 }
