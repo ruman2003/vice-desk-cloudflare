@@ -24,9 +24,12 @@
     "Unknown Streamer": -2,
     "Skiff": -1,
     "Live Insaan": 2,
-    "Mythpat and MythPlays": -1
+    "Mythpat and MythPlays": -1,
+    "Zynxize": 2,
+    "Live Speedy": -1
   },
   "winning_hooks": [
+    "You won't believe what I just found in GTA 6! 🤯 The game is literally",
     "INSANE moment in Vice City! Live reaction to GTA 6 gameplay! 😱 What's",
     "GTA 6 is CRAZY! Speed crashes in 10 minutes! Don't miss this epic fail",
     "You won't believe the new GTA 6 features! From insane stunts to game-c",
@@ -58,22 +61,8 @@
     "#gta"
   ],
   "preferred_posting_hours_utc": [],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Zynxize",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-26T03:12:31.544113+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-26T03:51:29.304254+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -191,6 +180,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-26T16:12:30.034905+00:00",
+      "reason": "boost_Zynxize",
+      "changed": {}
     }
   ]
 }

@@ -22,25 +22,6 @@
       }
     },
     {
-      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "WHAT'S IN THE NEW GTA 6 MAP?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just spent an hour exploring the new GTA 6 map and I'm SHOOK! What do you guys think about the new layout? Share your thoughts in the comments below! #GTA6Reveal #GamingCommunity",
-        "title": "GTA 6 Free Roam Gameplay! #Shorts #GTA6",
-        "source_views": 2849836,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "50 INSANE Details In GTA 6",
       "creator": "T5G",
       "event_category": "VEHICLE_PHYSICS",
@@ -313,7 +294,7 @@
       "stream_timestamp_offset": "00:03:48",
       "section_range": "*00:03:48-00:04:53",
       "viral_hook": "GTA 6 LEAKED?! WHAT'S NEXT?",
-      "priority": 76,
+      "priority": 79,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "OMG, just saw the craziest thing in GTA 6! What's your take on this? Share your thoughts in the comments below! And btw, what's the best GTA game so far? Let me know in the DMs!",
@@ -498,7 +479,7 @@
       "stream_timestamp_offset": "00:08:50",
       "section_range": "*00:08:50-00:09:55",
       "viral_hook": "IS GTA 6 LIVING UP TO HYPE?",
-      "priority": 88,
+      "priority": 87,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think? DM me your thoughts and let's get the debate going! #GTA6Reactions #GamingCommunity",
@@ -831,14 +812,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS ISHOWSPEED CRASHING GTA 6?",
       "priority": 88,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched iShowSpeed's crazy reaction to GTA 6! What do you think about the new game? Should we expect more crashes like this? Share your thoughts in the comments below! #GTA6 #GamingCommunity #iShowSpeed",
         "title": "iShowSpeed's GTA 6 First Impression! #Shorts #GTA6",
         "source_views": 2001128,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
+        "media_id": "17936176140155506"
       }
     },
     {

@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-26T15:42:29.163657+00:00",
+  "last_checkpoint_utc": "2026-11-26T16:12:28.908116+00:00",
   "last_metrics": {
     "followers": 1,
-    "total_views": 566,
-    "total_likes": 4,
+    "total_views": 430,
+    "total_likes": 2,
     "total_comments": 0,
-    "total_shares": 0,
+    "total_shares": 1,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 32,
-    "likes": 2,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17918653635516716",
-    "creator": "Live Insaan",
-    "topic": "INSANE moment in Vice City! Live reaction to GTA 6 gameplay! 😱 What's ",
-    "timestamp": "2026-11-26T12:32:58+0000",
-    "views": 566,
-    "reach": 324,
-    "likes": 4,
+    "id": "17948841636367260",
+    "creator": "Zynxize",
+    "topic": "You won't believe what I just found in GTA 6! 🤯 The game is literally ",
+    "timestamp": "2026-11-26T14:19:02+0000",
+    "views": 133,
+    "reach": 109,
+    "likes": 0,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saves": 0,
-    "avg_watch_time_sec": 15.59,
-    "score": 59.68
+    "avg_watch_time_sec": 22.46,
+    "score": 48.34
   },
   "worst_reel_pattern": {
-    "id": "18112072352263043",
-    "creator": "Champs Network",
-    "topic": "You won't believe what just happened in GTA 6! 🤯 The police chase got ",
-    "timestamp": "2026-11-26T12:19:59+0000",
+    "id": "18121844441098827",
+    "creator": "Live Speedy",
+    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK. What do you guys thi",
+    "timestamp": "2026-11-26T15:51:58+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-11-26T13:42:32.586187+00:00"
+  "last_insights_fetch_utc": "2026-11-26T16:12:26.348397+00:00"
 }
