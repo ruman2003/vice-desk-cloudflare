@@ -126,7 +126,7 @@
       "priority": 82,
       "status": "FAILED",
       "metadata_json": {
-        "_consecutive_failures": 1
+        "_consecutive_failures": 2
       }
     },
     {
@@ -318,7 +318,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "LIVE INSAAN GTA 6 EXPLOSION 🔥🤯🔴",
       "priority": 80,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "INSANE moment in Vice City! Live reaction to GTA 6 gameplay! 😱 What's next for Live Insaan? 🤔",
         "title": "GTA 6 Vice City Chaos #Shorts #GTA6",
@@ -326,8 +326,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T12:42:26.421743+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-11-26T15:18:59.940111+00:00",
+        "media_id": "18138439774658658"
       }
     },
     {

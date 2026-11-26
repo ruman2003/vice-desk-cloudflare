@@ -1,20 +1,21 @@
 # ViceDesk Self-Healing & Self-Learning Intelligence Report
 
-- **Generated (UTC):** `2026-11-26T09:18:36.024434+00:00`
+- **Generated (UTC):** `2026-11-26T15:16:19.898382+00:00`
 - **Niche Scope:** GTA 6 / Gaming Creator Reactions & Clips
-- **Platform Health:** `PAUSED_MISSING_PERMISSIONS`
-- **Survival Engine:** Gen `#1` | `468.51/500.0` Credits (`THRIVING`) | Strategy: `curiosity_gap_share` | Deaths: `0`
+- **Platform Health:** `HEALTHY`
+- **Survival Engine:** Gen `#1` | `500.0/500.0` Credits (`THRIVING`) | Strategy: `curiosity_gap_share` | Deaths: `0`
 
 ## Key Cross-Platform Learnings
-- Awaiting live Instagram insights / creator discovery signal.
+- Niche IG Benchmark (12 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 27.59 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.
+- YouTube Niche Benchmark (6 GTA 6 videos): top creators=IShowSpeed, Live Speedy, SpeedUniverse, avg short length=48s.
 
 ## Self-Tuned Pipeline Parameters (`data/evolution_config.json`)
 - Clip Target Duration: `48s`
-- Hook Preset / Tone: `neon_cyan` / `duo_share_banter`
+- Hook Preset / Tone: `neon_green` / `hot_take_debate`
 - Split Ratio / Zoom: `30/70` (`top_facecam_pct=0.3`) / `1.15x`
 - Subtitles Gate: `verified_lip_sync_only`
-- Mutation Reason: `platform_paused_health_report`
+- Mutation Reason: `rotate_hook_preset_and_tone`
 
 ## Health & Recovery Status
-- Last Error: `Meta user 'Meta User' authenticated, but IG ID 17841467596649798 is inaccessible (pages_visible=0, granted=['ads_management', 'ads_read', 'business_management'], missing_scopes=['instagram_basic', 'instagram_content_publish', 'instagram_manage_insights', 'pages_show_list', 'pages_read_engagement']).`
-- Recovery Hint: `In Meta Business Settings -> System Users -> Assign Assets: attach BOTH your Facebook Page AND Instagram Account (@hritiksingh_8) AND App with Full Control, then regenerate never-expiring token with instagram_basic, instagram_content_publish, instagram_manage_insights, pages_show_list, pages_read_engagement.`
+- Last Error: `None`
+- Recovery Hint: `Healthy — autonomous 24/7 loop active.`

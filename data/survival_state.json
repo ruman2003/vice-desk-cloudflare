@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-26T14:42:38.042678+00:00",
+  "last_checkpoint_utc": "2026-11-26T15:16:18.668520+00:00",
   "last_metrics": {
     "followers": 1,
     "total_views": 566,
@@ -51,16 +51,30 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-11-26T09:02:14.839711+00:00",
+  "last_niche_analysis_utc": "2026-11-26T15:16:13.312374+00:00",
   "niche_insights_summary": {
+    "ig_niche_hooks": [
+      "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
+      "My first look at GTA 6",
+      "LIVE PLAYING GTA 6 NOV 18 AT 9PM",
+      "Made this 9 years ago when Natsamrat had released. When I heard Nana Patekar deliver these"
+    ],
+    "ig_niche_hashtags": [
+      "#gta6",
+      "#gta5",
+      "#typicalgamer",
+      "#fortnite",
+      "#carryminati",
+      "#gta"
+    ],
     "yt_top_creators": [
       "IShowSpeed",
-      "Live Speedy and IShowSpeed",
-      "Speedy Boykins",
-      "Asmongold Clips",
-      "Unknown"
+      "Live Speedy",
+      "SpeedUniverse",
+      "Live Speedy and IShowSpeed"
     ],
-    "yt_recommended_short_sec": 76
+    "yt_recommended_short_sec": 0,
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-11-26T13:42:32.586187+00:00"
 }
