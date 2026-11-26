@@ -249,8 +249,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T04:22:11.084063+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-11-26T05:12:26.428591+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -283,14 +283,16 @@
       "section_range": "*00:06:16-00:07:21",
       "viral_hook": "GTA 6 CRAZIEST BUGS EVER FOUND 😱🤯",
       "priority": 76,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "You won't believe what I just found in GTA 6! 🤯 The game is literally broken! 😂 Watch till the end for the craziest bug yet! #GTA6 #Gaming #GTA6Leaks #GTA6News #GTA6Gameplay #GTA6Bugs #GTA6Glitches #GTA6FunnyMoments #GTA6BestMoments",
         "title": "GTA 6 Funny Moments! #Shorts #GTA6",
         "source_views": 4101749,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T05:08:31.033482+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -620,8 +622,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T03:51:29.309520+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-11-26T05:14:18.033775+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -699,7 +701,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "MYTHPAT FIRST TIME IN GTA6 CITY 🤯😱🔥",
       "priority": 87,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai! #GTA6 #GamingIndia #GTA6LIVE #MythpatGTA6 #GTA6India #GamingCommunity #GTA6Gameplay #GTA6Highlights #GTA6ViceCity #GamingLovers",
         "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
