@@ -1,12 +1,12 @@
 {
-  "status": "PAUSED_META_BLOCKED",
-  "consecutive_pauses": 1,
-  "last_checked_utc": "2026-11-26T07:30:14.029330+00:00",
+  "status": "PAUSED_TRANSIENT",
+  "consecutive_pauses": 2,
+  "last_checked_utc": "2026-11-26T08:42:34.435842+00:00",
   "last_published_utc": null,
-  "next_probe_utc": "2026-11-26T08:30:14.029330+00:00",
-  "error_code": 200,
-  "error_subcode": 5258005,
-  "fbtrace_id": "Ahs2tl3IdjFeFeh58QHngxT",
-  "last_error": "Meta Authentication Rejected: API access blocked (subcode 5258005).",
-  "recovery_hint": "Open Meta Developer App Dashboard / Business Support Home or rotate INSTAGRAM_ACCESS_TOKEN / INSTAGRAM_ACCESS_TOKEN_BACKUP."
+  "next_probe_utc": "2026-11-26T09:12:34.435842+00:00",
+  "error_code": null,
+  "error_subcode": null,
+  "fbtrace_id": null,
+  "last_error": "Failed to check Instagram quota: {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841467596649798' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+  "recovery_hint": null
 }
