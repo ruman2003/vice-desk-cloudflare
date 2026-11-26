@@ -815,14 +815,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "ISHOWSPEED'S GTA 6 SHOCKING MOMENT?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched iShowSpeed's insane GTA 6 gameplay and I'm still reeling from that one moment! What do you think about the new GTA 6? Share your thoughts in the comments below! #GTA6Gameplay #GamingCommunity",
         "title": "GTA 6 Full Game Reaction! #Shorts #GTA6",
         "source_views": 980731,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T18:42:35.506241+00:00",
+        "media_id": "18022579691740108"
       }
     },
     {

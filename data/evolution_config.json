@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 48,
+  "clip_duration_target_sec": 42,
   "hook_style_preset": "neon_green",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
-  "zoom_factor": 1.15,
+  "zoom_factor": 1.18,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hot_take_debate",
   "creator_boosts": {
-    "CarryisLive": 3,
+    "CarryisLive": 2,
     "IShowSpeed": 6,
     "Mythpat": 10,
     "Destin": 2,
@@ -26,17 +26,18 @@
     "Live Insaan": 2,
     "Mythpat and MythPlays": -1,
     "Zynxize": 2,
-    "Live Speedy": -1
+    "Live Speedy": -1,
+    "SpeedUniverse": 2
   },
   "winning_hooks": [
+    "Just watched iShowSpeed's crazy reaction to GTA 6! What do you think a",
     "You won't believe what I just found in GTA 6! 🤯 The game is literally",
     "INSANE moment in Vice City! Live reaction to GTA 6 gameplay! 😱 What's",
     "GTA 6 is CRAZY! Speed crashes in 10 minutes! Don't miss this epic fail",
     "You won't believe the new GTA 6 features! From insane stunts to game-c",
     "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai!",
     "IShowSpeed went completely feral breaking down every high-speed boat c",
-    "Rockstar's next-gen facial recognition tech is so advanced, even in-ga",
-    "From IShowSpeed's 38M-view mega stream — Speed tried maxing out a supe"
+    "Rockstar's next-gen facial recognition tech is so advanced, even in-ga"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -61,22 +62,8 @@
     "#gta"
   ],
   "preferred_posting_hours_utc": [],
-  "last_mutation_reason": "boost_Zynxize",
+  "last_mutation_reason": "low_watch_6.09s->tighter_pacing, boost_SpeedUniverse",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-26T03:51:29.304254+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-26T04:22:11.079339+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -185,6 +172,20 @@
       "timestamp_utc": "2026-11-26T16:12:30.034905+00:00",
       "reason": "boost_Zynxize",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-11-26T18:42:35.501048+00:00",
+      "reason": "low_watch_6.09s->tighter_pacing, boost_SpeedUniverse",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 48,
+          "to": 42
+        },
+        "zoom_factor": {
+          "from": 1.15,
+          "to": 1.18
+        }
+      }
     }
   ]
 }
