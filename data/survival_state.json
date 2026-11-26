@@ -1,53 +1,55 @@
 {
   "generation": 1,
-  "credits": 468.51,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-26T06:42:41.022353+00:00",
+  "last_checkpoint_utc": "2026-11-26T09:26:02.619195+00:00",
   "last_metrics": {
-    "followers": 0,
-    "total_views": 0,
-    "total_likes": 0,
+    "followers": 1,
+    "total_views": 751,
+    "total_likes": 2,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
-    "followers": 0,
-    "views": 0,
-    "likes": 0,
+    "followers": 1,
+    "views": 751,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17886686331528836",
-    "creator": "Mythpat",
-    "topic": "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai!",
-    "views": 0,
-    "reach": 0,
-    "likes": 4,
+    "id": "18104862299638225",
+    "creator": "T5G",
+    "topic": "You won't believe the new GTA 6 features! From insane stunts to game-c",
+    "timestamp": "2026-11-25T17:51:49+0000",
+    "views": 175,
+    "reach": 128,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 0.0,
-    "score": 8.0
+    "avg_watch_time_sec": 22.01,
+    "score": 43.77
   },
   "worst_reel_pattern": {
-    "id": "18098546780158404",
-    "creator": "Ducky Reloaded",
-    "topic": "Watch Ducky Reloaded completely lose control the moment everything pop",
-    "views": 0,
-    "reach": 0,
+    "id": "18403014493206720",
+    "creator": "Typical Gamer",
+    "topic": "Typical Gamer's epic first 60 minutes! 😲 Watch as he explores the open",
+    "timestamp": "2026-11-25T19:51:27+0000",
+    "views": 153,
+    "reach": 120,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 0.0,
-    "score": 0.0
+    "avg_watch_time_sec": 15.03,
+    "score": 30.2
   },
   "last_niche_analysis_utc": "2026-11-26T09:02:14.839711+00:00",
   "niche_insights_summary": {
@@ -59,5 +61,6 @@
       "Unknown"
     ],
     "yt_recommended_short_sec": 76
-  }
+  },
+  "last_insights_fetch_utc": "2026-11-26T09:25:59.991208+00:00"
 }

@@ -116,18 +116,6 @@
       }
     },
     {
-      "headline": "Dattrax Steals Multimillion Dollar Yacht & Escapes On Jet Ski",
-      "creator": "Dattrax Plays",
-      "event_category": "YACHT_HEIST",
-      "stream_url": "https://www.youtube.com/watch?v=isL0EoUff1A",
-      "stream_timestamp_offset": "03:30:00",
-      "section_range": "*03:30:00-03:31:10",
-      "viral_hook": "STEALING A BILLIONAIRE YACHT IN GTA 6 🛥️💨",
-      "priority": 82,
-      "status": "SCHEDULED",
-      "metadata_json": {}
-    },
-    {
       "headline": "Destin Witnesses Tropical Hurricane & Volumetric Rain Storm In GTA 6",
       "creator": "Destin",
       "event_category": "HURRICANE_WEATHER",
@@ -147,8 +135,8 @@
       "stream_timestamp_offset": "00:30:00",
       "section_range": "*00:30:00-00:31:05",
       "viral_hook": "MYTHPAT GTA 6 MAP LEAKED KAB HOGA 🔥🤯",
-      "priority": 90,
-      "status": "SCHEDULED",
+      "priority": 100,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Mythpat ka GTA 6 me supercars dekhega, full map explore karega! Kab tak wait karte hain? #GTA6 #Gaming #Mythpat #GTA6Leaks #GTA6News #GTA6Gameplay #GTA6Supercars #GTA6Map #GTA6Live #GTA6Reveal",
         "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
@@ -156,7 +144,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T03:18:20.283753+00:00"
+        "_processing_started_at": "2026-11-26T09:26:03.531810+00:00",
+        "media_id": "18163488931504801"
       }
     },
     {
@@ -764,7 +753,7 @@
       "stream_timestamp_offset": "00:20:00",
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "KAI CENAT GETS DESTROYED IN GTA 6 😱🔥💥",
-      "priority": 92,
+      "priority": 96,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Kai Cenat's crazy moment! 🤯 Speed's $1M challenge is getting REAL! 💸",
@@ -805,7 +794,7 @@
       "stream_timestamp_offset": "00:10:00",
       "section_range": "*00:10:00-00:11:05",
       "viral_hook": "ISHOWSPEED GTA 6 CRASHES IN 10 MINUTES 😱😂",
-      "priority": 92,
+      "priority": 96,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "GTA 6 is CRAZY! Speed crashes in 10 minutes! Don't miss this epic fail! #GTA6 #Gaming #GTA6Gameplay #GTA6Leaks #GTA6News #GTA6Release #GTA6Game #GTA6Gaming #GTA6Update #GTA6NewGame",

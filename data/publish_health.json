@@ -1,13 +1,13 @@
 {
-  "status": "PAUSED_MISSING_PERMISSIONS",
-  "consecutive_pauses": 1,
-  "last_checked_utc": "2026-11-26T09:18:36.022802+00:00",
-  "last_published_utc": null,
-  "next_probe_utc": "2026-11-26T10:18:36.022802+00:00",
-  "token_fingerprint": "5e0e0e38f709",
-  "error_code": 100,
-  "error_subcode": 33,
-  "fbtrace_id": "AZ7Wlnz2jYYtDqgFs4I-N6-",
-  "last_error": "Meta user 'Meta User' authenticated, but IG ID 17841467596649798 is inaccessible (pages_visible=0, granted=['ads_management', 'ads_read', 'business_management'], missing_scopes=['instagram_basic', 'instagram_content_publish', 'instagram_manage_insights', 'pages_show_list', 'pages_read_engagement']).",
-  "recovery_hint": "In Meta Business Settings -> System Users -> Assign Assets: attach BOTH your Facebook Page AND Instagram Account (@hritiksingh_8) AND App with Full Control, then regenerate never-expiring token with instagram_basic, instagram_content_publish, instagram_manage_insights, pages_show_list, pages_read_engagement."
+  "status": "HEALTHY",
+  "consecutive_pauses": 0,
+  "last_checked_utc": "2026-11-26T09:32:00.464054+00:00",
+  "last_published_utc": "2026-11-26T09:32:00.464054+00:00",
+  "next_probe_utc": null,
+  "token_fingerprint": "3ffb59638525",
+  "error_code": null,
+  "error_subcode": null,
+  "fbtrace_id": null,
+  "last_error": null,
+  "recovery_hint": null
 }

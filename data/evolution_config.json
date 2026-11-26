@@ -19,11 +19,12 @@
     "Dattrax Plays": 1,
     "Ducky Reloaded": -1,
     "Typical Gamer": -5,
-    "T5G": -1,
+    "T5G": 1,
     "LazarBeam": -1,
     "Unknown Streamer": -2
   },
   "winning_hooks": [
+    "You won't believe the new GTA 6 features! From insane stunts to game-c",
     "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai!",
     "IShowSpeed went completely feral breaking down every high-speed boat c",
     "Rockstar's next-gen facial recognition tech is so advanced, even in-ga",
@@ -45,22 +46,8 @@
   ],
   "learned_hashtags": [],
   "preferred_posting_hours_utc": [],
-  "last_mutation_reason": "youtube_niche_learning_while_ig_paused",
+  "last_mutation_reason": "boost_T5G",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-26T01:12:40.004047+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-26T01:42:31.625828+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -204,6 +191,11 @@
     {
       "timestamp_utc": "2026-11-26T09:02:16.905709+00:00",
       "reason": "youtube_niche_learning_while_ig_paused",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-11-26T09:26:03.496742+00:00",
+      "reason": "boost_T5G",
       "changed": {}
     }
   ]
