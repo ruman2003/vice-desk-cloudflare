@@ -294,15 +294,17 @@
       "stream_timestamp_offset": "00:03:48",
       "section_range": "*00:03:48-00:04:53",
       "viral_hook": "GTA 6 LEAKED?! WHAT'S NEXT?",
-      "priority": 79,
-      "status": "SCHEDULED",
+      "priority": 81,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, just saw the craziest thing in GTA 6! What's your take on this? Share your thoughts in the comments below! And btw, what's the best GTA game so far? Let me know in the DMs!",
         "title": "GTA 6 Funny Moments! #1 #Shorts #GTA6",
         "source_views": 1282935,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T16:42:38.950735+00:00",
+        "media_id": "18140619340640131"
       }
     },
     {
@@ -479,15 +481,16 @@
       "stream_timestamp_offset": "00:08:50",
       "section_range": "*00:08:50-00:09:55",
       "viral_hook": "IS GTA 6 LIVING UP TO HYPE?",
-      "priority": 87,
-      "status": "SCHEDULED",
+      "priority": 86,
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think? DM me your thoughts and let's get the debate going! #GTA6Reactions #GamingCommunity",
         "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
         "source_views": 1801393,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T16:42:38.402167+00:00"
       }
     },
     {
