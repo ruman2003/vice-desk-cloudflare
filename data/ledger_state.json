@@ -551,14 +551,16 @@
       "section_range": "*00:03:04-00:04:09",
       "viral_hook": "BIGFOOT SPOTTED IN GTA 6?!",
       "priority": 76,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just when you thought GTA 6 couldn't get any wilder... what do you think about this new creature? DM me your theories!",
         "title": "I KILLED BIGFOOT IN GTA 6! #Shorts #GTA6",
         "source_views": 1625042,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T23:42:37.691416+00:00",
+        "media_id": "18118484963628385"
       }
     },
     {
