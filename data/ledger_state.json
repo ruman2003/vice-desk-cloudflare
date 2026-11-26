@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "headline": "(GTA 6) 6 Star Wanted Level! INSANE Police Chase & CHAOS in Vice City [PS5 PRO] 4K 60FPS",
+      "creator": "NextGenPlayz",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=7AuuyNkhVSo",
+      "stream_timestamp_offset": "00:03:49",
+      "section_range": "*00:03:49-00:04:54",
+      "viral_hook": "WANTED LEVEL GLITCH?! WATCH TIL END!",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, I just got a 6 star wanted level in Vice City! What's the most epic police chase you've ever had in GTA 6? Share your DM or comment below! #GTA6 #GamingCommunity #NextGenPlayz",
+        "title": "GTA 6 6 Star Wanted Level! #Shorts #GTA6",
+        "source_views": 1367962,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
       "creator": "Typical Gamer",
       "event_category": "VEHICLE_PHYSICS",
@@ -19,6 +38,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T19:42:58.554137+00:00",
         "media_id": "18403014493206720"
+      }
+    },
+    {
+      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "WHAT'S IN THE NEW GTA 6 MAP?",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got my hands on the new GTA 6 game and I'm blown away! What do you think about the new map? Should they add a new city? Let me know in the comments below! #GTA6Gaming #NewGTA6Map #GamingCommunity",
+        "title": "GTA 6 Free Roam Gameplay! #Shorts #GTA6",
+        "source_views": 2855133,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -147,7 +185,7 @@
       "priority": 82,
       "status": "FAILED",
       "metadata_json": {
-        "_consecutive_failures": 4
+        "_consecutive_failures": 5
       }
     },
     {
@@ -310,6 +348,25 @@
       }
     },
     {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "Kai Cenat Live",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=KiSG6rf_rf0",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "IS GTA 6'S STORY MODE REALISTIC?",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! Is the game's story mode finally realistic? Let me know in the comments below! And if you're watching this on Instagram, swipe up in my stories to share your thoughts with me!",
+        "title": "GTA 6 Extended Look Reaction! #Shorts #GTA6",
+        "source_views": 1620373,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
       "creator": "Camodo Gaming",
       "event_category": "5_STAR_POLICE",
@@ -412,6 +469,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:18:59.940111+00:00",
         "media_id": "18138439774658658"
+      }
+    },
+    {
+      "headline": "GTA 6: EXTENDED LOOK - LIVE REACTION & BREAKDOWN!",
+      "creator": "TGG",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=BTfzszKgRKc",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LEAKS: WHAT'S REAL?",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think? Is this the future of gaming? Share your thoughts in the comments below and let's get the debate started! #GamingCommunity #GTA6",
+        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "source_views": 2412812,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -535,6 +611,25 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00"
+      }
+    },
+    {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 TOO MUCH FOR ISPEED?",
+      "priority": 88,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think about the new gameplay? Share your thoughts in the comments below! DM me your reactions too!",
+        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "source_views": 1801463,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -848,6 +943,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18360458845168919"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "IS GTA 6 TOO GRAPHIC FOR HIM?",
+      "priority": 88,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Live Speedy's jaw drops as he reacts to the new GTA 6 trailer! Is it the most realistic game yet? Let me know in the comments below! Share your thoughts with me on DM!",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 2329399,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T19:45:35.344085+00:00",
+        "media_id": "18291203605289236"
       }
     },
     {
