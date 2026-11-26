@@ -84,14 +84,16 @@
       "section_range": "*00:03:10-00:04:15",
       "viral_hook": "TANK vs 6-STAR POLICE CHAOS ESCALATES",
       "priority": 76,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, what's happening?! Can a tank survive a 6-star police chase in GTA 6?! Share your thoughts in the comments below! DM me if you think you can do better! #GTA6Gaming #TankLife #GTA6Chase",
         "title": "GTA 6 TANK CHASE | PS5 Pro Gameplay #Shorts #GTA6",
         "source_views": 1427631,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T17:13:30.819781+00:00",
+        "media_id": "18121978403596736"
       }
     },
     {
