@@ -159,8 +159,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T02:54:59.524511+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-11-26T03:18:20.283753+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -537,8 +537,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T01:17:46.510231+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-11-26T03:21:16.091004+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -702,7 +702,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "KAI CENAT GETS DESTROYED IN GTA 6 😱🔥💥",
       "priority": 92,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Kai Cenat's crazy moment! 🤯 Speed's $1M challenge is getting REAL! 💸",
         "title": "GTA 6 Million Dollar Challenge #Shorts #GTA6",
@@ -711,7 +711,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T02:42:25.257076+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -752,8 +753,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T02:50:05.917539+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-11-26T03:12:31.548921+00:00",
+        "_consecutive_failures": 5
       }
     }
   ]
