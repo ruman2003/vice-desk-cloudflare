@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-26T09:02:16.907832+00:00",
+  "generated_at_utc": "2026-11-26T09:12:47.147607+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "PAUSED_MISSING_PERMISSIONS",
@@ -22,88 +22,7 @@
     "available": false
   },
   "youtube_niche": {
-    "available": true,
-    "own_channel": {
-      "available": false
-    },
-    "videos_analyzed": 10,
-    "recommended_short_duration_sec": 76,
-    "top_niche_creators": [
-      "IShowSpeed",
-      "Live Speedy and IShowSpeed",
-      "Speedy Boykins",
-      "Asmongold Clips",
-      "Unknown"
-    ],
-    "top_niche_titles": [
-      "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
-      "🔴PLAYING GTA 6 RIGHT NOW GET IN HERE!",
-      "iSHOWSPEED x GTA 6 | OFFICIAL TRAILER",
-      "iShowSpeed Plays GTA 6 *FULL GAME*",
-      "iShowSpeed THROWS A Guy Into A JET ENGINE In GTA 6 💀"
-    ],
-    "top_videos": [
-      {
-        "id": "qSyo5d-dVzA",
-        "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
-        "uploader": "IShowSpeed",
-        "views": 71217977,
-        "likes": 0,
-        "duration": 85542,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=qSyo5d-dVzA"
-      },
-      {
-        "id": "hwSg39yIBGU",
-        "title": "🔴PLAYING GTA 6 RIGHT NOW GET IN HERE!",
-        "uploader": "IShowSpeed",
-        "views": 38521708,
-        "likes": 0,
-        "duration": 85283,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=hwSg39yIBGU"
-      },
-      {
-        "id": "2BRL4ALMCyA",
-        "title": "iSHOWSPEED x GTA 6 | OFFICIAL TRAILER",
-        "uploader": "IShowSpeed",
-        "views": 4413807,
-        "likes": 0,
-        "duration": 67,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=2BRL4ALMCyA"
-      },
-      {
-        "id": "M2qGeO7OvHM",
-        "title": "iShowSpeed Plays GTA 6 *FULL GAME*",
-        "uploader": "Live Speedy and IShowSpeed",
-        "views": 929234,
-        "likes": 0,
-        "duration": 43119,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=M2qGeO7OvHM"
-      },
-      {
-        "id": "wk37BOlYPo0",
-        "title": "iShowSpeed THROWS A Guy Into A JET ENGINE In GTA 6 💀",
-        "uploader": "Speedy Boykins",
-        "views": 708529,
-        "likes": 0,
-        "duration": 73,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=wk37BOlYPo0"
-      },
-      {
-        "id": "YQsxP_YEFTQ",
-        "title": "GTA 6 just broke the entire internet..",
-        "uploader": "Asmongold Clips",
-        "views": 0,
-        "likes": 0,
-        "duration": 217,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=YQsxP_YEFTQ"
-      }
-    ]
+    "available": false
   },
   "evolution": {
     "clip_duration_target_sec": 48,
@@ -112,22 +31,10 @@
     "zoom_factor": 1.15,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "youtube_niche_learning_while_ig_paused",
-    "applied_mutations": {
-      "learned_search_queries": [
-        "IShowSpeed GTA 6 gameplay reaction",
-        "Live Speedy and IShowSpeed GTA 6 gameplay reaction",
-        "Speedy Boykins GTA 6 gameplay reaction"
-      ]
-    },
-    "suggested_search_queries": [
-      "IShowSpeed GTA 6 gameplay reaction",
-      "Live Speedy and IShowSpeed GTA 6 gameplay reaction",
-      "Speedy Boykins GTA 6 gameplay reaction"
-    ],
+    "last_mutation_reason": "platform_paused_health_report",
+    "applied_mutations": {},
+    "suggested_search_queries": [],
     "learned_hashtags": []
   },
-  "lessons": [
-    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=IShowSpeed, Live Speedy and IShowSpeed, Speedy Boykins, avg short length=76s."
-  ]
+  "lessons": []
 }
