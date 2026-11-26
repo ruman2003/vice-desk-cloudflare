@@ -105,14 +105,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "6 STARS OR GAME OVER!",
       "priority": 76,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just got PULLED INTO a 6-star chase in GTA 6... what's the craziest thing that's happened to you in the game? DM me your wildest GTA moments! #GTA6 #Gaming",
         "title": "GTA 6 6 STAR CHALLENGE! #Shorts #GTA6",
         "source_views": 1179093,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T22:42:27.652911+00:00",
+        "media_id": "18081002522568057"
       }
     },
     {
@@ -579,25 +581,6 @@
       }
     },
     {
-      "headline": "I Stole The RAREST FERRARI in GTA 6",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=BgIISP2mi3o",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "I GOT THE RAREST FERRARI EVER!",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just stole the rarest Ferrari in GTA 6 and I'm SHAKING!!! Who else thinks this is the sickest car in the game? Share your thoughts in the comments below! @MythPlays",
-        "title": "GTA 6 RAREST FERRARI STEAL! #Shorts #GTA6",
-        "source_views": 2184995,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "IShowSpeed & Kai Cenat Race To $1 Million Live In GTA 6",
       "creator": "IShowSpeed",
       "event_category": "SPEED_KAI_LIVE_MILLION",
@@ -697,25 +680,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00"
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 TOO OVERHYPED?",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "GTA 6 Extended Look REACTION! What do you guys think about the new features? DM me your thoughts! I wanna know if you're hyped or not #GTA6 #GamingReactions #IShowSpeed",
-        "title": "ISHOWSPEED REACTS TO GTA 6!",
-        "source_views": 1801466,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -1028,27 +992,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
-        "media_id": "18021644048956323"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "IS GTA 6 LOST IN TRANSLATION?",
-      "priority": 88,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the #GTA6 trailer and I'm SHOOK. What do you guys think about the new gameplay? DM me your thoughts and let's get the debate going! #Gaming #GTA6",
-        "title": "GTA 6 Official Trailer REACTION! #Shorts #GTA6",
-        "source_views": 2330762,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T22:13:16.951330+00:00",
         "media_id": "17880648876634440"
       }
     },
