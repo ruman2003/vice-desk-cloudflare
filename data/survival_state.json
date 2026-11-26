@@ -1,22 +1,22 @@
 {
   "generation": 1,
-  "credits": 498.95,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-26T20:12:26.787403+00:00",
+  "last_checkpoint_utc": "2026-11-26T20:42:39.919116+00:00",
   "last_metrics": {
-    "followers": 1,
-    "total_views": 68,
-    "total_likes": 1,
+    "followers": 2,
+    "total_views": 385,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
-    "followers": 0,
-    "views": 0,
+    "followers": 1,
+    "views": 317,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17936176140155506",
-    "creator": "SpeedUniverse",
-    "topic": "Just watched iShowSpeed's crazy reaction to GTA 6! What do you think a",
-    "timestamp": "2026-11-26T16:19:28+0000",
-    "views": 43,
-    "reach": 35,
-    "likes": 1,
+    "id": "18022579691740108",
+    "creator": "Live Speedy and IShowSpeed",
+    "topic": "Just watched iShowSpeed's insane GTA 6 gameplay and I'm still reeling ",
+    "timestamp": "2026-11-26T18:49:35+0000",
+    "views": 151,
+    "reach": 113,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 11.45,
-    "score": 21.32
+    "avg_watch_time_sec": 14.65,
+    "score": 29.53
   },
   "worst_reel_pattern": {
-    "id": "18117631115172208",
-    "creator": "CarryisLive",
-    "topic": "Just witnessed the most insane police chase in GTA 6! I thought for su",
-    "timestamp": "2026-11-26T18:18:50+0000",
+    "id": "18408290728201480",
+    "creator": "NextGenPlayz",
+    "topic": "OMG, I just got a 6 star wanted level in Vice City! What's the most ep",
+    "timestamp": "2026-11-26T20:20:46+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-11-26T18:42:32.616336+00:00"
+  "last_insights_fetch_utc": "2026-11-26T20:42:36.072054+00:00"
 }

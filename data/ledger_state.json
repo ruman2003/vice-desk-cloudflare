@@ -43,6 +43,25 @@
       }
     },
     {
+      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "WHAT JUST HAPPENED IN VICE CITY?",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed something CRAZY in Vice City! Share your theories in the comments below! Is this a hint at the main storyline? Let's discuss!",
+        "title": "GTA 6 FREE ROAM REACTION! #Shorts #GTA6",
+        "source_views": 2856604,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "50 INSANE Details In GTA 6",
       "creator": "T5G",
       "event_category": "VEHICLE_PHYSICS",
@@ -166,9 +185,10 @@
       "section_range": "*03:30:00-03:31:10",
       "viral_hook": "STEALING A BILLIONAIRE YACHT IN GTA 6 🛥️💨",
       "priority": 82,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -223,6 +243,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:26:03.531810+00:00",
         "media_id": "18163488931504801"
+      }
+    },
+    {
+      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "KABHI KABHI GTA 6 KA SECRET?",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Bhaiyon, ye to thoda sa surprise hai! GTA 6 ka supercar aur full map dekho. Kya aapke paas koi predict hai? Share karein apne guess aur comment mein debate karein! #GTA6 #GamingNews #Mythpat",
+        "title": "#GTA6 #Shorts",
+        "source_views": 3778549,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -394,6 +433,27 @@
       }
     },
     {
+      "headline": "GTA 6 just broke the entire internet..",
+      "creator": "Asmongold Clips and Asmongold TV  ",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=YQsxP_YEFTQ",
+      "stream_timestamp_offset": "00:01:12",
+      "section_range": "*00:01:12-00:02:17",
+      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
+      "priority": 84,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "I'm SHOOK! Just got done watching the new GTA 6 trailer and I'm still trying to process everything. What did you guys think?! Should I be hyped or what?! #GTA6Reveal #GamingCommunity #AsmongoldReact",
+        "title": "GTA 6 BREAKS THE INTERNET #Shorts #GTA6",
+        "source_views": 4482180,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T20:43:06.907091+00:00",
+        "media_id": "18107396813020519"
+      }
+    },
+    {
       "headline": "GTA 6 – CRAZY 5-Star Police Chase & Rampage at Vice Ocean Beach!",
       "creator": "Champs Network",
       "event_category": "5_STAR_POLICE",
@@ -476,6 +536,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T12:49:41.714201+00:00",
         "media_id": "18100517294234266"
+      }
+    },
+    {
+      "headline": "I Stole The RAREST FERRARI in GTA 6",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=BgIISP2mi3o",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS THIS FERRARI LEGIT?",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just stole the rarest Ferrari in GTA 6 and I'm SHOOK! What's the rarest car you've ever driven in a game? Share with me in the comments below!",
+        "title": "GTA 6 RAREST Ferrari STOLEN! #Shorts #GTA6",
+        "source_views": 2181777,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -578,6 +657,26 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00"
+      }
+    },
+    {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LEAKED, BUT WAIT...",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the extended look at GTA 6 and I'm SHOOK! What do you guys think about the new features? DM me your thoughts and let's get the debate going! #Gaming #GTA6Reveal #IShowSpeedReact",
+        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
+        "source_views": 1801466,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T20:43:06.904570+00:00"
       }
     },
     {
@@ -933,6 +1032,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
         "media_id": "17936176140155506"
+      }
+    },
+    {
+      "headline": "iShowSpeed's First Time Playing GTA 6!",
+      "creator": "SpeedUniverse",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS ISHOWSPEED LOOTING ALREADY?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed's reaction to GTA 6 and I'm SHOOK! What's your take on the new game? Share your thoughts in the comments below!",
+        "title": "GTA 6 FIRST PLAY! #Shorts #GTA6",
+        "source_views": 2013225,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T20:43:06.444438+00:00"
       }
     },
     {
