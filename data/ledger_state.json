@@ -22,6 +22,25 @@
       }
     },
     {
+      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "WHAT'S IN THE NEW GTA 6 MAP?",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just spent an hour exploring the new GTA 6 map and I'm SHOOK! What do you guys think about the new layout? Share your thoughts in the comments below! #GTA6Reveal #GamingCommunity",
+        "title": "GTA 6 Free Roam Gameplay! #Shorts #GTA6",
+        "source_views": 2849836,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "50 INSANE Details In GTA 6",
       "creator": "T5G",
       "event_category": "VEHICLE_PHYSICS",
@@ -76,6 +95,25 @@
       }
     },
     {
+      "headline": "Can a TANK Survive a 6-STAR Police Chase in GTA 6? | PS5 Pro Gameplay",
+      "creator": "GameV",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=-UuHA1h-Cf8",
+      "stream_timestamp_offset": "00:03:10",
+      "section_range": "*00:03:10-00:04:15",
+      "viral_hook": "TANK vs 6-STAR POLICE CHAOS ESCALATES",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, what's happening?! Can a tank survive a 6-star police chase in GTA 6?! Share your thoughts in the comments below! DM me if you think you can do better! #GTA6Gaming #TankLife #GTA6Chase",
+        "title": "GTA 6 TANK CHASE | PS5 Pro Gameplay #Shorts #GTA6",
+        "source_views": 1427631,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "CarryMinati Robs Gun Store In GTA 6 - Clerk Reacts Realistically",
       "creator": "CarryisLive",
       "event_category": "STORE_ROBBERY",
@@ -126,7 +164,7 @@
       "priority": 82,
       "status": "FAILED",
       "metadata_json": {
-        "_consecutive_failures": 2
+        "_consecutive_failures": 3
       }
     },
     {
@@ -265,6 +303,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T13:42:38.998633+00:00",
         "media_id": "18095919365287244"
+      }
+    },
+    {
+      "headline": "GTA 6 WTF and Funny Moments! #1",
+      "creator": "Zynxize",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=IO9NlaC1yGw",
+      "stream_timestamp_offset": "00:03:48",
+      "section_range": "*00:03:48-00:04:53",
+      "viral_hook": "GTA 6 LEAKED?! WHAT'S NEXT?",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, just saw the craziest thing in GTA 6! What's your take on this? Share your thoughts in the comments below! And btw, what's the best GTA game so far? Let me know in the DMs!",
+        "title": "GTA 6 Funny Moments! #1 #Shorts #GTA6",
+        "source_views": 1282935,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -431,6 +488,25 @@
       "status": "PUBLISHED",
       "metadata_json": {
         "media_id": "18086755583734711"
+      }
+    },
+    {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:08:50",
+      "section_range": "*00:08:50-00:09:55",
+      "viral_hook": "IS GTA 6 LIVING UP TO HYPE?",
+      "priority": 88,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think? DM me your thoughts and let's get the debate going! #GTA6Reactions #GamingCommunity",
+        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "source_views": 1801393,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -705,6 +781,27 @@
       }
     },
     {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "IS GTA 6 TOO GRAPHIC FOR TV?",
+      "priority": 88,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK. What do you guys think? Is this too graphic for TV? Let me know in the comments below! Share your thoughts with me on DM!",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 2326936,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
+        "media_id": "18121844441098827"
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To GTA 6's SAD ENDING 💔 (CRIES)",
       "creator": "Speedy Boykins",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -723,6 +820,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T10:42:51.823540+00:00",
         "media_id": "17892132381652982"
+      }
+    },
+    {
+      "headline": "iShowSpeed's First Time Playing GTA 6!",
+      "creator": "SpeedUniverse",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS ISHOWSPEED CRASHING GTA 6?",
+      "priority": 88,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed's crazy reaction to GTA 6! What do you think about the new game? Should we expect more crashes like this? Share your thoughts in the comments below! #GTA6 #GamingCommunity #iShowSpeed",
+        "title": "iShowSpeed's GTA 6 First Impression! #Shorts #GTA6",
+        "source_views": 2001128,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
