@@ -753,8 +753,8 @@
       "stream_timestamp_offset": "00:20:00",
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "KAI CENAT GETS DESTROYED IN GTA 6 😱🔥💥",
-      "priority": 96,
-      "status": "SCHEDULED",
+      "priority": 100,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Kai Cenat's crazy moment! 🤯 Speed's $1M challenge is getting REAL! 💸",
         "title": "GTA 6 Million Dollar Challenge #Shorts #GTA6",
@@ -762,7 +762,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T02:42:25.257076+00:00"
+        "_processing_started_at": "2026-11-26T09:47:25.266929+00:00",
+        "media_id": "18084586898356404"
       }
     },
     {
@@ -794,7 +795,7 @@
       "stream_timestamp_offset": "00:10:00",
       "section_range": "*00:10:00-00:11:05",
       "viral_hook": "ISHOWSPEED GTA 6 CRASHES IN 10 MINUTES 😱😂",
-      "priority": 96,
+      "priority": 100,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "GTA 6 is CRAZY! Speed crashes in 10 minutes! Don't miss this epic fail! #GTA6 #Gaming #GTA6Gameplay #GTA6Leaks #GTA6News #GTA6Release #GTA6Game #GTA6Gaming #GTA6Update #GTA6NewGame",
