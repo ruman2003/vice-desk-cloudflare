@@ -170,15 +170,17 @@
       "stream_timestamp_offset": "LIVE",
       "section_range": "LIVE:65",
       "viral_hook": "IS HE REALLY GETTING AWAY?",
-      "priority": 86,
-      "status": "SCHEDULED",
+      "priority": 89,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just witnessed the most insane police chase in GTA 6! I thought for sure he was a goner but somehow he managed to escape. What's your take on this crazy gameplay? Share your thoughts in the comments below!",
         "title": "GTA 6: Police Chase Fail! #Shorts #GTA6",
         "source_views": 0,
         "is_live": true,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T18:12:20.636763+00:00",
+        "media_id": "18117631115172208"
       }
     },
     {
@@ -429,25 +431,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T12:49:41.714201+00:00",
         "media_id": "18100517294234266"
-      }
-    },
-    {
-      "headline": "I Stole The RAREST FERRARI in GTA 6",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=BgIISP2mi3o",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS THIS FERRARI WORTH IT?",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just stole the rarest Ferrari in GTA 6 and I'm SHOOK! Can it beat the Bugatti? Let me know in the comments below!",
-        "title": "RAREST Ferrari in GTA6! #Shorts #GTA6",
-        "source_views": 2162192,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -824,25 +807,6 @@
       }
     },
     {
-      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS VICE CITY LOST FOREVER?",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Maine to nahi suna tha yeh Vice City kya hai! Share karo apne doston ko kya aapne dekha hai? #GamingInHindi #GTA6Reveal",
-        "title": "GTA 6 LIVE #Shorts #GTA6",
-        "source_views": 19003268,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
       "creator": "Live Speedy and IShowSpeed",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -879,27 +843,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
-        "media_id": "18121844441098827"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "IS GTA 6 WORTH THE HYPE?",
-      "priority": 88,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "just watched the new GTA 6 trailer and I'm SHOOK! what do you guys think? is this the game we've been waiting for? share your thoughts in the comments below!",
-        "title": "GTA 6 REACTION! #Shorts #GTA6",
-        "source_views": 2328171,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T17:45:46.063959+00:00",
         "media_id": "18360458845168919"
       }
     },
