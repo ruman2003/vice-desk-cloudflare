@@ -584,7 +584,7 @@
       "section_range": "*00:01:04-00:02:09",
       "viral_hook": "PLAYZ GTA 6 RELEASE DATE REVEALED 🤯🔥💥😱",
       "priority": 84,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Streamers lost it! 🤯 Playz finally spilled the beans on GTA 6's release date! 😂 Who's ready to dive back into Liberty City? #GTA6 #Gaming #NewGameAlert #GTA6ReleaseDate #GamingCommunity #GTA6News #GTA6Gameplay #GTA6Leaks #GTA6Reveal",
         "title": "GTA 6 Release Date REACTION #Shorts #GTA6",
@@ -592,7 +592,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T05:45:01.051148+00:00"
+        "_processing_started_at": "2026-11-26T11:22:29.021437+00:00",
+        "media_id": "18111745787259429"
       }
     },
     {
