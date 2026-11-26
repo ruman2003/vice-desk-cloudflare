@@ -150,15 +150,17 @@
       "stream_timestamp_offset": "00:30:00",
       "section_range": "*00:30:00-00:31:05",
       "viral_hook": "MYTHPAT GTA 6 MAP LEAKED KAB HOGA 🔥🤯",
-      "priority": 80,
-      "status": "SCHEDULED",
+      "priority": 90,
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Mythpat ka GTA 6 me supercars dekhega, full map explore karega! Kab tak wait karte hain? #GTA6 #Gaming #Mythpat #GTA6Leaks #GTA6News #GTA6Gameplay #GTA6Supercars #GTA6Map #GTA6Live #GTA6Reveal",
         "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
         "source_views": 3748688,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T01:12:40.033995+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -293,25 +295,6 @@
         "_processing_started_at": "2026-11-26T00:23:01.362669+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "I Stole The RAREST FERRARI in GTA 6",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=BgIISP2mi3o",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "MYTHPAT STEALS RAREST FERRARI EVER 💥😱🔥",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Mythpat's got the rarest Ferrari in GTA 6! 🚗💥 He stole it and now he's living his best life! 😂🔥 Watch till the end for the crazy moment! 😲 #GTA6 #Gaming #Ferrari #RarestCar #GTA6Heist #GTA6News #GTA6Leaks #GTA6Gameplay #GTA6Viral",
-        "title": "GTA 6 Rarest Ferrari Heist! #Shorts #GTA6",
-        "source_views": 2047366,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -546,14 +529,16 @@
       "section_range": "*00:01:04-00:02:09",
       "viral_hook": "PLAYZ GTA 6 RELEASE DATE REVEALED 🤯🔥💥😱",
       "priority": 84,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Streamers lost it! 🤯 Playz finally spilled the beans on GTA 6's release date! 😂 Who's ready to dive back into Liberty City? #GTA6 #Gaming #NewGameAlert #GTA6ReleaseDate #GamingCommunity #GTA6News #GTA6Gameplay #GTA6Leaks #GTA6Reveal",
         "title": "GTA 6 Release Date REACTION #Shorts #GTA6",
         "source_views": 1744381,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T01:17:46.510231+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -644,25 +629,6 @@
       }
     },
     {
-      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "MYTHPAT KA GTA 6 AAYA HAI 😱🔥",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Vice City me aaya! Mythpat ka GTA 6 live stream! 😲 Kaunsa gameplay dekhainge?",
-        "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
-        "source_views": 18960013,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "iShowSpeed Reacts To GTA 6's SAD ENDING 💔 (CRIES)",
       "creator": "Speedy Boykins",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -744,8 +710,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T00:57:24.530906+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-11-26T01:20:26.023550+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
