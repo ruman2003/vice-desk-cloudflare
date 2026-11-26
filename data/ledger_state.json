@@ -213,14 +213,16 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6'S DRIVING BETTER?",
       "priority": 68,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just tried out GTA 6's driving mechanics and I'm still not sure if it's better than GTA 5! What do you guys think? Share your thoughts in the comments below! #GamingCommunity #GTA6",
         "title": "GTA 6 Driving Mechanics REVEALED! #Shorts #GTA6",
         "source_views": 799440,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T19:12:26.000270+00:00",
+        "media_id": "17982294239917431"
       }
     },
     {
