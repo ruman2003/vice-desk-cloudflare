@@ -10,7 +10,7 @@
   "caption_tone": "duo_share_banter",
   "creator_boosts": {
     "CarryisLive": 3,
-    "IShowSpeed": 4,
+    "IShowSpeed": 6,
     "Mythpat": 10,
     "Destin": 2,
     "Kreek": -1,
@@ -21,9 +21,11 @@
     "Typical Gamer": -5,
     "T5G": 1,
     "LazarBeam": -1,
-    "Unknown Streamer": -2
+    "Unknown Streamer": -2,
+    "Skiff": -1
   },
   "winning_hooks": [
+    "GTA 6 is CRAZY! Speed crashes in 10 minutes! Don't miss this epic fail",
     "You won't believe the new GTA 6 features! From insane stunts to game-c",
     "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai!",
     "IShowSpeed went completely feral breaking down every high-speed boat c",
@@ -46,22 +48,8 @@
   ],
   "learned_hashtags": [],
   "preferred_posting_hours_utc": [],
-  "last_mutation_reason": "boost_T5G",
+  "last_mutation_reason": "boost_IShowSpeed",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-26T01:42:31.625828+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-26T02:12:28.050749+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -196,6 +184,11 @@
     {
       "timestamp_utc": "2026-11-26T09:26:03.496742+00:00",
       "reason": "boost_T5G",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-11-26T11:42:35.290481+00:00",
+      "reason": "boost_IShowSpeed",
       "changed": {}
     }
   ]

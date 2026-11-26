@@ -116,6 +116,20 @@
       }
     },
     {
+      "headline": "Dattrax Steals Multimillion Dollar Yacht & Escapes On Jet Ski",
+      "creator": "Dattrax Plays",
+      "event_category": "YACHT_HEIST",
+      "stream_url": "https://www.youtube.com/watch?v=isL0EoUff1A",
+      "stream_timestamp_offset": "03:30:00",
+      "section_range": "*03:30:00-03:31:10",
+      "viral_hook": "STEALING A BILLIONAIRE YACHT IN GTA 6 🛥️💨",
+      "priority": 83,
+      "status": "FAILED",
+      "metadata_json": {
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "Destin Witnesses Tropical Hurricane & Volumetric Rain Storm In GTA 6",
       "creator": "Destin",
       "event_category": "HURRICANE_WEATHER",
@@ -281,7 +295,7 @@
       "section_range": "*00:02:54-00:03:59",
       "viral_hook": "GTA 6 POLICE CHASE GOES INSANE 🚨💥🔥",
       "priority": 82,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "You won't believe what just happened in GTA 6! 🤯 The police chase got out of control and now it's a full-blown RAMPAGE! 😲 Watch till the end to see the CRAZY moment! 🤯",
         "title": "GTA6 Vice Ocean Beach CHAOS! #Shorts #GTA6",
@@ -289,7 +303,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T00:19:13.022810+00:00"
+        "_processing_started_at": "2026-11-26T12:00:45.225021+00:00",
+        "media_id": "18112072352263043"
       }
     },
     {
