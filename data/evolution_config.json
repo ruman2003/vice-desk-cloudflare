@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 42,
-  "hook_style_preset": "neon_green",
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.18,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hot_take_debate",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 2,
     "IShowSpeed": 6,
@@ -53,7 +53,7 @@
   "learned_search_queries": [
     "IShowSpeed GTA 6 gameplay reaction",
     "Live Speedy GTA 6 gameplay reaction",
-    "SpeedUniverse GTA 6 gameplay reaction"
+    "Live Speedy and IShowSpeed GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -64,22 +64,8 @@
     "#gta"
   ],
   "preferred_posting_hours_utc": [],
-  "last_mutation_reason": "boost_Live Speedy and IShowSpeed",
+  "last_mutation_reason": "rotate_hook_preset_and_tone",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-26T05:08:31.028321+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-26T05:42:37.214527+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -179,6 +165,20 @@
       "timestamp_utc": "2026-11-26T20:42:40.832947+00:00",
       "reason": "boost_Live Speedy and IShowSpeed",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-11-26T21:42:37.002243+00:00",
+      "reason": "rotate_hook_preset_and_tone",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_green",
+          "to": "viral_gold"
+        },
+        "caption_tone": {
+          "from": "hot_take_debate",
+          "to": "hinglish_story_curiosity"
+        }
+      }
     }
   ]
 }
