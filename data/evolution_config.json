@@ -38,22 +38,15 @@
     "in ycd",
     "clipped by vicedesk"
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "learned_search_queries": [
+    "IShowSpeed GTA 6 gameplay reaction",
+    "Live Speedy and IShowSpeed GTA 6 gameplay reaction",
+    "Speedy Boykins GTA 6 gameplay reaction"
+  ],
+  "learned_hashtags": [],
+  "preferred_posting_hours_utc": [],
+  "last_mutation_reason": "youtube_niche_learning_while_ig_paused",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-26T00:42:31.206852+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-26T01:12:40.004047+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -207,6 +200,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-26T09:02:16.905709+00:00",
+      "reason": "youtube_niche_learning_while_ig_paused",
+      "changed": {}
     }
   ]
 }
