@@ -1,12 +1,12 @@
 {
-  "status": "HEALTHY",
-  "consecutive_pauses": 0,
-  "last_checked_utc": null,
+  "status": "PAUSED_META_BLOCKED",
+  "consecutive_pauses": 1,
+  "last_checked_utc": "2026-11-26T07:30:14.029330+00:00",
   "last_published_utc": null,
-  "next_probe_utc": null,
-  "error_code": null,
-  "error_subcode": null,
-  "fbtrace_id": null,
-  "last_error": null,
-  "recovery_hint": null
+  "next_probe_utc": "2026-11-26T08:30:14.029330+00:00",
+  "error_code": 200,
+  "error_subcode": 5258005,
+  "fbtrace_id": "Ahs2tl3IdjFeFeh58QHngxT",
+  "last_error": "Meta Authentication Rejected: API access blocked (subcode 5258005).",
+  "recovery_hint": "Open Meta Developer App Dashboard / Business Support Home or rotate INSTAGRAM_ACCESS_TOKEN / INSTAGRAM_ACCESS_TOKEN_BACKUP."
 }
