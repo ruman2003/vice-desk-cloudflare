@@ -530,14 +530,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS GTA 6'S WORLD REALISTIC?",
       "priority": 76,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just busted 50 extreme myths in GTA 6 and I'm SHOOK! DM me if you think I'm right or wrong! What's your take on GTA 6's world being realistic? #GamingDebates #GTA6",
         "title": "GTA 6 Myth Busting #Shorts #GTA6",
         "source_views": 1920700,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T23:12:37.245965+00:00",
+        "media_id": "18122421746600211"
       }
     },
     {

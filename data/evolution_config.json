@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 42,
+  "clip_duration_target_sec": 36,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
-  "zoom_factor": 1.18,
+  "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hinglish_story_curiosity",
@@ -29,17 +29,19 @@
     "Live Speedy": -1,
     "SpeedUniverse": 2,
     "Live Speedy and IShowSpeed": 2,
-    "NextGenPlayz": -1
+    "NextGenPlayz": -1,
+    "Shirrako": 2,
+    "Caylus": -1
   },
   "winning_hooks": [
+    "OMG, did Jason just break up with Lucia?! I'm SHOOK! What's your take",
     "Just watched iShowSpeed's insane GTA 6 gameplay and I'm still reeling",
     "Just watched iShowSpeed's crazy reaction to GTA 6! What do you think a",
     "You won't believe what I just found in GTA 6! 🤯 The game is literally",
     "INSANE moment in Vice City! Live reaction to GTA 6 gameplay! 😱 What's",
     "GTA 6 is CRAZY! Speed crashes in 10 minutes! Don't miss this epic fail",
     "You won't believe the new GTA 6 features! From insane stunts to game-c",
-    "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai!",
-    "IShowSpeed went completely feral breaking down every high-speed boat c"
+    "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai!"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -64,22 +66,8 @@
     "#gta"
   ],
   "preferred_posting_hours_utc": [],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "low_watch_3.71s->tighter_pacing, boost_Shirrako",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-26T05:42:37.214527+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-26T06:12:27.554683+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -177,6 +165,20 @@
         "caption_tone": {
           "from": "hot_take_debate",
           "to": "hinglish_story_curiosity"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-11-26T23:12:37.233816+00:00",
+      "reason": "low_watch_3.71s->tighter_pacing, boost_Shirrako",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 42,
+          "to": 36
+        },
+        "zoom_factor": {
+          "from": 1.18,
+          "to": 1.21
         }
       }
     }
