@@ -581,7 +581,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "LIVE STREAMER STEALS 1 MILLION DOLLAR CAR 🚨💥😱",
       "priority": 80,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Stealing a $1 million supercar in broad daylight! 😲 What's the plan, Live Insaan? 🤔 Missions Masti is taking it to the next level!",
         "title": "GTA 6 Day 3: Supercar Heist! #Shorts #GTA6",
@@ -589,7 +589,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T06:44:33.416904+00:00"
+        "_processing_started_at": "2026-11-26T13:12:40.568478+00:00",
+        "media_id": "18137633686668549"
       }
     },
     {
