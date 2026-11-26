@@ -362,4 +362,4 @@ def test_grok_client_and_pool_route_gsk_keys_to_groq(monkeypatch):
     assert "WAIT FOR THIS" in out
     assert captured["url"] == "https://api.groq.com/openai/v1/chat/completions"
     assert captured["auth"] == "Bearer gsk_test_secret_123"
-    assert captured["body"]["model"] == "llama-3.3-70b-versatile"
+    assert captured["body"]["model"] == "openai/gpt-oss-120b"

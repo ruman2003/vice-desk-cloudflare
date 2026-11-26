@@ -136,12 +136,16 @@ jobs:
           R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
           R2_PUBLIC_DOMAIN: ${{ secrets.R2_PUBLIC_DOMAIN }}
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_ACCESS_TOKEN_BACKUP: ${{ secrets.INSTAGRAM_ACCESS_TOKEN_BACKUP }}
           INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID || '17841467596649798' }}
+          INSTAGRAM_ACCOUNT_ID_BACKUP: ${{ secrets.INSTAGRAM_ACCOUNT_ID_BACKUP }}
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
           GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
         run: |
           COUNT=${{ inputs.reels_count || '1' }}
-          python scripts/run_autonomous_cycle.py --count "$COUNT"
+          MIN_INT=0
+          if [ "${{ github.event_name }}" = "schedule" ]; then MIN_INT=20; fi
+          python scripts/run_autonomous_cycle.py --count "$COUNT" --min-interval-minutes "$MIN_INT"
 
       - name: Clean Temporary Media & Persist Updated Ledger
         if: always()
@@ -149,7 +153,7 @@ jobs:
           rm -rf data/media/ingest/* data/rendered/*.mp4 data/rendered/*.ass data/temp/* data/warp/* data/youtube_cookies.txt /tmp/youtube_cookies.txt /tmp/wireproxy.log || true
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ledger_state.json data/survival_state.json data/evolution_config.json || true
+          git add data/ledger_state.json data/survival_state.json data/evolution_config.json data/publish_health.json || true
           if git diff --staged --quiet; then
             echo "No ledger state changes to commit."
           else

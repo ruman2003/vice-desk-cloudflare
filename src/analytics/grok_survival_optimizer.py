@@ -287,9 +287,9 @@ def _build_media_creator_map(ledger_path: Optional[Path] = None) -> Dict[str, st
 
 
 GROQ_CHAT_MODELS = [
-    "llama-3.3-70b-versatile",
     "openai/gpt-oss-120b",
     "llama-3.1-8b-instant",
+    "llama-3.3-70b-versatile",
 ]
 
 
@@ -301,12 +301,14 @@ class GrokClient:
     """
 
     def __init__(self, api_key: Optional[str] = None, base_url: Optional[str] = None):
-        raw_key = (
-            api_key
-            or os.environ.get("XAI_API_KEY", "")
-            or os.environ.get("GROK_API_KEY", "")
-            or os.environ.get("GROQ_API_KEY", "")
-        )
+        if api_key is not None:
+            raw_key = api_key
+        else:
+            raw_key = (
+                os.environ.get("XAI_API_KEY", "")
+                or os.environ.get("GROK_API_KEY", "")
+                or os.environ.get("GROQ_API_KEY", "")
+            )
         # Strip accidental whitespace or pasted quotes around secret values
         self.api_key = str(raw_key).strip().strip('"').strip("'").strip()
         self.is_groq = self.api_key.startswith("gsk_")
@@ -408,45 +410,59 @@ class InstagramInsightsCollector:
     def collect(
         self,
         ig_publisher: Any,
-        media_limit: int = 15,
+        media_limit: int = 5,
         ledger_path: Optional[Path] = None,
     ) -> Dict[str, Any]:
-        """Collects live account & recent Reels engagement + v21 retention metrics."""
+        """
+        Collects live account & recent Reels engagement + v21 retention metrics cleanly.
+        Caps per-cycle `/insights` calls and aborts immediately on Meta blocks/rate-limits
+        so insights collection NEVER triggers spam locks or overwrites metrics with zeros.
+        """
+        unavailable = {
+            "available": False,
+            "followers": 0,
+            "total_views": 0,
+            "total_likes": 0,
+            "total_comments": 0,
+            "total_shares": 0,
+            "total_saves": 0,
+            "avg_watch_time_sec": 0.0,
+            "creator_scores": {},
+            "top_reel": None,
+            "worst_reel": None,
+            "scored_reels": [],
+        }
         if not ig_publisher or getattr(ig_publisher, "dry_run", True) or not getattr(ig_publisher, "access_token", None):
-            return {
-                "available": False,
-                "followers": 0,
-                "total_views": 0,
-                "total_likes": 0,
-                "total_comments": 0,
-                "total_shares": 0,
-                "total_saves": 0,
-                "avg_watch_time_sec": 0.0,
-                "creator_scores": {},
-                "top_reel": None,
-                "worst_reel": None,
-                "scored_reels": [],
-            }
+            return unavailable
 
         token = ig_publisher.access_token
         account_id = ig_publisher.account_id
         base_url = getattr(ig_publisher, "base_url", "https://graph.facebook.com/v19.0")
         media_creator_map = _build_media_creator_map(ledger_path)
 
-        followers = 0
+        followers: Optional[int] = None
+        api_blocked = False
         try:
             acc_data = self._fetch_json(
                 f"{base_url}/{account_id}?fields=followers_count,media_count&access_token={token}"
             )
             followers = int(acc_data.get("followers_count") or 0)
+        except urllib.error.HTTPError as he:
+            err_body = he.read().decode("utf-8", errors="ignore")
+            logger.warning("[INSIGHTS] Account query HTTP %s: %s", he.code, err_body[:160])
+            if any(tok in err_body for tok in ("5258005", "API access blocked", '"code":190', '"code":4', '"code":17')):
+                return unavailable
         except Exception as exc:
             logger.debug("[INSIGHTS] Account followers query note: %s", exc)
 
         reels = []
         try:
-            reels = ig_publisher.get_recent_reels(limit=media_limit) or []
+            reels = ig_publisher.get_recent_reels(limit=max(1, min(8, media_limit))) or []
         except Exception as exc:
             logger.debug("[INSIGHTS] Recent reels fetch note: %s", exc)
+
+        if followers is None and not reels:
+            return unavailable
 
         total_views = 0
         total_likes = 0
@@ -467,13 +483,11 @@ class InstagramInsightsCollector:
             saves = 0
             avg_watch_sec = 0.0
 
-            # Query media insights across v21 Reels metrics (including watch time in ms) with safe fallbacks
-            if mid:
+            # Query at most 2 lightweight batches per reel; stop on first Meta block/rate limit
+            if mid and not api_blocked:
                 metric_batches = (
-                    "views,reach,saved,shares,ig_reels_avg_watch_time,ig_reels_video_view_total_time",
-                    "views,reach,saved,shares",
+                    "views,reach,saved,shares,ig_reels_avg_watch_time",
                     "reach,saved,shares",
-                    "plays",
                 )
                 for metric_list in metric_batches:
                     try:
@@ -494,9 +508,13 @@ class InstagramInsightsCollector:
                             elif name == "saved":
                                 saves = max(saves, int(raw_val))
                             elif name == "ig_reels_avg_watch_time":
-                                # Graph API v21 reports ig_reels_avg_watch_time in milliseconds
                                 avg_watch_sec = max(avg_watch_sec, round(float(raw_val) / 1000.0, 2))
                         if views > 0 or reach > 0 or shares > 0 or saves > 0 or avg_watch_sec > 0:
+                            break
+                    except urllib.error.HTTPError as he:
+                        err_body = he.read().decode("utf-8", errors="ignore")
+                        if any(tok in err_body for tok in ("5258005", "API access blocked", '"code":190', '"code":4', '"code":17')):
+                            api_blocked = True
                             break
                     except Exception:
                         continue
@@ -907,11 +925,22 @@ class GrokSurvivalGrowthAdvisor:
             reasons.append(f"strong_watch_{avg_watch}s->allow_payoff")
 
         if state.get("tier") in ("HUNGRY", "CRITICAL", "REBORN_MUTATION") or int(metrics.get("total_views") or 0) == 0:
-            next_preset = HOOK_PRESETS[(HOOK_PRESETS.index(cur["hook_style_preset"]) + 1) % len(HOOK_PRESETS)]
-            next_tone = CAPTION_TONES[(CAPTION_TONES.index(cur["caption_tone"]) + 1) % len(CAPTION_TONES)]
-            mutations["hook_style_preset"] = next_preset
-            mutations["caption_tone"] = next_tone
-            reasons.append("rotate_hook_preset_and_tone")
+            # Enforce at least 3h cooldown between blind preset/tone rotations unless forced by low watch
+            rotate_allowed = True
+            hist = cur.get("adaptation_history") or []
+            if hist:
+                try:
+                    last_rot = datetime.fromisoformat(str(hist[-1].get("timestamp_utc", "")).replace("Z", "+00:00"))
+                    if (datetime.now(timezone.utc) - last_rot).total_seconds() < 10800 and hist[-1].get("changed"):
+                        rotate_allowed = False
+                except Exception:
+                    pass
+            if rotate_allowed:
+                next_preset = HOOK_PRESETS[(HOOK_PRESETS.index(cur["hook_style_preset"]) + 1) % len(HOOK_PRESETS)]
+                next_tone = CAPTION_TONES[(CAPTION_TONES.index(cur["caption_tone"]) + 1) % len(CAPTION_TONES)]
+                mutations["hook_style_preset"] = next_preset
+                mutations["caption_tone"] = next_tone
+                reasons.append("rotate_hook_preset_and_tone")
 
         if creator_scores:
             best_c = max(creator_scores.items(), key=lambda kv: kv[1])
@@ -931,9 +960,27 @@ class GrokSurvivalGrowthAdvisor:
         self,
         ig_publisher: Any,
         ledger: Optional[Any] = None,
+        min_insights_interval_sec: int = 7200,
     ) -> Dict[str, Any]:
-        """Fetches Graph API v21 insights, updates Survival Credits, self-tunes config, and boosts winning creators."""
-        metrics = self.collector.collect(ig_publisher)
+        """Fetches Graph API v21 insights (throttled every 2h), updates Survival Credits, self-tunes config, and boosts winning creators."""
+        now_utc = datetime.now(timezone.utc)
+        last_ins_raw = self.survival.state.get("last_insights_fetch_utc")
+        insights_due = True
+        if last_ins_raw and min_insights_interval_sec > 0:
+            try:
+                last_ins_dt = datetime.fromisoformat(str(last_ins_raw).replace("Z", "+00:00"))
+                if (now_utc - last_ins_dt).total_seconds() < min_insights_interval_sec:
+                    insights_due = False
+            except Exception:
+                pass
+
+        if insights_due:
+            metrics = self.collector.collect(ig_publisher)
+            if metrics.get("available"):
+                self.survival.state["last_insights_fetch_utc"] = now_utc.isoformat()
+        else:
+            metrics = {"available": False, "skipped_cooldown": True}
+
         state = self.survival.evaluate_cycle(metrics)
 
         if metrics.get("available"):

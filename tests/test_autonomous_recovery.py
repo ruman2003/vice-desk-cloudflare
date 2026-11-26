@@ -113,8 +113,11 @@ def test_run_single_cycle_handles_quota_exhausted_without_failing_event(tmp_path
     }
     ig = InstagramPublisher(access_token="tok", account_id="123", dry_run=False)
 
+    from src.publishing.publish_health import PublishHealthManager
+
     with patch.object(ig, "get_recent_reels", return_value=[]), \
          patch.object(ig, "create_reel_container", side_effect=QuotaExhaustedError("cap hit")), \
+         patch("scripts.run_autonomous_cycle.PublishHealthManager", return_value=PublishHealthManager(health_path=tmp_path / "h.json")), \
          patch("scripts.run_autonomous_cycle.r2_storage") as mock_r2:
         mock_r2.is_configured = True
         mock_r2.upload_reel.return_value = "https://example.supabase.co/storage/v1/object/public/b/out.mp4"

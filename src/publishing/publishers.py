@@ -7,12 +7,15 @@ import uuid
 import time
 import json
 import os
+import logging
 from pathlib import Path
 import urllib.request
 import urllib.error
 import urllib.parse
 from typing import Dict, Any, Optional, List
 from src.config import settings
+
+logger = logging.getLogger("publishers")
 
 
 class PublishingError(Exception):
@@ -27,6 +30,50 @@ class TokenInvalidError(PublishingError):
 class QuotaExhaustedError(PublishingError):
     """Raised when account publishing limit headroom is less than 3."""
     pass
+
+
+class PlatformBlockedError(PublishingError):
+    """Raised when Meta enforces an account/app-level API block (e.g. code 200 / subcode 5258005)."""
+
+    def __init__(self, message: str, subcode: Optional[int] = None, fbtrace_id: Optional[str] = None):
+        super().__init__(message)
+        self.subcode = subcode
+        self.fbtrace_id = fbtrace_id
+
+
+class RateLimitError(PublishingError):
+    """Raised when Meta Graph API rate-limits requests (codes 4, 17, 32, 613 or HTTP 429)."""
+    pass
+
+
+def classify_meta_error(err_body: str, http_code: int = 400, context: str = "Meta API") -> PublishingError:
+    """Classifies raw Meta Graph API error JSON into actionable typed exceptions."""
+    code = 0
+    subcode = None
+    msg = err_body
+    fbtrace_id = None
+    try:
+        err = json.loads(err_body).get("error", {})
+        if isinstance(err, dict):
+            code = int(err.get("code") or 0)
+            subcode = err.get("error_subcode")
+            msg = str(err.get("message") or err_body)
+            fbtrace_id = err.get("fbtrace_id")
+    except Exception:
+        pass
+
+    low = f"{msg} {err_body}".lower()
+    if code == 190:
+        return TokenInvalidError(f"Instagram access token has expired or is invalid (Error 190): {msg}")
+    if subcode == 5258005 or "api access blocked" in low or (code == 200 and "blocked" in low):
+        return PlatformBlockedError(
+            f"{context}: Meta API access blocked (code={code}, subcode={subcode}): {msg}",
+            subcode=subcode,
+            fbtrace_id=fbtrace_id,
+        )
+    if http_code == 429 or code in (4, 17, 32, 613) or "request limit reached" in low or "rate limit" in low:
+        return RateLimitError(f"{context}: Meta API rate limited (code={code}): {msg}")
+    return PublishingError(f"{context}: {err_body}")
 
 
 class YouTubePublisher:
@@ -222,6 +269,7 @@ class InstagramPublisher:
         # 1. Direct Instagram Account Check (for tokens generated directly for Instagram accounts)
         candidate_ids = [self.account_id, getattr(settings, "instagram_account_id", None), "17841467596649798"]
         candidate_ids = [c for c in candidate_ids if c]
+        last_err_info: Dict[str, Any] = {}
         for acc_id in candidate_ids:
             try:
                 acc_url = f"{self.base_url}/{acc_id}?fields=id,username,name,profile_picture_url&access_token={tok}"
@@ -239,8 +287,49 @@ class InstagramPublisher:
                             "profile_picture_url": acc_data.get("profile_picture_url"),
                             "message": f"Connected to Instagram Account @{acc_data.get('username')}",
                         }
-            except Exception:
-                pass
+            except urllib.error.HTTPError as he:
+                raw_e = he.read().decode("utf-8", errors="ignore")
+                try:
+                    ej = json.loads(raw_e).get("error", {})
+                    last_err_info = {
+                        "code": int(ej.get("code") or 0),
+                        "subcode": ej.get("error_subcode"),
+                        "fbtrace_id": ej.get("fbtrace_id"),
+                        "error": str(ej.get("message") or raw_e),
+                    }
+                except Exception:
+                    last_err_info = {"code": he.code, "error": raw_e[:200]}
+                # Short-circuit redundant loop if Meta already rejected token or blocked API access
+                if last_err_info.get("code") == 190 or last_err_info.get("subcode") == 5258005:
+                    break
+            except Exception as exc:
+                last_err_info = {"error": str(exc)}
+
+        # Automatic backup Instagram token failover if primary token is blocked/expired
+        if token is None:
+            backup_tok = (os.environ.get("INSTAGRAM_ACCESS_TOKEN_BACKUP") or "").strip()
+            if backup_tok and backup_tok != tok:
+                backup_res = self.verify_credentials(token=backup_tok)
+                if backup_res.get("valid"):
+                    logger.warning("[INSTAGRAM] Primary token failed (%s); failed over to INSTAGRAM_ACCESS_TOKEN_BACKUP.", last_err_info.get("error", "blocked"))
+                    self.access_token = backup_tok
+                    backup_acc = (os.environ.get("INSTAGRAM_ACCOUNT_ID_BACKUP") or "").strip()
+                    if backup_acc:
+                        self.account_id = backup_acc
+                    elif backup_res.get("instagram_account_id"):
+                        self.account_id = backup_res["instagram_account_id"]
+                    return backup_res
+
+        if last_err_info.get("subcode") == 5258005:
+            return {
+                "status": "API_ACCESS_BLOCKED",
+                "valid": False,
+                "code": last_err_info.get("code", 200),
+                "error_subcode": 5258005,
+                "fbtrace_id": last_err_info.get("fbtrace_id"),
+                "error": last_err_info.get("error", "API access blocked."),
+                "message": "Meta Authentication Rejected: API access blocked (subcode 5258005).",
+            }
 
         # 2. Verify User Identity via Facebook Graph API
         me_url = f"{self.base_url}/me?fields=id,name&access_token={tok}"
@@ -249,18 +338,25 @@ class InstagramPublisher:
             with urllib.request.urlopen(req, timeout=12) as resp:
                 me_data = json.loads(resp.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
-            err_body = e.read().decode("utf-8")
+            err_body = e.read().decode("utf-8", errors="ignore")
+            subcode = None
+            fbtrace = None
             try:
                 err_json = json.loads(err_body).get("error", {})
                 msg = err_json.get("message", err_body)
-                code = err_json.get("code", 0)
+                code = int(err_json.get("code", 0) or 0)
+                subcode = err_json.get("error_subcode")
+                fbtrace = err_json.get("fbtrace_id")
             except Exception:
                 msg = err_body
                 code = 0
+            st = "TOKEN_INVALID" if code == 190 else ("API_ACCESS_BLOCKED" if subcode == 5258005 else "AUTH_ERROR")
             return {
-                "status": "TOKEN_INVALID" if code == 190 else "AUTH_ERROR",
+                "status": st,
                 "valid": False,
                 "code": code,
+                "error_subcode": subcode,
+                "fbtrace_id": fbtrace,
                 "error": msg,
                 "message": f"Meta Authentication Rejected: {msg}",
             }
@@ -327,6 +423,10 @@ class InstagramPublisher:
             with urllib.request.urlopen(req, timeout=15) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
                 return data.get("data", [])
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")
+            logger.warning("[INSTAGRAM] Failed to fetch recent reels (HTTP %s): %s", e.code, err_body[:240])
+            return []
         except Exception as e:
             logger.warning(f"[INSTAGRAM] Failed to fetch recent reels for deduplication: {e}")
             return []
@@ -365,7 +465,7 @@ class InstagramPublisher:
 
         url = f"{self.base_url}/{self.account_id}/content_publishing_limit?fields=config,quota_usage&access_token={self.access_token}"
         try:
-            req = urllib.request.Request(url, method="GET")
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}, method="GET")
             with urllib.request.urlopen(req, timeout=15) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
                 usage = data.get("data", [{}])[0].get("quota_usage", 0)
@@ -376,10 +476,8 @@ class InstagramPublisher:
                     raise QuotaExhaustedError(f"Publishing headroom is {headroom}. The queue stops under 3.")
                 return {"quota_usage": usage, "quota_limit": limit, "headroom": headroom, "ok": True}
         except urllib.error.HTTPError as e:
-            err_body = e.read().decode("utf-8")
-            if "190" in err_body:
-                raise TokenInvalidError("Instagram access token has expired or is invalid (Error 190).")
-            raise PublishingError(f"Failed to check Instagram quota: {err_body}")
+            err_body = e.read().decode("utf-8", errors="ignore")
+            raise classify_meta_error(err_body, http_code=e.code, context="Failed to check Instagram quota")
 
     def create_reel_container(self, video_url: str, caption: str, account_ref: str) -> str:
         """
@@ -403,7 +501,7 @@ class InstagramPublisher:
         }).encode("utf-8")
 
         try:
-            req = urllib.request.Request(url, data=payload, method="POST")
+            req = urllib.request.Request(url, data=payload, headers={"User-Agent": "Mozilla/5.0"}, method="POST")
             with urllib.request.urlopen(req, timeout=30) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
                 container_id = data.get("id")
@@ -411,10 +509,8 @@ class InstagramPublisher:
                     raise PublishingError(f"No container id in Meta response: {data}")
                 return container_id
         except urllib.error.HTTPError as e:
-            err_body = e.read().decode("utf-8")
-            if "190" in err_body:
-                raise TokenInvalidError("Instagram access token has expired or is invalid (Error 190).")
-            raise PublishingError(f"Failed to create Instagram Reels container: {err_body}")
+            err_body = e.read().decode("utf-8", errors="ignore")
+            raise classify_meta_error(err_body, http_code=e.code, context="Failed to create Instagram Reels container")
 
     def poll_container_status(self, container_id: str, max_attempts: int = 15, delay_sec: float = 8.0) -> str:
         """
@@ -428,7 +524,7 @@ class InstagramPublisher:
 
         for attempt in range(max_attempts):
             try:
-                req = urllib.request.Request(url, method="GET")
+                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}, method="GET")
                 with urllib.request.urlopen(req, timeout=15) as resp:
                     data = json.loads(resp.read().decode("utf-8"))
                     status_code = data.get("status_code", "").upper()
@@ -439,13 +535,12 @@ class InstagramPublisher:
                     elif status_code in ("IN_PROGRESS", ""):
                         time.sleep(delay_sec)
             except urllib.error.HTTPError as e:
-                err_body = e.read().decode("utf-8")
-                if "190" in err_body:
-                    raise TokenInvalidError("Instagram access token has expired or is invalid (Error 190).")
-                if '"code":4' in err_body or "request limit reached" in err_body:
+                err_body = e.read().decode("utf-8", errors="ignore")
+                classified = classify_meta_error(err_body, http_code=e.code, context="Error checking container status")
+                if isinstance(classified, RateLimitError):
                     time.sleep(15.0)
                     continue
-                raise PublishingError(f"Error checking container status: {err_body}")
+                raise classified
 
         raise PublishingError(f"Timed out waiting for Reel container {container_id} to finish processing.")
 
@@ -470,7 +565,7 @@ class InstagramPublisher:
         }).encode("utf-8")
 
         try:
-            req = urllib.request.Request(url, data=payload, method="POST")
+            req = urllib.request.Request(url, data=payload, headers={"User-Agent": "Mozilla/5.0"}, method="POST")
             with urllib.request.urlopen(req, timeout=30) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
                 media_id = data.get("id")
@@ -483,7 +578,5 @@ class InstagramPublisher:
                     "account_ref": target_acc,
                 }
         except urllib.error.HTTPError as e:
-            err_body = e.read().decode("utf-8")
-            if "190" in err_body:
-                raise TokenInvalidError("Instagram access token has expired or is invalid (Error 190).")
-            raise PublishingError(f"Failed to publish Instagram Reel: {err_body}")
+            err_body = e.read().decode("utf-8", errors="ignore")
+            raise classify_meta_error(err_body, http_code=e.code, context="Failed to publish Instagram Reel")

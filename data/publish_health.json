@@ -1,0 +1,12 @@
+{
+  "status": "HEALTHY",
+  "consecutive_pauses": 0,
+  "last_checked_utc": null,
+  "last_published_utc": null,
+  "next_probe_utc": null,
+  "error_code": null,
+  "error_subcode": null,
+  "fbtrace_id": null,
+  "last_error": null,
+  "recovery_hint": null
+}

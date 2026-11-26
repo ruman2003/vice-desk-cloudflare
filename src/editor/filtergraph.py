@@ -59,9 +59,12 @@ class FiltergraphGenerator:
         ffmpeg_bin: str = "ffmpeg",
         subtitle_filters: Optional[List[str]] = None,
         ass_subtitle_path: Optional[str] = None,
+        sanitize_mode: bool = False,
     ) -> List[str]:
         """
         Builds the FFmpeg command list for rendering an EditPlan into vertical 1080x1920 MP4.
+        When `sanitize_mode=True`, forces strict 8-bit yuv420p conversion and strips corrupt
+        HDR mastering-display / Opus side-data frames that trigger FFmpeg exit code 187.
         """
         seg = edit_plan.segments[0]
         start_sec = seg.source_start_ms / 1000.0
@@ -159,8 +162,17 @@ class FiltergraphGenerator:
             filters.append(f"[{last_v}]{sub_chain}[v_subs]")
             last_v = "v_subs"
 
+        if sanitize_mode:
+            # Normalize HDR10/10-bit pixel streams & reset SAR before x264 so mastering side-data can't fail
+            filters.append(f"[{last_v}]format=yuv420p,setsar=1[v_safe]")
+            last_v = "v_safe"
+
         # Audio loudness normalization to high-energy standard (-13 LUFS, -0.5 dBTP) with 1.35x dialogue punch
-        audio_filter = "volume=1.35,loudnorm=I=-13:TP=-0.5:LRA=9"
+        audio_filter = (
+            "aresample=async=1:first_pts=0,volume=1.35,loudnorm=I=-13:TP=-0.5:LRA=9"
+            if sanitize_mode
+            else "volume=1.35,loudnorm=I=-13:TP=-0.5:LRA=9"
+        )
 
         complex_filter = ";".join(filters)
 
@@ -176,12 +188,18 @@ class FiltergraphGenerator:
             ffmpeg_bin,
             "-y",  # Overwrite output
             "-threads", "2",  # Restrict threads to prevent cloud container OOM SIGKILL
+            "-fflags", "+discardcorrupt+genpts",
+            "-err_detect", "ignore_err",
             "-ss", f"{start_sec:.3f}",
             "-t", f"{duration_sec:.3f}",
             "-i", source_path,
             "-filter_complex", complex_filter,
             "-map", f"[{last_v}]",
             "-map", "0:a?",
+            "-map_metadata", "-1",
+            "-dn",
+            "-sn",
+            "-max_muxing_queue_size", "1024",
             "-af", audio_filter,
             # Instagram Reels optimal spec: H.264 High Level 4.2 (1080p60), BT.709 yuv420p, closed 2s GOP, faststart
             "-c:v", "libx264",

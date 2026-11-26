@@ -124,11 +124,8 @@
       "section_range": "*03:30:00-03:31:10",
       "viral_hook": "STEALING A BILLIONAIRE YACHT IN GTA 6 🛥️💨",
       "priority": 82,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "_consecutive_failures": 5,
-        "_perm_failed": true
-      }
+      "status": "SCHEDULED",
+      "metadata_json": {}
     },
     {
       "headline": "Destin Witnesses Tropical Hurricane & Volumetric Rain Storm In GTA 6",
@@ -151,7 +148,7 @@
       "section_range": "*00:30:00-00:31:05",
       "viral_hook": "MYTHPAT GTA 6 MAP LEAKED KAB HOGA 🔥🤯",
       "priority": 90,
-      "status": "FAILED_PERMANENT",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Mythpat ka GTA 6 me supercars dekhega, full map explore karega! Kab tak wait karte hain? #GTA6 #Gaming #Mythpat #GTA6Leaks #GTA6News #GTA6Gameplay #GTA6Supercars #GTA6Map #GTA6Live #GTA6Reveal",
         "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
@@ -159,9 +156,7 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T03:18:20.283753+00:00",
-        "_consecutive_failures": 5,
-        "_perm_failed": true
+        "_processing_started_at": "2026-11-26T03:18:20.283753+00:00"
       }
     },
     {
@@ -241,16 +236,11 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "KAI CENAT GTA 6 FIRST IMPRESSION 🤯😱🔥",
       "priority": 84,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "Kai Cenat's reaction is EVERYTHING!!! 🤣 He's SHOOK!!! 😂 What's your take on GTA 6? #GTA6 #Gaming #KaiCenat #GTA6Reaction #GTA6Leaks #GTA6News #GTA6ReleaseDate #GTA6Gameplay #GTA6Story #GTA6Game",
-        "title": "GTA 6 EXTENDED LOOK LIVE REACTION #Shorts #GTA6",
-        "source_views": 1620328,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T06:42:41.914176+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true,
+        "_fail_reason": "age_gated"
       }
     },
     {
@@ -262,7 +252,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 POLICE CHASE IS OUT OF CONTROL 🚨💥🔥",
       "priority": 76,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "You won't believe what happens when you get a 6-star wanted level! 🤯 Police swarms, roadblocks, and more! 😱",
         "title": "GTA 6's CRAZY Police Wanted System! #Shorts #GTA6",
@@ -270,8 +260,7 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T06:49:54.926932+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-11-26T06:49:54.926932+00:00"
       }
     },
     {
@@ -283,7 +272,7 @@
       "section_range": "*00:06:16-00:07:21",
       "viral_hook": "GTA 6 CRAZIEST BUGS EVER FOUND 😱🤯",
       "priority": 76,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "You won't believe what I just found in GTA 6! 🤯 The game is literally broken! 😂 Watch till the end for the craziest bug yet! #GTA6 #Gaming #GTA6Leaks #GTA6News #GTA6Gameplay #GTA6Bugs #GTA6Glitches #GTA6FunnyMoments #GTA6BestMoments",
         "title": "GTA 6 Funny Moments! #Shorts #GTA6",
@@ -291,8 +280,7 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T05:08:31.033482+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-11-26T05:08:31.033482+00:00"
       }
     },
     {
@@ -304,7 +292,7 @@
       "section_range": "*00:02:54-00:03:59",
       "viral_hook": "GTA 6 POLICE CHASE GOES INSANE 🚨💥🔥",
       "priority": 82,
-      "status": "FAILED_PERMANENT",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "You won't believe what just happened in GTA 6! 🤯 The police chase got out of control and now it's a full-blown RAMPAGE! 😲 Watch till the end to see the CRAZY moment! 🤯",
         "title": "GTA6 Vice Ocean Beach CHAOS! #Shorts #GTA6",
@@ -312,9 +300,7 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T00:19:13.022810+00:00",
-        "_consecutive_failures": 5,
-        "_perm_failed": true
+        "_processing_started_at": "2026-11-26T00:19:13.022810+00:00"
       }
     },
     {
@@ -326,7 +312,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "LIVE INSAAN GTA 6 EXPLOSION 🔥🤯🔴",
       "priority": 80,
-      "status": "FAILED_PERMANENT",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "INSANE moment in Vice City! Live reaction to GTA 6 gameplay! 😱 What's next for Live Insaan? 🤔",
         "title": "GTA 6 Vice City Chaos #Shorts #GTA6",
@@ -334,9 +320,7 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-25T23:11:35.446878+00:00",
-        "_consecutive_failures": 5,
-        "_perm_failed": true
+        "_processing_started_at": "2026-11-25T23:11:35.446878+00:00"
       }
     },
     {
@@ -348,7 +332,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "MYTHPAT JUST STOLE THE RAREST FERRARI 🚨💥🔥😱",
       "priority": 80,
-      "status": "FAILED_PERMANENT",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "I just pulled off the craziest heist in GTA 6! Stole the rarest Ferrari and I'm still shaking 🤯. The adrenaline rush is REAL! 💥",
         "title": "GTA 6 RAREST FERRARI HEIST! #Shorts #GTA6",
@@ -356,9 +340,7 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T00:23:01.362669+00:00",
-        "_consecutive_failures": 5,
-        "_perm_failed": true
+        "_processing_started_at": "2026-11-26T00:23:01.362669+00:00"
       }
     },
     {
@@ -593,7 +575,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "LIVE STREAMER STEALS 1 MILLION DOLLAR CAR 🚨💥😱",
       "priority": 80,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Stealing a $1 million supercar in broad daylight! 😲 What's the plan, Live Insaan? 🤔 Missions Masti is taking it to the next level!",
         "title": "GTA 6 Day 3: Supercar Heist! #Shorts #GTA6",
@@ -601,8 +583,7 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T06:44:33.416904+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-11-26T06:44:33.416904+00:00"
       }
     },
     {
@@ -614,7 +595,7 @@
       "section_range": "*00:01:04-00:02:09",
       "viral_hook": "PLAYZ GTA 6 RELEASE DATE REVEALED 🤯🔥💥😱",
       "priority": 84,
-      "status": "FAILED_PERMANENT",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Streamers lost it! 🤯 Playz finally spilled the beans on GTA 6's release date! 😂 Who's ready to dive back into Liberty City? #GTA6 #Gaming #NewGameAlert #GTA6ReleaseDate #GamingCommunity #GTA6News #GTA6Gameplay #GTA6Leaks #GTA6Reveal",
         "title": "GTA 6 Release Date REACTION #Shorts #GTA6",
@@ -622,9 +603,7 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T05:45:01.051148+00:00",
-        "_consecutive_failures": 5,
-        "_perm_failed": true
+        "_processing_started_at": "2026-11-26T05:45:01.051148+00:00"
       }
     },
     {
@@ -648,7 +627,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6'S CRAZIEST MOMENT EVER 🤯💥😲",
       "priority": 76,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "You won't believe what happens next! 😱 Chaos erupts in Liberty City! 😲",
         "title": "GTA 6's WILDEST Moments! #Shorts #GTA6",
@@ -656,8 +635,7 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T03:54:39.281244+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-11-26T03:54:39.281244+00:00"
       }
     },
     {
@@ -724,7 +702,7 @@
       "section_range": "*00:02:52-00:03:57",
       "viral_hook": "ISHOWSPEED GTA 6 ENDING LEAKED 🤯😱🔥",
       "priority": 88,
-      "status": "FAILED_PERMANENT",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Speedy Boykins reacts to GTA 6's SHOCKING finale! 😱 IShowSpeed CRIES uncontrollably! 💔 Watch till the end for the CRAZY twist! 😲 #GTA6Leaked #GTA6Ending #GTA6Reveal #GTA6Gameplay #GTA6Story #GTA6Plot #GTA6Game #GTA6News #GTA6Update #GTA6Leaks",
         "title": "GTA 6's SAD ENDING 🤕 #Shorts #GTA6",
@@ -732,9 +710,7 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T00:15:47.267889+00:00",
-        "_consecutive_failures": 5,
-        "_perm_failed": true
+        "_processing_started_at": "2026-11-26T00:15:47.267889+00:00"
       }
     },
     {
@@ -789,7 +765,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "KAI CENAT GETS DESTROYED IN GTA 6 😱🔥💥",
       "priority": 92,
-      "status": "FAILED_PERMANENT",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Kai Cenat's crazy moment! 🤯 Speed's $1M challenge is getting REAL! 💸",
         "title": "GTA 6 Million Dollar Challenge #Shorts #GTA6",
@@ -797,9 +773,7 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T02:42:25.257076+00:00",
-        "_consecutive_failures": 5,
-        "_perm_failed": true
+        "_processing_started_at": "2026-11-26T02:42:25.257076+00:00"
       }
     },
     {
@@ -832,7 +806,7 @@
       "section_range": "*00:10:00-00:11:05",
       "viral_hook": "ISHOWSPEED GTA 6 CRASHES IN 10 MINUTES 😱😂",
       "priority": 92,
-      "status": "FAILED_PERMANENT",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "GTA 6 is CRAZY! Speed crashes in 10 minutes! Don't miss this epic fail! #GTA6 #Gaming #GTA6Gameplay #GTA6Leaks #GTA6News #GTA6Release #GTA6Game #GTA6Gaming #GTA6Update #GTA6NewGame",
         "title": "GTA 6 Gameplay #Shorts #GTA6",
@@ -840,9 +814,7 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T03:12:31.548921+00:00",
-        "_consecutive_failures": 5,
-        "_perm_failed": true
+        "_processing_started_at": "2026-11-26T03:12:31.548921+00:00"
       }
     }
   ]

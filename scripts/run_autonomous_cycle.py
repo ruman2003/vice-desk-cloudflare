@@ -27,7 +27,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from src.config import settings
 from src.core.cloudflare_ai import cloudflare_ai
 from src.publishing.r2_storage import r2_storage
-from src.publishing.publishers import InstagramPublisher, QuotaExhaustedError
+from src.publishing.publishers import (
+    InstagramPublisher,
+    QuotaExhaustedError,
+    PlatformBlockedError,
+    TokenInvalidError,
+    RateLimitError,
+    PublishingError,
+)
+from src.publishing.publish_health import PublishHealthManager
 from src.detection.first_time_ledger import FirstTimeLedger
 from src.detection.youtube_scavenger import YouTubeScavenger
 from src.ingest.live_worker import LiveIngestWorker
@@ -116,19 +124,20 @@ def is_already_on_instagram(
         return False
 
 
-def audit_system_environment() -> dict:
+def audit_system_environment(check_instagram: bool = True) -> dict:
     """Verifies that all required zero-cost Cloudflare, Storage, and Instagram services are ready."""
     logger.info("==================================================")
     logger.info("   VICE DESK CLOUDFLARE ZERO-COST SYSTEM AUDIT   ")
     logger.info("==================================================")
 
-    audit = {
+    audit: Dict[str, Any] = {
         "cloudflare_ai": False,
         "cloudflare_r2": False,
         "storage": False,
         "instagram": False,
         "ffmpeg": False,
         "ytdlp": False,
+        "ig_health": None,
     }
 
     # 1. Cloudflare Workers AI Check
@@ -148,13 +157,17 @@ def audit_system_environment() -> dict:
         logger.warning("⚠️ Public Video Storage: NOT configured. Add SUPABASE_URL & SUPABASE_KEY (Zero Card) or CLOUDINARY_URL.")
 
     # 3. Instagram Publisher Check
-    ig = InstagramPublisher()
-    cred_res = ig.verify_credentials()
-    if cred_res.get("valid"):
-        logger.info("✅ Instagram Graph API: Connected (%s)", cred_res.get("message"))
-        audit["instagram"] = True
+    if check_instagram:
+        ig = InstagramPublisher()
+        cred_res = ig.verify_credentials()
+        audit["ig_health"] = cred_res
+        if cred_res.get("valid"):
+            logger.info("✅ Instagram Graph API: Connected (%s)", cred_res.get("message"))
+            audit["instagram"] = True
+        else:
+            logger.warning("⚠️ Instagram Graph API: %s (%s)", cred_res.get("status", "Dry-Run mode"), cred_res.get("message"))
     else:
-        logger.warning("⚠️ Instagram Graph API: Dry-Run mode (%s)", cred_res.get("message"))
+        logger.info("⏸️ Instagram Graph API: Cooldown pause active — skipping probe call.")
 
     # 4. Local Binaries Check (Cross-platform without creating stray files)
     worker = LiveIngestWorker()
@@ -336,7 +349,15 @@ def run_single_cycle(
         err_reason = render_res.get("error") or "QC failed or render output missing"
         logger.error("[CYCLE] Render unusable (%s).", err_reason)
         if event_id:
-            ledger.update_event_status(event_id, "FAILED", None)
+            if "[UNPLAYABLE_SOURCE]" in err_reason:
+                ledger.update_event_status(
+                    event_id,
+                    "FAILED_PERMANENT",
+                    None,
+                    extra_metadata={"_perm_failed": True, "_fail_reason": "unplayable_source"},
+                )
+            else:
+                ledger.update_event_status(event_id, "FAILED", None)
         if video_path and Path(video_path).exists():
             Path(video_path).unlink(missing_ok=True)
         return {"status": "FAILED", "error": err_reason, "stream_url": url}
@@ -397,21 +418,52 @@ def run_single_cycle(
                         )
                     global _RECENT_REELS_CACHE
                     _RECENT_REELS_CACHE = None
+                    try:
+                        PublishHealthManager().record_healthy(published=True)
+                    except Exception:
+                        pass
                 else:
                     logger.warning("[CYCLE] Instagram container status failed: %s", status)
                     if event_id:
-                        ledger.update_event_status(event_id, "FAILED", None)
-                    final_status = "FAILED"
+                        ledger.update_event_status(event_id, "SCHEDULED", None)
+                    final_status = "PLATFORM_PAUSED"
             except QuotaExhaustedError as qe:
                 logger.warning("[CYCLE] Meta 24h publishing cap reached (%s). Parking cleanly until headroom opens.", qe)
                 if event_id:
                     ledger.update_event_status(event_id, "SCHEDULED", None)
+                try:
+                    PublishHealthManager().record_pause("PAUSED_QUOTA", str(qe), recovery_hint="Wait for 24h Meta quota window reset.")
+                except Exception:
+                    pass
                 final_status = "QUOTA_PAUSED"
-            except Exception as ig_err:
-                logger.error("[CYCLE] Instagram publishing exception: %s", ig_err, exc_info=True)
+            except (PlatformBlockedError, TokenInvalidError, RateLimitError, PublishingError) as ig_block:
+                if isinstance(ig_block, PlatformBlockedError):
+                    p_stat, p_hint = "PAUSED_META_BLOCKED", "Check Meta Developer App Dashboard / Business Support Home to clear block or refresh INSTAGRAM_ACCESS_TOKEN."
+                elif isinstance(ig_block, TokenInvalidError):
+                    p_stat, p_hint = "PAUSED_TOKEN_INVALID", "Refresh INSTAGRAM_ACCESS_TOKEN in GitHub Secrets."
+                elif isinstance(ig_block, RateLimitError):
+                    p_stat, p_hint = "PAUSED_RATE_LIMIT", "Cooling off to clear Meta Graph API rate limit."
+                else:
+                    p_stat, p_hint = "PAUSED_TRANSIENT", "Temporary Meta publishing error; preserving scheduled event."
+                logger.warning("[CYCLE] %s (%s). Preserving scheduled event & parking cleanly.", p_stat, ig_block)
                 if event_id:
-                    ledger.update_event_status(event_id, "FAILED", None)
-                final_status = "FAILED"
+                    ledger.update_event_status(event_id, "SCHEDULED", None)
+                try:
+                    PublishHealthManager().record_pause(
+                        p_stat,
+                        str(ig_block),
+                        error_subcode=getattr(ig_block, "subcode", None),
+                        fbtrace_id=getattr(ig_block, "fbtrace_id", None),
+                        recovery_hint=p_hint,
+                    )
+                except Exception:
+                    pass
+                final_status = "PLATFORM_PAUSED"
+            except Exception as ig_err:
+                logger.error("[CYCLE] Unexpected Instagram publishing exception: %s", ig_err, exc_info=True)
+                if event_id:
+                    ledger.update_event_status(event_id, "SCHEDULED", None)
+                final_status = "PLATFORM_PAUSED"
     finally:
         # Zero-Storage Guarantee: always clean up remote temporary MP4 after publish attempt
         if uploaded_object_name:
@@ -436,6 +488,66 @@ def run_single_cycle(
     }
 
 
+def _preflight_meta_gate(
+    ig_publisher: InstagramPublisher,
+    publish_health: PublishHealthManager,
+    audit: Dict[str, Any],
+) -> Optional[str]:
+    """
+    Runs a single lightweight pre-flight Meta health & quota gate BEFORE downloading or rendering.
+    Returns pause status string if publishing should pause safely, or None when healthy.
+    """
+    cred_res = audit.get("ig_health") or ig_publisher.verify_credentials()
+    if not cred_res.get("valid"):
+        st_raw = cred_res.get("status", "AUTH_ERROR")
+        subcode = cred_res.get("error_subcode")
+        code = cred_res.get("code")
+        fbtrace = cred_res.get("fbtrace_id")
+        msg = cred_res.get("message") or cred_res.get("error") or "Instagram Graph API unavailable"
+        if subcode == 5258005 or st_raw == "API_ACCESS_BLOCKED" or "blocked" in str(msg).lower():
+            publish_health.record_pause(
+                "PAUSED_META_BLOCKED",
+                msg,
+                error_code=code,
+                error_subcode=subcode or 5258005,
+                fbtrace_id=fbtrace,
+                recovery_hint="Open Meta Developer App Dashboard / Business Support Home or rotate INSTAGRAM_ACCESS_TOKEN / INSTAGRAM_ACCESS_TOKEN_BACKUP.",
+            )
+            return "PAUSED_META_BLOCKED"
+        if st_raw == "TOKEN_INVALID" or code == 190:
+            publish_health.record_pause(
+                "PAUSED_TOKEN_INVALID",
+                msg,
+                error_code=190,
+                fbtrace_id=fbtrace,
+                recovery_hint="Update INSTAGRAM_ACCESS_TOKEN in GitHub Secrets.",
+            )
+            return "PAUSED_TOKEN_INVALID"
+        publish_health.record_pause("PAUSED_TRANSIENT", msg, error_code=code, error_subcode=subcode, fbtrace_id=fbtrace, backoff_minutes=30)
+        return "PAUSED_TRANSIENT"
+
+    try:
+        ig_publisher.check_publishing_limit()
+    except QuotaExhaustedError as qe:
+        publish_health.record_pause("PAUSED_QUOTA", str(qe), recovery_hint="Wait for 24h Meta quota window.")
+        return "PAUSED_QUOTA"
+    except PlatformBlockedError as pb:
+        publish_health.record_pause("PAUSED_META_BLOCKED", str(pb), error_code=200, error_subcode=pb.subcode or 5258005, fbtrace_id=pb.fbtrace_id)
+        return "PAUSED_META_BLOCKED"
+    except TokenInvalidError as ti:
+        publish_health.record_pause("PAUSED_TOKEN_INVALID", str(ti), error_code=190)
+        return "PAUSED_TOKEN_INVALID"
+    except RateLimitError as rl:
+        publish_health.record_pause("PAUSED_RATE_LIMIT", str(rl), backoff_minutes=45)
+        return "PAUSED_RATE_LIMIT"
+    except PublishingError as pe:
+        publish_health.record_pause("PAUSED_TRANSIENT", str(pe), backoff_minutes=30)
+        return "PAUSED_TRANSIENT"
+
+    publish_health.record_healthy()
+    return None
+
+
 def main():
     parser = argparse.ArgumentParser(description="ViceDesk 24/7 Cloudflare Autonomous Publisher")
     parser.add_argument("--audit-only", action="store_true", help="Run credentials and binary audit only")
@@ -444,14 +556,36 @@ def main():
     parser.add_argument("--interval", type=int, default=900, help="Daemon sleep interval in seconds")
     parser.add_argument("--min-interval-minutes", type=int, default=0, help="Skip run cleanly if latest Instagram Reel is newer than N minutes")
     parser.add_argument("--no-publish", action="store_true", help="Skip social publishing (render & storage only)")
+    parser.add_argument("--force-probe", action="store_true", help="Bypass publish_health cooldown to probe Meta immediately")
+    parser.add_argument("--strict-exit", action="store_true", help="Exit non-zero even when paused by external Meta block/quota")
     args = parser.parse_args()
 
-    audit_system_environment()
+    ig_publisher = InstagramPublisher()
+    publish_health = PublishHealthManager()
+
+    # Check pre-flight cooldown BEFORE calling Meta API so blocked apps cool off without hammering
+    should_check_ig = True
+    if not args.audit_only and not args.no_publish and not ig_publisher.dry_run:
+        can_probe, probe_reason = publish_health.can_attempt_probe(force_probe=args.force_probe)
+        if not can_probe:
+            logger.warning("[PUBLISH_GATE] %s. Exiting cleanly to protect quota & ledger.", probe_reason)
+            should_check_ig = False
+
+    audit = audit_system_environment(check_instagram=should_check_ig)
     if args.audit_only:
         sys.exit(0)
 
-    ig_publisher = InstagramPublisher()
+    if not should_check_ig:
+        sys.exit(1 if args.strict_exit else 0)
+
     if args.min_interval_minutes > 0 and not args.no_publish and not ig_publisher.dry_run:
+        sec_since_local = publish_health.seconds_since_last_publish()
+        if sec_since_local is not None and (sec_since_local / 60.0) < args.min_interval_minutes:
+            logger.info(
+                "[COOLDOWN] Latest local publish was %.1f min ago (< %dm). Skipping cleanly.",
+                sec_since_local / 60.0, args.min_interval_minutes,
+            )
+            sys.exit(0)
         try:
             from datetime import datetime, timezone
             recent = ig_publisher.get_recent_reels(limit=3)
@@ -470,6 +604,18 @@ def main():
         except Exception as cd_err:
             logger.debug("[COOLDOWN] Timestamp check skipped: %s", cd_err)
 
+    # Single lightweight pre-flight Meta Graph API health & quota check BEFORE any YouTube/FFmpeg work
+    if not args.no_publish and not ig_publisher.dry_run:
+        pause_status = _preflight_meta_gate(ig_publisher, publish_health, audit)
+        if pause_status:
+            logger.warning(
+                "[PUBLISH_GATE] Paused (%s): %s | Hint: %s",
+                pause_status,
+                publish_health.state.get("last_error"),
+                publish_health.state.get("recovery_hint"),
+            )
+            sys.exit(1 if args.strict_exit else 0)
+
     init_db()
     ledger = FirstTimeLedger()
     ledger.import_state(LEDGER_STATE_PATH)
@@ -477,7 +623,11 @@ def main():
 
     if not args.no_publish and not ig_publisher.dry_run:
         try:
-            GrokSurvivalGrowthAdvisor().refresh_and_adapt(ig_publisher, ledger=ledger)
+            GrokSurvivalGrowthAdvisor().refresh_and_adapt(
+                ig_publisher,
+                ledger=ledger,
+                min_insights_interval_sec=7200,
+            )
         except Exception as _surv_err:
             logger.debug("[SURVIVAL] Insights refresh note: %s", _surv_err)
 
@@ -492,8 +642,8 @@ def main():
                     worker=worker,
                 )
                 ledger.export_state(LEDGER_STATE_PATH)
-                if res.get("status") == "QUOTA_PAUSED":
-                    logger.info("[DAEMON] Quota cap active; sleeping 1800s before retry...")
+                if res.get("status") in ("QUOTA_PAUSED", "PLATFORM_PAUSED"):
+                    logger.info("[DAEMON] Platform/Quota pause active; sleeping 1800s before retry...")
                     time.sleep(1800)
                     continue
             except Exception as e:
@@ -502,11 +652,11 @@ def main():
             time.sleep(args.interval)
     else:
         published = 0
-        quota_paused = False
+        paused_cleanly = False
         skipped_keys: Set[str] = set()
         attempted_ids: Set[str] = set()
         failed_urls: Set[str] = set()
-        max_attempts = max(3, args.count * 3)
+        max_attempts = max(6, args.count * 5)
         attempt = 0
 
         try:
@@ -525,8 +675,8 @@ def main():
                 status = res.get("status")
                 if status == "COMPLETED":
                     published += 1
-                elif status == "QUOTA_PAUSED":
-                    quota_paused = True
+                elif status in ("QUOTA_PAUSED", "PLATFORM_PAUSED"):
+                    paused_cleanly = True
                     break
                 elif status == "NO_CANDIDATE":
                     break
@@ -535,7 +685,7 @@ def main():
         finally:
             ledger.export_state(LEDGER_STATE_PATH)
 
-        if args.count > 0 and published == 0 and not quota_paused:
+        if args.count > 0 and published == 0 and not paused_cleanly:
             logger.error("[EXIT] 0 reels published after %d attempts.", attempt)
             sys.exit(1)
 

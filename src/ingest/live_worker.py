@@ -107,10 +107,24 @@ def _is_auth_challenge(stderr: str) -> bool:
         "login_required",
         "how-do-i-pass-cookies",
         "exporting-youtube-cookies",
-        "sign in to confirm",
         "use --cookies",
     )
     return any(sig in low for sig in auth_sigs)
+
+
+def _is_unplayable_source(stderr: str) -> bool:
+    """Returns True when the target video itself is age-gated, private, deleted, or members-only."""
+    low = (stderr or "").lower()
+    dead_sigs = (
+        "confirm your age",
+        "video unavailable",
+        "private video",
+        "members-only",
+        "this live stream recording is not available",
+        "this video has been removed",
+        "premieres in",
+    )
+    return any(sig in low for sig in dead_sigs)
 
 
 def _rotate_warp_proxy(max_wait_sec: float = 8.0) -> Optional[str]:
@@ -298,6 +312,7 @@ class LiveIngestWorker:
             return None
 
         node_bin = shutil.which("node") or ("/usr/bin/node" if os.path.exists("/usr/bin/node") else None)
+        unplayable_errors = 0
 
         # 3. Primary Method: Prefer verified local wireproxy HTTP WARP bridge if active (with automatic IP rotation on bot block), then direct + fallbacks (VOD slice mode)
         if not is_live_request and os.path.exists(self.ytdlp_bin) and (url.startswith("http://") or url.startswith("https://")):
@@ -332,7 +347,7 @@ class LiveIngestWorker:
             ]
 
             def _try_primary_strategy(auth_args_primary: List[str]) -> Optional[Path]:
-                nonlocal has_cookies
+                nonlocal has_cookies, unplayable_errors
                 global _ytdlp_last_call_time
                 is_cookie = "--cookies" in auth_args_primary
                 if is_cookie and not has_cookies:
@@ -400,6 +415,11 @@ class LiveIngestWorker:
                             err_full = res_cookie.stderr or ""
                             err_snip = err_full[-550:]
                             logger.warning(f"[INGEST] Direct slice ({proxy_str}, cookies={'yes' if is_cookie else 'no'}, client={c_args or 'default'}) returned code {res_cookie.returncode}: {err_snip}")
+                            if _is_unplayable_source(err_full):
+                                unplayable_errors += 1
+                                if not has_cookies:
+                                    logger.warning("[INGEST] Source appears age-gated/unavailable without cookies; skipping extra WARP/client retries.")
+                                    return None
                             if is_cookie and _is_auth_challenge(err_full):
                                 logger.warning("[INGEST] YouTube challenged or invalidated cookies on web/tv client. Dropping cookies for subsequent attempts.")
                                 has_cookies = False
@@ -413,6 +433,8 @@ class LiveIngestWorker:
                 captured = _try_primary_strategy(auth_args_primary)
                 if captured is not None:
                     return captured
+                if unplayable_errors > 0 and not has_cookies:
+                    break
                 # If cookieless WARP failed, rotate WARP IP and retry fast cookieless clients before burning other routes
                 if warp_proxy and "--proxy" in auth_args_primary and "--cookies" not in auth_args_primary:
                     while warp_rotations_left > 0:
@@ -423,6 +445,8 @@ class LiveIngestWorker:
                         captured = _try_primary_strategy(["--proxy", new_warp])
                         if captured is not None:
                             return captured
+                        if unplayable_errors > 0 and not has_cookies:
+                            break
 
         # 3b. Secondary Method: External proxy failover (skip local 127.0.0.1 WARP already tested above)
         dead_proxy_count = 0
@@ -657,6 +681,8 @@ class LiveIngestWorker:
                             else:
                                 err_g = res_g.stderr or ""
                                 logger.warning(f"Fallback -g extraction failed (code {res_g.returncode}) via {proxy_desc}: {err_g[-500:]}")
+                                if _is_unplayable_source(err_g):
+                                    unplayable_errors += 1
                                 if fb_use_cookies and _is_auth_challenge(err_g):
                                     has_cookies = False
                                 if is_live_request and not live_rotated and current_proxy and "127.0.0.1" in current_proxy and _is_auth_challenge(err_g):
@@ -668,7 +694,8 @@ class LiveIngestWorker:
         # CRITICAL HARD QUALITY GATE: Never return dummy sample footage for social media publishing
         if temp_cookies and temp_cookies.exists():
             temp_cookies.unlink(missing_ok=True)
-        raise RuntimeError(f"Unable to download genuine live stream footage from {url}. Cycle aborted to prevent duplicate/dummy posting.")
+        src_prefix = "[UNPLAYABLE_SOURCE] " if unplayable_errors > 0 else ""
+        raise RuntimeError(f"{src_prefix}Unable to download genuine live stream footage from {url}. Cycle aborted to prevent duplicate/dummy posting.")
 
     def process_url_job(
         self,
@@ -908,7 +935,7 @@ class LiveIngestWorker:
         if ass_sub_path.exists():
             ass_sub_path.unlink(missing_ok=True)
 
-        # 10. Automated QC Hard Gates & Supervisor
+        # 10. Automated QC Hard Gates & Self-Healing Trim Recovery
         hard_gates = HardQualityGates(probe=self.probe, visual_detector=visual_det)
         judge = EditorialJudge()
         supervisor = QCSupervisor(hard_gates=hard_gates, judge=judge)
@@ -921,6 +948,51 @@ class LiveIngestWorker:
             edit_plan=edit_plan.model_dump(),
         )
         all_hard_pass = all(g.pass_ for g in qc_res.hard_gates)
+        if not all_hard_pass:
+            failed_gates = [g for g in qc_res.hard_gates if not g.pass_]
+            for fg in failed_gates:
+                logger.warning("[QC] Failed gate %s (measured=%s): %s", fg.gate_id, fg.measured_value, fg.reason)
+
+            recoverable = {"GATE-BLACK-FRAMES", "GATE-FREEZE-FRAMES", "GATE-DURATION"}
+            if failed_gates and all(fg.gate_id in recoverable for fg in failed_gates):
+                cur_s = int(edit_plan.segments[0].source_start_ms)
+                cur_e = int(edit_plan.segments[0].source_end_ms)
+                cur_dur = cur_e - cur_s
+                if cur_dur >= 24_000:
+                    # Trim 4.5s off edges (where black fade-ins / outro freeze frames occur) and re-render cleanly
+                    heal_s = cur_s + 4500
+                    heal_e = max(heal_s + 18_000, cur_e - 3000)
+                    logger.info("[QC] Attempting self-healing interior window [%dms..%dms] to clear edge black/freeze frames.", heal_s, heal_e)
+                    render_boundaries["window_start_ms"] = heal_s
+                    render_boundaries["window_end_ms"] = heal_e
+                    healed_plan = planner.create_edit_plan(
+                        plan_id=f"plan-{uuid.uuid4().hex[:8]}",
+                        trace_id=trace_id,
+                        event_revision_id="rev-2",
+                        media_asset_id=f"asset-{sha256[:8]}",
+                        event_candidate=render_boundaries,
+                        platform="instagram",
+                        layout_mode=effective_layout,
+                        evolution_params=evo,
+                    )
+                    render_meta = renderer.render_clip(
+                        source_path=str(source_media_path),
+                        output_path=str(output_mp4_path),
+                        edit_plan=healed_plan,
+                        timeout_sec=420,
+                    )
+                    qc_res = supervisor.audit_render(
+                        audit_id=f"qc-{uuid.uuid4().hex[:8]}",
+                        trace_id=trace_id,
+                        render_id=render_id,
+                        media_path=str(output_mp4_path),
+                        event_candidate=boundaries,
+                        edit_plan=healed_plan.model_dump(),
+                    )
+                    all_hard_pass = all(g.pass_ for g in qc_res.hard_gates)
+                    if all_hard_pass:
+                        edit_plan = healed_plan
+                        logger.info("[QC] Self-healing interior trim passed ALL 7 Hard Gates!")
 
         # 11. Register in Database
         with get_db_session() as session:
