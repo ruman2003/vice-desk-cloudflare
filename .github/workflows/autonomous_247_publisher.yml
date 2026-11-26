@@ -15,6 +15,11 @@ on:
         type: boolean
         required: false
         default: false
+      force_probe:
+        description: 'Bypass publish_health cooldown to probe Meta immediately'
+        type: boolean
+        required: false
+        default: false
 
 concurrency:
   group: autonomous-publisher
@@ -149,8 +154,10 @@ jobs:
         run: |
           COUNT=${{ inputs.reels_count || '1' }}
           MIN_INT=0
+          EXTRA_ARGS=""
           if [ "${{ github.event_name }}" = "schedule" ]; then MIN_INT=20; fi
-          python scripts/run_autonomous_cycle.py --count "$COUNT" --min-interval-minutes "$MIN_INT"
+          if [ "${{ inputs.force_probe == true }}" = "true" ]; then EXTRA_ARGS="--force-probe"; fi
+          python scripts/run_autonomous_cycle.py --count "$COUNT" --min-interval-minutes "$MIN_INT" $EXTRA_ARGS
 
       - name: Clean Temporary Media & Persist Updated Ledger
         if: always()

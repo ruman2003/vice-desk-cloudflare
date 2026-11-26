@@ -1178,10 +1178,19 @@ class GrokSurvivalGrowthAdvisor:
             self.survival.state["niche_insights_summary"] = summary
             self.survival.save()
 
+        prior_report: Dict[str, Any] = {}
+        if engine.report_json_path.exists():
+            try:
+                loaded_rep = json.loads(engine.report_json_path.read_text(encoding="utf-8"))
+                if isinstance(loaded_rep, dict):
+                    prior_report = loaded_rep
+            except Exception:
+                pass
+
         return engine.synthesize_learning_report(
-            own_ig={"available": False, "creator_scores": {}},
-            niche_ig={"available": False},
-            yt_niche=yt_niche or {"available": False},
+            own_ig=prior_report.get("own_instagram") or {"available": False, "creator_scores": {}},
+            niche_ig=prior_report.get("niche_instagram") or {"available": False},
+            yt_niche=yt_niche or prior_report.get("youtube_niche") or {"available": False},
             survival_state=self.survival.state,
             evolution_config=self.evolution.config,
             publish_health=publish_health_state,
