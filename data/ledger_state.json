@@ -255,7 +255,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 POLICE CHASE IS OUT OF CONTROL 🚨💥🔥",
       "priority": 76,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "You won't believe what happens when you get a 6-star wanted level! 🤯 Police swarms, roadblocks, and more! 😱",
         "title": "GTA 6's CRAZY Police Wanted System! #Shorts #GTA6",
@@ -263,7 +263,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T06:49:54.926932+00:00"
+        "_processing_started_at": "2026-11-26T13:42:38.998633+00:00",
+        "media_id": "18095919365287244"
       }
     },
     {

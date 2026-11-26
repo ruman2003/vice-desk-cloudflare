@@ -22,9 +22,12 @@
     "T5G": 1,
     "LazarBeam": -1,
     "Unknown Streamer": -2,
-    "Skiff": -1
+    "Skiff": -1,
+    "Live Insaan": 2,
+    "Mythpat and MythPlays": -1
   },
   "winning_hooks": [
+    "INSANE moment in Vice City! Live reaction to GTA 6 gameplay! 😱 What's",
     "GTA 6 is CRAZY! Speed crashes in 10 minutes! Don't miss this epic fail",
     "You won't believe the new GTA 6 features! From insane stunts to game-c",
     "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai!",
@@ -48,22 +51,8 @@
   ],
   "learned_hashtags": [],
   "preferred_posting_hours_utc": [],
-  "last_mutation_reason": "boost_IShowSpeed",
+  "last_mutation_reason": "boost_Live Insaan",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-26T02:12:28.050749+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-26T02:42:25.251201+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -189,6 +178,11 @@
     {
       "timestamp_utc": "2026-11-26T11:42:35.290481+00:00",
       "reason": "boost_IShowSpeed",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-11-26T13:42:38.993067+00:00",
+      "reason": "boost_Live Insaan",
       "changed": {}
     }
   ]
