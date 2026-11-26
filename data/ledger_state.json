@@ -151,7 +151,7 @@
       "section_range": "*00:30:00-00:31:05",
       "viral_hook": "MYTHPAT GTA 6 MAP LEAKED KAB HOGA 🔥🤯",
       "priority": 90,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Mythpat ka GTA 6 me supercars dekhega, full map explore karega! Kab tak wait karte hain? #GTA6 #Gaming #Mythpat #GTA6Leaks #GTA6News #GTA6Gameplay #GTA6Supercars #GTA6Map #GTA6Live #GTA6Reveal",
         "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
@@ -160,7 +160,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T03:18:20.283753+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -232,6 +233,63 @@
       }
     },
     {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "Kai Cenat Live",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=KiSG6rf_rf0",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "KAI CENAT GTA 6 FIRST IMPRESSION 🤯😱🔥",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Kai Cenat's reaction is EVERYTHING!!! 🤣 He's SHOOK!!! 😂 What's your take on GTA 6? #GTA6 #Gaming #KaiCenat #GTA6Reaction #GTA6Leaks #GTA6News #GTA6ReleaseDate #GTA6Gameplay #GTA6Story #GTA6Game",
+        "title": "GTA 6 EXTENDED LOOK LIVE REACTION #Shorts #GTA6",
+        "source_views": 1620328,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 POLICE CHASE IS OUT OF CONTROL 🚨💥🔥",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "You won't believe what happens when you get a 6-star wanted level! 🤯 Police swarms, roadblocks, and more! 😱",
+        "title": "GTA 6's CRAZY Police Wanted System! #Shorts #GTA6",
+        "source_views": 1323644,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
+      "headline": "GTA 6 WTF and Funny Moments! #3",
+      "creator": "Zynxize",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=GMZzFJsf844",
+      "stream_timestamp_offset": "00:06:16",
+      "section_range": "*00:06:16-00:07:21",
+      "viral_hook": "GTA 6 CRAZIEST BUGS EVER FOUND 😱🤯",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "You won't believe what I just found in GTA 6! 🤯 The game is literally broken! 😂 Watch till the end for the craziest bug yet! #GTA6 #Gaming #GTA6Leaks #GTA6News #GTA6Gameplay #GTA6Bugs #GTA6Glitches #GTA6FunnyMoments #GTA6BestMoments",
+        "title": "GTA 6 Funny Moments! #Shorts #GTA6",
+        "source_views": 4101749,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 – CRAZY 5-Star Police Chase & Rampage at Vice Ocean Beach!",
       "creator": "Champs Network",
       "event_category": "5_STAR_POLICE",
@@ -295,6 +353,25 @@
         "_processing_started_at": "2026-11-26T00:23:01.362669+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "I Stole The RAREST FERRARI in GTA 6",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=BgIISP2mi3o",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "MYTHPAT STEALS GTA 6'S MOST RARE FERRARI 💥😲🔥",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just stole the rarest Ferrari in GTA 6! 🚨💥 The crowd went wild! 😂 Watch till the end for the crazy moment! 😲 #GTA6 #Gaming #Ferrari #Rare #GTA6Ferrari #GamingCommunity #GTA6RarestCar #GTA6CrazyMoment #GTA6Viral #GTA6Gaming",
+        "title": "RAREST FERRARI in GTA 6! #Shorts #GTA6",
+        "source_views": 2050548,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -521,6 +598,25 @@
       }
     },
     {
+      "headline": "Stealing Supercars and Missions Masti in GTA 6 🛑(Day 3)",
+      "creator": "Live Insaan",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=jR_nyfGVcpc",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "LIVE STREAMER STEALS 1 MILLION DOLLAR CAR 🚨💥😱",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Stealing a $1 million supercar in broad daylight! 😲 What's the plan, Live Insaan? 🤔 Missions Masti is taking it to the next level!",
+        "title": "GTA 6 Day 3: Supercar Heist! #Shorts #GTA6",
+        "source_views": 1329083,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Streamers react (cry) to GTA 6 release date",
       "creator": "Skiff",
       "event_category": "LIVE_STREAM_REACTION",
@@ -537,8 +633,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T03:21:16.091004+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-11-26T03:51:29.309520+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -570,8 +666,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-26T00:42:31.212532+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-11-26T03:54:39.281244+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -626,6 +722,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T17:12:56.730594+00:00",
         "media_id": "17886686331528836"
+      }
+    },
+    {
+      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "MYTHPAT FIRST TIME IN GTA 6 LIVE 🤯🔥",
+      "priority": 84,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Mythpat ka Vice City ka pehla dhang! 🤯\nAb kya hoga? Kya mythpat GTA 6 ka record todenge? 🤔\nDekhein live, abhi toh shuru hua hai! 🎉 #GTA6Live #MythpatGTA6 #GamingInHindi #GTA6ViceCity #GTA6Gameplay #GTA6LIVEStream #MythpatGaming #GamingInIndia #GTA6Viral",
+        "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
+        "source_views": 18961638,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-26T04:02:17.909583+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -745,7 +862,7 @@
       "section_range": "*00:10:00-00:11:05",
       "viral_hook": "ISHOWSPEED GTA 6 CRASHES IN 10 MINUTES 😱😂",
       "priority": 92,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "GTA 6 is CRAZY! Speed crashes in 10 minutes! Don't miss this epic fail! #GTA6 #Gaming #GTA6Gameplay #GTA6Leaks #GTA6News #GTA6Release #GTA6Game #GTA6Gaming #GTA6Update #GTA6NewGame",
         "title": "GTA 6 Gameplay #Shorts #GTA6",
@@ -754,7 +871,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T03:12:31.548921+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     }
   ]
