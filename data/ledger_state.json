@@ -873,26 +873,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 Extended Look REVEAL?!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "IShowSpeed's reaction to the GTA 6 extended look is EVERYTHING! Share your thoughts in the comments below and let's get the debate started! #Gaming #GTA6Reveal #IShowSpeed",
-        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 1801503,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T03:27:04.234842+00:00"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -1254,7 +1234,7 @@
       "section_range": "*00:02:00-00:03:05",
       "viral_hook": "IS GTA 6 TOO GRAPHIC FOR TV?",
       "priority": 88,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 trailer and I'm SHOOK. What do you guys think? Is this too graphic for TV? Let me know in the comments below! Share your thoughts with me on DM!",
         "title": "GTA 6 REACTION! #Shorts #GTA6",
@@ -1264,26 +1244,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18097921475484931"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "GTA 6 LAUNCH TRAILER REVEALED?!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "I just watched the official GTA 6 launch trailer and I'm SHOOK! What do you guys think about the new gameplay? DM me your thoughts and let's get a debate going! #Gaming #GTA6Reveal #GTA6Trailer",
-        "title": "GTA 6 REACTION! #Shorts #GTA6",
-        "source_views": 2332770,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T03:27:04.232556+00:00"
       }
     },
     {
@@ -1356,14 +1316,16 @@
       "section_range": "*00:07:01-00:08:06",
       "viral_hook": "WHAT'S COMING FOR GTA 6 ANIMALS?",
       "priority": 84,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, just saw the leaked GTA 6 animal rumors! What do you guys think? Will we see a new wildlife system? DM me your thoughts and let's discuss! #GTA6Rumors #GamingCommunity #AnimalLovers",
         "title": "GTA 6 Animals: The Truth #Shorts #GTA6",
         "source_views": 2229670,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T03:42:26.618479+00:00",
+        "media_id": "17955038880349095"
       }
     },
     {
