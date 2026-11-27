@@ -554,14 +554,16 @@
       "section_range": "*00:02:54-00:03:59",
       "viral_hook": "GTA 6 TRAGEDY: WHO DIES NEXT?",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the most heartbreaking ending in GTA 6 history! Did Jason and Lucia really have to go like that?! Share your thoughts in the comments below! Who else is still reeling from this tragic finale? #GTA6 #GamingCommunity #LuciaAndJason",
         "title": "GTA 6 SAD ENDING #Shorts #GTA6",
         "source_views": 49794,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T13:43:04.521240+00:00",
+        "media_id": "17999869623047578"
       }
     },
     {
