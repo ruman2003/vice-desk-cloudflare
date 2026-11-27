@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-27T21:12:25.083086+00:00",
+  "last_checkpoint_utc": "2026-11-27T21:42:52.066668+00:00",
   "last_metrics": {
     "followers": 3,
-    "total_views": 353,
-    "total_likes": 3,
+    "total_views": 578,
+    "total_likes": 5,
     "total_comments": 0,
     "total_shares": 0,
-    "total_saves": 1
+    "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 122,
+    "views": 225,
     "likes": 2,
     "comments": 0,
     "shares": 0,
-    "saves": 1
+    "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17937257079410765",
-    "creator": "The Ladslade",
-    "topic": "Just watched the best ending in GTA 6 and I'm SHOOK! Who else thinks J",
-    "timestamp": "2026-11-27T17:47:10+0000",
-    "views": 143,
-    "reach": 111,
-    "likes": 2,
+    "id": "18088088222707919",
+    "creator": "Zynxize",
+    "topic": "OMG just saw the craziest thing in GTA 6! What do you think about the ",
+    "timestamp": "2026-11-27T19:56:47+0000",
+    "views": 157,
+    "reach": 122,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
-    "saves": 1,
-    "avg_watch_time_sec": 10.4,
-    "score": 32.75
+    "saves": 0,
+    "avg_watch_time_sec": 14.93,
+    "score": 36.25
   },
   "worst_reel_pattern": {
-    "id": "18122721596609892",
-    "creator": "Kallu Driver Vlogs",
-    "topic": "OMG just saw the love ending in GTA 6 and I'm SHOOK! Who else thought ",
-    "timestamp": "2026-11-27T18:49:35+0000",
+    "id": "17897247576432961",
+    "creator": "SpeedUniverse",
+    "topic": "Yo, iShowSpeed just wrecked GTA 6 like it’s a tutorial. 🤯 Can anyone e",
+    "timestamp": "2026-11-27T21:22:15+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -77,5 +77,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-11-27T19:42:41.498676+00:00"
+  "last_insights_fetch_utc": "2026-11-27T21:42:49.173925+00:00"
 }

@@ -25,9 +25,9 @@
     "Skiff": -1,
     "Live Insaan": 2,
     "Mythpat and MythPlays": -1,
-    "Zynxize": 2,
+    "Zynxize": 4,
     "Live Speedy": -2,
-    "SpeedUniverse": 1,
+    "SpeedUniverse": 0,
     "Live Speedy and IShowSpeed": 2,
     "NextGenPlayz": -1,
     "Shirrako": 2,
@@ -48,14 +48,14 @@
     "Kallu Driver Vlogs": -1
   },
   "winning_hooks": [
+    "OMG just saw the craziest thing in GTA 6! What do you think about the",
     "Just watched the best ending in GTA 6 and I'm SHOOK! Who else thinks J",
     "OMG, I just got chased by 5-star cops in a HYDRA! What's your favorite",
     "Just watched Kai Cenat and IShowSpeed rob every bank in GTA 6! 'Was th",
     "Just watched IShowSpeed's reaction to GTA6 Trailer 1 and I'm SHOOK! Wh",
     "Just watched Asmongold's take on GTA 6 backlash and I'm still confused",
     "Just witnessed the craziest stunt in GTA 6! What do you think is the m",
-    "Just watched IShowSpeed's latest GTA 6 gameplay and I'm SHAKING! He's",
-    "Just stole a fighter jet in GTA 6 and the entire army comes after me!"
+    "Just watched IShowSpeed's latest GTA 6 gameplay and I'm SHAKING! He's"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -84,22 +84,8 @@
     2,
     3
   ],
-  "last_mutation_reason": "boost_The Ladslade",
+  "last_mutation_reason": "boost_Zynxize",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-26T23:12:37.233816+00:00",
-      "reason": "low_watch_3.71s->tighter_pacing, boost_Shirrako",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 42,
-          "to": 36
-        },
-        "zoom_factor": {
-          "from": 1.18,
-          "to": 1.21
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-27T01:42:39.082105+00:00",
       "reason": "boost_mau",
@@ -171,6 +157,11 @@
     {
       "timestamp_utc": "2026-11-27T19:42:46.395194+00:00",
       "reason": "boost_The Ladslade",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-11-27T21:42:52.859963+00:00",
+      "reason": "boost_Zynxize",
       "changed": {}
     }
   ]
