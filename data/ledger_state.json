@@ -84,14 +84,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS IT WORTH THE RISK?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just got my 6 star wanted level in GTA 6 and I'm SHAKING! Is it worth the risk of getting caught or should I keep pushing my luck? Let me know in the comments below! #GTA6 #WantedLevel #Gaming",
         "title": "6 Star Wanted Level Chaos! #Shorts #GTA6",
         "source_views": 227940,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T06:42:36.466400+00:00",
+        "media_id": "18345013036262079"
       }
     },
     {
