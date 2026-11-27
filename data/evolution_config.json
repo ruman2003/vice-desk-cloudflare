@@ -43,17 +43,19 @@
     "RetroTrack™": 2,
     "Kai Cenat Live": 1,
     "GameV": 2,
-    "Speedy Boykins": -1
+    "Speedy Boykins": -1,
+    "The Ladslade": 2,
+    "Kallu Driver Vlogs": -1
   },
   "winning_hooks": [
+    "Just watched the best ending in GTA 6 and I'm SHOOK! Who else thinks J",
     "OMG, I just got chased by 5-star cops in a HYDRA! What's your favorite",
     "Just watched Kai Cenat and IShowSpeed rob every bank in GTA 6! 'Was th",
     "Just watched IShowSpeed's reaction to GTA6 Trailer 1 and I'm SHOOK! Wh",
     "Just watched Asmongold's take on GTA 6 backlash and I'm still confused",
     "Just witnessed the craziest stunt in GTA 6! What do you think is the m",
     "Just watched IShowSpeed's latest GTA 6 gameplay and I'm SHAKING! He's",
-    "Just stole a fighter jet in GTA 6 and the entire army comes after me!",
-    "Just busted 50 extreme myths in GTA 6 and I'm SHOOK! DM me if you thin"
+    "Just stole a fighter jet in GTA 6 and the entire army comes after me!"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -82,22 +84,8 @@
     2,
     3
   ],
-  "last_mutation_reason": "boost_GameV",
+  "last_mutation_reason": "boost_The Ladslade",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-26T21:42:37.002243+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-26T23:12:37.233816+00:00",
       "reason": "low_watch_3.71s->tighter_pacing, boost_Shirrako",
@@ -178,6 +166,11 @@
     {
       "timestamp_utc": "2026-11-27T17:42:28.290261+00:00",
       "reason": "boost_GameV",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-11-27T19:42:46.395194+00:00",
+      "reason": "boost_The Ladslade",
       "changed": {}
     }
   ]

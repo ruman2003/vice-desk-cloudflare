@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 498.97,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-27T19:12:27.513145+00:00",
+  "last_checkpoint_utc": "2026-11-27T19:42:45.625747+00:00",
   "last_metrics": {
     "followers": 3,
-    "total_views": 231,
-    "total_likes": 1,
+    "total_views": 353,
+    "total_likes": 3,
     "total_comments": 0,
     "total_shares": 0,
-    "total_saves": 0
+    "total_saves": 1
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
-    "likes": 0,
+    "views": 122,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
-    "saves": 0
+    "saves": 1
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18052462919819665",
-    "creator": "GameV",
-    "topic": "OMG, I just got chased by 5-star cops in a HYDRA! What's your favorite",
-    "timestamp": "2026-11-27T16:47:41+0000",
-    "views": 114,
-    "reach": 35,
-    "likes": 0,
+    "id": "17937257079410765",
+    "creator": "The Ladslade",
+    "topic": "Just watched the best ending in GTA 6 and I'm SHOOK! Who else thinks J",
+    "timestamp": "2026-11-27T17:47:10+0000",
+    "views": 143,
+    "reach": 111,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
-    "saves": 0,
-    "avg_watch_time_sec": 14.8,
-    "score": 27.9
+    "saves": 1,
+    "avg_watch_time_sec": 10.4,
+    "score": 32.75
   },
   "worst_reel_pattern": {
-    "id": "18019890788953860",
-    "creator": "Speedy Boykins",
-    "topic": "Just watched the extended look at GTA6 and I'm SHOOK! Is this the next",
-    "timestamp": "2026-11-27T17:25:13+0000",
+    "id": "18122721596609892",
+    "creator": "Kallu Driver Vlogs",
+    "topic": "OMG just saw the love ending in GTA 6 and I'm SHOOK! Who else thought ",
+    "timestamp": "2026-11-27T18:49:35+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -77,5 +77,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-11-27T17:42:25.400340+00:00"
+  "last_insights_fetch_utc": "2026-11-27T19:42:41.498676+00:00"
 }
