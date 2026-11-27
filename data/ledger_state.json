@@ -386,14 +386,16 @@
       "section_range": "*00:01:28-00:02:33",
       "viral_hook": "WHO DUMPED WHO IN GTA 6?",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the most EPIC dumping scene in #GTA6 and I'm still reeling from the shock! Lucia or Jason, who did you think was getting dumped? Share your thoughts in the comments below! #Gaming #GTA6",
         "title": "GTA 6 Jason vs Lucia DUMPING SCENE!",
         "source_views": 209416,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
+        "media_id": "18023512916953166"
       }
     },
     {
@@ -863,26 +865,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00"
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 TOO REALISTIC NOW?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think? Is this the most realistic GTA yet? Share your thoughts in the comments below!",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 1801503,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T02:12:56.620542+00:00"
       }
     },
     {
