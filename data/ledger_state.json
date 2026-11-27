@@ -526,14 +526,16 @@
       "section_range": "*00:06:17-00:07:22",
       "viral_hook": "GTA 6 STUNT FAILS REVEALED",
       "priority": 68,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just witnessed the craziest stunt in GTA 6! What do you think is the most insane stunt so far? Share your thoughts in the comments below! #GTA6Stunts #GamingCommunity",
         "title": "GTA 6 INSANE STUNTS! #Shorts #GTA6",
         "source_views": 860333,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T06:12:35.215148+00:00",
+        "media_id": "17917328139514982"
       }
     },
     {

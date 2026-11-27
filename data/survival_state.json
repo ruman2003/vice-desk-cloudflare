@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.96,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-27T05:42:29.858096+00:00",
+  "last_checkpoint_utc": "2026-11-27T06:12:34.413102+00:00",
   "last_metrics": {
     "followers": 3,
-    "total_views": 470,
-    "total_likes": 7,
+    "total_views": 352,
+    "total_likes": 2,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
-    "followers": 1,
-    "views": 83,
-    "likes": 5,
+    "followers": 0,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18029750015928493",
-    "creator": "ZERO FAME",
-    "topic": "Just stole a fighter jet in GTA 6 and the entire army comes after me! ",
-    "timestamp": "2026-11-27T01:49:24+0000",
-    "views": 158,
-    "reach": 119,
-    "likes": 2,
+    "id": "18106130669374620",
+    "creator": "Jameson_Gaming",
+    "topic": "Just watched IShowSpeed's latest GTA 6 gameplay and I'm SHAKING! He's ",
+    "timestamp": "2026-11-27T04:18:03+0000",
+    "views": 148,
+    "reach": 113,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 17.22,
-    "score": 37.73
+    "avg_watch_time_sec": 16.51,
+    "score": 34.16
   },
   "worst_reel_pattern": {
-    "id": "18110327480253255",
-    "creator": "MoreClipsForYou",
-    "topic": "CaseOh, Speed, Jynxzi, and KreekCraft's reactions to the 2011 Jupiter ",
-    "timestamp": "2026-11-27T03:32:14+0000",
+    "id": "18118994882013930",
+    "creator": "Live Insaan",
+    "topic": "LIVE INSAAN GTA 6 FIRST REACTION 🛑🤯",
+    "timestamp": "2026-11-27T05:10:10+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -80,5 +80,5 @@
       3
     ]
   },
-  "last_insights_fetch_utc": "2026-11-27T04:12:20.518079+00:00"
+  "last_insights_fetch_utc": "2026-11-27T06:12:30.598647+00:00"
 }

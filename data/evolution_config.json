@@ -34,17 +34,19 @@
     "Caylus": -1,
     "mau": 2,
     "ZERO FAME": 2,
-    "MoreClipsForYou": -1
+    "MoreClipsForYou": -1,
+    "Jameson_Gaming": 2,
+    "N3ON": -1
   },
   "winning_hooks": [
+    "Just watched IShowSpeed's latest GTA 6 gameplay and I'm SHAKING! He's",
     "Just stole a fighter jet in GTA 6 and the entire army comes after me!",
     "Just busted 50 extreme myths in GTA 6 and I'm SHOOK! DM me if you thin",
     "OMG, did Jason just break up with Lucia?! I'm SHOOK! What's your take",
     "Just watched iShowSpeed's insane GTA 6 gameplay and I'm still reeling",
     "Just watched iShowSpeed's crazy reaction to GTA 6! What do you think a",
     "You won't believe what I just found in GTA 6! 🤯 The game is literally",
-    "INSANE moment in Vice City! Live reaction to GTA 6 gameplay! 😱 What's",
-    "GTA 6 is CRAZY! Speed crashes in 10 minutes! Don't miss this epic fail"
+    "INSANE moment in Vice City! Live reaction to GTA 6 gameplay! 😱 What's"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -73,13 +75,8 @@
     2,
     3
   ],
-  "last_mutation_reason": "boost_ZERO FAME",
+  "last_mutation_reason": "boost_Jameson_Gaming",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-26T09:02:16.905709+00:00",
-      "reason": "youtube_niche_learning_while_ig_paused",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-11-26T09:26:03.496742+00:00",
       "reason": "boost_T5G",
@@ -169,6 +166,11 @@
     {
       "timestamp_utc": "2026-11-27T04:12:27.641683+00:00",
       "reason": "boost_ZERO FAME",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-11-27T06:12:35.208858+00:00",
+      "reason": "boost_Jameson_Gaming",
       "changed": {}
     }
   ]
