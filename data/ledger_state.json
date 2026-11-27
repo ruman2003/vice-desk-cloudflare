@@ -189,14 +189,16 @@
       "section_range": "*00:01:28-00:02:33",
       "viral_hook": "CAN TANK TAKE DOWN COPS?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG just watched MrChaseMode's tank get DESTROYED by 6 star cops in GTA 6! Can't believe that tank didn't stand a chance Who else is hyped for GTA 6? Share your thoughts in the comments below! #GTA6 #Gaming #PS5",
         "title": "TANK VS 6 STAR POLICE CHASE! #Shorts #GTA6",
         "source_views": 26,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T20:42:38.359618+00:00",
+        "media_id": "18125916916733218"
       }
     },
     {
