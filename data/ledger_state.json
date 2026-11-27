@@ -656,14 +656,16 @@
       "section_range": "*00:03:03-00:04:08",
       "viral_hook": "IS THIS THE REAL ENDING?!",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, I just finished the true best ending in GTA 6! But wait, is this really the intended conclusion or just a hidden path? Share your thoughts in the comments below and let's discuss! #GTA6Theories #GrandTheftAutoVI",
         "title": "GTA 6 Lucia & Jason Ending #Shorts #GTA6",
         "source_views": 488659,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T16:12:27.850048+00:00",
+        "media_id": "18362074363217219"
       }
     },
     {
