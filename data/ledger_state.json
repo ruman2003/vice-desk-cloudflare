@@ -593,14 +593,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS THIS THE PERFECT GTA6 ENDING?",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just finished GTA 6 and I'm still reeling from that final mission! Did Rockstar Games save the best for last? Share your thoughts in the comments below! #GamingCommunity #GTA6Theories",
         "title": "GTA 6 Final Mission #Shorts #GTA6",
         "source_views": 43500,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T15:42:24.567617+00:00",
+        "media_id": "18418404352093751"
       }
     },
     {
