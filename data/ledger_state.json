@@ -43,6 +43,27 @@
       }
     },
     {
+      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "WHAT'S MISSING FROM GTA 6?",
+      "priority": 76,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just spent an hour in GTA 6 and I'm still trying to figure out what's missing... Share your thoughts! Is it the lack of a certain feature or something else? Let me know in the comments!",
+        "title": "GTA 6 Free Roam Gameplay! #Shorts #GTA6",
+        "source_views": 2877351,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T17:13:41.042458+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "50 INSANE Details In GTA 6",
       "creator": "T5G",
       "event_category": "VEHICLE_PHYSICS",
@@ -462,6 +483,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T10:12:33.240346+00:00",
         "media_id": "18647565895017416"
+      }
+    },
+    {
+      "headline": "GTA 6 - Best Ending JASON SURVIVES! Lucia Goes to Prison | Best Ending 4K",
+      "creator": "The Ladslade",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=QdNqlp4ANWQ",
+      "stream_timestamp_offset": "00:02:12",
+      "section_range": "*00:02:12-00:03:17",
+      "viral_hook": "JASON'S FATE CHANGED IN GTA 6!",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the best ending in GTA 6 and I'm SHOOK! Who else thinks Jason should've taken the fall? DM me your thoughts!",
+        "title": "GTA 6 Best Ending #Shorts #GTA6",
+        "source_views": 7917,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -1128,6 +1168,26 @@
       }
     },
     {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "WHAT'S NEXT FOR GTA 6?!",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the extended look and I'M SPEECHLESS! What do you guys think about the new features? Share your thoughts in the comments below! @IShowSpeed",
+        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
+        "source_views": 1801617,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T17:13:41.040015+00:00"
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -1653,6 +1713,26 @@
       }
     },
     {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:00",
+      "section_range": "*00:01:00-00:02:05",
+      "viral_hook": "IS GTA 6 TOO GRAPHIC FOR TV?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new game? Share your thoughts in the comments below and let's get a debate going! #GamingCommunity #GTA6Reactions",
+        "title": "GTA 6 REACTION #Shorts #GTA6",
+        "source_views": 2339611,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T17:13:40.088263+00:00"
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To GTA 6's SAD ENDING 💔 (CRIES)",
       "creator": "Speedy Boykins",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -1692,6 +1772,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:42:29.526663+00:00",
         "media_id": "17976763206178196"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
+      "creator": "Speedy Boykins",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA6 BETTER THAN GTA V?",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched the extended look at GTA6 and I'm SHOOK! Is this the next big thing in gaming? Let me know in the comments! DM me your thoughts and we can debate!",
+        "title": "GTA6 REACTION #Shorts #GTA6",
+        "source_views": 467746,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T17:19:13.628379+00:00",
+        "media_id": "18019890788953860"
       }
     },
     {
@@ -1903,6 +2004,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T10:12:30.074294+00:00",
         "media_id": "18269313685307465"
+      }
+    },
+    {
+      "headline": "🔴PLAYING GTA 6 RIGHT NOW GET IN HERE!",
+      "creator": "Unknown Streamer",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=hwSg39yIBGU",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed the craziest thing in GTA 6! Did I just get robbed or what? Share your thoughts in the comments below! #GamingCommunity #GTA6Reactions #GamerProblems",
+        "title": "GTA 6 EPIC FAIL! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     }
   ]
