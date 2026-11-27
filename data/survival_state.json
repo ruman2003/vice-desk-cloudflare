@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 498.96,
+  "credits": 496.87,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-27T07:12:36.627684+00:00",
+  "last_checkpoint_utc": "2026-11-27T08:12:40.352942+00:00",
   "last_metrics": {
     "followers": 3,
-    "total_views": 352,
-    "total_likes": 2,
+    "total_views": 327,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18106130669374620",
-    "creator": "Jameson_Gaming",
-    "topic": "Just watched IShowSpeed's latest GTA 6 gameplay and I'm SHAKING! He's ",
-    "timestamp": "2026-11-27T04:18:03+0000",
-    "views": 148,
-    "reach": 113,
-    "likes": 1,
+    "id": "17917328139514982",
+    "creator": "Hazardous",
+    "topic": "Just witnessed the craziest stunt in GTA 6! What do you think is the m",
+    "timestamp": "2026-11-27T06:18:38+0000",
+    "views": 155,
+    "reach": 122,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 16.51,
-    "score": 34.16
+    "avg_watch_time_sec": 14.93,
+    "score": 30.14
   },
   "worst_reel_pattern": {
-    "id": "18118994882013930",
-    "creator": "Live Insaan",
-    "topic": "LIVE INSAAN GTA 6 FIRST REACTION 🛑🤯",
-    "timestamp": "2026-11-27T05:10:10+0000",
+    "id": "18182388562444211",
+    "creator": "AS Gaming",
+    "topic": "FASTEST SUPERCAR IN GTA 6 (UNREAL SOUND) 🏎️🔊",
+    "timestamp": "2026-11-27T07:44:50+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -80,5 +80,5 @@
       3
     ]
   },
-  "last_insights_fetch_utc": "2026-11-27T06:12:30.598647+00:00"
+  "last_insights_fetch_utc": "2026-11-27T08:12:36.849149+00:00"
 }

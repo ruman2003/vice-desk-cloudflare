@@ -216,8 +216,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T07:31:39.063098+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-11-27T08:12:41.449053+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -579,8 +579,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T07:19:43.101224+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-11-27T08:22:00.360584+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -621,8 +621,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T07:12:36.633732+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-11-27T08:16:08.673264+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -976,26 +976,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00"
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 TOO REALISTIC?!?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "I just watched the new GTA 6 extended look and I'm SHOOK! The graphics look insane! What do you guys think? Is this the future of gaming?! Share your thoughts in the comments below!",
-        "title": "ISHOWSPEED REACTS TO GTA 6 #Shorts #GTA6",
-        "source_views": 1801531,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T07:28:42.858150+00:00"
       }
     },
     {
@@ -1415,26 +1395,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18097921475484931"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "IS GTA 6 LATER THAN EXPECTED?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Reacting to the official GTA 6 launch trailer... Is it finally here?! What do you think about the new gameplay? DM me your thoughts and let's get a debate going! #GamingCommunity #GTA6Reactions",
-        "title": "GTA 6 LEAKED?! | #Shorts #GTA6",
-        "source_views": 2334297,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T07:28:42.655515+00:00"
       }
     },
     {
