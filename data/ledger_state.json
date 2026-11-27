@@ -112,27 +112,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T16:43:36.534465+00:00",
-        "media_id": "17934309816424899"
-      }
-    },
-    {
-      "headline": "CARRYMINATI PLAYS GTA VI | NO PROMOTIONS",
-      "creator": "CarryisLive",
-      "event_category": "CARRY_VICE_CITY",
-      "stream_url": "https://www.youtube.com/watch?v=irNhWMG560k",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "WHAT'S NEW IN GTA VI?",
-      "priority": 86,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Kya aap GTA 6 ki taiyari kar rahe hain? Dekhna mat bhoolna! Mainne CarryMinati ke sath GTA 6 khela aur yeh hai mujhe kya lagaa! #GTA6 #Gaming #CarryMinati",
-        "title": "GTA 6 Gameplay | Hindi Commentary #Shorts #GTA6",
-        "source_views": 18862600,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T05:25:50.595225+00:00",
         "media_id": "18434338699154015"
       }
     },
@@ -932,26 +911,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "WHAT'S THE DEAL WITH GTA 6?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the GTA 6 extended look and I'm SHOOK! What do you guys think about the new gameplay? Share your thoughts in the comments below! DM me if you think I'm crazy for thinking this... #GTA6Reveal #GamingReactions #IShowSpeed",
-        "title": "ISHOWSPEED REACTS TO GTA 6! #Shorts #GTA6",
-        "source_views": 1801522,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T05:25:50.351277+00:00"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -1143,14 +1102,16 @@
       "section_range": "*00:04:48-00:05:53",
       "viral_hook": "IS N3ON GETTING ROASTED IN GTA6?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Gaming legends react to N3on's wild GTA 6 gameplay! What do you think about his skills? Share your thoughts in the comments below! Let's get the debate started! #GamingCommunity #GTA6Reactions #N3onGTA6",
         "title": "Streamers React to N3on in GTA 6! #Shorts #GTA6",
         "source_views": 247363,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T05:42:29.864539+00:00",
+        "media_id": "18123426322743841"
       }
     },
     {
@@ -1386,25 +1347,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:42:29.526663+00:00",
         "media_id": "17976763206178196"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
-      "creator": "Speedy Boykins",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA6 LIVING UP TO HYPE?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA6 extended look and I'm SHOOK! What do you guys think? Should I be hyped or not? Let's discuss in the comments below!",
-        "title": "GTA6 Extended Look REACTION #Shorts #GTA6",
-        "source_views": 467580,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
