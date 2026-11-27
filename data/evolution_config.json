@@ -41,17 +41,19 @@
     "Asmongold TV": 1,
     "AS Gaming": -1,
     "RetroTrack™": 2,
-    "Kai Cenat Live": 1
+    "Kai Cenat Live": 1,
+    "GameV": 2,
+    "Speedy Boykins": -1
   },
   "winning_hooks": [
+    "OMG, I just got chased by 5-star cops in a HYDRA! What's your favorite",
     "Just watched Kai Cenat and IShowSpeed rob every bank in GTA 6! 'Was th",
     "Just watched IShowSpeed's reaction to GTA6 Trailer 1 and I'm SHOOK! Wh",
     "Just watched Asmongold's take on GTA 6 backlash and I'm still confused",
     "Just witnessed the craziest stunt in GTA 6! What do you think is the m",
     "Just watched IShowSpeed's latest GTA 6 gameplay and I'm SHAKING! He's",
     "Just stole a fighter jet in GTA 6 and the entire army comes after me!",
-    "Just busted 50 extreme myths in GTA 6 and I'm SHOOK! DM me if you thin",
-    "OMG, did Jason just break up with Lucia?! I'm SHOOK! What's your take"
+    "Just busted 50 extreme myths in GTA 6 and I'm SHOOK! DM me if you thin"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -80,13 +82,8 @@
     2,
     3
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_GameV",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-26T20:42:40.832947+00:00",
-      "reason": "boost_Live Speedy and IShowSpeed",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-11-26T21:42:37.002243+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -177,6 +174,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-27T17:42:28.290261+00:00",
+      "reason": "boost_GameV",
+      "changed": {}
     }
   ]
 }
