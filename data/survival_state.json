@@ -1,41 +1,41 @@
 {
   "generation": 1,
-  "credits": 496.87,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-27T10:12:32.351412+00:00",
+  "last_checkpoint_utc": "2026-11-27T10:42:47.392438+00:00",
   "last_metrics": {
     "followers": 3,
-    "total_views": 327,
-    "total_likes": 0,
+    "total_views": 493,
+    "total_likes": 2,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
-    "likes": 0,
+    "views": 166,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17917328139514982",
-    "creator": "Hazardous",
-    "topic": "Just witnessed the craziest stunt in GTA 6! What do you think is the m",
-    "timestamp": "2026-11-27T06:18:38+0000",
-    "views": 155,
-    "reach": 122,
+    "id": "18183871048427811",
+    "creator": "Asmongold TV",
+    "topic": "Just watched Asmongold's take on GTA 6 backlash and I'm still confused",
+    "timestamp": "2026-11-27T09:35:22+0000",
+    "views": 173,
+    "reach": 129,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 14.93,
-    "score": 30.14
+    "avg_watch_time_sec": 20.72,
+    "score": 39.73
   },
   "worst_reel_pattern": {
     "id": "18182388562444211",
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-11-27T08:12:36.849149+00:00"
+  "last_insights_fetch_utc": "2026-11-27T10:42:44.437978+00:00"
 }
