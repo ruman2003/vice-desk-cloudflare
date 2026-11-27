@@ -126,15 +126,16 @@
       "stream_timestamp_offset": "00:30:00",
       "section_range": "*00:30:00-00:31:05",
       "viral_hook": "Kya Main Jeet Payega?",
-      "priority": 74,
-      "status": "SCHEDULED",
+      "priority": 72,
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Bhaiyo, kya CarryMinati ko GTA 6 mein jeet payegi? Share apne vichaar DM mein aur main aapke comment par reply karo! #GamingInHindi #GTA6Hindi",
         "title": "#GTA6 #Shorts",
         "source_views": 0,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T18:42:27.839602+00:00"
       }
     },
     {
@@ -297,15 +298,16 @@
       "stream_timestamp_offset": "00:20:00",
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "I JUST GOT BUSTED BY THE COPS!",
-      "priority": 74,
-      "status": "SCHEDULED",
+      "priority": 72,
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "OMG I was so close to escaping! What do you think I should've done differently? Share your tips in the comments below! #GTA6 #GamingCommunity #PoliceChase",
         "title": "GTA 6 Gameplay - Police Chase!",
         "source_views": 0,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T18:42:28.068772+00:00"
       }
     },
     {
@@ -400,15 +402,18 @@
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS IT FINALLY MINE??",
-      "priority": 74,
-      "status": "SCHEDULED",
+      "priority": 72,
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just got the golden Lambo in GTA VI after hours of grinding! But is it worth the hype? Share your thoughts in the comments below! #GTA6Gaming #LamboLovers #GamingCommunity",
         "title": "GOLDEN LAMBO CHASE! #Shorts #GTA6",
         "source_views": 0,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T18:42:28.071055+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -756,14 +761,16 @@
       "section_range": "*00:00:43-00:01:48",
       "viral_hook": "IS LUCIA DEAD IN GTA 6? ",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG just saw the love ending in GTA 6 and I'm SHOOK! Who else thought it was coming?! Share your reactions in the comments below! #GTA6Theories #GamingReactions #LoveInTheGame",
         "title": "GTA 6 Jason & Lucia ! #Shorts #GTA6",
         "source_views": 9025,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T18:43:54.293708+00:00",
+        "media_id": "18122721596609892"
       }
     },
     {
@@ -1244,26 +1251,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00"
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S NEW IN GTA 6?!?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Gamer reacts to the new GTA 6 extended look! 'What do you think about the new graphics?' DM me your thoughts! #GTA6 #GamingReactions #IShowSpeed",
-        "title": "ISHOWSPEED REACTS TO GTA 6",
-        "source_views": 1801617,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T18:13:03.644916+00:00"
       }
     },
     {
