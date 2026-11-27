@@ -278,14 +278,16 @@
       "section_range": "*00:01:09-00:02:14",
       "viral_hook": "WHAT'S MISSING FROM THE POLICE FLEET?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, just saw the new police cars in GTA 6 and I'm SHOOK! What's the deal with the lack of certain departments? Should Rockstar include more? Share your thoughts!",
         "title": "GTA 6 Police Cars EXPOSED! #Shorts #GTA6",
         "source_views": 227492,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T14:12:25.196003+00:00",
+        "media_id": "18027055034705952"
       }
     },
     {
