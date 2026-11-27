@@ -208,7 +208,7 @@
       "section_range": "*00:01:01-00:02:06",
       "viral_hook": "IS NIKO IN GTA 6?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just saw the most SHOCKING thing in GTA 6 and I'm still trying to process it! What do you think? Share your thoughts in the comments below and let's get a conversation going! #GTA6Reveal #GamingCommunity",
         "title": "GTA 6 REACTION! #Shorts #GTA6",
@@ -217,7 +217,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T10:42:48.215800+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -287,6 +288,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:26:03.531810+00:00",
         "media_id": "18163488931504801"
+      }
+    },
+    {
+      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "GTA 6 MAP LEAKED? WHAT'S NEW?",
+      "priority": 80,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Chalo dekhte hai GTA 6 mein kya naya hai! Mythpat ne aaj live mein GTA 6 ka map aur supercars ki exploration ki hai. Kya aapke paas bhi koi pata hai? Share karo apne pata! #GTA6 #Gaming #Mythpat",
+        "title": "#GTA6 #Shorts",
+        "source_views": 3788428,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T11:43:15.094608+00:00",
+        "media_id": "18025674743937616"
       }
     },
     {
@@ -774,6 +796,25 @@
       }
     },
     {
+      "headline": "GTA 6 🛑 We Back in Vice City Live (Day 2)",
+      "creator": "Live Insaan",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=VxChUHDOOqg",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "GTA 6 LEAKED? DAY 2 REACT",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the 2nd day of GTA 6 Vice City live and I'm SHOOK! What do you guys think about the new city? Share your thoughts in the comments below! Let's get the conversation started! #GamingCommunity #GTA6Leak #ViceCity",
+        "title": "GTA 6 Vice City Live #Shorts #GTA6",
+        "source_views": 2798839,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6: EXTENDED LOOK - LIVE REACTION & BREAKDOWN!",
       "creator": "TGG",
       "event_category": "LIVE_STREAM_REACTION",
@@ -793,6 +834,25 @@
         "_processing_started_at": "2026-11-26T20:12:26.794553+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "How Long Can You Survive With 5 STARS in Vice City? | GTA 6 INSANE Police Chase on PS5 Pro",
+      "creator": "GameV",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=rjJY2JONK9k",
+      "stream_timestamp_offset": "00:03:18",
+      "section_range": "*00:03:18-00:04:23",
+      "viral_hook": "CAN YOU OUTRUN 5-STAR SWAT?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just when I thought I had this 5-star thing down, Vice City police had other plans! What's the longest you've survived with 5 stars? Share your tips in the comments below! #GTA6 #Gaming #PoliceChase",
+        "title": "GTA 6 INSANE Police Chase! #Shorts #GTA6",
+        "source_views": 338661,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -940,6 +1000,25 @@
       }
     },
     {
+      "headline": "IShowSpeed GTAVI – Trailer 1 Reaction (Original Video) #ishowspeed #gta6",
+      "creator": "RetroTrack™",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=DoNBazemN1o",
+      "stream_timestamp_offset": "00:00:56",
+      "section_range": "*00:00:56-00:02:01",
+      "viral_hook": "ISHOWSPEED'S GTA6 REACTION EXPOSED!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched IShowSpeed's reaction to GTA6 Trailer 1 and I'm SHOOK! What do you think about the new game? Share your thoughts in the comments below!",
+        "title": "GTA6 Trailer 1 REACTION! #Shorts #GTA6",
+        "source_views": 75181,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "IShowSpeed Gets 5 Stars In 30 Seconds In Vice City & Barks At SWAT",
       "creator": "IShowSpeed",
       "event_category": "SPEED_COP_CHASE",
@@ -999,6 +1078,26 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00"
+      }
+    },
+    {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 TOO REALISTIC NOW?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "IS GTA 6 TOO REALISTIC NOW?! IShowSpeed Reacts to the latest extended look and shares his thoughts! What do you think? DM me your thoughts! #GTA6Gaming #GamingReactions",
+        "title": "ISHOWSPEED REACTS TO GTA 6 #Shorts #GTA6",
+        "source_views": 1801559,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T11:43:15.091509+00:00"
       }
     },
     {
@@ -1461,6 +1560,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18097921475484931"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "GTA 6 LEAKED?! WATCH NOW!",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the GTA 6 trailer and I'm SHOOK! What do you guys think about the new features? Let's discuss in the comments below! Share your thoughts with me and let's get this debate going! #GTA6Reactions #GamingCommunity",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 2336334,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T11:43:14.704653+00:00"
       }
     },
     {
