@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-27T03:42:26.612856+00:00",
+  "last_checkpoint_utc": "2026-11-27T04:12:26.911749+00:00",
   "last_metrics": {
-    "followers": 2,
-    "total_views": 387,
-    "total_likes": 2,
+    "followers": 3,
+    "total_views": 470,
+    "total_likes": 7,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
-    "followers": 0,
-    "views": 384,
-    "likes": 2,
+    "followers": 1,
+    "views": 83,
+    "likes": 5,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18122421746600211",
-    "creator": "mau",
-    "topic": "Just busted 50 extreme myths in GTA 6 and I'm SHOOK! DM me if you thin",
-    "timestamp": "2026-11-26T23:16:44+0000",
-    "views": 136,
-    "reach": 106,
-    "likes": 0,
+    "id": "18029750015928493",
+    "creator": "ZERO FAME",
+    "topic": "Just stole a fighter jet in GTA 6 and the entire army comes after me! ",
+    "timestamp": "2026-11-27T01:49:24+0000",
+    "views": 158,
+    "reach": 119,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 14.26,
-    "score": 28.19
+    "avg_watch_time_sec": 17.22,
+    "score": 37.73
   },
   "worst_reel_pattern": {
-    "id": "18122153147094645",
-    "creator": "Dan Allen Gaming",
-    "topic": "Just witnessed the most insane twist in GTA 6! Lucia spills the tea on",
-    "timestamp": "2026-11-27T00:47:48+0000",
+    "id": "18110327480253255",
+    "creator": "MoreClipsForYou",
+    "topic": "CaseOh, Speed, Jynxzi, and KreekCraft's reactions to the 2011 Jupiter ",
+    "timestamp": "2026-11-27T03:32:14+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-11-26T21:42:30.565918+00:00",
+  "last_niche_analysis_utc": "2026-11-27T04:12:20.518079+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -71,10 +71,14 @@
       "IShowSpeed",
       "Live Speedy",
       "Live Speedy and IShowSpeed",
-      "Speedy Boykins"
+      "Unknown"
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": []
+    "own_peak_hours_utc": [
+      1,
+      2,
+      3
+    ]
   },
-  "last_insights_fetch_utc": "2026-11-27T01:42:30.725624+00:00"
+  "last_insights_fetch_utc": "2026-11-27T04:12:20.518079+00:00"
 }

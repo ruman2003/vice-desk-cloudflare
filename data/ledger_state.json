@@ -1139,14 +1139,16 @@
       "section_range": "*00:02:50-00:03:55",
       "viral_hook": "IS IShowSpeed's GTA 6 Moment CRAZY?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched IShowSpeed's latest GTA 6 gameplay and I'm SHAKING! He's getting so good! Who else is hyped for GTA 6? Share your thoughts in the comments below! #GTA6Gaming #IShowSpeed",
         "title": "IS IShowSpeed CRAZY?! 😂 #GTA6 #Shorts",
         "source_views": 960039,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
+        "media_id": "18106130669374620"
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-26T21:42:37.003320+00:00",
+  "generated_at_utc": "2026-11-27T04:12:27.642850+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -15,22 +15,139 @@
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": false,
+    "available": true,
     "account": {
-      "followers_count": 0,
-      "reach_day": 5385,
-      "profile_views_day": 9,
-      "accounts_engaged_day": 48,
-      "total_interactions_day": 39,
-      "peak_active_hours_utc": []
+      "followers_count": 3,
+      "reach_day": 6224,
+      "profile_views_day": 13,
+      "accounts_engaged_day": 63,
+      "total_interactions_day": 53,
+      "peak_active_hours_utc": [
+        1,
+        2,
+        3
+      ]
     },
     "avg_share_rate_pct": 0.0,
-    "avg_like_rate_pct": 0.0,
+    "avg_like_rate_pct": 0.9,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {},
-    "top_reel": null,
-    "worst_reel": null,
-    "reel_breakdowns": []
+    "creator_scores": {
+      "Maya": 0.05,
+      "MoreClipsForYou": 0.0,
+      "AFGuidesHD": 37.65,
+      "Mythpat and MythPlays": 36.71,
+      "ZERO FAME": 37.73
+    },
+    "top_reel": {
+      "id": "18029750015928493",
+      "creator": "ZERO FAME",
+      "topic": "Just stole a fighter jet in GTA 6 and the entire army comes after me! ",
+      "timestamp": "2026-11-27T01:49:24+0000",
+      "views": 158,
+      "reach": 119,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 17.22,
+      "score": 37.73
+    },
+    "worst_reel": {
+      "id": "18110327480253255",
+      "creator": "MoreClipsForYou",
+      "topic": "CaseOh, Speed, Jynxzi, and KreekCraft's reactions to the 2011 Jupiter ",
+      "timestamp": "2026-11-27T03:32:14+0000",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 0.0,
+      "score": 0.0
+    },
+    "reel_breakdowns": [
+      {
+        "id": "18029750015928493",
+        "creator": "ZERO FAME",
+        "topic": "Just stole a fighter jet in GTA 6 and the entire army comes after me! ",
+        "views": 158,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 17.22,
+        "score": 37.73,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 1.27,
+        "views_per_follower": 52.67
+      },
+      {
+        "id": "18023512916953166",
+        "creator": "AFGuidesHD",
+        "topic": "Bhai, ye GTA 6 ka ultimate dump scene dekh ke mind blown ho gaya! 😱 Ja",
+        "views": 155,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 14.6,
+        "score": 37.65,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 2.58,
+        "views_per_follower": 51.67
+      },
+      {
+        "id": "18102865823537821",
+        "creator": "Mythpat and MythPlays",
+        "topic": "I'm rewatching this clip and I'm still shaking 😂 What do you guys thin",
+        "views": 156,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 17.94,
+        "score": 36.71,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.64,
+        "views_per_follower": 52.0
+      },
+      {
+        "id": "17955038880349095",
+        "creator": "Maya",
+        "topic": "OMG, just saw the leaked GTA 6 animal rumors! What do you guys think? ",
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.05,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.33
+      },
+      {
+        "id": "18110327480253255",
+        "creator": "MoreClipsForYou",
+        "topic": "CaseOh, Speed, Jynxzi, and KreekCraft's reactions to the 2011 Jupiter ",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      }
+    ]
   },
   "niche_instagram": {
     "available": true,
@@ -62,14 +179,14 @@
       "save": 1,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 27.66,
+    "avg_engagement_per_1k_followers": 27.0,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 424911,
-        "comments": 1375,
-        "eng_per_1k": 128.47,
+        "likes": 424968,
+        "comments": 1377,
+        "eng_per_1k": 128.49,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -80,9 +197,9 @@
       {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2341414,
-        "comments": 9812,
-        "eng_per_1k": 49.0,
+        "likes": 2342479,
+        "comments": 9815,
+        "eng_per_1k": 49.02,
         "lead": "My first look at GTA 6",
         "hashtags": [],
         "permalink": "https://www.instagram.com/reel/Df5Fpjru2TW/"
@@ -90,9 +207,9 @@
       {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2072197,
+        "likes": 2072893,
         "comments": 7221,
-        "eng_per_1k": 43.27,
+        "eng_per_1k": 43.3,
         "lead": "LIVE PLAYING GTA 6 NOV 18 AT 9PM",
         "hashtags": [],
         "permalink": "https://www.instagram.com/reel/Df0ekBWSRO1/"
@@ -100,7 +217,7 @@
       {
         "handle": "mythpat",
         "media_product_type": "FEED",
-        "likes": 141359,
+        "likes": 141345,
         "comments": 619,
         "eng_per_1k": 37.29,
         "lead": "Made this 9 years ago when Natsamrat had released. When I heard Nana Patekar deliver these",
@@ -110,9 +227,9 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 388493,
+        "likes": 388663,
         "comments": 969,
-        "eng_per_1k": 18.54,
+        "eng_per_1k": 18.55,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
           "#gta6",
@@ -133,21 +250,21 @@
       "IShowSpeed",
       "Live Speedy",
       "Live Speedy and IShowSpeed",
-      "Speedy Boykins"
+      "Unknown"
     ],
     "top_niche_titles": [
       "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
       "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
       "IShowSpeed Reacts To The GTA 6 Extended Look..",
       "iShowSpeed Plays GTA 6 *FULL GAME*",
-      "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)"
+      "🔴PLAYING GTA 6 RIGHT NOW GET IN HERE!"
     ],
     "top_videos": [
       {
         "id": "qSyo5d-dVzA",
         "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
         "uploader": "IShowSpeed",
-        "views": 71368742,
+        "views": 71407254,
         "likes": 0,
         "duration": 85542,
         "like_ratio_pct": 0.0,
@@ -157,7 +274,7 @@
         "id": "miGclAow9KI",
         "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
         "uploader": "IShowSpeed",
-        "views": 4465017,
+        "views": 4465088,
         "likes": 0,
         "duration": 3374,
         "like_ratio_pct": 0.0,
@@ -167,7 +284,7 @@
         "id": "-Ty0HRzrY4k",
         "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
         "uploader": "Live Speedy",
-        "views": 1801466,
+        "views": 1801503,
         "likes": 0,
         "duration": 1592,
         "like_ratio_pct": 0.0,
@@ -177,35 +294,40 @@
         "id": "M2qGeO7OvHM",
         "title": "iShowSpeed Plays GTA 6 *FULL GAME*",
         "uploader": "Live Speedy and IShowSpeed",
-        "views": 1004359,
+        "views": 1025404,
         "likes": 0,
         "duration": 43119,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=M2qGeO7OvHM"
       },
       {
-        "id": "u4sqswaGNrY",
-        "title": "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
-        "uploader": "Speedy Boykins",
-        "views": 160238,
+        "id": "hwSg39yIBGU",
+        "title": "🔴PLAYING GTA 6 RIGHT NOW GET IN HERE!",
+        "uploader": "Unknown",
+        "views": 0,
         "likes": 0,
-        "duration": 113,
+        "duration": 85283,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=u4sqswaGNrY"
+        "url": "https://www.youtube.com/watch?v=hwSg39yIBGU"
       }
     ]
   },
   "evolution": {
-    "clip_duration_target_sec": 42,
+    "clip_duration_target_sec": 36,
     "hook_style_preset": "viral_gold",
     "caption_tone": "hinglish_story_curiosity",
-    "zoom_factor": 1.18,
+    "zoom_factor": 1.21,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "rotate_hook_preset_and_tone",
+    "last_mutation_reason": "boost_ZERO FAME",
     "applied_mutations": {
-      "hook_style_preset": "viral_gold",
-      "caption_tone": "hinglish_story_curiosity",
+      "winning_hooks": [
+        "Just stole a fighter jet in GTA 6 and the entire army comes after me! "
+      ],
+      "creator_boosts_delta": {
+        "ZERO FAME": 2,
+        "MoreClipsForYou": -1
+      },
       "learned_search_queries": [
         "IShowSpeed GTA 6 gameplay reaction",
         "Live Speedy GTA 6 gameplay reaction",
@@ -218,6 +340,11 @@
         "#fortnite",
         "#carryminati",
         "#gta"
+      ],
+      "preferred_posting_hours_utc": [
+        1,
+        2,
+        3
       ]
     },
     "suggested_search_queries": [
@@ -233,7 +360,8 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (12 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 27.66 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.",
+    "Best Own Reel: 'Just stole a fighter jet in GTA 6 and the entire army comes after me! ' (158 views, 2 likes, 0 shares, avg_watch=17.22s).",
+    "Niche IG Benchmark (12 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 27.0 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.",
     "YouTube Niche Benchmark (5 GTA 6 videos): top creators=IShowSpeed, Live Speedy, Live Speedy and IShowSpeed, avg short length=48s."
   ]
 }
