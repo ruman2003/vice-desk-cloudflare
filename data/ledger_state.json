@@ -30,7 +30,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 LIFELONG PLAYER FIRST TIME IN 💀🔥",
       "priority": 68,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Typical Gamer's epic first 60 minutes! 😲 Watch as he explores the open world, causing chaos and destruction. 💥 Who will be the first to take him down? 🚨",
         "title": "GTA 6 NO SPOILERS #Shorts #GTA6",
@@ -95,6 +95,46 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T06:42:36.466400+00:00",
         "media_id": "18345013036262079"
+      }
+    },
+    {
+      "headline": "Becoming a Millionaire by Stealing Supercars in GTA 6 Live🛑",
+      "creator": "Live Insaan",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=0ILzDd0o3AI",
+      "stream_timestamp_offset": "LIVE",
+      "section_range": "LIVE:65",
+      "viral_hook": "GTA 6 MILLIONAIRE CAR THIEF?",
+      "priority": 86,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just stole a $1M+ supercar in GTA 6 and I'm SHOOK! Who else is hyped for the new game? Share your favorite GTA 6 gameplay moments with me! #GTA6 #Gaming",
+        "title": "GTA 6 MILLIONAIRE CAR THIEF? #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": true,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T18:13:04.101563+00:00",
+        "media_id": "18140060266658844"
+      }
+    },
+    {
+      "headline": "CARRYMINATI PLAYS GTA VI",
+      "creator": "Unknown Streamer",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=irNhWMG560k",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "Kya Main Jeet Payega?",
+      "priority": 74,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Bhaiyo, kya CarryMinati ko GTA 6 mein jeet payegi? Share apne vichaar DM mein aur main aapke comment par reply karo! #GamingInHindi #GTA6Hindi",
+        "title": "#GTA6 #Shorts",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -250,6 +290,25 @@
       "metadata_json": {}
     },
     {
+      "headline": "ESCAPE FROM THE POLICE",
+      "creator": "Unknown Streamer",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=-9w6bMTcnWg",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "I JUST GOT BUSTED BY THE COPS!",
+      "priority": 74,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG I was so close to escaping! What do you think I should've done differently? Share your tips in the comments below! #GTA6 #GamingCommunity #PoliceChase",
+        "title": "GTA 6 Gameplay - Police Chase!",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "ESCAPE FROM THE POLICE | NO PROMOTIONS",
       "creator": "CarryisLive",
       "event_category": "CARRY_VICE_CITY",
@@ -331,6 +390,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T19:12:26.000270+00:00",
         "media_id": "17982294239917431"
+      }
+    },
+    {
+      "headline": "FINALLY GETTING THE GOLDEN LAMBO IN GTA VI",
+      "creator": "Unknown Streamer",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=ipZCIW7DNJo",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS IT FINALLY MINE??",
+      "priority": 74,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got the golden Lambo in GTA VI after hours of grinding! But is it worth the hype? Share your thoughts in the comments below! #GTA6Gaming #LamboLovers #GamingCommunity",
+        "title": "GOLDEN LAMBO CHASE! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -667,6 +745,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T01:42:39.465839+00:00",
         "media_id": "18029750015928493"
+      }
+    },
+    {
+      "headline": "GTA 6 Jason & Lucia ! LOVE ENDING Movement ! GTA 6 Sad Moment ! ",
+      "creator": "Kallu Driver Vlogs ",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=7wzpBsiChAI",
+      "stream_timestamp_offset": "00:00:43",
+      "section_range": "*00:00:43-00:01:48",
+      "viral_hook": "IS LUCIA DEAD IN GTA 6? ",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG just saw the love ending in GTA 6 and I'm SHOOK! Who else thought it was coming?! Share your reactions in the comments below! #GTA6Theories #GamingReactions #LoveInTheGame",
+        "title": "GTA 6 Jason & Lucia ! #Shorts #GTA6",
+        "source_views": 9025,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -1147,6 +1244,26 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00"
+      }
+    },
+    {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WHAT'S NEW IN GTA 6?!?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Gamer reacts to the new GTA 6 extended look! 'What do you think about the new graphics?' DM me your thoughts! #GTA6 #GamingReactions #IShowSpeed",
+        "title": "ISHOWSPEED REACTS TO GTA 6",
+        "source_views": 1801617,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T18:13:03.644916+00:00"
       }
     },
     {
