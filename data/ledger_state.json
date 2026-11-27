@@ -1518,8 +1518,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T19:42:46.400930+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-11-27T21:12:25.087301+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -1787,7 +1787,7 @@
       "section_range": "*00:30:00-00:31:05",
       "viral_hook": "HE'S BEATING GTA 6... WHY?",
       "priority": 76,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched iShowSpeed take down GTA 6 and I'm SHOOK! He's got some sick skills, but can anyone beat him? Share your thoughts in the comments below!",
         "title": "iShowSpeed DOMINATES GTA 6! #Shorts #GTA6",
@@ -1795,8 +1795,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T19:48:48.342722+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-11-27T21:17:20.132325+00:00",
+        "media_id": "17897247576432961"
       }
     },
     {
