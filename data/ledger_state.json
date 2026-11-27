@@ -200,6 +200,27 @@
       }
     },
     {
+      "headline": "CaseOh Reacts To Seeing Niko In GTA 6",
+      "creator": "InfiniteContent",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=SQ__A8PzYz4",
+      "stream_timestamp_offset": "00:01:01",
+      "section_range": "*00:01:01-00:02:06",
+      "viral_hook": "IS NIKO IN GTA 6?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just saw the most SHOCKING thing in GTA 6 and I'm still trying to process it! What do you think? Share your thoughts in the comments below and let's get a conversation going! #GTA6Reveal #GamingCommunity",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 600500,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T07:31:39.063098+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "Dattrax Steals Multimillion Dollar Yacht & Escapes On Jet Ski",
       "creator": "Dattrax Plays",
       "event_category": "YACHT_HEIST",
@@ -290,6 +311,28 @@
       }
     },
     {
+      "headline": "FINALLY GETTING THE GOLDEN LAMBO IN GTA VI | NO PROMOTIONS",
+      "creator": "CarryisLive",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=ipZCIW7DNJo",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "GOLDEN LAMBO SPOTTED ANYWHERE?",
+      "priority": 82,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "OMG just found the golden lambo!!! But is it just a myth? Share your own GTA 6 golden lambo spot with me! #GTA6Community #GamingReactions #LamboHunt",
+        "title": "GTA 6 Golden Lambo Hunt #Shorts #GTA6",
+        "source_views": 1899108,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T07:30:09.113376+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "First Attempt To Infiltrate Vice City Airport & Steal Jet",
       "creator": "Kreek",
       "event_category": "AIRPORT_JET_HEIST",
@@ -355,6 +398,27 @@
       "status": "PUBLISHED",
       "metadata_json": {
         "media_id": "18098546780158404"
+      }
+    },
+    {
+      "headline": "GRAND THEFT AUTO 6 GAMEPLAY – THE WAIT IS FINALLY OVER! – FIRST TIME PLAYING GTA VI",
+      "creator": "The Media Knights 2.0 and The Media Knights",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=rMvQ6Qb_FbM",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA VI LIVING UP TO HYPE?",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just played GTA 6 for the first time and I'm SHOOK! What do you guys think about the new open-world? DM me your thoughts and let's get a debate going! #GamingCommunity #GTA6Reactions",
+        "title": "GTA 6 Gameplay Reaction! #Shorts #GTA6",
+        "source_views": 353283,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T07:35:53.458407+00:00",
+        "media_id": "17902340511612619"
       }
     },
     {
@@ -515,8 +579,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T05:18:20.449741+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-11-27T07:19:43.101224+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -557,8 +621,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-11-27T05:12:26.190811+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-11-27T07:12:36.633732+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -915,6 +979,26 @@
       }
     },
     {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 TOO REALISTIC?!?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "I just watched the new GTA 6 extended look and I'm SHOOK! The graphics look insane! What do you guys think? Is this the future of gaming?! Share your thoughts in the comments below!",
+        "title": "ISHOWSPEED REACTS TO GTA 6 #Shorts #GTA6",
+        "source_views": 1801531,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T07:28:42.858150+00:00"
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -985,6 +1069,28 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T20:12:44.563730+00:00",
         "media_id": "18113836652216031"
+      }
+    },
+    {
+      "headline": "Kai Cenat Reacts to Grand Theft Auto 6 Extended Look!",
+      "creator": "Kai Cenat Live",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=lfDbrbVt2fA",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA6 WORTH THE HYPE?",
+      "priority": 84,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched the new GTA6 extended look and I'm SHOOK! What do you guys think? Should Rockstar push the release date or keep it as is? Share your thoughts in the comments below!",
+        "title": "GTA6 Extended Look REACTS! #Shorts #GTA6",
+        "source_views": 1343266,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T07:28:42.860994+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -1309,6 +1415,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18097921475484931"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "IS GTA 6 LATER THAN EXPECTED?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Reacting to the official GTA 6 launch trailer... Is it finally here?! What do you think about the new gameplay? DM me your thoughts and let's get a debate going! #GamingCommunity #GTA6Reactions",
+        "title": "GTA 6 LEAKED?! | #Shorts #GTA6",
+        "source_views": 2334297,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T07:28:42.655515+00:00"
       }
     },
     {
