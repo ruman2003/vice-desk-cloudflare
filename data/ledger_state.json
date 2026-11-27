@@ -486,14 +486,16 @@
       "section_range": "*00:02:47-00:03:52",
       "viral_hook": "CAN YOU OUTRUN 6 STAR RATING?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just tried to escape a 6 star wanted level in GTA 6... did I succeed? Share your own GTA 6 escape stories in the comments below! #GTA6Gaming #GamingCommunity",
         "title": "GTA 6 6 Star Escape? #Shorts #GTA6",
         "source_views": 286232,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T03:18:58.894369+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -505,14 +507,16 @@
       "section_range": "*00:03:24-00:04:29",
       "viral_hook": "IS THIS THE REAL ENDING?!",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched the true ending of GTA 6 and I'm SHOOK! Jason, Lucia, and Tomas living their best lives What do you think about the ending? DM me your thoughts! #GTA6Theories #GamingCommunity",
         "title": "GTA6 True Ending?! #Shorts #GTA6",
         "source_views": 297219,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T03:12:32.458405+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -608,14 +612,15 @@
       "section_range": "*00:02:43-00:03:48",
       "viral_hook": "GTA 6 Police Chase Gone WILD!",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just when I thought I'd outrun the cops... NOPE! What's your craziest GTA 6 moment? Share with me in the comments below! #GTA6PoliceChase #GamingCommunity",
         "title": "GTA 6 6-Star Police Chase! #Shorts #GTA6",
         "source_views": 205601,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T03:26:23.794236+00:00"
       }
     },
     {
@@ -868,6 +873,26 @@
       }
     },
     {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 Extended Look REVEAL?!",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "IShowSpeed's reaction to the GTA 6 extended look is EVERYTHING! Share your thoughts in the comments below and let's get the debate started! #Gaming #GTA6Reveal #IShowSpeed",
+        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
+        "source_views": 1801503,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T03:27:04.234842+00:00"
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -1030,6 +1055,27 @@
       }
     },
     {
+      "headline": "Streamers React To The 2011 Jupiter Incident (CaseOh, Speed, Jynxzi, KreekCraft)",
+      "creator": "MoreClipsForYou",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=38Xah4Y8fyU",
+      "stream_timestamp_offset": "00:02:47",
+      "section_range": "*00:02:47-00:03:52",
+      "viral_hook": "JUPITER INCIDENT EXPOSED HERE",
+      "priority": 88,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "CaseOh, Speed, Jynxzi, and KreekCraft's reactions to the 2011 Jupiter Incident will leave you speechless! Who do you think was the most surprised? Share your thoughts in the comments below!",
+        "title": "GTA 6 Streamers React #Shorts #GTA6",
+        "source_views": 1165836,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T03:27:04.236919+00:00",
+        "media_id": "18110327480253255"
+      }
+    },
+    {
       "headline": "Streamers react (cry) to GTA 6 release date",
       "creator": "Skiff",
       "event_category": "LIVE_STREAM_REACTION",
@@ -1102,6 +1148,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T18:15:21.589782+00:00",
         "media_id": "18135992947808726"
+      }
+    },
+    {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:50",
+      "section_range": "*00:02:50-00:03:55",
+      "viral_hook": "IS IShowSpeed's GTA 6 Moment CRAZY?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched IShowSpeed's latest GTA 6 gameplay and I'm SHAKING! He's getting so good! Who else is hyped for GTA 6? Share your thoughts in the comments below! #GTA6Gaming #IShowSpeed",
+        "title": "IS IShowSpeed CRAZY?! 😂 #GTA6 #Shorts",
+        "source_views": 960039,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -1202,6 +1267,26 @@
       }
     },
     {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "GTA 6 LAUNCH TRAILER REVEALED?!",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "I just watched the official GTA 6 launch trailer and I'm SHOOK! What do you guys think about the new gameplay? DM me your thoughts and let's get a debate going! #Gaming #GTA6Reveal #GTA6Trailer",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 2332770,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T03:27:04.232556+00:00"
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To GTA 6's SAD ENDING 💔 (CRIES)",
       "creator": "Speedy Boykins",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -1223,6 +1308,25 @@
       }
     },
     {
+      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
+      "creator": "Speedy Boykins",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 467575,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "iShowSpeed's First Time Playing GTA 6!",
       "creator": "SpeedUniverse",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -1241,6 +1345,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
         "media_id": "17936176140155506"
+      }
+    },
+    {
+      "headline": "we need to talk about animals in GTA 6",
+      "creator": "Maya",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=Is0geNyXdRc",
+      "stream_timestamp_offset": "00:07:01",
+      "section_range": "*00:07:01-00:08:06",
+      "viral_hook": "WHAT'S COMING FOR GTA 6 ANIMALS?",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, just saw the leaked GTA 6 animal rumors! What do you guys think? Will we see a new wildlife system? DM me your thoughts and let's discuss! #GTA6Rumors #GamingCommunity #AnimalLovers",
+        "title": "GTA 6 Animals: The Truth #Shorts #GTA6",
+        "source_views": 2229670,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
