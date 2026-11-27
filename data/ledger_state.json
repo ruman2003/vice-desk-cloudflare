@@ -270,6 +270,25 @@
       }
     },
     {
+      "headline": "EVERY SINGLE POLICE CAR IN GTA 6! (All Departments & Variants)",
+      "creator": "Qoolen",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=glyhoyRj-RU",
+      "stream_timestamp_offset": "00:01:09",
+      "section_range": "*00:01:09-00:02:14",
+      "viral_hook": "WHAT'S MISSING FROM THE POLICE FLEET?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, just saw the new police cars in GTA 6 and I'm SHOOK! What's the deal with the lack of certain departments? Should Rockstar include more? Share your thoughts!",
+        "title": "GTA 6 Police Cars EXPOSED! #Shorts #GTA6",
+        "source_views": 227492,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
       "creator": "Mythpat",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -524,6 +543,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T00:42:30.536547+00:00",
         "media_id": "18122153147094645"
+      }
+    },
+    {
+      "headline": "GTA 6 - SAD Ending (Lucia & Jason Save $2 Million for Tommy Then Die)",
+      "creator": "Zanar",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=DBH10qkd6Yk",
+      "stream_timestamp_offset": "00:02:54",
+      "section_range": "*00:02:54-00:03:59",
+      "viral_hook": "GTA 6 TRAGEDY: WHO DIES NEXT?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the most heartbreaking ending in GTA 6 history! Did Jason and Lucia really have to go like that?! Share your thoughts in the comments below! Who else is still reeling from this tragic finale? #GTA6 #GamingCommunity #LuciaAndJason",
+        "title": "GTA 6 SAD ENDING #Shorts #GTA6",
+        "source_views": 49794,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -805,14 +843,15 @@
       "section_range": "*00:03:18-00:04:23",
       "viral_hook": "CAN YOU OUTRUN 5-STAR SWAT?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just when I thought I had this 5-star thing down, Vice City police had other plans! What's the longest you've survived with 5 stars? Share your tips in the comments below! #GTA6 #Gaming #PoliceChase",
         "title": "GTA 6 INSANE Police Chase! #Shorts #GTA6",
         "source_views": 338661,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T12:42:40.233492+00:00"
       }
     },
     {
@@ -1043,6 +1082,25 @@
       }
     },
     {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 TOO GRAPHIC FOR GAMERS?",
+      "priority": 88,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Live Speedy's reaction to the new GTA 6 gameplay is EPIC! 'Is this too much for our eyes?' Share your thoughts in the comments below! #GamingCommunity #GTA6Reactions",
+        "title": "GTA 6 Extended Look REACTION #Shorts #GTA6",
+        "source_views": 1801569,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -1113,6 +1171,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T20:12:44.563730+00:00",
         "media_id": "18113836652216031"
+      }
+    },
+    {
+      "headline": "Kai Cenat & IShowSpeed Rob Every Bank In GTA 6! (FREE ROAM)",
+      "creator": "Kai Cenat Live",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=Hcg067atjCU",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "IS KAI CENAT GETTING BANNED?",
+      "priority": 88,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched Kai Cenat and IShowSpeed rob every bank in GTA 6! 'Was that a cheat?' 'No way, he's just that good!' Share your thoughts in the comments! Is Kai Cenat the ultimate GTA 6 player? #GTA6 #Gaming",
+        "title": "Kai Cenat & IShowSpeed GTA 6 Heist! #Shorts #GTA6",
+        "source_views": 2668860,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T12:43:21.954287+00:00",
+        "media_id": "18114177524273218"
       }
     },
     {
@@ -1246,6 +1325,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T13:12:40.568478+00:00",
         "media_id": "18137633686668549"
+      }
+    },
+    {
+      "headline": "Streamers REACT to GTA 6 First Impressions & Funny Moments",
+      "creator": "StreamerTV",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=ilURXQ-4VPg",
+      "stream_timestamp_offset": "00:03:04",
+      "section_range": "*00:03:04-00:04:09",
+      "viral_hook": "GTA 6 LEAKED? WHAT'S REAL?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the most EPIC GTA 6 gameplay and I'm SHOOK! What do you guys think? Should we get this game? Share your thoughts in the comments below! #Gaming #GTA6",
+        "title": "GTA 6 First Impressions REACT! #Shorts #GTA6",
+        "source_views": 67183,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -1502,6 +1600,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18097921475484931"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "GTA 6 LEAKED EARLY ACCESS?",
+      "priority": 88,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the GTA 6 trailer and I'm SHOOK! What do you guys think about the new map? Should they have added more open-world features? Let me know in the comments below!",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 2336828,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
