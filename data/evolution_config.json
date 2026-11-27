@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 36,
-  "hook_style_preset": "neon_cyan",
+  "hook_style_preset": "neon_green",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hot_take_debate",
   "creator_boosts": {
     "CarryisLive": 2,
     "IShowSpeed": 6,
@@ -80,22 +80,8 @@
     2,
     3
   ],
-  "last_mutation_reason": "boost_Kai Cenat Live",
+  "last_mutation_reason": "rotate_hook_preset_and_tone",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-26T18:42:35.501048+00:00",
-      "reason": "low_watch_6.09s->tighter_pacing, boost_SpeedUniverse",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 48,
-          "to": 42
-        },
-        "zoom_factor": {
-          "from": 1.15,
-          "to": 1.18
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-26T20:42:40.832947+00:00",
       "reason": "boost_Live Speedy and IShowSpeed",
@@ -177,6 +163,20 @@
       "timestamp_utc": "2026-11-27T15:13:03.536109+00:00",
       "reason": "boost_Kai Cenat Live",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-11-27T16:42:40.152108+00:00",
+      "reason": "rotate_hook_preset_and_tone",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "neon_green"
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hot_take_debate"
+        }
+      }
     }
   ]
 }

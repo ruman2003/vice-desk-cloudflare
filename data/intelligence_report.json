@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-27T10:12:33.234008+00:00",
+  "generated_at_utc": "2026-11-27T16:42:40.153182+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 496.87,
+    "credits": 500.0,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,10 +18,10 @@
     "available": false,
     "account": {
       "followers_count": 0,
-      "reach_day": 4674,
-      "profile_views_day": 10,
-      "accounts_engaged_day": 49,
-      "total_interactions_day": 41,
+      "reach_day": 5926,
+      "profile_views_day": 11,
+      "accounts_engaged_day": 62,
+      "total_interactions_day": 54,
       "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
@@ -62,14 +62,14 @@
       "save": 1,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 28.33,
+    "avg_engagement_per_1k_followers": 28.49,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 425156,
-        "comments": 1379,
-        "eng_per_1k": 128.55,
+        "likes": 425411,
+        "comments": 1381,
+        "eng_per_1k": 128.64,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -80,9 +80,9 @@
       {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2344191,
-        "comments": 9820,
-        "eng_per_1k": 49.06,
+        "likes": 2346697,
+        "comments": 9829,
+        "eng_per_1k": 49.12,
         "lead": "My first look at GTA 6",
         "hashtags": [],
         "permalink": "https://www.instagram.com/reel/Df5Fpjru2TW/"
@@ -90,9 +90,9 @@
       {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2074081,
-        "comments": 7225,
-        "eng_per_1k": 43.31,
+        "likes": 2075951,
+        "comments": 7235,
+        "eng_per_1k": 43.35,
         "lead": "LIVE PLAYING GTA 6 NOV 18 AT 9PM",
         "hashtags": [],
         "permalink": "https://www.instagram.com/reel/Df0ekBWSRO1/"
@@ -100,9 +100,9 @@
       {
         "handle": "mythpat",
         "media_product_type": "FEED",
-        "likes": 141330,
+        "likes": 141327,
         "comments": 619,
-        "eng_per_1k": 37.28,
+        "eng_per_1k": 37.29,
         "lead": "Made this 9 years ago when Natsamrat had released. When I heard Nana Patekar deliver these",
         "hashtags": [],
         "permalink": "https://www.instagram.com/p/DePM0jRgUpE/"
@@ -110,9 +110,9 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 389307,
-        "comments": 971,
-        "eng_per_1k": 18.58,
+        "likes": 390114,
+        "comments": 976,
+        "eng_per_1k": 18.62,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
           "#gta6",
@@ -128,26 +128,27 @@
       "available": false
     },
     "videos_analyzed": 6,
-    "recommended_short_duration_sec": 67,
+    "recommended_short_duration_sec": 0,
     "top_niche_creators": [
       "IShowSpeed",
       "SpeedUniverse",
       "Live Speedy",
-      "Live Speedy and IShowSpeed"
+      "Live Speedy and IShowSpeed",
+      "RetroTrack™"
     ],
     "top_niche_titles": [
       "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
       "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
-      "iSHOWSPEED x GTA 6 | OFFICIAL TRAILER",
       "iShowSpeed's First Time Playing GTA 6!",
-      "IShowSpeed Reacts To The GTA 6 Extended Look.."
+      "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "iShowSpeed Plays GTA 6 *FULL GAME*"
     ],
     "top_videos": [
       {
         "id": "qSyo5d-dVzA",
         "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
         "uploader": "IShowSpeed",
-        "views": 71445260,
+        "views": 71499156,
         "likes": 0,
         "duration": 85542,
         "like_ratio_pct": 0.0,
@@ -157,27 +158,17 @@
         "id": "miGclAow9KI",
         "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
         "uploader": "IShowSpeed",
-        "views": 4465174,
+        "views": 4465298,
         "likes": 0,
         "duration": 3374,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=miGclAow9KI"
       },
       {
-        "id": "2BRL4ALMCyA",
-        "title": "iSHOWSPEED x GTA 6 | OFFICIAL TRAILER",
-        "uploader": "IShowSpeed",
-        "views": 4432848,
-        "likes": 0,
-        "duration": 67,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=2BRL4ALMCyA"
-      },
-      {
         "id": "kR8bhkVAgBY",
         "title": "iShowSpeed's First Time Playing GTA 6!",
         "uploader": "SpeedUniverse",
-        "views": 2031640,
+        "views": 2044371,
         "likes": 0,
         "duration": 2091,
         "like_ratio_pct": 0.0,
@@ -187,7 +178,7 @@
         "id": "-Ty0HRzrY4k",
         "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
         "uploader": "Live Speedy",
-        "views": 1801548,
+        "views": 1801610,
         "likes": 0,
         "duration": 1592,
         "like_ratio_pct": 0.0,
@@ -197,25 +188,35 @@
         "id": "M2qGeO7OvHM",
         "title": "iShowSpeed Plays GTA 6 *FULL GAME*",
         "uploader": "Live Speedy and IShowSpeed",
-        "views": 1048087,
+        "views": 1077797,
         "likes": 0,
         "duration": 43119,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=M2qGeO7OvHM"
+      },
+      {
+        "id": "DoNBazemN1o",
+        "title": "IShowSpeed GTAVI – Trailer 1 Reaction (Original Video) #ishowspeed #gta6",
+        "uploader": "RetroTrack™",
+        "views": 75274,
+        "likes": 0,
+        "duration": 169,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=DoNBazemN1o"
       }
     ]
   },
   "evolution": {
     "clip_duration_target_sec": 36,
-    "hook_style_preset": "neon_cyan",
-    "caption_tone": "duo_share_banter",
+    "hook_style_preset": "neon_green",
+    "caption_tone": "hot_take_debate",
     "zoom_factor": 1.21,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
     "last_mutation_reason": "rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "hook_style_preset": "neon_cyan",
-      "caption_tone": "duo_share_banter",
+      "hook_style_preset": "neon_green",
+      "caption_tone": "hot_take_debate",
       "learned_search_queries": [
         "IShowSpeed GTA 6 gameplay reaction",
         "SpeedUniverse GTA 6 gameplay reaction",
@@ -243,7 +244,7 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (12 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 28.33 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.",
-    "YouTube Niche Benchmark (6 GTA 6 videos): top creators=IShowSpeed, SpeedUniverse, Live Speedy, avg short length=67s."
+    "Niche IG Benchmark (12 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 28.49 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.",
+    "YouTube Niche Benchmark (6 GTA 6 videos): top creators=IShowSpeed, SpeedUniverse, Live Speedy, avg short length=48s."
   ]
 }

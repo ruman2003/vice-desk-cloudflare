@@ -1522,14 +1522,16 @@
       "section_range": "*00:02:40-00:03:45",
       "viral_hook": "IS THIS POLICE CHASE FAKE?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, I just got chased by 5-star cops in a HYDRA! What's your favorite way to evade the law in GTA 6? Share your tips in the comments below or DM me! #GTA6Gaming #ViceCity",
         "title": "GTA 6 Vice City 8K 60 FPS #Shorts #GTA6",
         "source_views": 39939,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T16:42:40.158209+00:00",
+        "media_id": "18052462919819665"
       }
     },
     {
