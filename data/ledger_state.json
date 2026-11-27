@@ -430,14 +430,16 @@
       "section_range": "*00:10:06-00:11:11",
       "viral_hook": "WILL I SURVIVE 30 MINUTES?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, I just got 6 stars and I'm not stopping! Can I make it 30 minutes without getting busted? Share your best police chase tips in the comments below! #GTA6 #PoliceChase #Gaming",
         "title": "GTA 6 6-Star Police Chases #Shorts #GTA6",
         "source_views": 89148,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-27T10:12:33.240346+00:00",
+        "media_id": "18647565895017416"
       }
     },
     {

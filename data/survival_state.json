@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-27T09:42:26.447284+00:00",
+  "last_checkpoint_utc": "2026-11-27T10:12:32.351412+00:00",
   "last_metrics": {
     "followers": 3,
     "total_views": 327,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-11-27T04:12:20.518079+00:00",
+  "last_niche_analysis_utc": "2026-11-27T10:12:27.870750+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -64,21 +64,17 @@
       "#gta5",
       "#typicalgamer",
       "#fortnite",
-      "#carryminati",
-      "#gta"
+      "#gta",
+      "#carryminati"
     ],
     "yt_top_creators": [
       "IShowSpeed",
+      "SpeedUniverse",
       "Live Speedy",
-      "Live Speedy and IShowSpeed",
-      "Unknown"
+      "Live Speedy and IShowSpeed"
     ],
-    "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": [
-      1,
-      2,
-      3
-    ]
+    "yt_recommended_short_sec": 67,
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-11-27T08:12:36.849149+00:00"
 }
