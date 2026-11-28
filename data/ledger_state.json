@@ -1509,15 +1509,17 @@
       "stream_timestamp_offset": "00:09:04",
       "section_range": "*00:09:04-00:10:09",
       "viral_hook": "IS THIS THE BIGGEST GTA6 HEIST?",
-      "priority": 58,
-      "status": "SCHEDULED",
+      "priority": 53,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just robbed the Diamond Casino in GTA 6 and I'm still in shock! Who else is getting max money in this game? Share your best heist strategies in the comments below!",
         "title": "GTA 6 Robbery Challenge! #Shorts #GTA6",
         "source_views": 854052,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-28T00:12:35.290100+00:00",
+        "media_id": "17925412107462045"
       }
     },
     {
