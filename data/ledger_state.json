@@ -1076,14 +1076,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 SECRET REVEAL UNCOVERED!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Gamers are SHOOK after seeing Niko Bellic in GTA 6! Share your thoughts in the comments below! Who else is hyped for the new game? #GTA6Reveal #GamingCommunity #NikoBellic",
         "title": "GTA 6 Niko Bellic Reveal REACT! #Shorts #GTA6",
         "source_views": 988951,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T08:42:17.506634+00:00",
+        "media_id": "18185109862434440"
       }
     },
     {
@@ -1335,25 +1337,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6 TOO BIG FOR I SHOW SPEED?",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "IS GTA 6 TOO BIG FOR I SHOW SPEED?! What do you think?! Share your thoughts in the comments below! DM me if you think I'm crazy for thinking this! @IShowSpeed",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 1802001,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -1588,7 +1571,7 @@
       "stream_timestamp_offset": "00:30:00",
       "section_range": "*00:30:00-00:31:05",
       "viral_hook": "WHAT'S INSIDE THIS $50M MANSION?",
-      "priority": 76,
+      "priority": 71,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Just robbed a $50M mansion in GTA 6 and found a rare car! What's the most epic heist you've ever done in the game? Share your thoughts in the comments below!",
@@ -2022,25 +2005,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "17889806535652653"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "IS GTA 6 TOO REALISTIC?",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the GTA 6 launch trailer and I'm SHOOK! What do you guys think about the new game? Share your thoughts in the comments below! #GamingCommunity #GTA6",
-        "title": "GTA 6 REACTION - EPIC Launch Trailer! #Shorts #GTA6",
-        "source_views": 2367317,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
