@@ -619,15 +619,17 @@
       "stream_timestamp_offset": "00:05:21",
       "section_range": "*00:05:21-00:06:26",
       "viral_hook": "WHAT'S AT THE TOP OF THIS SKYSCRAPER?",
-      "priority": 63,
-      "status": "SCHEDULED",
+      "priority": 58,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just climbed the tallest tower in GTA 6 and I'm SHOOK! Who else is with me? Share your most epic free roam moments in the comments below! #GTA6Gaming #GTA6FreeRoam",
         "title": "GTA 6 Free Roam! #Shorts #GTA6",
         "source_views": 784251,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T11:13:06.301731+00:00",
+        "media_id": "18137788069743108"
       }
     },
     {
