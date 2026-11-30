@@ -28,7 +28,7 @@
     "Zynxize": 4,
     "Live Speedy": -3,
     "SpeedUniverse": 0,
-    "Live Speedy and IShowSpeed": 2,
+    "Live Speedy and IShowSpeed": 4,
     "NextGenPlayz": -1,
     "Shirrako": 2,
     "Caylus": -1,
@@ -48,14 +48,14 @@
     "Kallu Driver Vlogs": -1
   },
   "winning_hooks": [
+    "Bhai, iShowSpeed aur @LiveSpeedy ne GTA 6 ka full game khela—aur ye mo",
     "Just witnessed the craziest thing in GTA 6! Is this a new monster or j",
     "OMG just saw the craziest thing in GTA 6! What do you think about the",
     "Just watched the best ending in GTA 6 and I'm SHOOK! Who else thinks J",
     "OMG, I just got chased by 5-star cops in a HYDRA! What's your favorite",
     "Just watched Kai Cenat and IShowSpeed rob every bank in GTA 6! 'Was th",
     "Just watched IShowSpeed's reaction to GTA6 Trailer 1 and I'm SHOOK! Wh",
-    "Just watched Asmongold's take on GTA 6 backlash and I'm still confused",
-    "Just witnessed the craziest stunt in GTA 6! What do you think is the m"
+    "Just watched Asmongold's take on GTA 6 backlash and I'm still confused"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -69,28 +69,24 @@
   "learned_search_queries": [
     "IShowSpeed GTA 6 gameplay reaction",
     "SpeedUniverse GTA 6 gameplay reaction",
-    "Speedy Boykins GTA 6 gameplay reaction"
+    "Live Speedy GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
     "#gta5",
     "#typicalgamer",
     "#fortnite",
-    "#carryminati",
-    "#gta"
+    "#gta",
+    "#carryminati"
   ],
   "preferred_posting_hours_utc": [
     1,
-    2,
-    3
+    23,
+    20,
+    0
   ],
-  "last_mutation_reason": "boost_Mythpat and MythPlays",
+  "last_mutation_reason": "boost_Live Speedy and IShowSpeed",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-27T06:12:35.208858+00:00",
-      "reason": "boost_Jameson_Gaming",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-11-27T08:12:41.443637+00:00",
       "reason": "boost_Hazardous",
@@ -171,6 +167,11 @@
     {
       "timestamp_utc": "2026-11-28T00:12:35.283445+00:00",
       "reason": "boost_Mythpat and MythPlays",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-11-30T07:42:35.499144+00:00",
+      "reason": "boost_Live Speedy and IShowSpeed",
       "changed": {}
     }
   ]
