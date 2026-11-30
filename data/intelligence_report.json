@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T07:42:35.500184+00:00",
+  "generated_at_utc": "2026-11-30T13:42:54.075323+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,145 +9,28 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 442.15,
+    "credits": 443.98,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": true,
+    "available": false,
     "account": {
-      "followers_count": 3,
-      "reach_day": 40,
-      "profile_views_day": 0,
-      "accounts_engaged_day": 0,
-      "total_interactions_day": 0,
-      "peak_active_hours_utc": [
-        1,
-        23,
-        20,
-        0
-      ]
+      "followers_count": 0,
+      "reach_day": 947,
+      "profile_views_day": 7,
+      "accounts_engaged_day": 13,
+      "total_interactions_day": 11,
+      "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
-    "avg_like_rate_pct": 0.13,
+    "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {
-      "Live Speedy and IShowSpeed": 54.06,
-      "Typical Gamer": 22.59,
-      "Mythpat and MythPlays": 33.26,
-      "MrChaseMode": 25.78
-    },
-    "top_reel": {
-      "id": "17963331990254592",
-      "creator": "Live Speedy and IShowSpeed",
-      "topic": "Bhai, iShowSpeed aur @LiveSpeedy ne GTA 6 ka full game khela—aur ye mo",
-      "timestamp": "2026-11-28T01:24:18+0000",
-      "views": 0,
-      "reach": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 36.04,
-      "score": 54.06
-    },
-    "worst_reel": {
-      "id": "17997201810111896",
-      "creator": null,
-      "topic": "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
-      "timestamp": "2026-11-27T23:31:48+0000",
-      "views": 123,
-      "reach": 111,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 8.68,
-      "score": 19.17
-    },
-    "reel_breakdowns": [
-      {
-        "id": "17963331990254592",
-        "creator": "Live Speedy and IShowSpeed",
-        "topic": "Bhai, iShowSpeed aur @LiveSpeedy ne GTA 6 ka full game khela—aur ye mo",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 36.04,
-        "score": 54.06,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
-      },
-      {
-        "id": "17958127680311764",
-        "creator": "Mythpat and MythPlays",
-        "topic": "Just witnessed the craziest thing in GTA 6! Is this a new monster or j",
-        "views": 156,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 15.64,
-        "score": 33.26,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.64,
-        "views_per_follower": 52.0
-      },
-      {
-        "id": "18125916916733218",
-        "creator": "MrChaseMode",
-        "topic": "Yo, that tank just got annihilated by 6‑star cops in GTA 6! Who actual",
-        "views": 134,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 12.72,
-        "score": 25.78,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 44.67
-      },
-      {
-        "id": "17925412107462045",
-        "creator": "Typical Gamer",
-        "topic": "Just robbed the Diamond Casino in GTA 6 and I'm still in shock! Who el",
-        "views": 136,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 10.53,
-        "score": 22.59,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 45.33
-      },
-      {
-        "id": "17997201810111896",
-        "creator": null,
-        "topic": "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
-        "views": 123,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 8.68,
-        "score": 19.17,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 41.0
-      }
-    ]
+    "creator_scores": {},
+    "top_reel": null,
+    "worst_reel": null,
+    "reel_breakdowns": []
   },
   "niche_instagram": {
     "available": true,
@@ -179,14 +62,14 @@
       "save": 2,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 28.31,
+    "avg_engagement_per_1k_followers": 28.46,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431130,
+        "likes": 431386,
         "comments": 1401,
-        "eng_per_1k": 129.2,
+        "eng_per_1k": 129.27,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -197,9 +80,9 @@
       {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2359133,
-        "comments": 9909,
-        "eng_per_1k": 49.38,
+        "likes": 2360197,
+        "comments": 9919,
+        "eng_per_1k": 49.39,
         "lead": "My first look at GTA 6",
         "hashtags": [],
         "permalink": "https://www.instagram.com/reel/Df5Fpjru2TW/"
@@ -207,9 +90,9 @@
       {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2087887,
-        "comments": 7274,
-        "eng_per_1k": 43.61,
+        "likes": 2088901,
+        "comments": 7278,
+        "eng_per_1k": 43.63,
         "lead": "LIVE PLAYING GTA 6 NOV 18 AT 9PM",
         "hashtags": [],
         "permalink": "https://www.instagram.com/reel/Df0ekBWSRO1/"
@@ -217,9 +100,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 25364,
-        "comments": 298,
-        "eng_per_1k": 26.68,
+        "likes": 25440,
+        "comments": 299,
+        "eng_per_1k": 26.76,
         "lead": "FREE gold skin! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -230,9 +113,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 19257,
-        "comments": 126,
-        "eng_per_1k": 19.95,
+        "likes": 19837,
+        "comments": 130,
+        "eng_per_1k": 20.55,
         "lead": "Bruh 🤣 #gta #gta6 #typicalgamer",
         "hashtags": [
           "#gta",
@@ -248,8 +131,8 @@
     "own_channel": {
       "available": false
     },
-    "videos_analyzed": 6,
-    "recommended_short_duration_sec": 67,
+    "videos_analyzed": 5,
+    "recommended_short_duration_sec": 0,
     "top_niche_creators": [
       "IShowSpeed",
       "SpeedUniverse",
@@ -258,37 +141,27 @@
     ],
     "top_niche_titles": [
       "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
-      "iSHOWSPEED x GTA 6 | OFFICIAL TRAILER",
       "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
       "iShowSpeed's First Time Playing GTA 6!",
-      "IShowSpeed Reacts To The GTA 6 Extended Look.."
+      "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "Reacting to iShowSpeed GTA 6 Funny Moments!"
     ],
     "top_videos": [
       {
         "id": "qSyo5d-dVzA",
         "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
         "uploader": "IShowSpeed",
-        "views": 71881609,
+        "views": 71907907,
         "likes": 0,
         "duration": 85542,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=qSyo5d-dVzA"
       },
       {
-        "id": "2BRL4ALMCyA",
-        "title": "iSHOWSPEED x GTA 6 | OFFICIAL TRAILER",
-        "uploader": "IShowSpeed",
-        "views": 4472995,
-        "likes": 0,
-        "duration": 67,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=2BRL4ALMCyA"
-      },
-      {
         "id": "miGclAow9KI",
         "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
         "uploader": "IShowSpeed",
-        "views": 4466203,
+        "views": 4466291,
         "likes": 0,
         "duration": 3374,
         "like_ratio_pct": 0.0,
@@ -298,7 +171,7 @@
         "id": "kR8bhkVAgBY",
         "title": "iShowSpeed's First Time Playing GTA 6!",
         "uploader": "SpeedUniverse",
-        "views": 2112282,
+        "views": 2117132,
         "likes": 0,
         "duration": 2091,
         "like_ratio_pct": 0.0,
@@ -308,7 +181,7 @@
         "id": "-Ty0HRzrY4k",
         "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
         "uploader": "Live Speedy",
-        "views": 1801994,
+        "views": 1802029,
         "likes": 0,
         "duration": 1592,
         "like_ratio_pct": 0.0,
@@ -318,7 +191,7 @@
         "id": "kx0ydDORs6k",
         "title": "Reacting to iShowSpeed GTA 6 Funny Moments!",
         "uploader": "MoreSwagg",
-        "views": 6806,
+        "views": 7552,
         "likes": 0,
         "duration": 548,
         "like_ratio_pct": 0.0,
@@ -328,19 +201,15 @@
   },
   "evolution": {
     "clip_duration_target_sec": 36,
-    "hook_style_preset": "viral_gold",
-    "caption_tone": "hinglish_story_curiosity",
+    "hook_style_preset": "neon_cyan",
+    "caption_tone": "duo_share_banter",
     "zoom_factor": 1.21,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "boost_Live Speedy and IShowSpeed",
+    "last_mutation_reason": "rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "winning_hooks": [
-        "Bhai, iShowSpeed aur @LiveSpeedy ne GTA 6 ka full game khela—aur ye mo"
-      ],
-      "creator_boosts_delta": {
-        "Live Speedy and IShowSpeed": 2
-      },
+      "hook_style_preset": "neon_cyan",
+      "caption_tone": "duo_share_banter",
       "learned_search_queries": [
         "IShowSpeed GTA 6 gameplay reaction",
         "SpeedUniverse GTA 6 gameplay reaction",
@@ -353,12 +222,6 @@
         "#fortnite",
         "#gta",
         "#carryminati"
-      ],
-      "preferred_posting_hours_utc": [
-        1,
-        23,
-        20,
-        0
       ]
     },
     "suggested_search_queries": [
@@ -374,8 +237,7 @@
     ]
   },
   "lessons": [
-    "Best Own Reel: 'Bhai, iShowSpeed aur @LiveSpeedy ne GTA 6 ka full game khela—aur ye mo' (0 views, 0 likes, 0 shares, avg_watch=36.04s).",
-    "Niche IG Benchmark (11 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 28.31 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.",
-    "YouTube Niche Benchmark (6 GTA 6 videos): top creators=IShowSpeed, SpeedUniverse, Live Speedy, avg short length=67s."
+    "Niche IG Benchmark (11 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 28.46 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.",
+    "YouTube Niche Benchmark (5 GTA 6 videos): top creators=IShowSpeed, SpeedUniverse, Live Speedy, avg short length=48s."
   ]
 }
