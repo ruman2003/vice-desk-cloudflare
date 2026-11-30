@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 444.18,
+  "credits": 443.14,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-30T17:12:34.316145+00:00",
+  "last_checkpoint_utc": "2026-11-30T17:42:28.698461+00:00",
   "last_metrics": {
     "followers": 3,
-    "total_views": 311,
-    "total_likes": 3,
+    "total_views": 0,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 5,
-    "likes": 1,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18082585178739869",
-    "creator": "Jynxzi Live",
-    "topic": "Just got word about the latest drama in the gaming world... NickEh30 S",
-    "timestamp": "2026-11-30T12:46:43+0000",
-    "views": 150,
-    "reach": 109,
-    "likes": 1,
+    "id": "18117602177038572",
+    "creator": "GTA Shorts",
+    "topic": "Just watched the full ending cutscene of GTA 6 and I'm SHOOK! Did Bonn",
+    "timestamp": "2026-11-30T17:15:32+0000",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 18.16,
-    "score": 36.74
+    "avg_watch_time_sec": 0.0,
+    "score": 0.0
   },
   "worst_reel_pattern": {
-    "id": "18120400940045588",
-    "creator": "Maya",
-    "topic": "Just got my hands on some leaked GTA 6 info and I'm SHOOK! Are the rum",
-    "timestamp": "2026-11-30T13:20:31+0000",
+    "id": "18258833320310568",
+    "creator": "Techno Gamerz",
+    "topic": "TECHNO GAMERZ FIRST DAY IN VICE CITY 🚗🔥",
+    "timestamp": "2026-11-30T15:39:19+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-11-30T15:12:44.903751+00:00"
+  "last_insights_fetch_utc": "2026-11-30T17:42:25.378153+00:00"
 }
