@@ -578,14 +578,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT IF GTA 6 ENDS SO TRAGICALLY?",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, I'm still reeling from the Jason & Lucia cutscenes! What do you think about the multiple endings in GTA 6? Share your theories in the comments below! #GamingCommunity #GTA6Theories",
         "title": "GTA 6 ENDINGS EXPLAINED! #Shorts #GTA6",
         "source_views": 967017,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T09:42:20.219895+00:00",
+        "media_id": "17883762363547478"
       }
     },
     {
