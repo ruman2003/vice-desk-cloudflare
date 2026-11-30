@@ -47,17 +47,19 @@
     "The Ladslade": 2,
     "Kallu Driver Vlogs": -1,
     "GAMINGwithTZ": -1,
-    "Zanar": -1
+    "Zanar": -1,
+    "Jynxzi Live": 2,
+    "Phunix": -1
   },
   "winning_hooks": [
+    "Just got word about the latest drama in the gaming world... NickEh30 S",
     "Just climbed the tallest tower in GTA 6 and I'm SHOOK! Who else is wit",
     "OMG, Niko Bellic just showed up in GTA 6! What's his beef with iShowSp",
     "Bhai, iShowSpeed aur @LiveSpeedy ne GTA 6 ka full game khela—aur ye mo",
     "Just witnessed the craziest thing in GTA 6! Is this a new monster or j",
     "OMG just saw the craziest thing in GTA 6! What do you think about the",
     "Just watched the best ending in GTA 6 and I'm SHOOK! Who else thinks J",
-    "OMG, I just got chased by 5-star cops in a HYDRA! What's your favorite",
-    "Just watched Kai Cenat and IShowSpeed rob every bank in GTA 6! 'Was th"
+    "OMG, I just got chased by 5-star cops in a HYDRA! What's your favorite"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -87,13 +89,8 @@
     20,
     0
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Jynxzi Live",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-27T13:12:54.559065+00:00",
-      "reason": "boost_RetroTrack™",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-11-27T15:13:03.536109+00:00",
       "reason": "boost_Kai Cenat Live",
@@ -175,6 +172,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-30T15:12:49.728339+00:00",
+      "reason": "boost_Jynxzi Live",
+      "changed": {}
     }
   ]
 }
