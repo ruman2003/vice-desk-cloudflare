@@ -43,19 +43,20 @@
     "RetroTrack™": 2,
     "Kai Cenat Live": 1,
     "GameV": 2,
-    "Speedy Boykins": -1,
+    "Speedy Boykins": 1,
     "The Ladslade": 2,
-    "Kallu Driver Vlogs": -1
+    "Kallu Driver Vlogs": -1,
+    "GAMINGwithTZ": -1
   },
   "winning_hooks": [
+    "OMG, Niko Bellic just showed up in GTA 6! What's his beef with iShowSp",
     "Bhai, iShowSpeed aur @LiveSpeedy ne GTA 6 ka full game khela—aur ye mo",
     "Just witnessed the craziest thing in GTA 6! Is this a new monster or j",
     "OMG just saw the craziest thing in GTA 6! What do you think about the",
     "Just watched the best ending in GTA 6 and I'm SHOOK! Who else thinks J",
     "OMG, I just got chased by 5-star cops in a HYDRA! What's your favorite",
     "Just watched Kai Cenat and IShowSpeed rob every bank in GTA 6! 'Was th",
-    "Just watched IShowSpeed's reaction to GTA6 Trailer 1 and I'm SHOOK! Wh",
-    "Just watched Asmongold's take on GTA 6 backlash and I'm still confused"
+    "Just watched IShowSpeed's reaction to GTA6 Trailer 1 and I'm SHOOK! Wh"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -85,13 +86,8 @@
     20,
     0
   ],
-  "last_mutation_reason": "boost_Live Speedy and IShowSpeed",
+  "last_mutation_reason": "boost_Speedy Boykins",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-27T08:12:41.443637+00:00",
-      "reason": "boost_Hazardous",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-11-27T10:12:33.232776+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -172,6 +168,11 @@
     {
       "timestamp_utc": "2026-11-30T07:42:35.499144+00:00",
       "reason": "boost_Live Speedy and IShowSpeed",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-11-30T10:13:19.394216+00:00",
+      "reason": "boost_Speedy Boykins",
       "changed": {}
     }
   ]

@@ -1,55 +1,55 @@
 {
   "generation": 1,
-  "credits": 442.15,
+  "credits": 446.07,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-30T09:42:20.214512+00:00",
+  "last_checkpoint_utc": "2026-11-30T10:13:17.907248+00:00",
   "last_metrics": {
     "followers": 3,
-    "total_views": 549,
-    "total_likes": 1,
+    "total_views": 454,
+    "total_likes": 6,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 344,
-    "likes": 1,
+    "views": 0,
+    "likes": 5,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17963331990254592",
-    "creator": "Live Speedy and IShowSpeed",
-    "topic": "Bhai, iShowSpeed aur @LiveSpeedy ne GTA 6 ka full game khela—aur ye mo",
-    "timestamp": "2026-11-28T01:24:18+0000",
-    "views": 0,
+    "id": "18389696740224374",
+    "creator": "Speedy Boykins",
+    "topic": "OMG, Niko Bellic just showed up in GTA 6! What's his beef with iShowSp",
+    "timestamp": "2026-11-30T07:46:29+0000",
+    "views": 174,
+    "reach": 129,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "avg_watch_time_sec": 16.31,
+    "score": 41.16
+  },
+  "worst_reel_pattern": {
+    "id": "17883762363547478",
+    "creator": "GAMINGwithTZ",
+    "topic": "OMG, I'm still reeling from the Jason & Lucia cutscenes! What do you t",
+    "timestamp": "2026-11-30T09:46:16+0000",
+    "views": 2,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 36.04,
-    "score": 54.06
-  },
-  "worst_reel_pattern": {
-    "id": "17997201810111896",
-    "creator": null,
-    "topic": "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
-    "timestamp": "2026-11-27T23:31:48+0000",
-    "views": 123,
-    "reach": 111,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "saves": 0,
-    "avg_watch_time_sec": 8.68,
-    "score": 19.17
+    "avg_watch_time_sec": 0.0,
+    "score": 0.1
   },
   "last_niche_analysis_utc": "2026-11-30T07:42:28.645873+00:00",
   "niche_insights_summary": {
@@ -81,5 +81,5 @@
       0
     ]
   },
-  "last_insights_fetch_utc": "2026-11-30T07:42:28.645873+00:00"
+  "last_insights_fetch_utc": "2026-11-30T10:13:14.805018+00:00"
 }
