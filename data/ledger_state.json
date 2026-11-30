@@ -105,7 +105,7 @@
       "stream_timestamp_offset": "00:20:00",
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "CHASE TURNS INTO APOCALYPSE?",
-      "priority": 61,
+      "priority": 60,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "WHEN THE COPS JUST DON'T CARE ANYMORE!!! 'Can you believe this?!' - @Phunix. Share your craziest GTA 6 moments in the comments below! #Gaming #GTA6",
@@ -1137,14 +1137,16 @@
       "section_range": "*00:03:42-00:04:47",
       "viral_hook": "GTA 6'S BIGGEST MISTAKE REVEALED",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the full ending cutscene of GTA 6 and I'm SHOOK! Did Bonnie and Clyde's story deserve a better ending? Share your thoughts in the comments below!",
         "title": "GTA 6 Ending Cutscene #Shorts #GTA6",
         "source_views": 173,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T17:12:34.357875+00:00",
+        "media_id": "18117602177038572"
       }
     },
     {
