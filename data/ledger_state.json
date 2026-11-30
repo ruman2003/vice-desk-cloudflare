@@ -2035,14 +2035,16 @@
       "section_range": "*00:03:03-00:04:08",
       "viral_hook": "CAN I SURVIVE 6 STARS?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just survived a 6-star wanted level in GTA 6... or did I? DM me if you think I cheated! What's your favorite way to escape the cops? #GTA6Survival #Gaming",
         "title": "6 Stars Survival Challenge #Shorts #GTA6",
         "source_views": 350868,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T18:42:34.246145+00:00",
+        "media_id": "18123883666943020"
       }
     },
     {
