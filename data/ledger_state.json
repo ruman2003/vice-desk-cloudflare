@@ -900,6 +900,25 @@
       }
     },
     {
+      "headline": "GTA 6 Lucia Saves Jason Final Mission HOSPITAL Breakout (PS5 Pro) Chapter 1 Ending",
+      "creator": "Zanar",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=nCnezzH1sjs",
+      "stream_timestamp_offset": "00:05:08",
+      "section_range": "*00:05:08-00:06:13",
+      "viral_hook": "IS LUCIA'S PLAN TOO RISKY?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed the CRAZIEST hospital breakout in GTA6! Who else thinks Lucia's plan was too reckless? Share your thoughts in the comments below! #GTA6Lucia #GamingReactions",
+        "title": "GTA6 Lucia Saves Jason #Shorts #GTA6",
+        "source_views": 154997,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Says You Can't Escape 6 Stars. Is That True?",
       "creator": "Desplar",
       "event_category": "5_STAR_POLICE",
@@ -1120,14 +1139,17 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA6 LEAKS ARE REAL, THOUGH?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just got word about the new GTA6 leaks and I'm SHAKING. What do you guys think is real and what's just a rumor? Share your theories in the comments below! #Gaming #GTA6Leaks",
         "title": "#GTA6 #Shorts",
         "source_views": 200384,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T13:13:47.776301+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -1222,14 +1244,15 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS GTA 6'S POLICE SYSTEM TOUGH ENOUGH?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just pushed GTA 6's police system to its limit... How good is it really? DM me your thoughts! Is it as realistic as I think? #GTA6 #Gaming #PoliceSystem",
         "title": "GTA 6 Police System LIMIT TEST #Shorts #GTA6",
         "source_views": 190174,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T13:15:17.077674+00:00"
       }
     },
     {
@@ -1251,6 +1274,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T12:49:41.714201+00:00",
         "media_id": "18100517294234266"
+      }
+    },
+    {
+      "headline": "I Tried Escaping a 5 Star Police Chase in GTA 6 First Person",
+      "creator": "Phunix",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=z9t2OWlkvEU",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "CAN I OUTRUN THE COPS?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got my hands on the new GTA 6 and I'm already in trouble! Who else has managed to escape a 5-star police chase? Share your best escape strategies in the comments below! #GamingCommunity #GTA6",
+        "title": "5 Star Police Chase in GTA 6 #Shorts #GTA6",
+        "source_views": 12105,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -1416,6 +1458,28 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 Leaked? What's Real?",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think? Should I be hyped or not? Share your thoughts in the comments below!",
+        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "source_views": 1802016,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T13:16:06.806654+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -1596,6 +1660,25 @@
       }
     },
     {
+      "headline": "Mythpat's Emotional Moment in GTA Live! 😭 I #mythpat #gta6 #gta",
+      "creator": "Flashback Edits",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=79dhvMij6Pw",
+      "stream_timestamp_offset": "00:02:41",
+      "section_range": "*00:02:41-00:03:46",
+      "viral_hook": "MYTHPAT'S GTA6 EMOTIONAL BREAKDOWN?",
+      "priority": 72,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Kya aapne isse pehle GTA6 mein aisa koi moment dekha hai? Share karo apne reaction aur mythpat ko DM karo! #GTA6 #GamingReaction #Mythpat",
+        "title": "Mythpat's Emotional GTA6 Moment! #Shorts #GTA6",
+        "source_views": 17113,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "NickEh30 Situation Somehow Got Even WORSE *JYNXZI REACTS*",
       "creator": "Jynxzi Live",
       "event_category": "LIVE_STREAM_REACTION",
@@ -1664,6 +1747,25 @@
         "_processing_started_at": "2026-11-27T11:12:28.959953+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
+      "creator": "Unknown Streamer",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
+      "stream_timestamp_offset": "00:03:02",
+      "section_range": "*00:03:02-00:04:07",
+      "viral_hook": "IS iShowSpeed's GTA 6 SECRET REVEALED?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the craziest GTA 6 gameplay from iShowSpeed! Did he just pull off the impossible? Share your thoughts in the comments below! What's your take on this new GTA game? #GTA6Gaming #GamingReactions #iShowSpeed",
+        "title": "iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -2236,6 +2338,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T03:42:26.618479+00:00",
         "media_id": "18036415220898397"
+      }
+    },
+    {
+      "headline": "we need to talk about animals in GTA 6",
+      "creator": "Maya",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=Is0geNyXdRc",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 ANIMALS REVEALED YET?",
+      "priority": 84,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just got my hands on some leaked GTA 6 info and I'm SHOOK! Are the rumors about animal companions true? DM me your thoughts and let's get the debate started! #GTA6Rumors #GamingCommunity",
+        "title": "GTA 6 Animal Teasers? #Shorts #GTA6",
+        "source_views": 2433364,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T13:17:33.414231+00:00",
+        "media_id": "18120400940045588"
       }
     },
     {
