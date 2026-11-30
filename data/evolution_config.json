@@ -43,23 +43,24 @@
     "RetroTrack™": 2,
     "Kai Cenat Live": 1,
     "GameV": 2,
-    "Speedy Boykins": 1,
+    "Speedy Boykins": 0,
     "The Ladslade": 2,
     "Kallu Driver Vlogs": -1,
     "GAMINGwithTZ": -1,
     "Zanar": -1,
     "Jynxzi Live": 2,
-    "Phunix": -1
+    "Phunix": -1,
+    "Serginko": 2
   },
   "winning_hooks": [
+    "Just witnessed the craziest crash in GTA 6! Can't believe how realisti",
     "Just got word about the latest drama in the gaming world... NickEh30 S",
     "Just climbed the tallest tower in GTA 6 and I'm SHOOK! Who else is wit",
     "OMG, Niko Bellic just showed up in GTA 6! What's his beef with iShowSp",
     "Bhai, iShowSpeed aur @LiveSpeedy ne GTA 6 ka full game khela—aur ye mo",
     "Just witnessed the craziest thing in GTA 6! Is this a new monster or j",
     "OMG just saw the craziest thing in GTA 6! What do you think about the",
-    "Just watched the best ending in GTA 6 and I'm SHOOK! Who else thinks J",
-    "OMG, I just got chased by 5-star cops in a HYDRA! What's your favorite"
+    "Just watched the best ending in GTA 6 and I'm SHOOK! Who else thinks J"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -89,22 +90,8 @@
     20,
     0
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Serginko",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-27T16:42:40.152108+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-27T17:42:28.290261+00:00",
       "reason": "boost_GameV",
@@ -186,6 +173,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-11-30T19:42:29.776159+00:00",
+      "reason": "boost_Serginko",
+      "changed": {}
     }
   ]
 }
