@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 446.07,
+  "credits": 443.98,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-11-30T11:42:20.277058+00:00",
+  "last_checkpoint_utc": "2026-11-30T12:42:36.534234+00:00",
   "last_metrics": {
     "followers": 3,
-    "total_views": 454,
-    "total_likes": 6,
+    "total_views": 306,
+    "total_likes": 2,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -17,39 +17,39 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 5,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18389696740224374",
-    "creator": "Speedy Boykins",
-    "topic": "OMG, Niko Bellic just showed up in GTA 6! What's his beef with iShowSp",
-    "timestamp": "2026-11-30T07:46:29+0000",
-    "views": 174,
-    "reach": 129,
-    "likes": 4,
+    "id": "18137788069743108",
+    "creator": "Typical Gamer",
+    "topic": "Just climbed the tallest tower in GTA 6 and I'm SHOOK! Who else is wit",
+    "timestamp": "2026-11-30T11:16:42+0000",
+    "views": 158,
+    "reach": 84,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 16.31,
-    "score": 41.16
+    "avg_watch_time_sec": 16.3,
+    "score": 34.35
   },
   "worst_reel_pattern": {
-    "id": "17883762363547478",
-    "creator": "GAMINGwithTZ",
-    "topic": "OMG, I'm still reeling from the Jason & Lucia cutscenes! What do you t",
-    "timestamp": "2026-11-30T09:46:16+0000",
-    "views": 2,
+    "id": "18036415220898397",
+    "creator": "Maya",
+    "topic": "Bhai, kal raat ko friend ne bola ki GTA 6 mein gator aaya, bina koi pi",
+    "timestamp": "2026-11-30T12:23:36+0000",
+    "views": 0,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "avg_watch_time_sec": 0.0,
-    "score": 0.1
+    "score": 0.0
   },
   "last_niche_analysis_utc": "2026-11-30T07:42:28.645873+00:00",
   "niche_insights_summary": {
@@ -81,5 +81,5 @@
       0
     ]
   },
-  "last_insights_fetch_utc": "2026-11-30T10:13:14.805018+00:00"
+  "last_insights_fetch_utc": "2026-11-30T12:42:32.744469+00:00"
 }
