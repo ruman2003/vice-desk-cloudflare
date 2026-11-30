@@ -395,6 +395,25 @@
       }
     },
     {
+      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "GTA 6 MAP LEAKED KAB SE?",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Kya aapko GTA 6 ka map pata hai? Share kijiye apne reaction aur comment mein kya khyaal hai! #GamingCommunity #GTA6Leak",
+        "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
+        "source_views": 3838571,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Exploring GTA 6’s Driving Mechanics",
       "creator": "Hazardous",
       "event_category": "VEHICLE_PHYSICS",
@@ -1112,6 +1131,25 @@
       }
     },
     {
+      "headline": "GTA6 WITH THE NORMIES!!!",
+      "creator": "The Normies and Normies After Dork",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=7XPm1hnOlEc",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA6 LEAKS ARE REAL, THOUGH?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got word about the new GTA6 leaks and I'm SHAKING. What do you guys think is real and what's just a rumor? Share your theories in the comments below! #Gaming #GTA6Leaks",
+        "title": "#GTA6 #Shorts",
+        "source_views": 200384,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
       "creator": "Lobby Reactions",
       "event_category": "LIVE_STREAM_REACTION",
@@ -1192,6 +1230,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T23:42:37.691416+00:00",
         "media_id": "18118484963628385"
+      }
+    },
+    {
+      "headline": "I Pushed GTA 6's Police System to Its LIMIT… How Good Is It REALLY??",
+      "creator": "L321",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MiWiwrvpEaY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6'S POLICE SYSTEM TOUGH ENOUGH?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just pushed GTA 6's police system to its limit... How good is it really? DM me your thoughts! Is it as realistic as I think? #GTA6 #Gaming #PoliceSystem",
+        "title": "GTA 6 Police System LIMIT TEST #Shorts #GTA6",
+        "source_views": 190174,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -1381,6 +1438,28 @@
       }
     },
     {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA 6 TOO GRAPHIC FOR SPEED?",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Gaming legend IShowSpeed is back with his take on the latest GTA 6 extended look! What do you guys think about the new graphics? DM me your thoughts and let's get a debate going! #GTA6Reactions #GamingCommunity #GTA6Leak",
+        "title": "GTA 6 Extended Look - IShowSpeed Reacts! #Shorts #GTA6",
+        "source_views": 1802016,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T11:43:02.147451+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -1555,6 +1634,25 @@
       "status": "PUBLISHED",
       "metadata_json": {
         "media_id": "17926297962221215"
+      }
+    },
+    {
+      "headline": "NickEh30 Situation Somehow Got Even WORSE *JYNXZI REACTS*",
+      "creator": "Jynxzi Live",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=1WMXHqcXOhA",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 SCANDAL ERUPTS NOW!",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got word about the latest drama in the gaming world... NickEh30 Situation Somehow Got Even WORSE?! I'm about to spill the tea! DM me your thoughts on this one! @NickEh30 @JynxziLive #GamingCommunity #GTA6Drama",
+        "title": "Jynxzi Reacts to NickEh30 Scandal! #Shorts #GTA6",
+        "source_views": 2303289,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -2177,6 +2275,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T03:42:26.618479+00:00",
         "media_id": "17955038880349095"
+      }
+    },
+    {
+      "headline": "we need to talk about animals in GTA 6",
+      "creator": "Maya",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=Is0geNyXdRc",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "ARE ANIMALS COMING TO GTA 6?",
+      "priority": 84,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "OMG just had the craziest chat with a friend who claims to have seen animals in the new GTA 6 gameplay! Do you believe them? Share your thoughts in the comments below and let's get the conversation started! #GamingDebates #GTA6Rumors",
+        "title": "GTA 6 Animal Rumors #Shorts #GTA6",
+        "source_views": 2431620,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T12:10:31.144806+00:00",
+        "media_id": "18036415220898397"
       }
     },
     {
