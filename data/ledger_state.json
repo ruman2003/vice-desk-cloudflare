@@ -415,25 +415,6 @@
       }
     },
     {
-      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 MAP LEAKS EXPOSED NOW?",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Dekhne mein to lagta hai ki GTA 6 ki map aur supercars bahut hi exciting honge! Share karo apne vichar DM pe ya comment box mein! #Gaming #GTA6Reveal",
-        "title": "GTA 6 Supercars & Map REVEAL! #Shorts #GTA6",
-        "source_views": 3842787,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Exploring GTA 6’s Driving Mechanics",
       "creator": "Hazardous",
       "event_category": "VEHICLE_PHYSICS",
@@ -988,14 +969,16 @@
       "section_range": "*00:02:46-00:03:51",
       "viral_hook": "GTA 6 CRASHES LEAVE ME SPEECHLESS!",
       "priority": 68,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just witnessed the craziest crash in GTA 6! Can't believe how realistic the physics are! What do you guys think? Should Rockstar add more realistic crashes in future updates? Share your thoughts in the comments below!",
         "title": "GTA6 Car Crashes #Shorts #GTA6",
         "source_views": 145907,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T18:12:56.475211+00:00",
+        "media_id": "18211395172370784"
       }
     },
     {
@@ -1875,25 +1858,6 @@
       }
     },
     {
-      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
-      "creator": "MoreSwagg",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
-      "stream_timestamp_offset": "00:03:02",
-      "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 7984,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Robbing MEGA MANSIONS for RARE CARS! (GTA 6)",
       "creator": "Typical Gamer",
       "event_category": "VEHICLE_PHYSICS",
@@ -2165,14 +2129,15 @@
       "section_range": "*00:04:26-00:05:31",
       "viral_hook": "IS THIS GTA6 STREAMER LOST?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "When you're trying to be a pro gamer but your character is more of a 'pro at dying' . Who else has died in GTA 6 like this? Share your funniest death in the comments below! #GTA6 #GamingFails #GamerReactions",
         "title": "GTA 6 Streamer Fails #Shorts #GTA6",
         "source_views": 134949,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T18:12:56.202283+00:00"
       }
     },
     {
