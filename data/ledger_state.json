@@ -907,7 +907,7 @@
       "stream_timestamp_offset": "00:05:08",
       "section_range": "*00:05:08-00:06:13",
       "viral_hook": "IS LUCIA'S PLAN TOO RISKY?",
-      "priority": 63,
+      "priority": 62,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Just witnessed the CRAZIEST hospital breakout in GTA6! Who else thinks Lucia's plan was too reckless? Share your thoughts in the comments below! #GTA6Lucia #GamingReactions",
@@ -1646,14 +1646,16 @@
       "section_range": "*00:02:41-00:03:46",
       "viral_hook": "MYTHPAT'S GTA6 EMOTIONAL BREAKDOWN?",
       "priority": 72,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Kya aapne isse pehle GTA6 mein aisa koi moment dekha hai? Share karo apne reaction aur mythpat ko DM karo! #GTA6 #GamingReaction #Mythpat",
         "title": "Mythpat's Emotional GTA6 Moment! #Shorts #GTA6",
         "source_views": 17113,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-11-30T14:12:26.138485+00:00",
+        "media_id": "18115551803247548"
       }
     },
     {
