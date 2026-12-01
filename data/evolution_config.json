@@ -26,7 +26,7 @@
     "Live Insaan": 2,
     "Mythpat and MythPlays": 1,
     "Zynxize": 4,
-    "Live Speedy": -3,
+    "Live Speedy": -4,
     "SpeedUniverse": -1,
     "Live Speedy and IShowSpeed": 3,
     "NextGenPlayz": -1,
@@ -53,17 +53,18 @@
     "Serginko": 2,
     "WarFuel Gaming": 2,
     "CashNastyReacts": 2,
-    "Toxicity GameooYT": 2
+    "Toxicity GameooYT": 2,
+    "SayMePsyche": 2
   },
   "winning_hooks": [
+    "Just watched the true ending of GTA 6 and I'm SHOOK! Lucia and Jason's",
     "Just stole a cop car and now I'm getting hunted! Did I deserve this 5-",
     "Just watched the new GTA 6 trailer with @kaiscenat and @ishowspeed! Wh",
     "Just dropped anchor in the new GTA 6 cruise ship and I'm already getti",
     "Just watched the GTA 6 ending and I'm MIND BLOWN! What do you guys thi",
     "Bruh, IshowSpeed and Kai Cenat just went off on the GTA 6 delay and I'",
     "Just witnessed the craziest crash in GTA 6! Can't believe how realisti",
-    "Just got word about the latest drama in the gaming world... NickEh30 S",
-    "Just climbed the tallest tower in GTA 6 and I'm SHOOK! Who else is wit"
+    "Just got word about the latest drama in the gaming world... NickEh30 S"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -92,13 +93,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_SayMePsyche",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-30T12:42:37.344306+00:00",
-      "reason": "boost_Typical Gamer",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-11-30T13:42:54.045254+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -189,6 +185,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-01T09:12:36.292218+00:00",
+      "reason": "boost_SayMePsyche",
+      "changed": {}
     }
   ]
 }
