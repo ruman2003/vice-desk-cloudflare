@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 480.8,
+  "credits": 484.81,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-01T10:45:38.271936+00:00",
+  "last_checkpoint_utc": "2026-12-01T11:12:45.186510+00:00",
   "last_metrics": {
     "followers": 3,
-    "total_views": 176,
-    "total_likes": 3,
+    "total_views": 275,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 6,
-    "likes": 1,
+    "views": 99,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17998611207021171",
-    "creator": "SayMePsyche",
-    "topic": "Just watched the true ending of GTA 6 and I'm SHOOK! Lucia and Jason's",
-    "timestamp": "2026-12-01T08:15:09+0000",
-    "views": 63,
-    "reach": 26,
-    "likes": 1,
+    "id": "17890983726624084",
+    "creator": "Asmongold Clips and Asmongold TV",
+    "topic": "I just watched the most insane GTA 6 leak and I'm SHOOK! What do you g",
+    "timestamp": "2026-12-01T10:17:47+0000",
+    "views": 149,
+    "reach": 48,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 9.05,
-    "score": 18.73
+    "avg_watch_time_sec": 17.3,
+    "score": 33.4
   },
   "worst_reel_pattern": {
-    "id": "18094922540703193",
-    "creator": "Live Speedy and IShowSpeed",
-    "topic": "Live Speedy's reactions are EVERYTHING! Did he really beat GTA 6 in on",
-    "timestamp": "2026-12-01T06:51:34+0000",
+    "id": "17945169849400913",
+    "creator": "Live Speedy",
+    "topic": "Just watched the new GTA 6 trailer and I'm speechless! What do you thi",
+    "timestamp": "2026-12-01T08:47:20+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-01T09:12:33.444788+00:00"
+  "last_insights_fetch_utc": "2026-12-01T11:12:40.999827+00:00"
 }

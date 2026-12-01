@@ -28,7 +28,7 @@
     "Zynxize": 4,
     "Live Speedy": -4,
     "SpeedUniverse": -1,
-    "Live Speedy and IShowSpeed": 3,
+    "Live Speedy and IShowSpeed": 2,
     "NextGenPlayz": -1,
     "Shirrako": 2,
     "Caylus": -1,
@@ -54,17 +54,18 @@
     "WarFuel Gaming": 2,
     "CashNastyReacts": 2,
     "Toxicity GameooYT": 2,
-    "SayMePsyche": 2
+    "SayMePsyche": 2,
+    "Asmongold Clips and Asmongold TV": 2
   },
   "winning_hooks": [
+    "I just watched the most insane GTA 6 leak and I'm SHOOK! What do you g",
     "Just watched the true ending of GTA 6 and I'm SHOOK! Lucia and Jason's",
     "Just stole a cop car and now I'm getting hunted! Did I deserve this 5-",
     "Just watched the new GTA 6 trailer with @kaiscenat and @ishowspeed! Wh",
     "Just dropped anchor in the new GTA 6 cruise ship and I'm already getti",
     "Just watched the GTA 6 ending and I'm MIND BLOWN! What do you guys thi",
     "Bruh, IshowSpeed and Kai Cenat just went off on the GTA 6 delay and I'",
-    "Just witnessed the craziest crash in GTA 6! Can't believe how realisti",
-    "Just got word about the latest drama in the gaming world... NickEh30 S"
+    "Just witnessed the craziest crash in GTA 6! Can't believe how realisti"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -93,22 +94,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "boost_SayMePsyche",
+  "last_mutation_reason": "boost_Asmongold Clips and Asmongold TV",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-30T13:42:54.045254+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-30T15:12:49.728339+00:00",
       "reason": "boost_Jynxzi Live",
@@ -189,6 +176,11 @@
     {
       "timestamp_utc": "2026-12-01T09:12:36.292218+00:00",
       "reason": "boost_SayMePsyche",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-01T11:12:46.047161+00:00",
+      "reason": "boost_Asmongold Clips and Asmongold TV",
       "changed": {}
     }
   ]
