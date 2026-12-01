@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 36,
-  "hook_style_preset": "neon_green",
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hot_take_debate",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 1,
     "IShowSpeed": 6,
@@ -97,13 +97,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "boost_Mythpat and MythPlays",
+  "last_mutation_reason": "rotate_hook_preset_and_tone",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-01T00:12:39.888466+00:00",
-      "reason": "boost_WarFuel Gaming",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-01T02:13:12.958314+00:00",
       "reason": "boost_Typical Gamer",
@@ -176,6 +171,20 @@
       "timestamp_utc": "2026-12-01T19:42:40.733333+00:00",
       "reason": "boost_Mythpat and MythPlays",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-01T21:17:51.631755+00:00",
+      "reason": "rotate_hook_preset_and_tone",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_green",
+          "to": "viral_gold"
+        },
+        "caption_tone": {
+          "from": "hot_take_debate",
+          "to": "hinglish_story_curiosity"
+        }
+      }
     }
   ]
 }

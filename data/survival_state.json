@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-01T20:42:19.809030+00:00",
+  "last_checkpoint_utc": "2026-12-01T21:17:50.782046+00:00",
   "last_metrics": {
     "followers": 3,
     "total_views": 173,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-01T14:48:21.079960+00:00",
+  "last_niche_analysis_utc": "2026-12-01T21:17:45.884913+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -70,7 +70,8 @@
     "yt_top_creators": [
       "IShowSpeed",
       "Live Speedy",
-      "Live Speedy and IShowSpeed"
+      "Live Speedy and IShowSpeed",
+      "MoreSwagg"
     ],
     "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
