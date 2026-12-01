@@ -619,7 +619,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT IF GTA 6 ENDS SO TRAGICALLY?",
       "priority": 64,
-      "status": "SKIPPED_DEDUP",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, I'm still reeling from the Jason & Lucia cutscenes! What do you think about the multiple endings in GTA 6? Share your theories in the comments below! #GamingCommunity #GTA6Theories",
         "title": "GTA 6 ENDINGS EXPLAINED! #Shorts #GTA6",
@@ -628,27 +628,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T09:42:20.219895+00:00",
-        "media_id": "17883762363547478"
-      }
-    },
-    {
-      "headline": "GTA 6 - All 16 Endings Explained (FINAL AND LAST) Jason & Lucia Cutscenes",
-      "creator": "GAMINGwithTZ",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=DrnO2AHik1E",
-      "stream_timestamp_offset": "00:06:42",
-      "section_range": "*00:06:42-00:07:47",
-      "viral_hook": "IS JASON REALLY DEAD? GTA 6 ENDINGS REVEALED!",
-      "priority": 76,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "OMG, I'm still reeling from the final cutscenes! What do you guys think about Jason's fate? DM me your theories! #GTA6Theories #GamingCommunity",
-        "title": "GTA 6 Endings EXPLAINED! #Shorts #GTA6",
-        "source_views": 1072153,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T12:14:40.957797+00:00",
         "media_id": "18134693338772801"
       }
     },
@@ -1556,15 +1535,17 @@
       "stream_timestamp_offset": "00:20:00",
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "GTA 6 RACE TO $1 MILLION?",
-      "priority": 75,
-      "status": "SCHEDULED",
+      "priority": 71,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just lost to Kai Cenat in the craziest GTA 6 race ever! Was I robbed or did he just play better? DM me your thoughts and let's get a debate going! #GamingCommunity #GTA6Racing #KaiCenat",
         "title": "I Raced Kai Cenat To $1,000,000 In GTA 6.. #Shorts #GTA6",
         "source_views": 346053,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T12:42:49.790876+00:00",
+        "media_id": "18137632333664859"
       }
     },
     {
@@ -1772,28 +1753,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S NEW IN GTA 6?!",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "ISHOWSPEED is SHOOK after watching the new GTA 6 extended look! What do you think about the new map and gameplay? Share your thoughts in the comments below! Let's get a debate going in the DMs!",
-        "title": "ISHOWSPEED REACTS TO GTA 6 #Shorts #GTA6",
-        "source_views": 1802143,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T12:13:14.770569+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -2190,25 +2149,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T13:42:54.118833+00:00",
         "media_id": "18141547309641637"
-      }
-    },
-    {
-      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
-      "creator": "MoreSwagg",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
-      "stream_timestamp_offset": "00:03:02",
-      "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "IS GTA 6 LIVING UP TO HYPE?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched iShowSpeed's insane GTA 6 gameplay and I'm SHAKEN! What's the craziest thing you've seen in the game? Share your thoughts in the comments below!",
-        "title": "Reacting to iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
-        "source_views": 9380,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -2739,26 +2679,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "17970412548210317"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "IS GTA 6 A DISASTER WAITING TO HAPPEN?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the official GTA 6 trailer and I'm SHOOK! What do you guys think? Is this the next big thing or a total disappointment? Let's discuss in the comments below! #Gaming #GTA6Reactions",
-        "title": "GTA 6 LAUNCH TRAILER REACTION! #Shorts #GTA6",
-        "source_views": 2378478,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T12:13:14.382173+00:00"
       }
     },
     {
