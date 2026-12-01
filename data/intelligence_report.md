@@ -1,17 +1,17 @@
 # ViceDesk Self-Healing & Self-Learning Intelligence Report
 
-- **Generated (UTC):** `2026-12-01T08:43:18.941949+00:00`
+- **Generated (UTC):** `2026-12-01T14:48:26.728789+00:00`
 - **Niche Scope:** GTA 6 / Gaming Creator Reactions & Clips
 - **Platform Health:** `HEALTHY`
-- **Survival Engine:** Gen `#1` | `480.52/500.0` Credits (`THRIVING`) | Strategy: `curiosity_gap_share` | Deaths: `0`
+- **Survival Engine:** Gen `#1` | `483.76/500.0` Credits (`THRIVING`) | Strategy: `curiosity_gap_share` | Deaths: `0`
 
 ## Key Cross-Platform Learnings
-- Niche IG Benchmark (11 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 26.48 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.
-- YouTube Niche Benchmark (6 GTA 6 videos): top creators=IShowSpeed, Live Speedy, Live Speedy and IShowSpeed, avg short length=67s.
+- Niche IG Benchmark (11 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 27.29 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.
+- YouTube Niche Benchmark (5 GTA 6 videos): top creators=IShowSpeed, Live Speedy, Live Speedy and IShowSpeed, avg short length=67s.
 
 ## Self-Tuned Pipeline Parameters (`data/evolution_config.json`)
 - Clip Target Duration: `36s`
-- Hook Preset / Tone: `neon_cyan` / `duo_share_banter`
+- Hook Preset / Tone: `neon_green` / `hot_take_debate`
 - Split Ratio / Zoom: `30/70` (`top_facecam_pct=0.3`) / `1.21x`
 - Subtitles Gate: `verified_lip_sync_only`
 - Mutation Reason: `rotate_hook_preset_and_tone`
