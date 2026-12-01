@@ -44,6 +44,27 @@
       }
     },
     {
+      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
+      "stream_timestamp_offset": "01:00:00",
+      "section_range": "*01:00:00-01:01:05",
+      "viral_hook": "WHAT'S IN THE NEW GTA 6 MAP?",
+      "priority": 76,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just played 1 hour of GTA 6 free roam and I'm SHOOK! What do you guys think about the new map? Let me know in the comments! Also, hit me up on DMs if you want to share your own GTA 6 theories!",
+        "title": "GTA 6 Free Roam Gameplay! #Shorts #GTA6",
+        "source_views": 2953292,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T16:34:31.335356+00:00",
+        "media_id": "17958462018036723"
+      }
+    },
+    {
       "headline": "50 INSANE Details In GTA 6",
       "creator": "T5G",
       "event_category": "VEHICLE_PHYSICS",
@@ -815,27 +836,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T00:42:30.536547+00:00",
-        "media_id": "18122153147094645"
-      }
-    },
-    {
-      "headline": "GTA 6 - Lucia reveals the Truth to Jason Scene",
-      "creator": "Dan Allen Gaming",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=WtKDnL0Anco",
-      "stream_timestamp_offset": "00:00:15",
-      "section_range": "*00:00:15-00:01:20",
-      "viral_hook": "WHAT DID LUCIA JUST SAY?",
-      "priority": 64,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the most insane scene in GTA 6! Lucia spills the tea on Jason and I'm SHOOK! What do you think is going on? Share your theories in the comments below!",
-        "title": "GTA 6 - Lucia's Shocking Truth! #Shorts #GTA6",
-        "source_views": 703817,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T15:54:38.400821+00:00",
         "media_id": "18392426743238569"
       }
     },
@@ -1824,17 +1824,17 @@
       "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 TOO REALISTIC?!",
+      "viral_hook": "GTA 6 LEAK SHOCKS THE WORLD!",
       "priority": 88,
       "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "IS GTA 6 TOO REALISTIC?! IShowSpeed reacts to the new extended look! What do you think? Share your thoughts in the comments below! I wanna see your reactions too! DM me your thoughts and let's get a debate going!",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "caption": "Just watched the GTA 6 extended look and I'm MIND. BLOWN. What do you guys think about the new gameplay? Share your thoughts in the comments below and let's get a discussion going! #GamingCommunity #GTA6Reveal #IShowSpeed",
+        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
         "source_views": 1802168,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T15:43:34.163807+00:00",
+        "_processing_started_at": "2026-12-01T16:33:05.115717+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -2223,7 +2223,7 @@
       "section_range": "*00:03:02-00:04:07",
       "viral_hook": "IS iShowSpeed's GTA 6 SECRET REVEALED?",
       "priority": 73,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just watched the craziest GTA 6 gameplay from iShowSpeed! Did he just pull off the impossible? Share your thoughts in the comments below! What's your take on this new GTA game? #GTA6Gaming #GamingReactions #iShowSpeed",
         "title": "iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
@@ -2242,17 +2242,16 @@
       "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
       "stream_timestamp_offset": "00:03:02",
       "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "IS iShowSpeed's GTA 6 a COPYCAT?",
+      "viral_hook": "IS iSHOWSPEED'S GTA 6 TOO EASY?",
       "priority": 75,
-      "status": "SKIPPED_DEDUP",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched iShowSpeed's insane GTA 6 gameplay and I'm SHOOK! Is he copying the best moments or did he just get lucky? Let's discuss in the comments below! #GTA6 #iShowSpeed #Gaming",
-        "title": "GTA 6 React: iShowSpeed Funny Moments!",
-        "source_views": 9387,
+        "caption": "Just watched iShowSpeed's latest GTA 6 gameplay and I'm SHOOK! Is this game too easy? DM me if you think he's just trolling or if you've had a similar experience! #GamingCommunity #GTA6 #iShowSpeed",
+        "title": "Reacting to iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
+        "source_views": 9451,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T15:54:37.945906+00:00"
+        "duration_sec": 65
       }
     },
     {
@@ -2790,19 +2789,19 @@
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
       "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "GTA 6 LAUNCH TRAILER LEAKED?",
+      "stream_timestamp_offset": "00:00:30",
+      "section_range": "*00:00:30-00:01:35",
+      "viral_hook": "WHAT'S NEW WITH GTA 6?",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "OMG, what just happened?! Share your thoughts in the comments! I need to know if you think GTA 6 is going to be better than GTA V! #Gaming #GTA6Reveal #GTACommunity",
-        "title": "GTA 6 Official Launch Trailer REACTION! #Shorts #GTA6",
-        "source_views": 2379942,
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay? Share your thoughts in the comments below!",
+        "title": "GTA 6 LAUNCH TRAILER REACT!",
+        "source_views": 2380226,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T15:43:33.586942+00:00"
+        "_processing_started_at": "2026-12-01T16:33:04.809175+00:00"
       }
     },
     {
