@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 483.76,
+  "credits": 482.87,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-01T14:48:25.869936+00:00",
+  "last_checkpoint_utc": "2026-12-01T15:14:08.335755+00:00",
   "last_metrics": {
     "followers": 3,
-    "total_views": 134,
+    "total_views": 66,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18134693338772801",
-    "creator": "GAMINGwithTZ",
-    "topic": "Bro, that final cutscene still has me shook—did Jason actually survive",
-    "timestamp": "2026-12-01T12:18:32+0000",
-    "views": 70,
-    "reach": 20,
+    "id": "18139269232656470",
+    "creator": "MrJayPlays",
+    "topic": "OMG, you guys! I just got my hands on the new GTA 6 update and it's CR",
+    "timestamp": "2026-12-01T13:46:58+0000",
+    "views": 34,
+    "reach": 29,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 13.91,
-    "score": 24.37
+    "avg_watch_time_sec": 7.65,
+    "score": 13.18
   },
   "worst_reel_pattern": {
-    "id": "18030273620938266",
-    "creator": "Live Speedy and IShowSpeed",
-    "topic": "Just when you thought he'd never play it! Live Speedy and IShowSpeed a",
-    "timestamp": "2026-12-01T10:51:58+0000",
+    "id": "18116567828236159",
+    "creator": "Live Speedy",
+    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
+    "timestamp": "2026-12-01T13:16:59+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-01T13:12:59.393984+00:00"
+  "last_insights_fetch_utc": "2026-12-01T15:14:06.269328+00:00"
 }
