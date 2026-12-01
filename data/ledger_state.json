@@ -1004,6 +1004,25 @@
       }
     },
     {
+      "headline": "GTA 6 Lucia & Jason Sad Ending! (TRUE ENDING)",
+      "creator": "SayMePsyche",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=ofR9iOllqQM",
+      "stream_timestamp_offset": "00:01:05",
+      "section_range": "*00:01:05-00:02:10",
+      "viral_hook": "GTA 6 TRUE ENDING SHOCKER REVEALED?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the true ending of GTA 6 and I'm SHOOK! Lucia and Jason's story just got a whole lot darker... What do you guys think about this ending? DM me your reactions and let's discuss! #GTA6Theories #GamingCommunity #SadEnding",
+        "title": "GTA 6 Lucia & Jason Sad Ending! #Shorts #GTA6",
+        "source_views": 20,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Lucia Saves Jason Final Mission HOSPITAL Breakout (PS5 Pro) Chapter 1 Ending",
       "creator": "Zanar",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1295,6 +1314,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:18:59.940111+00:00",
         "media_id": "18500803612108731"
+      }
+    },
+    {
+      "headline": "GTA 6 🛑 We Back in Vice City Live (Day 2)",
+      "creator": "Live Insaan",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=VxChUHDOOqg",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "WHAT DID ROCKSTAR JUST REVEAL?",
+      "priority": 80,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 gameplay and I'm SHOOK! What do you guys think about the new Vice City map? Share your thoughts in the comments below! DM me if you want to discuss more!",
+        "title": "GTA 6: Vice City Live Day 2 #Shorts #GTA6",
+        "source_views": 2905625,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T07:44:39.551364+00:00",
+        "media_id": "18486888898118844"
       }
     },
     {
@@ -1690,6 +1730,28 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WHAT'S THE DEAL WITH GTA 6?",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Live Speedy's reaction to the GTA 6 extended look is EVERYTHING! What do you guys think about the new gameplay features? Share your thoughts in the comments below or DM me your reactions! #GamingCommunity #GTA6Reveal",
+        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "source_views": 1802121,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T07:43:12.884252+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -2341,7 +2403,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "WHAT'S ON THE GTA 6 SHIP?",
       "priority": 76,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just dropped anchor in the new GTA 6 cruise ship and I'm already getting into some shady business. What's your go-to mission on this luxurious liner? Share your favorite activities in the comments below!",
         "title": "GTA 6 Cruise Ship Invasion! #Shorts #GTA6",
@@ -2616,6 +2678,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "17921815074499462"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Unknown Streamer",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "IS GTA 6 WORTH THE WAIT?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you think, is this the game of the year? Share your thoughts in the comments below! #GamingReactions #GTA6Trailer",
+        "title": "iShowSpeed Reacts To GTA 6 #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
