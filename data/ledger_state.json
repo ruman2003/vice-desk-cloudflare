@@ -1277,6 +1277,27 @@
       }
     },
     {
+      "headline": "GTA 6 🛑 We Back in Vice City Live (Day 2)",
+      "creator": "Live Insaan",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=VxChUHDOOqg",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "WHAT'S NEW IN VICE CITY?",
+      "priority": 80,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just got done playing for 2 hours and I'm SHOOK! What do you guys think about the new storyline? Share your thoughts in the comments below! #GTA6 #ViceCity #GamingReactions",
+        "title": "GTA 6 Live: Day 2 Reveal #Shorts #GTA6",
+        "source_views": 2903944,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T03:44:41.055615+00:00",
+        "media_id": "18500803612108731"
+      }
+    },
+    {
       "headline": "GTA 6: EXTENDED LOOK - LIVE REACTION & BREAKDOWN!",
       "creator": "TGG",
       "event_category": "LIVE_STREAM_REACTION",
@@ -1628,6 +1649,28 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA6 A GAMING DISASTER?!",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "What's your take on GTA 6's new look? Share your thoughts with me in the comments! I want to know if you're hyped or disappointed. Let's get the conversation started!",
+        "title": "GTA 6 REACT | IShowSpeed",
+        "source_views": 1802107,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T03:43:14.670388+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -2027,6 +2070,25 @@
       }
     },
     {
+      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
+      "creator": "MoreSwagg",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
+      "stream_timestamp_offset": "00:03:02",
+      "section_range": "*00:03:02-00:04:07",
+      "viral_hook": "IS iShowSpeed's GTA 6 CLIP FAKE?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed's crazy GTA 6 gameplay and I'm still trying to process it all! What do you guys think? Is this clip even real?! Share your theories in the comments below! #GTA6 #iShowSpeed #GamingReactions",
+        "title": "GTA 6 Funny Moments REACT!",
+        "source_views": 9166,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Robbing MEGA MANSIONS for RARE CARS! (GTA 6)",
       "creator": "Typical Gamer",
       "event_category": "VEHICLE_PHYSICS",
@@ -2172,6 +2234,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T05:42:29.864539+00:00",
         "media_id": "18123426322743841"
+      }
+    },
+    {
+      "headline": "Streamers React to N3on in GTA 6!",
+      "creator": "Unknown Streamer",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=RUYRa_glAj0",
+      "stream_timestamp_offset": "00:04:48",
+      "section_range": "*00:04:48-00:05:53",
+      "viral_hook": "WHAT'S REALLY GOING ON IN GTA 6?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "The truth about N3on in GTA 6 is OUT! What do you think about the new gameplay mechanic? Share your thoughts in the comments below! Let's get the conversation started! #GTA6Reactions #GamingCommunity",
+        "title": "Streamers React to N3on! #GTA6 #Shorts",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -2535,6 +2616,26 @@
       }
     },
     {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "IS GTA 6 A DISAPPOINTMENT?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the official GTA 6 trailer and I'm SHOOK! What do you guys think? Is this the best GTA game yet? DM me your thoughts and let's get the debate going! #Gaming #GTA6",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 2375454,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T03:43:13.997329+00:00"
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To GTA 6's SAD ENDING 💔 (CRIES)",
       "creator": "Speedy Boykins",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -2721,6 +2822,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T11:13:55.290173+00:00",
         "media_id": "17981995575156029"
+      }
+    },
+    {
+      "headline": "“13 YEARS FOR THIS?!” Streamers React To GTA 6 At 30 FPS",
+      "creator": "Unknown Streamer",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=aWHi9vftSuY",
+      "stream_timestamp_offset": "00:04:05",
+      "section_range": "*00:04:05-00:05:10",
+      "viral_hook": "WHAT'S THE HOLDUP ON GTA 6?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the streamer's reaction to GTA 6 at 30 FPS and I'm still trying to wrap my head around the 13-year wait. What do you guys think about the new graphics? Share your thoughts in the comments below! #GTA6 #GamingReactions #RockstarGames",
+        "title": "GTA 6 REACTION | 30 FPS | #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
