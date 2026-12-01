@@ -1631,28 +1631,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S NEW IN GTA 6?!",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "IShowSpeed is SHOOK after watching the new GTA 6 extended look! What do you think about the new gameplay mechanics? Share your thoughts in the comments below and let's get the debate going! #GTA6Reactions #GamingCommunity",
-        "title": "IShowSpeed Reacts To GTA 6 Extended Look #Shorts #GTA6",
-        "source_views": 1802097,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T02:14:02.415063+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -1985,6 +1963,25 @@
       }
     },
     {
+      "headline": "Reacting To GTA 6 Trailer (ft. Kai Cenat & IShowSpeed) + Everything You Need To Know!",
+      "creator": "CashNastyReacts",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=jDoAzbn3YtI",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LEAKS WILL BLOW YOUR MIND!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer with @kaiscenat and @ishowspeed! What do you think about the new map? Share your thoughts in the comments below! I want to see your reactions in the DMs!",
+        "title": "GTA 6 REACTION ft. Kai Cenat! #Shorts #GTA6",
+        "source_views": 197261,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Reacting to GTA VI: Extended Look | Joe Bartolozzi",
       "creator": "Joe Bart VODs",
       "event_category": "LIVE_STREAM_REACTION",
@@ -2034,13 +2031,13 @@
       "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
       "stream_timestamp_offset": "00:03:02",
       "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "IS iSHOWSPEED TOO OP IN GTA6?",
+      "viral_hook": "IS iShowSpeed LOST IN GTA6?!?",
       "priority": 75,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched iShowSpeed's insane GTA 6 gameplay and I'm SHAKING! Who else thinks he's too OP? DM me your thoughts! #GTA6FunnyMoments #iShowSpeedGTA6",
-        "title": "Reacting to iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
-        "source_views": 9144,
+        "caption": "Just watched iShowSpeed's insane GTA 6 gameplay and I'm SHOOK! What's the craziest thing you've seen him do in the game? Share your thoughts in the comments below!",
+        "title": "GTA6 Funny Moments REACTION! #Shorts #GTA6",
+        "source_views": 9166,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65
@@ -2288,6 +2285,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T23:44:41.410329+00:00",
         "media_id": "18134927830700467"
+      }
+    },
+    {
+      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
+      "stream_timestamp_offset": "00:07:06",
+      "section_range": "*00:07:06-00:08:11",
+      "viral_hook": "GTA 6 CRUISE SHIP SURPRISE!",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just when I thought I had the ship on lock... WHAT'S GOING ON?!?! Share your craziest cruise ship moments in the comments below! #GTA6 #GamingReactions #CruiseShip",
+        "title": "GTA 6 Cruise Ship Chaos! #Shorts #GTA6",
+        "source_views": 1018160,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -2557,21 +2573,20 @@
     {
       "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
       "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
+      "event_category": "LIVE_STREAM_REACTION",
       "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "GTA 6 TEASER OR LEAKED?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "GTA 6 LEAKED? THE TRUTH!",
+      "priority": 84,
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "iShowSpeed is SHOOK after watching the official GTA 6 launch trailer! What do you think about the new game? DM us your thoughts and let's get a debate going! #GamingCommunity #GTA6Reactions #iShowSpeed",
-        "title": "iShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 2375071,
+        "caption": "I just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new features? Let me know in the comments below and I'll respond in a future video!",
+        "title": "GTA 6 Official Launch Trailer REACTION! #Shorts #GTA6",
+        "source_views": 2375184,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T02:14:02.162379+00:00"
+        "duration_sec": 65
       }
     },
     {
@@ -2613,27 +2628,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:42:29.526663+00:00",
-        "media_id": "18172558255488615"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
-      "creator": "Speedy Boykins",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
-      "stream_timestamp_offset": "00:10:00",
-      "section_range": "*00:10:00-00:11:05",
-      "viral_hook": "GTA 6 REVEAL SHOCKS THE WORLD!",
-      "priority": 75,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm MIND. BLOWN. What do you guys think of the new gameplay? Share your thoughts in the comments below! @Speedy Boykins",
-        "title": "iShowSpeed Reacts to GTA6! #Shorts #GTA6",
-        "source_views": 468886,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T02:15:28.712234+00:00",
         "media_id": "18234814975334280"
       }
     },
@@ -2719,6 +2713,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T03:42:26.618479+00:00",
         "media_id": "17869759737678001"
+      }
+    },
+    {
+      "headline": "we need to talk about animals in GTA 6",
+      "creator": "Maya",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=Is0geNyXdRc",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "ANIMALS IN GTA 6: WHAT'S NEXT?",
+      "priority": 84,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "OMG, I just saw the new GTA 6 trailer and I'm SHOOK! What kind of animals are they adding to the game? Let me know in the comments below! Share your theories with me in the DMs!",
+        "title": "GTA 6 Animals REVEALED? #Shorts #GTA6",
+        "source_views": 2454594,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T02:43:13.459723+00:00",
+        "media_id": "18148482811580894"
       }
     },
     {
