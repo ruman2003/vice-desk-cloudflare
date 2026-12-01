@@ -590,25 +590,6 @@
       }
     },
     {
-      "headline": "GTA 6 - 6-Star Police Chases For 30 Minutes Straight",
-      "creator": "Truffle",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=RPLcQi0-rJc",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 CHASE LIMITLESS?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just spent 30 minutes non-stop in GTA 6 and I'm SHOOK! Can the cops ever catch me? Share your thoughts in the comments below! #GTA6 #Gaming #GTA6Chase",
-        "title": "GTA 6 30 MIN CHASE!",
-        "source_views": 94077,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - All 16 Endings Explained (FINAL AND LAST) Jason & Lucia Cutscenes",
       "creator": "GAMINGwithTZ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1317,6 +1298,25 @@
       }
     },
     {
+      "headline": "GTA 6- CRAZY 5 STAR POLICE CHASE! STOLE A POLICE CAR & MILITARY BASE RAMPAGE!",
+      "creator": "Toxicity GameooYT",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=OYX6zkqPa2w",
+      "stream_timestamp_offset": "00:01:42",
+      "section_range": "*00:01:42-00:02:47",
+      "viral_hook": "HEIST MODE ACTIVATED! WHAT HAPPENS NEXT?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just stole a cop car and now I'm getting hunted! Did I deserve this 5-star police chase? Share your thoughts in the comments below! #GTA6 #Gaming",
+        "title": "GTA 6 5 STAR CHASE! #Shorts #GTA6",
+        "source_views": 74,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6: EXTENDED LOOK - LIVE REACTION & BREAKDOWN!",
       "creator": "TGG",
       "event_category": "LIVE_STREAM_REACTION",
@@ -1431,14 +1431,15 @@
       "section_range": "*00:04:16-00:05:21",
       "viral_hook": "I SURVIVED THE MILITARY BASE INVAISON!",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just when I thought I was done for, I took down the entire base! What's the craziest thing you've ever done in GTA? Share your wildest moments in the comments below! #GTA6 #Gaming",
         "title": "6-STAR Police Chase in GTA VI | #Shorts #GTA6",
         "source_views": 70557,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T05:12:14.422043+00:00"
       }
     },
     {
@@ -1696,17 +1697,17 @@
       "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA6 LIVING UP TO HYPE?",
+      "viral_hook": "GTA 6 LEAK: WHAT'S MISSING?",
       "priority": 88,
       "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "Live Speedy's honest reaction to the GTA 6 extended look! What do you think? Share your thoughts in the comments below! #GTA6Reactions #GamingCommunity",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "caption": "Just watched the extended look at GTA 6 and I'm SHOOK. What do you guys think about the new features? Let's discuss in the comments below! #GTA6Reactions #GamingCommunity",
+        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
         "source_views": 1802107,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T04:44:36.915890+00:00",
+        "_processing_started_at": "2026-12-01T05:12:55.634624+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -2030,28 +2031,6 @@
       }
     },
     {
-      "headline": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
-      "creator": "IShowSpeed",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=miGclAow9KI",
-      "stream_timestamp_offset": "00:00:30",
-      "section_range": "*00:00:30-00:01:35",
-      "viral_hook": "GTA 6 LEAKS ARE REAL?!",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just reacted to the NEW GTA 6 trailer! What do you think about the new gameplay? Share your thoughts in the comments below! DM me your favorite GTA game of all time!",
-        "title": "GTA 6 REACTION! #Shorts #GTA6",
-        "source_views": 4466452,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T04:43:10.406979+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "RakaZone Punches Florida Man NPC - Ragdoll Physics Are Unreal",
       "creator": "RakaZone Gaming",
       "event_category": "NPC_RAGDOLL_PHYSICS",
@@ -2127,6 +2106,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T13:42:54.118833+00:00",
         "media_id": "18141547309641637"
+      }
+    },
+    {
+      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
+      "creator": "MoreSwagg",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
+      "stream_timestamp_offset": "00:03:02",
+      "section_range": "*00:03:02-00:04:07",
+      "viral_hook": "IS GTA 6 FUNNIER THAN EXPECTED?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just reacted to iShowSpeed's GTA 6 funny moments and I'm DEAD! 'Did he really just do that?' Share your thoughts in the comments below! #GamingCommunity #GTA6Gaming",
+        "title": "GTA 6 Funny Moments REACTION! #Shorts #GTA6",
+        "source_views": 9166,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -2642,19 +2640,19 @@
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
       "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "GTA 6 LAUNCH TRAILER LEAKED!",
+      "stream_timestamp_offset": "00:01:00",
+      "section_range": "*00:01:00-00:02:05",
+      "viral_hook": "IS GTA 6 A DISAPPOINTMENT?",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay? Share your thoughts in the comments below! #GTA6 #GamingReactions #iShowSpeed",
-        "title": "GTA 6 REACT - OFFICIAL TRAILER!",
-        "source_views": 2375762,
+        "caption": "Just watched the official GTA 6 launch trailer and I'm SHOOK! What do you guys think? Am I being too harsh or did Rockstar miss the mark? Let's discuss in the comments below!",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 2375909,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T04:44:36.912908+00:00"
+        "_processing_started_at": "2026-12-01T05:12:55.632757+00:00"
       }
     },
     {
@@ -2697,6 +2695,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:42:29.526663+00:00",
         "media_id": "18234814975334280"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
+      "creator": "Speedy Boykins",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA6 WORTH THE WAIT?",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA6 extended look and I'm SHOOK! What do you guys think? Is this the next big thing in gaming? Share your thoughts in the comments below!",
+        "title": "GTA6 Extended Look REACTS! #Shorts #GTA6",
+        "source_views": 468918,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T05:14:21.972983+00:00",
+        "media_id": "18111609191260067"
       }
     },
     {
@@ -2844,6 +2863,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T11:13:55.290173+00:00",
         "media_id": "17981995575156029"
+      }
+    },
+    {
+      "headline": "“13 YEARS FOR THIS?!” Streamers React To GTA 6 At 30 FPS",
+      "creator": "Unknown Streamer",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=aWHi9vftSuY",
+      "stream_timestamp_offset": "00:04:05",
+      "section_range": "*00:04:05-00:05:10",
+      "viral_hook": "IS 30 FPS WORTH IT?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the Unknown Streamer's reaction to GTA 6 running at 30 FPS and I'm SHOOK! What do you think is the point of this? DM me your thoughts!",
+        "title": "GTA 6 30 FPS REACT! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
