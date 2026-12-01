@@ -22,25 +22,6 @@
       }
     },
     {
-      "headline": "(GTA 6) 6 Star Wanted Level! INSANE Police Chase & CHAOS in Vice City [PS5 PRO] 4K 60FPS",
-      "creator": "Unknown Streamer",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=7AuuyNkhVSo",
-      "stream_timestamp_offset": "00:03:49",
-      "section_range": "*00:03:49-00:04:54",
-      "viral_hook": "WHAT'S BEHIND THE 6 STAR WANTED LEVEL?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got a 6 star wanted level in GTA 6 and I'm SHOOK! What did I do to trigger this? Share your theories in the comments below! #GTA6PoliceChase #GTA6ViceCity #Gaming",
-        "title": "GTA 6 6 Star Wanted Level! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
       "creator": "Typical Gamer",
       "event_category": "VEHICLE_PHYSICS",
@@ -1712,28 +1693,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA6 TOO BIG FOR ISHOWSPEED?",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "ISHowspeed's reaction to the GTA 6 extended look is EPIC! What do you think about the new game? Share your thoughts in the comments below! Let's get the debate started! #GTA6 #GamingReactions #IShowSpeed",
-        "title": "GTA6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 1802121,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T06:13:10.444032+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -2130,25 +2089,6 @@
       }
     },
     {
-      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
-      "creator": "MoreSwagg",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
-      "stream_timestamp_offset": "00:03:02",
-      "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "IS iSHOWSPEED'S GTA 6 GOING DOWN?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched iShowSpeed's hilarious GTA 6 gameplay and I'm SHAKING What's your take on his crazy moments? Share your thoughts in the comments below! #GamingCommunity #GTA6",
-        "title": "Reacting to iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
-        "source_views": 9251,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Robbing MEGA MANSIONS for RARE CARS! (GTA 6)",
       "creator": "Typical Gamer",
       "event_category": "VEHICLE_PHYSICS",
@@ -2263,14 +2203,16 @@
       "section_range": "*00:02:46-00:03:51",
       "viral_hook": "WHAT'S NICKEH30 HIDING IN GTA 6?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "NickEh30 just dropped some CRAZY GTA 6 clips and the community is FREAKING OUT! What's the most insane part? Share your thoughts in the comments below! Let's get the debate going! #GTA6Leaks #GamingCommunity #NickEh30",
         "title": "GTA 6 REACTS! #Shorts #GTA6",
         "source_views": 189288,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T07:12:28.442100+00:00",
+        "media_id": "18137548789736493"
       }
     },
     {
@@ -2399,7 +2341,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "WHAT'S ON THE GTA 6 SHIP?",
       "priority": 76,
-      "status": "PUBLISHED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just dropped anchor in the new GTA 6 cruise ship and I'm already getting into some shady business. What's your go-to mission on this luxurious liner? Share your favorite activities in the comments below!",
         "title": "GTA 6 Cruise Ship Invasion! #Shorts #GTA6",
@@ -2408,27 +2350,7 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T23:44:41.410329+00:00",
-        "media_id": "18134927830700467"
-      }
-    },
-    {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:05:00",
-      "section_range": "*00:05:00-00:06:05",
-      "viral_hook": "WHAT'S INSIDE THE CRUISE SHIP?!",
-      "priority": 76,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just got my hands on the new GTA 6 cruise ship and I'm still trying to figure out what's going on inside! Share your theories in the comments below! What do you think is hiding inside?",
-        "title": "GTA 6 Cruise Ship TAKEOVER! #Shorts #GTA6",
-        "source_views": 1021409,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T06:31:01.780242+00:00",
+        "media_id": "18134927830700467",
         "_consecutive_failures": 1
       }
     },
@@ -2694,26 +2616,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "17921815074499462"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "GTA 6 LEAKED? WHAT'S NEXT?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Gaming legend iShowSpeed's reaction to GTA 6's official launch trailer is EVERYTHING! 'What's the new storyline?' Share your thoughts in the comments below! #GTA6Trailer #GamingReactions",
-        "title": "iShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 2376252,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T06:13:10.083859+00:00"
       }
     },
     {

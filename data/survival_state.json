@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 482.6,
+  "credits": 480.52,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-01T06:12:25.974191+00:00",
+  "last_checkpoint_utc": "2026-12-01T07:12:27.582834+00:00",
   "last_metrics": {
     "followers": 3,
-    "total_views": 180,
-    "total_likes": 3,
+    "total_views": 170,
+    "total_likes": 2,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -17,31 +17,31 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 2,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18154934602479168",
-    "creator": "CashNastyReacts",
-    "topic": "Just watched the new GTA 6 trailer with @kaiscenat and @ishowspeed! Wh",
-    "timestamp": "2026-12-01T03:16:25+0000",
-    "views": 174,
-    "reach": 118,
-    "likes": 3,
+    "id": "18350969686267328",
+    "creator": "Toxicity GameooYT",
+    "topic": "Just stole a cop car and now I'm getting hunted! Did I deserve this 5-",
+    "timestamp": "2026-12-01T05:46:55+0000",
+    "views": 119,
+    "reach": 102,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 17.59,
-    "score": 41.09
+    "avg_watch_time_sec": 10.82,
+    "score": 24.18
   },
   "worst_reel_pattern": {
-    "id": "18234814975334280",
-    "creator": "Speedy Boykins",
-    "topic": "Just watched the new GTA 6 trailer and I'm MIND. BLOWN. What do you gu",
-    "timestamp": "2026-12-01T02:18:24+0000",
+    "id": "18016325261768987",
+    "creator": "SpeedUniverse",
+    "topic": "Bhai, Speed ka pehla GTA 6 try aur reaction dekh ke mind blown! Kya tu",
+    "timestamp": "2026-12-01T04:17:23+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -80,5 +80,5 @@
       1
     ]
   },
-  "last_insights_fetch_utc": "2026-12-01T04:42:23.028296+00:00"
+  "last_insights_fetch_utc": "2026-12-01T07:12:25.072495+00:00"
 }
