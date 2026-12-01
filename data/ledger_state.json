@@ -629,27 +629,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T09:42:20.219895+00:00",
-        "media_id": "18093057980277006"
-      }
-    },
-    {
-      "headline": "GTA 6 - All 16 Endings Explained (FINAL AND LAST) Jason & Lucia Cutscenes",
-      "creator": "GAMINGwithTZ",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=DrnO2AHik1E",
-      "stream_timestamp_offset": "00:06:42",
-      "section_range": "*00:06:42-00:07:47",
-      "viral_hook": "GTA 6 ENDINGS REVEALED FINALLY?",
-      "priority": 76,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Mind blown! What's your theory on Jason & Lucia's fate? Share in the comments below! #GTA6Theories #GamingCommunity",
-        "title": "GTA 6 Endings Explained #Shorts #GTA6",
-        "source_views": 1089572,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T21:49:07.541840+00:00",
         "media_id": "18189439567423467"
       }
     },
@@ -1826,17 +1805,17 @@
       "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 LEAKED? What's Real?",
+      "viral_hook": "GTA 6 Extended Look EXPOSED?",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Just watched the extended look of GTA 6 and I'm SHOOK! What do you guys think about the new map and characters? DM me your thoughts and let's get the debate going! #Gaming #GTA6 #IShowSpeed",
-        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 1802199,
+        "caption": "I just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think about the new gameplay? Share your thoughts in the comments below! DM me if you think I'm wrong about the new storyline! #GamingCommunity #GTA6Reveal",
+        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "source_views": 1802200,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T21:49:06.977521+00:00"
+        "_processing_started_at": "2026-12-01T22:13:20.928778+00:00"
       }
     },
     {
@@ -2233,25 +2212,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T13:42:54.118833+00:00",
         "media_id": "18022984556979269"
-      }
-    },
-    {
-      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
-      "creator": "MoreSwagg",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
-      "stream_timestamp_offset": "00:03:02",
-      "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "IS iShowSpeed's GTA 6 TAKEOVER REAL?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the craziest GTA 6 moments with iShowSpeed! Who else is hyped for this game? Share your reactions in the comments below! #GTA6 #GamingReactions #iShowSpeed",
-        "title": "Reacting to iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
-        "source_views": 9639,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -2808,21 +2768,21 @@
     {
       "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
       "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
+      "event_category": "LEARNED_NICHE_WINNER",
       "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "IS GTA 6 A LIE?",
-      "priority": 84,
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "IS GTA 6 TOO REALISTIC?",
+      "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think? Should Rockstar Games have included more gameplay? Share your thoughts in the comments below!",
-        "title": "GTA 6 REACT - Official Launch Trailer! #Shorts #GTA6",
-        "source_views": 2382966,
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay mechanics? DM me your thoughts and let's get a debate going! #GamingReactions #GTA6Trailer",
+        "title": "iShowSpeed Reacts To GTA 6 #Shorts #GTA6",
+        "source_views": 2383077,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T21:49:07.539391+00:00"
+        "_processing_started_at": "2026-12-01T22:13:20.503267+00:00"
       }
     },
     {
@@ -2886,6 +2846,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:42:29.526663+00:00",
         "media_id": "18111609191260067"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
+      "creator": "Speedy Boykins",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
+      "stream_timestamp_offset": "00:10:00",
+      "section_range": "*00:10:00-00:11:05",
+      "viral_hook": "GTA 6's SECRET NEW CITY EXPOSED!",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new city? Let me know in the comments below and let's get a discussion going! I'm still trying to wrap my head around this new info... #GamingCommunity #GTA6Reveal",
+        "title": "GTA 6 REACT: Mind-Blown Moment! #Shorts #GTA6",
+        "source_views": 469090,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T22:13:20.930753+00:00",
+        "media_id": "17969419428227327"
       }
     },
     {
