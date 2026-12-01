@@ -9,7 +9,7 @@
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
-    "CarryisLive": 2,
+    "CarryisLive": 1,
     "IShowSpeed": 6,
     "Mythpat": 10,
     "Destin": 2,
@@ -18,7 +18,7 @@
     "TGG": 15,
     "Dattrax Plays": 1,
     "Ducky Reloaded": -1,
-    "Typical Gamer": -4,
+    "Typical Gamer": -2,
     "T5G": 1,
     "LazarBeam": -1,
     "Unknown Streamer": -2,
@@ -54,14 +54,14 @@
     "WarFuel Gaming": 2
   },
   "winning_hooks": [
+    "Just dropped anchor in the new GTA 6 cruise ship and I'm already getti",
     "Just watched the GTA 6 ending and I'm MIND BLOWN! What do you guys thi",
     "Bruh, IshowSpeed and Kai Cenat just went off on the GTA 6 delay and I'",
     "Just witnessed the craziest crash in GTA 6! Can't believe how realisti",
     "Just got word about the latest drama in the gaming world... NickEh30 S",
     "Just climbed the tallest tower in GTA 6 and I'm SHOOK! Who else is wit",
     "OMG, Niko Bellic just showed up in GTA 6! What's his beef with iShowSp",
-    "Bhai, iShowSpeed aur @LiveSpeedy ne GTA 6 ka full game khela—aur ye mo",
-    "Just witnessed the craziest thing in GTA 6! Is this a new monster or j"
+    "Bhai, iShowSpeed aur @LiveSpeedy ne GTA 6 ka full game khela—aur ye mo"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -75,38 +75,23 @@
   "learned_search_queries": [
     "IShowSpeed GTA 6 gameplay reaction",
     "Live Speedy GTA 6 gameplay reaction",
-    "SpeedUniverse GTA 6 gameplay reaction"
+    "Live Speedy and IShowSpeed GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
     "#gta5",
     "#typicalgamer",
     "#fortnite",
-    "#gta",
-    "#carryminati"
+    "#carryminati",
+    "#gta"
   ],
   "preferred_posting_hours_utc": [
-    1,
+    0,
     23,
-    20,
-    0
+    1
   ],
-  "last_mutation_reason": "boost_WarFuel Gaming",
+  "last_mutation_reason": "boost_Typical Gamer",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-27T23:12:37.412919+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-11-28T00:12:35.283445+00:00",
       "reason": "boost_Mythpat and MythPlays",
@@ -187,6 +172,11 @@
     {
       "timestamp_utc": "2026-12-01T00:12:39.888466+00:00",
       "reason": "boost_WarFuel Gaming",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-01T02:13:12.958314+00:00",
+      "reason": "boost_Typical Gamer",
       "changed": {}
     }
   ]
