@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T02:13:12.960411+00:00",
+  "generated_at_utc": "2026-12-01T08:43:18.941949+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,145 +9,28 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 481.64,
+    "credits": 480.52,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": true,
+    "available": false,
     "account": {
-      "followers_count": 3,
-      "reach_day": 3168,
-      "profile_views_day": 11,
-      "accounts_engaged_day": 41,
-      "total_interactions_day": 38,
-      "peak_active_hours_utc": [
-        0,
-        23,
-        1
-      ]
+      "followers_count": 0,
+      "reach_day": 4541,
+      "profile_views_day": 14,
+      "accounts_engaged_day": 58,
+      "total_interactions_day": 56,
+      "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
-    "avg_like_rate_pct": 0.06,
+    "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {
-      "CarryisLive": 0.0,
-      "Maya": 4.7,
-      "Nick Eh 30": 37.38,
-      "Typical Gamer": 46.09,
-      "Mythpat": 7.84
-    },
-    "top_reel": {
-      "id": "18134927830700467",
-      "creator": "Typical Gamer",
-      "topic": "Just dropped anchor in the new GTA 6 cruise ship and I'm already getti",
-      "timestamp": "2026-11-30T23:48:20+0000",
-      "views": 363,
-      "reach": 241,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 17.29,
-      "score": 46.09
-    },
-    "worst_reel": {
-      "id": "18084323945386646",
-      "creator": "CarryisLive",
-      "topic": "Just watched the latest GTA VI leak and I'm SHOOK! What do you guys th",
-      "timestamp": "2026-12-01T01:46:34+0000",
-      "views": 0,
-      "reach": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 0.0,
-      "score": 0.0
-    },
-    "reel_breakdowns": [
-      {
-        "id": "18134927830700467",
-        "creator": "Typical Gamer",
-        "topic": "Just dropped anchor in the new GTA 6 cruise ship and I'm already getti",
-        "views": 363,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 17.29,
-        "score": 46.09,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.28,
-        "views_per_follower": 121.0
-      },
-      {
-        "id": "18091770182315958",
-        "creator": "Nick Eh 30",
-        "topic": "Just witnessed the craziest moment in GTA6! What do you think about th",
-        "views": 171,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 19.22,
-        "score": 37.38,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 57.0
-      },
-      {
-        "id": "18118928909605036",
-        "creator": "Mythpat",
-        "topic": "Maine to aapko bataaya ki Vice City mein kya hua? Share karein apne vi",
-        "views": 6,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 5.03,
-        "score": 7.84,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 2.0
-      },
-      {
-        "id": "17869759737678001",
-        "creator": "Maya",
-        "topic": "Just played GTA 6 and I'm still reeling from the realistic animal beha",
-        "views": 19,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 2.5,
-        "score": 4.7,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 6.33
-      },
-      {
-        "id": "18084323945386646",
-        "creator": "CarryisLive",
-        "topic": "Just watched the latest GTA VI leak and I'm SHOOK! What do you guys th",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.0,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
-      }
-    ]
+    "creator_scores": {},
+    "top_reel": null,
+    "worst_reel": null,
+    "reel_breakdowns": []
   },
   "niche_instagram": {
     "available": true,
@@ -162,7 +45,7 @@
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "My first look at GTA 6",
       "LIVE PLAYING GTA 6 NOV 18 AT 9PM",
-      "FREE gold skin! #fortnite #typicalgamer",
+      "It’s time to go home #fortnite #typicalgamer",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati"
     ],
     "top_hashtags": [
@@ -179,14 +62,14 @@
       "save": 2,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 27.82,
+    "avg_engagement_per_1k_followers": 26.48,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431603,
-        "comments": 1403,
-        "eng_per_1k": 129.36,
+        "likes": 431737,
+        "comments": 1404,
+        "eng_per_1k": 129.41,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -197,9 +80,9 @@
       {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2361772,
-        "comments": 9946,
-        "eng_per_1k": 49.44,
+        "likes": 2362455,
+        "comments": 9954,
+        "eng_per_1k": 49.45,
         "lead": "My first look at GTA 6",
         "hashtags": [],
         "permalink": "https://www.instagram.com/reel/Df5Fpjru2TW/"
@@ -207,8 +90,8 @@
       {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2090644,
-        "comments": 7285,
+        "likes": 2090770,
+        "comments": 7288,
         "eng_per_1k": 43.67,
         "lead": "LIVE PLAYING GTA 6 NOV 18 AT 9PM",
         "hashtags": [],
@@ -217,22 +100,22 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 25558,
-        "comments": 301,
-        "eng_per_1k": 26.88,
-        "lead": "FREE gold skin! #fortnite #typicalgamer",
+        "likes": 23581,
+        "comments": 174,
+        "eng_per_1k": 24.48,
+        "lead": "It’s time to go home #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
           "#typicalgamer"
         ],
-        "permalink": "https://www.instagram.com/reel/DgTauRuOt16/"
+        "permalink": "https://www.instagram.com/reel/DgYS7_aT70S/"
       },
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 395685,
+        "likes": 396040,
         "comments": 997,
-        "eng_per_1k": 18.9,
+        "eng_per_1k": 18.92,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
           "#gta6",
@@ -267,7 +150,7 @@
         "id": "qSyo5d-dVzA",
         "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
         "uploader": "IShowSpeed",
-        "views": 71962026,
+        "views": 71980587,
         "likes": 0,
         "duration": 85542,
         "like_ratio_pct": 0.0,
@@ -277,7 +160,7 @@
         "id": "2BRL4ALMCyA",
         "title": "iSHOWSPEED x GTA 6 | OFFICIAL TRAILER",
         "uploader": "IShowSpeed",
-        "views": 4480954,
+        "views": 4483007,
         "likes": 0,
         "duration": 67,
         "like_ratio_pct": 0.0,
@@ -287,7 +170,7 @@
         "id": "miGclAow9KI",
         "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
         "uploader": "IShowSpeed",
-        "views": 4466440,
+        "views": 4466479,
         "likes": 0,
         "duration": 3374,
         "like_ratio_pct": 0.0,
@@ -297,7 +180,7 @@
         "id": "-Ty0HRzrY4k",
         "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
         "uploader": "Live Speedy",
-        "views": 1802097,
+        "views": 1802121,
         "likes": 0,
         "duration": 1592,
         "like_ratio_pct": 0.0,
@@ -307,7 +190,7 @@
         "id": "M2qGeO7OvHM",
         "title": "iShowSpeed Plays GTA 6 *FULL GAME*",
         "uploader": "Live Speedy and IShowSpeed",
-        "views": 1356971,
+        "views": 1368024,
         "likes": 0,
         "duration": 43119,
         "like_ratio_pct": 0.0,
@@ -317,7 +200,7 @@
         "id": "kx0ydDORs6k",
         "title": "Reacting to iShowSpeed GTA 6 Funny Moments!",
         "uploader": "MoreSwagg",
-        "views": 9144,
+        "views": 9273,
         "likes": 0,
         "duration": 548,
         "like_ratio_pct": 0.0,
@@ -327,20 +210,15 @@
   },
   "evolution": {
     "clip_duration_target_sec": 36,
-    "hook_style_preset": "viral_gold",
-    "caption_tone": "hinglish_story_curiosity",
+    "hook_style_preset": "neon_cyan",
+    "caption_tone": "duo_share_banter",
     "zoom_factor": 1.21,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "boost_Typical Gamer",
+    "last_mutation_reason": "rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "winning_hooks": [
-        "Just dropped anchor in the new GTA 6 cruise ship and I'm already getti"
-      ],
-      "creator_boosts_delta": {
-        "Typical Gamer": 2,
-        "CarryisLive": -1
-      },
+      "hook_style_preset": "neon_cyan",
+      "caption_tone": "duo_share_banter",
       "learned_search_queries": [
         "IShowSpeed GTA 6 gameplay reaction",
         "Live Speedy GTA 6 gameplay reaction",
@@ -353,11 +231,6 @@
         "#fortnite",
         "#carryminati",
         "#gta"
-      ],
-      "preferred_posting_hours_utc": [
-        0,
-        23,
-        1
       ]
     },
     "suggested_search_queries": [
@@ -373,8 +246,7 @@
     ]
   },
   "lessons": [
-    "Best Own Reel: 'Just dropped anchor in the new GTA 6 cruise ship and I'm already getti' (363 views, 1 likes, 0 shares, avg_watch=17.29s).",
-    "Niche IG Benchmark (11 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 27.82 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.",
+    "Niche IG Benchmark (11 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 26.48 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.",
     "YouTube Niche Benchmark (6 GTA 6 videos): top creators=IShowSpeed, Live Speedy, Live Speedy and IShowSpeed, avg short length=67s."
   ]
 }

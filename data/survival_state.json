@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-01T08:12:26.140340+00:00",
+  "last_checkpoint_utc": "2026-12-01T08:43:18.180981+00:00",
   "last_metrics": {
     "followers": 3,
     "total_views": 170,
@@ -51,13 +51,13 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-01T02:13:01.246155+00:00",
+  "last_niche_analysis_utc": "2026-12-01T08:43:13.164083+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "My first look at GTA 6",
       "LIVE PLAYING GTA 6 NOV 18 AT 9PM",
-      "FREE gold skin! #fortnite #typicalgamer"
+      "It’s time to go home #fortnite #typicalgamer"
     ],
     "ig_niche_hashtags": [
       "#gta6",
@@ -74,11 +74,7 @@
       "MoreSwagg"
     ],
     "yt_recommended_short_sec": 67,
-    "own_peak_hours_utc": [
-      0,
-      23,
-      1
-    ]
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-01T07:12:25.072495+00:00"
 }
