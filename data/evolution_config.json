@@ -24,9 +24,9 @@
     "Unknown Streamer": -2,
     "Skiff": -1,
     "Live Insaan": 2,
-    "Mythpat and MythPlays": 1,
+    "Mythpat and MythPlays": 3,
     "Zynxize": 4,
-    "Live Speedy": -5,
+    "Live Speedy": -6,
     "SpeedUniverse": -1,
     "Live Speedy and IShowSpeed": 2,
     "NextGenPlayz": -1,
@@ -61,14 +61,14 @@
     "Dan Allen Gaming": 2
   },
   "winning_hooks": [
+    "Yo fam, just saw the GTA 6 trailer and my brain legit exploded 🤯. Thos",
     "Lucia just dropped a wild bomb on Jason—what's the hidden agenda? 🤯 Dr",
     "OMG, you guys! I just got my hands on the new GTA 6 update and it's CR",
     "Bro, that final cutscene still has me shook—did Jason actually survive",
     "I just watched the most insane GTA 6 leak and I'm SHOOK! What do you g",
     "Just watched the true ending of GTA 6 and I'm SHOOK! Lucia and Jason's",
     "Just stole a cop car and now I'm getting hunted! Did I deserve this 5-",
-    "Just watched the new GTA 6 trailer with @kaiscenat and @ishowspeed! Wh",
-    "Just dropped anchor in the new GTA 6 cruise ship and I'm already getti"
+    "Just watched the new GTA 6 trailer with @kaiscenat and @ishowspeed! Wh"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -97,13 +97,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "boost_Dan Allen Gaming",
+  "last_mutation_reason": "boost_Mythpat and MythPlays",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-11-30T21:42:31.055025+00:00",
-      "reason": "ai_adapted_gen_1",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-01T00:12:39.888466+00:00",
       "reason": "boost_WarFuel Gaming",
@@ -175,6 +170,11 @@
     {
       "timestamp_utc": "2026-12-01T17:42:34.526753+00:00",
       "reason": "boost_Dan Allen Gaming",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-01T19:42:40.733333+00:00",
+      "reason": "boost_Mythpat and MythPlays",
       "changed": {}
     }
   ]

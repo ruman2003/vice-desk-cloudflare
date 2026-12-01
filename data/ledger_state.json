@@ -180,6 +180,27 @@
       }
     },
     {
+      "headline": "CARRYMINATI PLAYS GTA VI",
+      "creator": "CarryisLive",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=irNhWMG560k",
+      "stream_timestamp_offset": "00:05:00",
+      "section_range": "*00:05:00-00:06:05",
+      "viral_hook": "KAUN HAI GTA VI KA HERO?",
+      "priority": 86,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Lagta hai CarryMinati ko GTA VI ka gameplay dekhkar to bahut surprise hui hai, lekin kya aapko laga ki isme koi new feature hai? Share apne vichaar DM par ya comment mein!",
+        "title": "#GTA6 #Shorts",
+        "source_views": 19018984,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T19:43:35.503222+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "CARRYMINATI PLAYS GTA VI | NO PROMOTIONS",
       "creator": "CarryisLive",
       "event_category": "CARRY_VICE_CITY",
@@ -777,6 +798,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "Unknown Streamer",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:28",
+      "section_range": "*00:01:28-00:02:33",
+      "viral_hook": "WHO DUMPED WHO IN GTA 6?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed the craziest dumping in GTA 6 history! Was Jason right to dump Lucia or did she make the right call? Share your thoughts in the comments below and let's get the debate going! #GTA6 #GamingCommunity #LuciaVsJason",
+        "title": "GTA 6 - Lucia vs Jason DUMPING SCENE!",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - Lucia Breaks up with Jason & Vise Versa (All Outcomes)",
       "creator": "Ben-Gun",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -819,6 +859,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Lucia reveals the Truth to Jason Scene",
+      "creator": "Unknown Streamer",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=WtKDnL0Anco",
+      "stream_timestamp_offset": "00:01:25",
+      "section_range": "*00:01:25-00:02:30",
+      "viral_hook": "IS LUCIA TELLING THE TRUTH?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I'm still trying to wrap my head around this! What do you guys think is going on? Share your theories in the comments below! #GTA6Theories #GamingCommunity #LuciaVsJason",
+        "title": "GTA 6 - Shocking Reveal! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - Lucia's Emotional Drive Through Vice City (The Weeknd - My Only Vice)",
       "creator": "Dan Allen Gaming",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -858,6 +917,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T13:43:04.521240+00:00",
         "media_id": "17999869623047578"
+      }
+    },
+    {
+      "headline": "GTA 6 - SAD Ending (Lucia & Jason Save $2 Million for Tommy Then Die)",
+      "creator": "Unknown Streamer",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=DBH10qkd6Yk",
+      "stream_timestamp_offset": "00:02:54",
+      "section_range": "*00:02:54-00:03:59",
+      "viral_hook": "WILL TOMMY SURVIVE THIS TRAGEDY?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the most insane GTA 6 ending! I'm still trying to process what just happened... Did I miss something? Share your theories in the comments below! #GTA6Theories #GamingReactions",
+        "title": "GTA 6 SAD ENDING! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -1798,25 +1876,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 TOO MUCH FOR HIM?",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Gamer reactions don't get any realer than this! What do you think about the new GTA 6 gameplay? Share your thoughts in the comments below! @LiveSpeedy reacts to the latest GTA 6 updates #GamingCommunity #GTA6Reveal",
-        "title": "GTA 6 Extended Look REACTS! #Shorts #GTA6",
-        "source_views": 1802179,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -2210,6 +2269,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T13:42:54.118833+00:00",
         "media_id": "18141547309641637"
+      }
+    },
+    {
+      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
+      "creator": "MoreSwagg",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
+      "stream_timestamp_offset": "00:03:02",
+      "section_range": "*00:03:02-00:04:07",
+      "viral_hook": "IS iSHOWSPEED'S GTA6 THE BEST?",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just reacted to iShowSpeed's hilarious GTA 6 moments! What do you think is the most epic fail? Share your thoughts in the comments below! DM me if you want to discuss more! #GamingCommunity #GTA6Reactions",
+        "title": "GTA 6 Funny Moments! #Shorts #GTA6",
+        "source_views": 9639,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T19:47:31.708116+00:00",
+        "media_id": "18022984556979269"
       }
     },
     {
@@ -2768,18 +2848,19 @@
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
       "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "GTA 6 TEASER OR GAME CHANGER?",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "GTA 6 LEAKED OR IS IT?",
       "priority": 88,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SPEECHLESS! What do you guys think? Is this the game of the year? Share your thoughts in the comments below! DM me if you think I'm crazy for thinking this!",
-        "title": "GTA 6 REACT | #Shorts #GTA6",
-        "source_views": 2381643,
+        "caption": "Just watched the official GTA 6 trailer and I'm SHOOK! What do you guys think? DM me your theories and let's get the debate started! #GamingCommunity #GTA6Trailer #iShowSpeed",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 2382063,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T19:43:35.071803+00:00"
       }
     },
     {
@@ -2867,25 +2948,6 @@
       }
     },
     {
-      "headline": "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
-      "creator": "Unknown Streamer",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=u4sqswaGNrY",
-      "stream_timestamp_offset": "00:00:37",
-      "section_range": "*00:00:37-00:01:42",
-      "viral_hook": "IS NICK EH 30 LOST FOREVER?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "iShowSpeed's jaw drops as he discovers the DARK side of Nick Eh 30 in GTA 6! Who else is shocked? Share your thoughts in the comments below! #GamingReactions #GTA6Reveal #NickEh30",
-        "title": "Nick Eh 30's EVIL Side! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "iShowSpeed Reacts to GTA 6 Trailer 2",
       "creator": "SpeedUniverse",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -2925,25 +2987,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
         "media_id": "18016325261768987"
-      }
-    },
-    {
-      "headline": "iShowSpeed's First Time Playing GTA 6!",
-      "creator": "SpeedUniverse",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS ISHOWSPEED READY FOR GTA 6?",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "iShowSpeed's reaction is EVERYTHING! Who else is hyped for GTA 6? Share your thoughts in the comments below! #GTA6 #Gaming #iShowSpeed",
-        "title": "iShowSpeed Tries GTA 6! #Shorts #GTA6",
-        "source_views": 2137405,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {

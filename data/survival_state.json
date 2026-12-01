@@ -1,41 +1,41 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.96,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-01T19:12:39.784185+00:00",
+  "last_checkpoint_utc": "2026-12-01T19:42:39.727689+00:00",
   "last_metrics": {
     "followers": 3,
-    "total_views": 316,
-    "total_likes": 5,
+    "total_views": 173,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 1
   },
   "last_deltas": {
     "followers": 0,
-    "views": 250,
-    "likes": 5,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
-    "saves": 1
+    "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18392426743238569",
-    "creator": "Dan Allen Gaming",
-    "topic": "Lucia just dropped a wild bomb on Jason—what's the hidden agenda? 🤯 Dr",
-    "timestamp": "2026-12-01T15:58:00+0000",
-    "views": 38,
-    "reach": 8,
-    "likes": 1,
+    "id": "17967196545229703",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Yo fam, just saw the GTA 6 trailer and my brain legit exploded 🤯. Thos",
+    "timestamp": "2026-12-01T16:55:11+0000",
+    "views": 144,
+    "reach": 119,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
-    "saves": 0,
-    "avg_watch_time_sec": 29.68,
-    "score": 48.42
+    "saves": 1,
+    "avg_watch_time_sec": 14.04,
+    "score": 34.26
   },
   "worst_reel_pattern": {
     "id": "17944692276384888",
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-01T17:42:31.249062+00:00"
+  "last_insights_fetch_utc": "2026-12-01T19:42:36.749997+00:00"
 }
