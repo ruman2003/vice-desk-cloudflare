@@ -612,25 +612,6 @@
       }
     },
     {
-      "headline": "GTA 6 - 6-Star Police Chases For 30 Minutes Straight",
-      "creator": "Truffle",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=RPLcQi0-rJc",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "CAN I SURVIVE 30 MINUTES?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched 30 minutes of non-stop 6-star police chases in GTA 6 and I'm SHAKEN. Who else is ready for this level of chaos? Share your craziest gaming moments with me! #GTA6 #Gaming",
-        "title": "GTA 6 6-Star Police Chases #Shorts #GTA6",
-        "source_views": 94801,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - All 16 Endings Explained (FINAL AND LAST) Jason & Lucia Cutscenes",
       "creator": "GAMINGwithTZ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1451,15 +1432,17 @@
       "stream_timestamp_offset": "00:05:36",
       "section_range": "*00:05:36-00:06:41",
       "viral_hook": "IS GTA VI'S STORYLINE A MESS?",
-      "priority": 74,
-      "status": "SCHEDULED",
+      "priority": 75,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "CarryisLive's reaction to GTA VI's unpredictable storyline! 'Is it too much? Too little?' Share your thoughts in the comments below or DM me! #GamingCommunity #GTA6Storyline #GTA6Reveal",
         "title": "GTA 6 Reveal Chaos! #Shorts #GTA6",
         "source_views": 251635,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-01T23:42:41.257786+00:00",
+        "media_id": "18651055795032131"
       }
     },
     {
@@ -1834,26 +1817,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 TOO GRAPHIC?!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Reacting to the extended look of GTA 6... Mind. Blown. What do you guys think? DM me your thoughts! Should Rockstar push the limits even further?",
-        "title": "IS GTA 6 TOO GRAPHIC?! #Shorts #GTA6",
-        "source_views": 1802199,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T23:15:30.661737+00:00"
       }
     },
     {
@@ -2253,25 +2216,6 @@
       }
     },
     {
-      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
-      "creator": "MoreSwagg",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
-      "stream_timestamp_offset": "00:03:02",
-      "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "IS iShowSpeed's GTA 6 CRAZY?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched iShowSpeed's GTA 6 gameplay and I'm LIVING for the laughs! What's your take on his crazy antics? Share your thoughts in the comments below!",
-        "title": "iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
-        "source_views": 9971,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Robbing MEGA MANSIONS for RARE CARS! (GTA 6)",
       "creator": "Typical Gamer",
       "event_category": "VEHICLE_PHYSICS",
@@ -2533,29 +2477,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T23:44:41.410329+00:00",
-        "media_id": "18134927830700467",
+        "media_id": "18048152444839239",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "IS THIS GTA6 CRUISE SHIP LEGIT?",
-      "priority": 76,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just took over the massive GTA6 cruise ship in free roam! But is this a game-changer or just another disappointment? Share your thoughts in the comments below! What do you think about the new cruise ship in GTA6? #GTA6Game #GamingCommunity",
-        "title": "GTA6 Cruise Ship TAKEOVER! #Shorts #GTA6",
-        "source_views": 1040061,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T23:15:30.663693+00:00",
-        "media_id": "18048152444839239"
       }
     },
     {
@@ -2841,26 +2764,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18107530538367669"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 2383438,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-01T23:15:30.446065+00:00"
       }
     },
     {
