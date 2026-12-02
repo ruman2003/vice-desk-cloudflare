@@ -1045,25 +1045,6 @@
       }
     },
     {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 Police Chases JUST GOT REAL?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 and I'm SHOOK! The new police wanted system is insane! Who else is hyped? Share your thoughts in the comments below! @CamodoGaming",
-        "title": "GTA 6 Police Wanted System! #Shorts #GTA6",
-        "source_views": 1394317,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 I Stole a Fighter Jet & the ENTIRE ARMY Came After Me | PS5 4K",
       "creator": "ZERO FAME",
       "event_category": "5_STAR_POLICE",
@@ -1365,15 +1346,17 @@
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 LEAKS: WHAT'S THE TRUTH?",
-      "priority": 68,
-      "status": "SCHEDULED",
+      "priority": 72,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the latest GTA 6 leak and I'm SHOOK! What do you think is real and what's just a rumor? Share your thoughts in the comments below!",
         "title": "GTA 6 Funny Moments! #11 #Shorts #GTA6",
         "source_views": 183536,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T20:13:17.033787+00:00",
+        "media_id": "18097383503679323"
       }
     },
     {
@@ -1627,27 +1610,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:42:17.506634+00:00",
-        "media_id": "17998050174064769"
-      }
-    },
-    {
-      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
-      "stream_timestamp_offset": "00:05:52",
-      "section_range": "*00:05:52-00:06:57",
-      "viral_hook": "IS NIKO BELLIC IN GTA 6?!",
-      "priority": 84,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Gamers went WILD when they first saw Niko Bellic in GTA 6! 'Is this a dream or reality?' Share your thoughts in the comments below! What other characters do you want to see in GTA 6? #GTA6 #GamingReactions #LobbyReactions",
-        "title": "GTA 6 REACTION PART 1 #Shorts #GTA6",
-        "source_views": 1226253,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T19:43:23.875527+00:00",
         "media_id": "18186082777432297"
       }
     },
@@ -2085,26 +2047,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 REVEAL SHOCKER REVEALED!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "What did I just see?! Share your thoughts in the comments below! 'Are the rumors true?' DM me your theories! @IShowSpeed #GTA6Reveal #GamingReactions",
-        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 1802320,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T19:43:23.545670+00:00"
       }
     },
     {
