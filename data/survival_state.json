@@ -5,10 +5,10 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-02T01:42:13.592309+00:00",
+  "last_checkpoint_utc": "2026-12-02T02:33:22.715953+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 99,
+    "total_views": 230,
     "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,32 +16,32 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 23,
-    "likes": 1,
+    "views": 131,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18113702687259647",
-    "creator": "Ben-Gun",
-    "topic": "Just watched the 100% ending and I'm SHOOK! What's your take on Jason'",
-    "timestamp": "2026-12-01T23:25:44+0000",
-    "views": 99,
-    "reach": 14,
+    "id": "18651055795032131",
+    "creator": "CarryisLive",
+    "topic": "CarryisLive's reaction to GTA VI's unpredictable storyline! 'Is it too",
+    "timestamp": "2026-12-01T23:45:57+0000",
+    "views": 224,
+    "reach": 149,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 5.69,
-    "score": 15.48
+    "avg_watch_time_sec": 15.68,
+    "score": 36.72
   },
   "worst_reel_pattern": {
-    "id": "17969419428227327",
-    "creator": "Speedy Boykins",
-    "topic": "Bhai, woh new city dekh ke dimag hi hil gaya! 🤯 Real life vibes, hidde",
-    "timestamp": "2026-12-01T22:17:20+0000",
+    "id": "18090670493303756",
+    "creator": "Unknown Streamer",
+    "topic": "Just watched the craziest GTA 6 moments with iShowSpeed! Was he trolli",
+    "timestamp": "2026-12-02T00:17:26+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-02T00:12:25.633187+00:00"
+  "last_insights_fetch_utc": "2026-12-02T02:33:19.778622+00:00"
 }

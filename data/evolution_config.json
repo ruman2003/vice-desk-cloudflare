@@ -9,7 +9,7 @@
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
-    "CarryisLive": 0,
+    "CarryisLive": 2,
     "IShowSpeed": 6,
     "Mythpat": 9,
     "Destin": 2,
@@ -24,7 +24,7 @@
     "Unknown Streamer": 0,
     "Skiff": -1,
     "Live Insaan": 2,
-    "Mythpat and MythPlays": 2,
+    "Mythpat and MythPlays": 1,
     "Zynxize": 4,
     "Live Speedy": -6,
     "SpeedUniverse": -1,
@@ -62,14 +62,14 @@
     "Ben-Gun": 2
   },
   "winning_hooks": [
+    "CarryisLive's reaction to GTA VI's unpredictable storyline! 'Is it too",
     "Just watched the 100% ending and I'm SHOOK! What's your take on Jason'",
     "Just reacted to iShowSpeed's hilarious GTA 6 moments! What do you thin",
     "Yo fam, just saw the GTA 6 trailer and my brain legit exploded 🤯. Thos",
     "Lucia just dropped a wild bomb on Jason—what's the hidden agenda? 🤯 Dr",
     "OMG, you guys! I just got my hands on the new GTA 6 update and it's CR",
     "Bro, that final cutscene still has me shook—did Jason actually survive",
-    "I just watched the most insane GTA 6 leak and I'm SHOOK! What do you g",
-    "Just watched the true ending of GTA 6 and I'm SHOOK! Lucia and Jason's"
+    "I just watched the most insane GTA 6 leak and I'm SHOOK! What do you g"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -98,13 +98,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "boost_Ben-Gun",
+  "last_mutation_reason": "boost_CarryisLive",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-01T07:12:28.436389+00:00",
-      "reason": "boost_Toxicity GameooYT",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-01T08:43:18.941104+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -185,6 +180,11 @@
     {
       "timestamp_utc": "2026-12-02T00:12:30.343230+00:00",
       "reason": "boost_Ben-Gun",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-02T02:33:23.564581+00:00",
+      "reason": "boost_CarryisLive",
       "changed": {}
     }
   ]
