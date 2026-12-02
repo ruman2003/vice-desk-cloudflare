@@ -1004,26 +1004,6 @@
       }
     },
     {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:07:56",
-      "section_range": "*00:07:56-00:09:01",
-      "viral_hook": "IS GTA 6 TOO REALISTIC?!",
-      "priority": 76,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just witnessed the craziest police chase in GTA 6! Is this too realistic?! Share your thoughts in the comments below! @CamodoGaming",
-        "title": "GTA 6 Police Wanted System #Shorts #GTA6",
-        "source_views": 1391471,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T08:13:05.885845+00:00"
-      }
-    },
-    {
       "headline": "GTA 6 I Stole a Fighter Jet & the ENTIRE ARMY Came After Me | PS5 4K",
       "creator": "ZERO FAME",
       "event_category": "5_STAR_POLICE",
@@ -1966,6 +1946,26 @@
       }
     },
     {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WHAT'S NEXT FOR GTA 6?!",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "GTA 6 Extended Look just dropped! IShowSpeed's reaction is EPIC! What do you think about the new gameplay? Share your thoughts in the comments below! @IShowSpeed",
+        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
+        "source_views": 1802241,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T08:43:38.916463+00:00"
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -2349,7 +2349,7 @@
       "section_range": "*00:03:02-00:04:07",
       "viral_hook": "IS iShowSpeed's GTA 6 SECRET REVEALED?",
       "priority": 73,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just watched the craziest GTA 6 gameplay from iShowSpeed! Did he just pull off the impossible? Share your thoughts in the comments below! What's your take on this new GTA game? #GTA6Gaming #GamingReactions #iShowSpeed",
         "title": "iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
@@ -2368,17 +2368,16 @@
       "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
       "stream_timestamp_offset": "00:03:02",
       "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "IS iShowSpeed's GTA 6 CRYING GAME?",
+      "viral_hook": "GTA 6 LEAKED FUNNY MOMENTS EXPOSED!",
       "priority": 75,
-      "status": "SKIPPED_DEDUP",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched iShowSpeed's crazy GTA 6 gameplay and I'm SHOOK! What do you think about these funny moments? DM me your thoughts and let's get the debate started! #GTA6 #iShowSpeed #GamingReactions",
-        "title": "GTA 6 Funny Moments REACTED! #Shorts #GTA6",
-        "source_views": 10341,
+        "caption": "Reacting to iShowSpeed's crazy GTA 6 moments What's your favorite funny moment? Share in the comments below! #GTA6 #iShowSpeed #GamingReactions",
+        "title": "iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
+        "source_views": 10347,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T08:13:06.224864+00:00"
+        "duration_sec": 65
       }
     },
     {
@@ -2933,6 +2932,27 @@
       }
     },
     {
+      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
+      "creator": "Live Speedy and IShowSpeed",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "ISHOWSPEED FINALLY PLAYS GTA 6?!",
+      "priority": 88,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed's full GTA 6 playthrough and I'm still reeling from the surprises! What do you think about the new storyline? Share your thoughts in the comments below!",
+        "title": "#GTA6 #Shorts Speed's First Impression",
+        "source_views": 1415350,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T08:43:38.918361+00:00",
+        "media_id": "18041047208890359"
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -2951,6 +2971,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18107530538367669"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "IS GTA 6 TOO MUCH FOR HIM?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "iShowSpeed finally reacts to the official GTA 6 launch trailer! What's his take on the game's graphics, story, and gameplay? Share your thoughts in the comments below! #GTA6 #GamingReactions #iShowSpeed",
+        "title": "GTA 6 REACT | iShowSpeed",
+        "source_views": 2386186,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T08:43:38.417919+00:00"
       }
     },
     {
