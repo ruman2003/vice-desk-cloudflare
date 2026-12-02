@@ -9,7 +9,7 @@
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
-    "CarryisLive": 1,
+    "CarryisLive": 0,
     "IShowSpeed": 6,
     "Mythpat": 9,
     "Destin": 2,
@@ -58,17 +58,18 @@
     "Asmongold Clips and Asmongold TV": 2,
     "MrJayPlays": 2,
     "Camodo Gaming": -1,
-    "Dan Allen Gaming": 2
+    "Dan Allen Gaming": 2,
+    "Ben-Gun": 2
   },
   "winning_hooks": [
+    "Just watched the 100% ending and I'm SHOOK! What's your take on Jason'",
     "Just reacted to iShowSpeed's hilarious GTA 6 moments! What do you thin",
     "Yo fam, just saw the GTA 6 trailer and my brain legit exploded 🤯. Thos",
     "Lucia just dropped a wild bomb on Jason—what's the hidden agenda? 🤯 Dr",
     "OMG, you guys! I just got my hands on the new GTA 6 update and it's CR",
     "Bro, that final cutscene still has me shook—did Jason actually survive",
     "I just watched the most insane GTA 6 leak and I'm SHOOK! What do you g",
-    "Just watched the true ending of GTA 6 and I'm SHOOK! Lucia and Jason's",
-    "Just stole a cop car and now I'm getting hunted! Did I deserve this 5-"
+    "Just watched the true ending of GTA 6 and I'm SHOOK! Lucia and Jason's"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -97,13 +98,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "boost_Unknown Streamer",
+  "last_mutation_reason": "boost_Ben-Gun",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-01T04:42:26.698661+00:00",
-      "reason": "boost_CashNastyReacts",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-01T07:12:28.436389+00:00",
       "reason": "boost_Toxicity GameooYT",
@@ -184,6 +180,11 @@
     {
       "timestamp_utc": "2026-12-01T21:48:19.497046+00:00",
       "reason": "boost_Unknown Streamer",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-02T00:12:30.343230+00:00",
+      "reason": "boost_Ben-Gun",
       "changed": {}
     }
   ]

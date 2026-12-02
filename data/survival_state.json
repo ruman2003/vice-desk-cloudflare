@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-01T23:42:41.252846+00:00",
+  "last_checkpoint_utc": "2026-12-02T00:12:29.406939+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 76,
-    "total_likes": 0,
+    "total_views": 99,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
-    "followers": 1,
-    "views": 0,
-    "likes": 0,
+    "followers": 0,
+    "views": 23,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18022984556979269",
-    "creator": "Unknown Streamer",
-    "topic": "Just reacted to iShowSpeed's hilarious GTA 6 moments! What do you thin",
-    "timestamp": "2026-12-01T19:51:07+0000",
-    "views": 76,
-    "reach": 61,
-    "likes": 0,
+    "id": "18113702687259647",
+    "creator": "Ben-Gun",
+    "topic": "Just watched the 100% ending and I'm SHOOK! What's your take on Jason'",
+    "timestamp": "2026-12-01T23:25:44+0000",
+    "views": 99,
+    "reach": 14,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 10.03,
-    "score": 18.84
+    "avg_watch_time_sec": 5.69,
+    "score": 15.48
   },
   "worst_reel_pattern": {
-    "id": "18161122690515680",
-    "creator": "Live Speedy",
-    "topic": "iShowSpeed reacts to GTA 6 Trailer 2 and I'm SHOOK! What do you think ",
-    "timestamp": "2026-12-01T19:16:38+0000",
+    "id": "17969419428227327",
+    "creator": "Speedy Boykins",
+    "topic": "Bhai, woh new city dekh ke dimag hi hil gaya! 🤯 Real life vibes, hidde",
+    "timestamp": "2026-12-01T22:17:20+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-01T21:48:14.924806+00:00"
+  "last_insights_fetch_utc": "2026-12-02T00:12:25.633187+00:00"
 }
