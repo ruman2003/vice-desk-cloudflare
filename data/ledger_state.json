@@ -478,6 +478,27 @@
       }
     },
     {
+      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "Kya GTA 6 Mein Kya Hoga?",
+      "priority": 80,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Mujhe GTA 6 ka wait kar rha hai! Kya aapko bhi is game ka wait kar rha hai? Share karein apne views aur comment mein batayein ki aap GTA 6 mein kya dekhna chahte hain! #Gaming #GTA6",
+        "title": "GTA 6 Supercars Aur Map! #Shorts #GTA6",
+        "source_views": 3857654,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T14:13:47.331612+00:00",
+        "media_id": "18136686325754384"
+      }
+    },
+    {
       "headline": "Exploring GTA 6’s Driving Mechanics",
       "creator": "Hazardous",
       "event_category": "VEHICLE_PHYSICS",
@@ -650,25 +671,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T10:12:33.240346+00:00",
         "media_id": "18647565895017416"
-      }
-    },
-    {
-      "headline": "GTA 6 - 6-Star Police Chases For 30 Minutes Straight",
-      "creator": "Truffle",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=RPLcQi0-rJc",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "CAN I SURVIVE 30 MINUTES?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched Truffle survive 30 minutes straight of 6-star police chases in GTA 6! Can he do it again? Share your thoughts in the comments below! #GTA6 #GamingCommunity #ChaseMode",
-        "title": "GTA 6 30-MINUTE CHASE CHALLENGE #Shorts #GTA6",
-        "source_views": 95255,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -1185,25 +1187,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-02T05:43:16.850636+00:00"
-      }
-    },
-    {
-      "headline": "GTA 6 MARATHON | Official Trailer",
-      "creator": "Unknown Streamer",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=_AY5krZErfg",
-      "stream_timestamp_offset": "00:00:59",
-      "section_range": "*00:00:59-00:02:04",
-      "viral_hook": "IS GTA 6 TRAILER FINALLY OUT?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG just watched the new GTA 6 trailer! Thoughts? Share your reactions in the comments below! I'm low-key hyped but high-key concerned about the graphics... what do you guys think? #GamingCommunity #GTA6",
-        "title": "GTA 6 OFFICIAL TRAILER REACTION! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -1859,6 +1842,25 @@
       }
     },
     {
+      "headline": "I Tried GTA 6 Stunts",
+      "creator": "Hazardous",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=lmqgksLErYA",
+      "stream_timestamp_offset": "00:05:00",
+      "section_range": "*00:05:00-00:06:05",
+      "viral_hook": "GTA 6 STUNT GOALS OR REGRET?",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just tried the craziest stunts in GTA 6 and I'm still trying to process what just happened! Who else is with me on this wild ride? Share your most epic fails in the comments below!",
+        "title": "GTA 6 Insane Stunts! #Shorts #GTA6",
+        "source_views": 966930,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I am in BIG PROBLEM!! Urmila vs Lucia Hogaya 😭 GTA 6",
       "creator": "Mythpat and MythPlays",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -1888,7 +1890,7 @@
       "section_range": "*00:04:29-00:05:34",
       "viral_hook": "GTA 6 GLITCHES LEAVE ME SPEECHLESS!",
       "priority": 75,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Reacting to the CRAZIEST GTA 6 glitches I've ever seen! What's the most insane glitch you've ever experienced in a game? Share with me in the comments below! DM me if you want to discuss more!",
         "title": "GTA 6 Insane Glitches! #Shorts #GTA6",
@@ -1898,26 +1900,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-02T13:12:28.387079+00:00",
         "media_id": "17938302615143433"
-      }
-    },
-    {
-      "headline": "I react to INSANE GTA 6 GLITCHES!?!",
-      "creator": "emerome",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=msObZqWNbqA",
-      "stream_timestamp_offset": "00:04:29",
-      "section_range": "*00:04:29-00:05:34",
-      "viral_hook": "GTA 6 GLITCHES REVEALED SOONER?",
-      "priority": 75,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just heard about these INSANE GTA 6 glitches! What do you think they are? Share your theories in the comments below! DM me if you've seen any crazy glitches in the game! #GamingCommunity #GTA6Glitches",
-        "title": "GTA 6 Insane Glitches! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T13:47:06.317440+00:00"
       }
     },
     {
@@ -2063,26 +2045,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 LEAK REVEALS SHOCKING TRUTH!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "IShowSpeed is SHOOK after watching the extended GTA 6 look! What do you think about the new features? Share your thoughts in the comments below or DM me your reactions!",
-        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 1802281,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T13:47:06.019461+00:00"
       }
     },
     {
@@ -2605,27 +2567,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-01T07:12:28.442100+00:00",
-        "media_id": "18137548789736493"
-      }
-    },
-    {
-      "headline": "Streamers REACTS to NickEh30 Most Insane GTA 6 Clips",
-      "creator": "Unknown Streamer",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=fIlKHw9H-wY",
-      "stream_timestamp_offset": "00:02:46",
-      "section_range": "*00:02:46-00:03:51",
-      "viral_hook": "WHAT'S THE CRAZIEST GTA 6 MOMENT?",
-      "priority": 75,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched NickEh30's insane GTA 6 clips and I'm SHOOK! Who else thinks this is the most epic gameplay ever? Share your thoughts in the comments below and let's get a debate going! #GTA6 #GamingReactions #NickEh30",
-        "title": "GTA 6 REACTS! NickEh30's Wildest Clips #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T13:47:06.319081+00:00",
         "media_id": "17909045001356784"
       }
     },
@@ -3076,22 +3017,22 @@
     },
     {
       "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Unknown Streamer",
+      "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
       "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:30",
-      "section_range": "*00:01:30-00:02:35",
-      "viral_hook": "GTA 6 LEAKS BUT IS IT TRUE?",
-      "priority": 75,
+      "stream_timestamp_offset": "00:01:00",
+      "section_range": "*00:01:00-00:02:05",
+      "viral_hook": "IS GTA 6 TOO GRAPHIC FOR ME?",
+      "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Is this the real deal or just a clever fake? Share your thoughts in the comments below! DM me your theories on the new GTA 6 trailer! #GamingCommunity #GTA6Trailer",
-        "title": "iShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 0,
+        "caption": "Just watched the #GTA6 official launch trailer and I'm SHOOK! What do you think about the new graphics? Let's discuss in the comments below! DM me your thoughts on the new storyline too!",
+        "title": "GTA 6 Official Launch Trailer REACTION #Shorts #GTA6",
+        "source_views": 2388144,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T13:47:06.315429+00:00"
+        "_processing_started_at": "2026-12-02T14:13:46.933713+00:00"
       }
     },
     {
