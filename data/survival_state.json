@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-02T22:42:43.928850+00:00",
+  "last_checkpoint_utc": "2026-12-02T23:12:51.093053+00:00",
   "last_metrics": {
     "followers": 4,
     "total_views": 12,
@@ -51,18 +51,18 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-02T16:52:18.837083+00:00",
+  "last_niche_analysis_utc": "2026-12-02T23:12:45.544187+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "180,000 chests later… #fortnite #typicalgamer",
-      "My first look at GTA 6",
-      "LIVE PLAYING GTA 6 NOV 18 AT 9PM"
+      "I GOT THE PIRATE TOKEN!!! #fortnite #typicalgamer",
+      "My first look at GTA 6"
     ],
     "ig_niche_hashtags": [
-      "#gta6",
       "#fortnite",
       "#typicalgamer",
+      "#gta6",
       "#gta5",
       "#carryminati"
     ],
@@ -72,7 +72,7 @@
       "Live Speedy and IShowSpeed",
       "MoreSwagg"
     ],
-    "yt_recommended_short_sec": 0,
+    "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-02T22:42:39.070149+00:00"

@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 36,
-  "hook_style_preset": "viral_gold",
+  "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hinglish_story_curiosity",
+  "caption_tone": "duo_share_banter",
   "creator_boosts": {
     "CarryisLive": 2,
     "IShowSpeed": 6,
@@ -91,9 +91,9 @@
     "Live Speedy and IShowSpeed GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
-    "#gta6",
     "#fortnite",
     "#typicalgamer",
+    "#gta6",
     "#gta5",
     "#carryminati"
   ],
@@ -102,22 +102,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "boost_MythPlays",
+  "last_mutation_reason": "rotate_hook_preset_and_tone",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-02T03:42:35.217622+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-02T04:42:46.371959+00:00",
       "reason": "boost_Unknown Streamer",
@@ -190,6 +176,20 @@
       "timestamp_utc": "2026-12-02T22:42:44.832329+00:00",
       "reason": "boost_MythPlays",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-02T23:12:52.005480+00:00",
+      "reason": "rotate_hook_preset_and_tone",
+      "changed": {
+        "hook_style_preset": {
+          "from": "viral_gold",
+          "to": "neon_cyan"
+        },
+        "caption_tone": {
+          "from": "hinglish_story_curiosity",
+          "to": "duo_share_banter"
+        }
+      }
     }
   ]
 }
