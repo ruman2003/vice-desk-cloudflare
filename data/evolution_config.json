@@ -11,7 +11,7 @@
   "creator_boosts": {
     "CarryisLive": 2,
     "IShowSpeed": 6,
-    "Mythpat": 11,
+    "Mythpat": 13,
     "Destin": 2,
     "Kreek": -1,
     "RakaZone Gaming": -1,
@@ -62,17 +62,18 @@
     "Ben-Gun": 2,
     "Braderz": 2,
     "emerome and PastaroniRavioli": 2,
-    "Lobby Reactions": -1
+    "Lobby Reactions": -1,
+    "Asmongold Clips": -1
   },
   "winning_hooks": [
+    "Mujhe toh lagta hai yeh GTA6 ka map kuch aur hai! Kya aapke paas koi s",
     "Mujhe GTA 6 ka wait kar rha hai! Kya aapko bhi is game ka wait kar rha",
     "Reacting to the CRAZIEST GTA 6 glitches I've ever seen! What's the mos",
     "Just watched Braderz get a 6-star wanted level and escape in GTA 6. Wa",
     "Just watched Phunix's insane GTA 6 clip! Can you really escape 5-star",
     "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
     "OMG, I just got my hands on the new GTA 6 sports car and it's insane!",
-    "CarryisLive's reaction to GTA VI's unpredictable storyline! 'Is it too",
-    "Just watched the 100% ending and I'm SHOOK! What's your take on Jason'"
+    "CarryisLive's reaction to GTA VI's unpredictable storyline! 'Is it too"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -100,13 +101,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Mythpat",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-01T21:48:19.497046+00:00",
-      "reason": "boost_Unknown Streamer",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-02T00:12:30.343230+00:00",
       "reason": "boost_Ben-Gun",
@@ -188,6 +184,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-02T18:12:38.951494+00:00",
+      "reason": "boost_Mythpat",
+      "changed": {}
     }
   ]
 }
