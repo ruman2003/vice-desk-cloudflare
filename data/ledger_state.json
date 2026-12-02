@@ -2342,6 +2342,25 @@
       }
     },
     {
+      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
+      "creator": "MoreSwagg",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
+      "stream_timestamp_offset": "00:03:02",
+      "section_range": "*00:03:02-00:04:07",
+      "viral_hook": "IS iShowSpeed's GTA 6 SCAM?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed's crazy GTA 6 gameplay and I'm SHOOK! What do you guys think about his new character? DM me your thoughts!",
+        "title": "GTA 6 Funny Moments REACTION! #Shorts #GTA6",
+        "source_views": 10209,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Robbing MEGA MANSIONS for RARE CARS! (GTA 6)",
       "creator": "Typical Gamer",
       "event_category": "VEHICLE_PHYSICS",
@@ -2914,6 +2933,26 @@
       }
     },
     {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "GTA 6 LEAKED BEFORE LAUNCH?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the official GTA 6 launch trailer and I'm SHOOK! What do you think about the new gameplay features? Share your thoughts in the comments below and let's get the conversation started! #GTA6Reactions #GamingCommunity",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 2385716,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T07:13:13.265182+00:00"
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To GTA 6's SAD ENDING 💔 (CRIES)",
       "creator": "Speedy Boykins",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -2974,6 +3013,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:42:29.526663+00:00",
         "media_id": "17867624925693546"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
+      "creator": "Speedy Boykins",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
+      "stream_timestamp_offset": "00:10:00",
+      "section_range": "*00:10:00-00:11:05",
+      "viral_hook": "WHAT'S NEW IN GTA 6?!",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed's extended look at GTA 6! What do you think about the new features? Should Rockstar have added more to the game? Share your thoughts in the comments below!",
+        "title": "iShowSpeed Reacts To GTA 6 #Shorts #GTA6",
+        "source_views": 469153,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T07:13:13.588550+00:00",
+        "media_id": "18158843536531280"
       }
     },
     {

@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 498.95,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-02T06:42:30.630580+00:00",
+  "last_checkpoint_utc": "2026-12-02T07:12:30.006446+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 117,
-    "total_likes": 0,
+    "total_views": 146,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
-    "likes": 0,
+    "views": 29,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17997823953111502",
-    "creator": "Unknown Streamer",
-    "topic": "OMG, I just got my hands on the new GTA 6 sports car and it's insane! ",
-    "timestamp": "2026-12-02T03:16:20+0000",
-    "views": 111,
-    "reach": 53,
-    "likes": 0,
+    "id": "18608704246069840",
+    "creator": null,
+    "topic": "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
+    "timestamp": "2026-12-02T04:36:30+0000",
+    "views": 126,
+    "reach": 109,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 14.62,
-    "score": 27.48
+    "avg_watch_time_sec": 10.54,
+    "score": 24.11
   },
   "worst_reel_pattern": {
-    "id": "17867624925693546",
-    "creator": "Speedy Boykins",
-    "topic": "OMG, you guys! I just watched the extended look of GTA 6 and I'm SHOOK",
-    "timestamp": "2026-12-02T02:48:36+0000",
+    "id": "18657661600029800",
+    "creator": "Unknown Streamer",
+    "topic": "Just reacted to iShowSpeed's GTA 6 funny moments and I'm SHOOK! What d",
+    "timestamp": "2026-12-02T04:48:16+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-02T04:42:42.812667+00:00"
+  "last_insights_fetch_utc": "2026-12-02T07:12:27.263741+00:00"
 }

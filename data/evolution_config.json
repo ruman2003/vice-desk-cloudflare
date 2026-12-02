@@ -62,14 +62,14 @@
     "Ben-Gun": 2
   },
   "winning_hooks": [
+    "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
     "OMG, I just got my hands on the new GTA 6 sports car and it's insane!",
     "CarryisLive's reaction to GTA VI's unpredictable storyline! 'Is it too",
     "Just watched the 100% ending and I'm SHOOK! What's your take on Jason'",
     "Just reacted to iShowSpeed's hilarious GTA 6 moments! What do you thin",
     "Yo fam, just saw the GTA 6 trailer and my brain legit exploded 🤯. Thos",
     "Lucia just dropped a wild bomb on Jason—what's the hidden agenda? 🤯 Dr",
-    "OMG, you guys! I just got my hands on the new GTA 6 update and it's CR",
-    "Bro, that final cutscene still has me shook—did Jason actually survive"
+    "OMG, you guys! I just got my hands on the new GTA 6 update and it's CR"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -97,13 +97,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "boost_Unknown Streamer",
+  "last_mutation_reason": "ai_adapted_gen_1",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-01T11:12:46.047161+00:00",
-      "reason": "boost_Asmongold Clips and Asmongold TV",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-01T13:13:02.311346+00:00",
       "reason": "boost_GAMINGwithTZ",
@@ -184,6 +179,11 @@
     {
       "timestamp_utc": "2026-12-02T04:42:46.371959+00:00",
       "reason": "boost_Unknown Streamer",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-02T07:12:30.793364+00:00",
+      "reason": "ai_adapted_gen_1",
       "changed": {}
     }
   ]
