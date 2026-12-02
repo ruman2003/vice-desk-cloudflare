@@ -841,25 +841,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Lucia's Emotional Drive Through Vice City (The Weeknd - My Only Vice)",
-      "creator": "Unknown Streamer",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=v1dkh137kQ8",
-      "stream_timestamp_offset": "00:01:04",
-      "section_range": "*00:01:04-00:02:09",
-      "viral_hook": "WHAT LUCIA JUST SAW IN VICE CITY?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched Lucia drive through Vice City and I'm SHOOK! 'My Only Vice' by The Weeknd is the perfect fit. What do you think is going on in her head? Share your theories in the comments below!",
-        "title": "GTA 6 - Lucia's Emotional Ride! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - SAD Ending (Lucia & Jason Save $2 Million for Tommy Then Die)",
       "creator": "Zanar",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -878,25 +859,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T13:43:04.521240+00:00",
         "media_id": "17999869623047578"
-      }
-    },
-    {
-      "headline": "GTA 6 - SAD Ending (Lucia & Jason Save $2 Million for Tommy Then Die)",
-      "creator": "Unknown Streamer",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=DBH10qkd6Yk",
-      "stream_timestamp_offset": "00:02:54",
-      "section_range": "*00:02:54-00:03:59",
-      "viral_hook": "GTA 6's TRAGIC LOVE STORY",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just witnessed the most heartbreaking ending in #GTA6 history! What's the point of saving Tommy's crew if they all gotta die?! Share your thoughts in the comments below! #GamingCommunity #GTA6Theories",
-        "title": "GTA6 SAD ENDING! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -1492,14 +1454,17 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS IT WORTH THE WAIT?!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just got my hands on GTA 6 and I'm OBSESSED! Is it better than the last one? Let me know in the comments below! DM me your thoughts on the new game and I'll share some of my favorite moments! #GamingCommunity #GTA6Reactions",
         "title": "GTA 6 Reaction! #Shorts #GTA6",
         "source_views": 83972,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T01:12:18.802437+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -1575,14 +1540,16 @@
       "section_range": "*00:03:44-00:04:49",
       "viral_hook": "IS THIS IMPOSSIBLE TO ACHIEVE?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just witnessed the craziest thing in GTA 6! MarleyThirteen managed to escape a 6-star wanted level. How did he do it? Share your theories in the comments below! #Gaming #GTA6",
         "title": "GTA 6 6 STAR WANTED LEVEL ESCAPE! #Shorts #GTA6",
         "source_views": 838558,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T01:13:45.583448+00:00",
+        "media_id": "17893187304471304"
       }
     },
     {
@@ -2310,25 +2277,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T13:42:54.118833+00:00",
         "media_id": "18090670493303756"
-      }
-    },
-    {
-      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
-      "creator": "MoreSwagg",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
-      "stream_timestamp_offset": "00:03:02",
-      "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "IS GTA 6 FUNNIER THAN EXPECTED?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched iShowSpeed's hilarious GTA 6 gameplay and I'm SHAKING! Who else is hyped for this game? Share your funniest GTA moments in the comments below! #GTA6 #GamingReactions #iShowSpeed",
-        "title": "Reacting to iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
-        "source_views": 10087,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
