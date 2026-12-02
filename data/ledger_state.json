@@ -118,6 +118,25 @@
       }
     },
     {
+      "headline": "A Normal GTA 6 Police Chase Turned Into 6-Star Chaos",
+      "creator": "Phunix",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=iWrYrsVXTS0",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "WHY DID POLICE JUST GET REKT?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just when I thought I was done for... then the 6-star chaos erupted! 'You can't catch me!' What do you guys think happened here? DM me your theories!",
+        "title": "GTA 6 CHAOS UNLEASHED #Shorts #GTA6",
+        "source_views": 173158,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Becoming Rich by Selling Supercars in GTA 6 🛑 (Day 4)",
       "creator": "Live Insaan",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -1863,6 +1882,27 @@
       }
     },
     {
+      "headline": "IShowSpeed Played GTA 6 Live for 23 Hours — 147,000 People Watched",
+      "creator": "GTA 6 Radar",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=7IxxeWEz39M",
+      "stream_timestamp_offset": "00:01:27",
+      "section_range": "*00:01:27-00:02:32",
+      "viral_hook": "ISHOWSPEED GTA 6 MARATHON REVEALS",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched IShowSpeed play GTA 6 for 23 HOURS straight! What was the craziest moment for you? Share your thoughts in the comments below!",
+        "title": "GTA 6 23 Hour Stream REACTION! #Shorts #GTA6",
+        "source_views": 5,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T03:43:28.295568+00:00",
+        "media_id": "17930946861439621"
+      }
+    },
+    {
       "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -2849,6 +2889,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18107530538367669"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "iShowSpeed's epic reaction to the GTA 6 launch trailer! 'Is this real life?' What do you guys think about the new game? Share your thoughts in the comments below! #GTA6 #GamingReactions #iShowSpeed",
+        "title": "iShowSpeed Reacts To GTA 6 Trailer! #Shorts #GTA6",
+        "source_views": 2384727,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T03:43:28.038129+00:00"
       }
     },
     {
