@@ -118,25 +118,6 @@
       }
     },
     {
-      "headline": "A Normal GTA 6 Police Chase Turned Into 6-Star Chaos",
-      "creator": "Phunix",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=iWrYrsVXTS0",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "WHY DID POLICE JUST GET REKT?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just when I thought I was done for... then the 6-star chaos erupted! 'You can't catch me!' What do you guys think happened here? DM me your theories!",
-        "title": "GTA 6 CHAOS UNLEASHED #Shorts #GTA6",
-        "source_views": 173158,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Becoming Rich by Selling Supercars in GTA 6 🛑 (Day 4)",
       "creator": "Live Insaan",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -628,6 +609,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T10:12:33.240346+00:00",
         "media_id": "18647565895017416"
+      }
+    },
+    {
+      "headline": "GTA 6 - 6-Star Police Chases For 30 Minutes Straight",
+      "creator": "Truffle",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=RPLcQi0-rJc",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "I SURVIVED 30 MINUTES STRAIGHT",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just when I thought I was safe... I got chased by 6-star police for 30 MINUTES STRAIGHT! Who else has had a crazy police chase in GTA 6? Share your worst police chases in the comments below!",
+        "title": "GTA 6 30 Min Police Chase!",
+        "source_views": 94905,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -2277,6 +2277,27 @@
       }
     },
     {
+      "headline": "Reacting To GTA 6 Trailer (ft. Kai Cenat & IShowSpeed) + Everything You Need To Know!",
+      "creator": "CashNastyReacts",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=jDoAzbn3YtI",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "IS GTA 6 TOO BIG FOR ITS BOOTS?",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer with @KaiCenat and @IShowSpeed and I'm SHOOK! What do you guys think about the new map and gameplay? DM me your thoughts and let's get the debate started!",
+        "title": "GTA 6 REACTION ft. Kai & IShowSpeed! #Shorts #GTA6",
+        "source_views": 197397,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T04:13:16.095906+00:00",
+        "media_id": "18080550089752798"
+      }
+    },
+    {
       "headline": "Reacting to GTA VI: Extended Look | Joe Bartolozzi",
       "creator": "Joe Bart VODs",
       "event_category": "LIVE_STREAM_REACTION",
@@ -2317,6 +2338,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T13:42:54.118833+00:00",
         "media_id": "18090670493303756"
+      }
+    },
+    {
+      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
+      "creator": "MoreSwagg",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
+      "stream_timestamp_offset": "00:03:02",
+      "section_range": "*00:03:02-00:04:07",
+      "viral_hook": "IS iShowSpeed's GTA 6 a LIE?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed's crazy GTA 6 gameplay and I'm SHOOK! Did he really do that?! What's your take on it? Share your thoughts in the comments below! #Gaming #GTA6 #iShowSpeed",
+        "title": "iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
+        "source_views": 10200,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -2898,17 +2938,17 @@
       "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
       "stream_timestamp_offset": "00:01:15",
       "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?",
+      "viral_hook": "IS GTA 6 TOO MUCH FOR SHOWSPEED?",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "iShowSpeed's epic reaction to the GTA 6 launch trailer! 'Is this real life?' What do you guys think about the new game? Share your thoughts in the comments below! #GTA6 #GamingReactions #iShowSpeed",
-        "title": "iShowSpeed Reacts To GTA 6 Trailer! #Shorts #GTA6",
-        "source_views": 2384727,
+        "caption": "Just dropped and I'm SHOOK! What do you guys think about the new trailer? Share your thoughts in the comments below and let's get the debate started! #GamingCommunity #GTA6Reactions",
+        "title": "GTA 6 REACTS! #Shorts #GTA6",
+        "source_views": 2384858,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T03:43:28.038129+00:00"
+        "_processing_started_at": "2026-12-02T04:13:15.766888+00:00"
       }
     },
     {
