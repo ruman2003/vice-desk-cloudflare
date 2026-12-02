@@ -29,7 +29,7 @@
     "Live Speedy": -6,
     "SpeedUniverse": -1,
     "Live Speedy and IShowSpeed": 2,
-    "NextGenPlayz": -1,
+    "NextGenPlayz": -2,
     "Shirrako": 2,
     "Caylus": -1,
     "mau": 2,
@@ -59,17 +59,18 @@
     "MrJayPlays": 2,
     "Camodo Gaming": -1,
     "Dan Allen Gaming": 2,
-    "Ben-Gun": 2
+    "Ben-Gun": 2,
+    "Braderz": 2
   },
   "winning_hooks": [
+    "Just watched Braderz get a 6-star wanted level and escape in GTA 6. Wa",
     "Just watched Phunix's insane GTA 6 clip! Can you really escape 5-star",
     "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
     "OMG, I just got my hands on the new GTA 6 sports car and it's insane!",
     "CarryisLive's reaction to GTA VI's unpredictable storyline! 'Is it too",
     "Just watched the 100% ending and I'm SHOOK! What's your take on Jason'",
     "Just reacted to iShowSpeed's hilarious GTA 6 moments! What do you thin",
-    "Yo fam, just saw the GTA 6 trailer and my brain legit exploded 🤯. Thos",
-    "Lucia just dropped a wild bomb on Jason—what's the hidden agenda? 🤯 Dr"
+    "Yo fam, just saw the GTA 6 trailer and my brain legit exploded 🤯. Thos"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -97,13 +98,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Braderz",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-01T15:14:09.612812+00:00",
-      "reason": "boost_MrJayPlays",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-01T17:42:34.526753+00:00",
       "reason": "boost_Dan Allen Gaming",
@@ -185,6 +181,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-02T11:12:36.520219+00:00",
+      "reason": "boost_Braderz",
+      "changed": {}
     }
   ]
 }
