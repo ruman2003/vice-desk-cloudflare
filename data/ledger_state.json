@@ -736,25 +736,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Climbing the Tallest Tower! (Free Roam)",
-      "creator": "Unknown Streamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=ElMCYc9e3Ao",
-      "stream_timestamp_offset": "00:05:21",
-      "section_range": "*00:05:21-00:06:26",
-      "viral_hook": "WHAT'S AT THE TOP?!",
-      "priority": 68,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, just climbed the tallest tower in #GTA6! Is it worth the risk? DM me if you've tried it! Should be a game-changer or a total waste of time? Let's discuss!",
-        "title": "GTA 6 - Tallest Tower! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Good Ending (Jason & Lucia Survive)",
       "creator": "Shirrako",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -845,15 +826,17 @@
       "stream_timestamp_offset": "00:01:22",
       "section_range": "*00:01:22-00:02:27",
       "viral_hook": "GTA 6's CRAZIEST Couple Fails!",
-      "priority": 64,
-      "status": "SCHEDULED",
+      "priority": 66,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched Jason and Lucia's relationship hit rock bottom in GTA 6! What's the lowest you've seen a couple go in a game? Share your worst gaming relationship disaster in the comments below! #GamingRelationships #GTA6",
         "title": "GTA 6 Jason & Lucia EPIC Fail! #Shorts #GTA6",
         "source_views": 26777,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T19:12:41.530591+00:00",
+        "media_id": "18122539949101840"
       }
     },
     {
@@ -1859,25 +1842,6 @@
       }
     },
     {
-      "headline": "I Tried GTA 6 Stunts",
-      "creator": "Unknown Streamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=lmqgksLErYA",
-      "stream_timestamp_offset": "00:06:17",
-      "section_range": "*00:06:17-00:07:22",
-      "viral_hook": "CAN I SURVIVE GTA 6?",
-      "priority": 68,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just tried the craziest stunts in GTA 6 and I'm SHOOK! Who else is loving the new gameplay? Let me know in the comments below!",
-        "title": "GTA 6 STUNTS Gone Wrong! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "I am in BIG PROBLEM!! Urmila vs Lucia Hogaya 😭 GTA 6",
       "creator": "Mythpat and MythPlays",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -2062,26 +2026,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 LEAKED?! SPEEDY SPEAKS!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Speedy's gotta say somethin' about this extended look! What do you guys think? Should Rockstar Games calm down on the teasin'? Share your thoughts in the comments below! #GamingReactions #GTA6Leak #IShowSpeed",
-        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 1802320,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T18:43:49.890184+00:00"
       }
     },
     {
@@ -2481,25 +2425,6 @@
       }
     },
     {
-      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
-      "creator": "MoreSwagg",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
-      "stream_timestamp_offset": "00:03:02",
-      "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "IS iShowSpeed's GTA 6 Theory CORRECT?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, you won't believe what iShowSpeed just found in GTA 6! Share your thoughts in the comments below! 'Am I the only one who thinks this is a major plot twist?' DM me your theories! #GTA6Theory #iShowSpeed #GamingReactions",
-        "title": "Reacting to iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
-        "source_views": 10541,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Robbing MEGA MANSIONS for RARE CARS! (GTA 6)",
       "creator": "Typical Gamer",
       "event_category": "VEHICLE_PHYSICS",
@@ -2686,27 +2611,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T11:22:29.021437+00:00",
-        "media_id": "18111745787259429"
-      }
-    },
-    {
-      "headline": "Streamers react (cry) to GTA 6 release date",
-      "creator": "Skiff",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=exLUmtajc0Y",
-      "stream_timestamp_offset": "00:00:30",
-      "section_range": "*00:00:30-00:01:35",
-      "viral_hook": "GTA 6 Release Date LEAKED?!?!",
-      "priority": 84,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Skiff and friends CRY after hearing the GTA 6 release date! 'Is it too soon?' 'Will it live up to the hype?' Share your thoughts in the comments! DM us your reactions too!",
-        "title": "Streamers REACT to GTA 6 Release Date! #Shorts #GTA6",
-        "source_views": 1778545,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T18:43:50.304818+00:00",
         "media_id": "18135314344691205"
       }
     },
