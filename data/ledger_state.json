@@ -8,15 +8,36 @@
       "stream_timestamp_offset": "00:00:54",
       "section_range": "*00:00:54-00:01:59",
       "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
-      "priority": 62,
-      "status": "SCHEDULED",
+      "priority": 64,
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just witnessed the craziest police chase in GTA 6! Did they really just ram that cop car?! Share your reactions in the comments below! Who else is hyped for this game?! #GamingCommunity #GTA6",
         "title": "GTA 6 INSANE Police Chase #Shorts #GTA6",
         "source_views": 0,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T10:56:57.260887+00:00"
+      }
+    },
+    {
+      "headline": "(GTA 6) 5 Star Wanted Level ! INSANE Police Chase & CHAOS City [ PS5 PRO] 4K 60FPS",
+      "creator": "Vexo",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=D15zqp_N2so",
+      "stream_timestamp_offset": "00:00:54",
+      "section_range": "*00:00:54-00:01:59",
+      "viral_hook": "WHAT'S CAUSING THIS MASSIVE CHAOS?",
+      "priority": 62,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just when I thought I was done with the day, this insane police chase in GTA 6 happens! What's causing this massive chaos in the city? Share your thoughts in the comments below! DM me your favorite GTA 6 moments! #GTA6Gaming #WantedLevel",
+        "title": "GTA 6 5 Star Wanted Level ! #Shorts #GTA6",
+        "source_views": 31,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T10:57:45.045766+00:00"
       }
     },
     {
@@ -37,27 +58,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T20:13:53.405396+00:00",
-        "media_id": "18408290728201480"
-      }
-    },
-    {
-      "headline": "(GTA 6) 6 Star Wanted Level! INSANE Police Chase & CHAOS in Vice City [PS5 PRO] 4K 60FPS",
-      "creator": "Unknown Streamer",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=7AuuyNkhVSo",
-      "stream_timestamp_offset": "00:03:49",
-      "section_range": "*00:03:49-00:04:54",
-      "viral_hook": "IS GTA 6'S POLICE CHASE REAL?",
-      "priority": 62,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just got my 6 star wanted level in GTA 6 and I'm FREAKING OUT! Is this the best police chase in the series? Share your thoughts in the comments below!",
-        "title": "GTA 6 6 Star Wanted Level! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T10:13:35.420576+00:00",
         "media_id": "18123306880777871"
       }
     },
@@ -797,25 +797,6 @@
       }
     },
     {
-      "headline": "GTA 6 - INSANE 5 Star Police Chase at Miami Beach!",
-      "creator": "Unknown Streamer",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=8fQDQPnsONw",
-      "stream_timestamp_offset": "00:03:29",
-      "section_range": "*00:03:29-00:04:34",
-      "viral_hook": "IS THIS A GTA 6 LEAK?!",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on the new GTA 6 beta and I'm SHOOK! 'Is this a hint at the new Miami Beach map?' What do you guys think? Share your thoughts in the comments below!",
-        "title": "GTA 6 5 Star Police Chase #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Breaks Up With Lucia (Broken Heart Bond Level)",
       "creator": "Shirrako",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1060,6 +1041,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T13:42:38.998633+00:00",
         "media_id": "18120334633824415"
+      }
+    },
+    {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA 6 TOO HARD TO PLAY?",
+      "priority": 76,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just got taken down by 10 cop cars in GTA 6... is this the new normal? Share your worst police wanted stories in the comments below! #GTA6 #Gaming #PoliceWanted",
+        "title": "GTA 6 Police Wanted System EXPOSED! #Shorts #GTA6",
+        "source_views": 1392047,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T10:57:45.042014+00:00"
       }
     },
     {
@@ -2032,17 +2033,17 @@
       "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 TEASER REVEALS SHOCKING",
+      "viral_hook": "IS GTA 6 TOO GRAPHIC FOR GAMERS?",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Live Speedy's reaction is REAL! What do you think about GTA 6? Share your thoughts in the comments! #GTA6Reveal #GamingCommunity #IShowSpeed",
-        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 1802258,
+        "caption": "I just watched the GTA 6 extended look and I'm SHOOK. What do you guys think? Is this too much for gamers? Share your thoughts in the comments below! #GTA6 #GamingCommunity #GTA6Reveal",
+        "title": "IS GTA 6 TOO GRAPHIC? #Shorts #GTA6",
+        "source_views": 1802266,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T10:13:35.208559+00:00"
+        "_processing_started_at": "2026-12-02T10:57:45.040260+00:00"
       }
     },
     {
@@ -2386,7 +2387,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 LEAKS WILL BLOW YOUR MIND!",
       "priority": 75,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 trailer with @kaiscenat and @ishowspeed! What do you think about the new map? Share your thoughts in the comments below! I want to see your reactions in the DMs!",
         "title": "GTA 6 REACTION ft. Kai Cenat! #Shorts #GTA6",
@@ -2396,26 +2397,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-01T03:12:36.934702+00:00",
         "media_id": "18080550089752798"
-      }
-    },
-    {
-      "headline": "Reacting To GTA 6 Trailer (ft. Kai Cenat & IShowSpeed) + Everything You Need To Know!",
-      "creator": "CashNastyReacts",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=jDoAzbn3YtI",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6 TOO MUCH FOR ME?",
-      "priority": 75,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Reacting to the new GTA 6 trailer with @KaiCenat and @IShowSpeed! What do you think about the new game? Share your thoughts in the comments below! Let's get the conversation started!",
-        "title": "GTA 6 Trailer REACTION! #Shorts #GTA6",
-        "source_views": 197432,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T10:13:35.415275+00:00"
       }
     },
     {
@@ -2468,17 +2449,17 @@
       "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
       "stream_timestamp_offset": "00:03:02",
       "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "IS iSHOWSPEED'S GTA6 WORST?!",
+      "viral_hook": "IS iShowSpeed's GTA 6 TOO MUCH?",
       "priority": 75,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Just watched iShowSpeed's GTA6 funny moments and I'm still trying to process how crazy some of these moments are! What's the craziest thing you've seen in GTA6? Share your thoughts in the comments below! #GTA6FunnyMoments #GamerReactions #iShowSpeed",
-        "title": "Reacting to iShowSpeed GTA6 Funny Moments! #Shorts #GTA6",
-        "source_views": 10348,
+        "caption": "Reacting to iShowSpeed's CRAZY GTA 6 moments! What's your take on this? Share your thoughts in the comments below or DM me! #GamingCommunity #GTA6",
+        "title": "GTA 6 Funny Moments REACTION! #Shorts #GTA6",
+        "source_views": 10347,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T10:13:35.418067+00:00"
+        "_processing_started_at": "2026-12-02T10:57:45.044078+00:00"
       }
     },
     {
@@ -3051,6 +3032,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18107530538367669"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "GTA 6 TRAILER LEAKED EARLY?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "I just watched the GTA 6 trailer and I'm SHOOK! What do you guys think about the new game? DM me your thoughts and let's get a debate going! #GamingCommunity #GTA6",
+        "title": "GTA 6 Trailer REACTION! #Shorts #GTA6",
+        "source_views": 2386955,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T10:57:45.038008+00:00"
       }
     },
     {
