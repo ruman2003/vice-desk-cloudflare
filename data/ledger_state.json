@@ -1318,6 +1318,25 @@
       }
     },
     {
+      "headline": "GTA 6 WTF and Funny Moments! #1",
+      "creator": "Unknown Streamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=IO9NlaC1yGw",
+      "stream_timestamp_offset": "00:03:48",
+      "section_range": "*00:03:48-00:04:53",
+      "viral_hook": "GTA 6 LEAKS REVEAL CRAZY MOMENTS!",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the craziest GTA 6 moments and I'm SHOOK! Who else thinks this game is gonna be lit? Share your thoughts in the comments below! #GTA6Leak #GamingCommunity",
+        "title": "GTA6 WTF Moments! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 WTF and Funny Moments! #3",
       "creator": "Zynxize",
       "event_category": "VEHICLE_PHYSICS",
@@ -1821,6 +1840,25 @@
       }
     },
     {
+      "headline": "I Tried GTA 6 Stunts",
+      "creator": "Unknown Streamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=lmqgksLErYA",
+      "stream_timestamp_offset": "00:06:17",
+      "section_range": "*00:06:17-00:07:22",
+      "viral_hook": "CAN GTA 6 HANDLE THIS?",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just tried the craziest stunts in GTA 6 and I'm SHOOK! What's the wildest stunt you've ever done in the game? Share your videos with me in the comments below!",
+        "title": "GTA 6 Stunt Challenge #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I am in BIG PROBLEM!! Urmila vs Lucia Hogaya 😭 GTA 6",
       "creator": "Mythpat and MythPlays",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -2014,16 +2052,17 @@
       "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 TOO BIG FOR HIM?",
+      "viral_hook": "GTA 6 LEAK: What's the REAL DEAL?",
       "priority": 88,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "ISHowspeed is back with his thoughts on the new GTA 6 extended look! He's got some BIG reactions to share, but what do you guys think? Share your thoughts in the comments below and let's get the debate going! #GTA6 #Gaming #ISHowspeed",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "caption": "Live Speedy reacts to the latest GTA 6 extended look and shares his thoughts on the new gameplay features! Share your thoughts in the comments below and let's get the conversation started! #GTA6Reveal #GamingReaction #IShowSpeed",
+        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
         "source_views": 1802286,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T16:53:15.370906+00:00"
       }
     },
     {
@@ -2429,16 +2468,18 @@
       "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
       "stream_timestamp_offset": "00:03:02",
       "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "IS GTA 6 FUNNIER THAN EXPECTED?",
+      "viral_hook": "IS iShowSpeed's GTA 6 JUMP SCARE REAL?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
-        "caption": "Just reacted to iShowSpeed's insane GTA 6 gameplay and I'm SHOOK! What's your take on these funny moments? DM me your thoughts and let's get the debate started! #GTA6 #iShowSpeed #GamingReactions",
-        "title": "Reacting to iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
-        "source_views": 10535,
+        "caption": "Just watched iShowSpeed's crazy GTA 6 gameplay and I'm SHOOK! Did he really get jumped by a stranger? Share your thoughts in the comments below! #GamingCommunity #GTA6Reactions",
+        "title": "GTA 6 Funny Moments REACTION! #Shorts #GTA6",
+        "source_views": 10530,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-02T16:53:15.372539+00:00",
+        "media_id": "18123246782599321"
       }
     },
     {
@@ -2729,25 +2770,6 @@
       }
     },
     {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "WHAT'S INSIDE THE MYSTERIOUS CRUISE?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got off the GTA 6 cruise ship and I'm SHOOK! What did I find? DM me your theories! #GTA6Theories #GamingReactions",
-        "title": "GTA 6 Cruise Ship Secrets! #Shorts #GTA6",
-        "source_views": 1055290,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -3020,7 +3042,7 @@
       "section_range": "*00:02:00-00:03:05",
       "viral_hook": "IS GTA 6 TOO GRAPHIC FOR TV?",
       "priority": 88,
-      "status": "SKIPPED_DEDUP",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 trailer and I'm SHOOK. What do you guys think? Is this too graphic for TV? Let me know in the comments below! Share your thoughts with me on DM!",
         "title": "GTA 6 REACTION! #Shorts #GTA6",
@@ -3029,7 +3051,7 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
-        "media_id": "18107530538367669"
+        "media_id": "17938328088147525"
       }
     },
     {
@@ -3039,18 +3061,17 @@
       "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
       "stream_timestamp_offset": "00:01:15",
       "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "GTA 6 SECRET REVEAL?!?",
+      "viral_hook": "GTA 6 LEAKED OR NOT?!",
       "priority": 88,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Just watched the #GTA6 launch trailer and I'M SHOOK! What do you guys think about the new map and gameplay? DM me your theories and let's get a debate going! #Gaming #GTA6Trailer",
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think? Is this the game of the year? Share your thoughts in the comments below! DM me if you think I'm being too harsh or too lenient! #GamingReactions #GTA6Trailer #GamerDebate",
         "title": "GTA 6 REACTION! #Shorts #GTA6",
-        "source_views": 2388970,
+        "source_views": 2389255,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T16:13:25.988113+00:00",
-        "media_id": "17938328088147525"
+        "_processing_started_at": "2026-12-02T16:53:15.032603+00:00"
       }
     },
     {
@@ -3135,6 +3156,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T09:42:26.453418+00:00",
         "media_id": "18431817451153697"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
+      "creator": "Unknown Streamer",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=u4sqswaGNrY",
+      "stream_timestamp_offset": "00:00:37",
+      "section_range": "*00:00:37-00:01:42",
+      "viral_hook": "IS NICK EH 30 A PSYCHO?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed's reaction to Nick Eh 30's insane behavior in GTA 6 and I'm SHOOK! What do you guys think? Is Nick Eh 30 a genius or a psychopath? Share your thoughts in the comments below!",
+        "title": "GTA 6 REACT | Nick Eh 30's DARK SIDE!",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {

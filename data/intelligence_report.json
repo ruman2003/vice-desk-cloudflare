@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T10:12:47.457100+00:00",
+  "generated_at_utc": "2026-12-02T16:52:23.928529+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 498.97,
+    "credits": 500.0,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,10 +18,10 @@
     "available": false,
     "account": {
       "followers_count": 0,
-      "reach_day": 4188,
+      "reach_day": 4785,
       "profile_views_day": 9,
-      "accounts_engaged_day": 45,
-      "total_interactions_day": 52,
+      "accounts_engaged_day": 51,
+      "total_interactions_day": 57,
       "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
@@ -43,16 +43,16 @@
     "niche_posts_analyzed": 11,
     "top_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
+      "180,000 chests later… #fortnite #typicalgamer",
       "My first look at GTA 6",
       "LIVE PLAYING GTA 6 NOV 18 AT 9PM",
-      "It’s time to go home #fortnite #typicalgamer",
-      "180,000 chests later… #fortnite #typicalgamer"
+      "It’s time to go home #fortnite #typicalgamer"
     ],
     "top_hashtags": [
       "#gta6",
-      "#gta5",
       "#fortnite",
       "#typicalgamer",
+      "#gta5",
       "#carryminati"
     ],
     "winning_cta_traits": {
@@ -61,14 +61,14 @@
       "save": 1,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 31.91,
+    "avg_engagement_per_1k_followers": 35.47,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431971,
-        "comments": 1407,
-        "eng_per_1k": 129.5,
+        "likes": 432008,
+        "comments": 1408,
+        "eng_per_1k": 129.52,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -77,11 +77,24 @@
         "permalink": "https://www.instagram.com/reel/Df2XGnYBwDF/"
       },
       {
+        "handle": "typicalgamer",
+        "media_product_type": "REELS",
+        "likes": 65605,
+        "comments": 614,
+        "eng_per_1k": 68.33,
+        "lead": "180,000 chests later… #fortnite #typicalgamer",
+        "hashtags": [
+          "#fortnite",
+          "#typicalgamer"
+        ],
+        "permalink": "https://www.instagram.com/reel/DgbY89EuJa7/"
+      },
+      {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2365248,
-        "comments": 9971,
-        "eng_per_1k": 49.51,
+        "likes": 2366265,
+        "comments": 10007,
+        "eng_per_1k": 49.54,
         "lead": "My first look at GTA 6",
         "hashtags": [],
         "permalink": "https://www.instagram.com/reel/Df5Fpjru2TW/"
@@ -89,9 +102,9 @@
       {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2091192,
-        "comments": 7295,
-        "eng_per_1k": 43.68,
+        "likes": 2091293,
+        "comments": 7301,
+        "eng_per_1k": 43.69,
         "lead": "LIVE PLAYING GTA 6 NOV 18 AT 9PM",
         "hashtags": [],
         "permalink": "https://www.instagram.com/reel/Df0ekBWSRO1/"
@@ -99,28 +112,15 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 37402,
-        "comments": 276,
-        "eng_per_1k": 38.77,
+        "likes": 37555,
+        "comments": 278,
+        "eng_per_1k": 38.89,
         "lead": "It’s time to go home #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
           "#typicalgamer"
         ],
         "permalink": "https://www.instagram.com/reel/DgYS7_aT70S/"
-      },
-      {
-        "handle": "typicalgamer",
-        "media_product_type": "REELS",
-        "likes": 34992,
-        "comments": 381,
-        "eng_per_1k": 36.65,
-        "lead": "180,000 chests later… #fortnite #typicalgamer",
-        "hashtags": [
-          "#fortnite",
-          "#typicalgamer"
-        ],
-        "permalink": "https://www.instagram.com/reel/DgbY89EuJa7/"
       }
     ]
   },
@@ -149,7 +149,7 @@
         "id": "qSyo5d-dVzA",
         "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
         "uploader": "IShowSpeed",
-        "views": 72063873,
+        "views": 72087149,
         "likes": 0,
         "duration": 85542,
         "like_ratio_pct": 0.0,
@@ -159,7 +159,7 @@
         "id": "miGclAow9KI",
         "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
         "uploader": "IShowSpeed",
-        "views": 4466757,
+        "views": 4466800,
         "likes": 0,
         "duration": 3374,
         "like_ratio_pct": 0.0,
@@ -169,7 +169,7 @@
         "id": "-Ty0HRzrY4k",
         "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
         "uploader": "Live Speedy",
-        "views": 1802258,
+        "views": 1802286,
         "likes": 0,
         "duration": 1592,
         "like_ratio_pct": 0.0,
@@ -179,7 +179,7 @@
         "id": "M2qGeO7OvHM",
         "title": "iShowSpeed Plays GTA 6 *FULL GAME*",
         "uploader": "Live Speedy and IShowSpeed",
-        "views": 1418019,
+        "views": 1431193,
         "likes": 0,
         "duration": 43119,
         "like_ratio_pct": 0.0,
@@ -189,7 +189,7 @@
         "id": "kx0ydDORs6k",
         "title": "Reacting to iShowSpeed GTA 6 Funny Moments!",
         "uploader": "MoreSwagg",
-        "views": 10348,
+        "views": 10530,
         "likes": 0,
         "duration": 548,
         "like_ratio_pct": 0.0,
@@ -199,15 +199,15 @@
   },
   "evolution": {
     "clip_duration_target_sec": 36,
-    "hook_style_preset": "neon_green",
-    "caption_tone": "hot_take_debate",
+    "hook_style_preset": "viral_gold",
+    "caption_tone": "hinglish_story_curiosity",
     "zoom_factor": 1.21,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
     "last_mutation_reason": "rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "hook_style_preset": "neon_green",
-      "caption_tone": "hot_take_debate",
+      "hook_style_preset": "viral_gold",
+      "caption_tone": "hinglish_story_curiosity",
       "learned_search_queries": [
         "IShowSpeed GTA 6 gameplay reaction",
         "Live Speedy GTA 6 gameplay reaction",
@@ -215,9 +215,9 @@
       ],
       "learned_hashtags": [
         "#gta6",
-        "#gta5",
         "#fortnite",
         "#typicalgamer",
+        "#gta5",
         "#carryminati"
       ]
     },
@@ -228,12 +228,12 @@
     ],
     "learned_hashtags": [
       "#gta6",
-      "#gta5",
-      "#typicalgamer"
+      "#typicalgamer",
+      "#gta5"
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (11 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 31.91 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "Niche IG Benchmark (11 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 35.47 eng/1k followers; top tags=#gta6, #fortnite, #typicalgamer, #gta5.",
     "YouTube Niche Benchmark (5 GTA 6 videos): top creators=IShowSpeed, Live Speedy, Live Speedy and IShowSpeed, avg short length=48s."
   ]
 }
