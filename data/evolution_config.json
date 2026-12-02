@@ -21,7 +21,7 @@
     "Typical Gamer": -2,
     "T5G": 1,
     "LazarBeam": -1,
-    "Unknown Streamer": 0,
+    "Unknown Streamer": 2,
     "Skiff": -1,
     "Live Insaan": 2,
     "Mythpat and MythPlays": 1,
@@ -43,7 +43,7 @@
     "RetroTrack™": 2,
     "Kai Cenat Live": 1,
     "GameV": 2,
-    "Speedy Boykins": 0,
+    "Speedy Boykins": -1,
     "The Ladslade": 2,
     "Kallu Driver Vlogs": -1,
     "GAMINGwithTZ": 1,
@@ -62,14 +62,14 @@
     "Ben-Gun": 2
   },
   "winning_hooks": [
+    "OMG, I just got my hands on the new GTA 6 sports car and it's insane!",
     "CarryisLive's reaction to GTA VI's unpredictable storyline! 'Is it too",
     "Just watched the 100% ending and I'm SHOOK! What's your take on Jason'",
     "Just reacted to iShowSpeed's hilarious GTA 6 moments! What do you thin",
     "Yo fam, just saw the GTA 6 trailer and my brain legit exploded 🤯. Thos",
     "Lucia just dropped a wild bomb on Jason—what's the hidden agenda? 🤯 Dr",
     "OMG, you guys! I just got my hands on the new GTA 6 update and it's CR",
-    "Bro, that final cutscene still has me shook—did Jason actually survive",
-    "I just watched the most insane GTA 6 leak and I'm SHOOK! What do you g"
+    "Bro, that final cutscene still has me shook—did Jason actually survive"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -97,13 +97,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Unknown Streamer",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-01T09:12:36.292218+00:00",
-      "reason": "boost_SayMePsyche",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-01T11:12:46.047161+00:00",
       "reason": "boost_Asmongold Clips and Asmongold TV",
@@ -185,6 +180,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-02T04:42:46.371959+00:00",
+      "reason": "boost_Unknown Streamer",
+      "changed": {}
     }
   ]
 }

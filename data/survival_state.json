@@ -1,22 +1,22 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.95,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-02T04:12:31.067116+00:00",
+  "last_checkpoint_utc": "2026-12-02T04:42:45.505243+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 230,
-    "total_likes": 1,
+    "total_views": 117,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 131,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18651055795032131",
-    "creator": "CarryisLive",
-    "topic": "CarryisLive's reaction to GTA VI's unpredictable storyline! 'Is it too",
-    "timestamp": "2026-12-01T23:45:57+0000",
-    "views": 224,
-    "reach": 149,
-    "likes": 1,
+    "id": "17997823953111502",
+    "creator": "Unknown Streamer",
+    "topic": "OMG, I just got my hands on the new GTA 6 sports car and it's insane! ",
+    "timestamp": "2026-12-02T03:16:20+0000",
+    "views": 111,
+    "reach": 53,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 15.68,
-    "score": 36.72
+    "avg_watch_time_sec": 14.62,
+    "score": 27.48
   },
   "worst_reel_pattern": {
-    "id": "18090670493303756",
-    "creator": "Unknown Streamer",
-    "topic": "Just watched the craziest GTA 6 moments with iShowSpeed! Was he trolli",
-    "timestamp": "2026-12-02T00:17:26+0000",
+    "id": "17867624925693546",
+    "creator": "Speedy Boykins",
+    "topic": "OMG, you guys! I just watched the extended look of GTA 6 and I'm SHOOK",
+    "timestamp": "2026-12-02T02:48:36+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-02T02:33:19.778622+00:00"
+  "last_insights_fetch_utc": "2026-12-02T04:42:42.812667+00:00"
 }
