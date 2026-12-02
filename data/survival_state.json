@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 499.01,
+  "credits": 497.96,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-02T22:12:30.730703+00:00",
+  "last_checkpoint_utc": "2026-12-02T22:42:43.928850+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 165,
-    "total_likes": 1,
+    "total_views": 12,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -17,31 +17,31 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 1,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18134288188831818",
-    "creator": "Asmongold Clips and Asmongold TV",
-    "topic": "Just watched Asmongold's reaction to GTA 6 breaking the internet and I",
-    "timestamp": "2026-12-02T17:50:23+0000",
-    "views": 144,
-    "reach": 108,
-    "likes": 1,
+    "id": "18058156256814971",
+    "creator": "MythPlays",
+    "topic": "Bhai, yeh GTA6 ka ye moment dekh ke total shocked ho gaya! Lagta hai s",
+    "timestamp": "2026-12-02T21:46:58+0000",
+    "views": 12,
+    "reach": 2,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 14.76,
-    "score": 31.34
+    "avg_watch_time_sec": 2.48,
+    "score": 4.32
   },
   "worst_reel_pattern": {
-    "id": "18109640858646777",
-    "creator": "Unknown Streamer",
-    "topic": "OMG, you guys! I just watched the craziest GTA 6 theory from iShowSpee",
-    "timestamp": "2026-12-02T18:17:43+0000",
+    "id": "18097383503679323",
+    "creator": "Zynxize",
+    "topic": "Just watched the latest GTA 6 leak and I'm SHOOK! What do you think is",
+    "timestamp": "2026-12-02T20:15:23+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-02T20:13:13.464847+00:00"
+  "last_insights_fetch_utc": "2026-12-02T22:42:39.070149+00:00"
 }

@@ -43,7 +43,7 @@
     "RetroTrack™": 2,
     "Kai Cenat Live": 1,
     "GameV": 2,
-    "Speedy Boykins": -2,
+    "Speedy Boykins": -3,
     "The Ladslade": 2,
     "Kallu Driver Vlogs": -1,
     "GAMINGwithTZ": 1,
@@ -63,17 +63,18 @@
     "Braderz": 2,
     "emerome and PastaroniRavioli": 2,
     "Lobby Reactions": -2,
-    "Asmongold Clips": -1
+    "Asmongold Clips": -1,
+    "MythPlays": 2
   },
   "winning_hooks": [
+    "Bhai, yeh GTA6 ka ye moment dekh ke total shocked ho gaya! Lagta hai s",
     "Just watched Asmongold's reaction to GTA 6 breaking the internet and I",
     "Mujhe toh lagta hai yeh GTA6 ka map kuch aur hai! Kya aapke paas koi s",
     "Mujhe GTA 6 ka wait kar rha hai! Kya aapko bhi is game ka wait kar rha",
     "Reacting to the CRAZIEST GTA 6 glitches I've ever seen! What's the mos",
     "Just watched Braderz get a 6-star wanted level and escape in GTA 6. Wa",
     "Just watched Phunix's insane GTA 6 clip! Can you really escape 5-star",
-    "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
-    "OMG, I just got my hands on the new GTA 6 sports car and it's insane!"
+    "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -101,13 +102,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "boost_Asmongold Clips and Asmongold TV",
+  "last_mutation_reason": "boost_MythPlays",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-02T02:33:23.564581+00:00",
-      "reason": "boost_CarryisLive",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-02T03:42:35.217622+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -188,6 +184,11 @@
     {
       "timestamp_utc": "2026-12-02T20:13:17.028383+00:00",
       "reason": "boost_Asmongold Clips and Asmongold TV",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-02T22:42:44.832329+00:00",
+      "reason": "boost_MythPlays",
       "changed": {}
     }
   ]
