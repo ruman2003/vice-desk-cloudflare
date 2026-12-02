@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.83,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-02T13:12:28.381723+00:00",
+  "last_checkpoint_utc": "2026-12-02T13:46:15.436168+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 274,
-    "total_likes": 2,
+    "total_views": 1,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 146,
-    "likes": 1,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17919825426514428",
-    "creator": "Braderz",
-    "topic": "Just watched Braderz get a 6-star wanted level and escape in GTA 6. Wa",
-    "timestamp": "2026-12-02T09:46:30+0000",
-    "views": 145,
-    "reach": 105,
-    "likes": 2,
+    "id": "17938302615143433",
+    "creator": "emerome and PastaroniRavioli",
+    "topic": "Reacting to the CRAZIEST GTA 6 glitches I've ever seen! What's the mos",
+    "timestamp": "2026-12-02T13:14:52+0000",
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 14.35,
-    "score": 32.77
+    "avg_watch_time_sec": 0.0,
+    "score": 0.05
   },
   "worst_reel_pattern": {
-    "id": "18109590929335409",
-    "creator": "Live Speedy and IShowSpeed",
-    "topic": "Just watched Live Speedy's reaction to GTA 6 and I'm SHOOK! What do yo",
-    "timestamp": "2026-12-02T07:53:35+0000",
+    "id": "17915533962657706",
+    "creator": "Speedy Boykins",
+    "topic": "Just watched the extended look at GTA VI and I'm SHOOK! What do you gu",
+    "timestamp": "2026-12-02T11:18:36+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-02T11:12:32.128598+00:00"
+  "last_insights_fetch_utc": "2026-12-02T13:46:11.866563+00:00"
 }
