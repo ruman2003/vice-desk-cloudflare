@@ -65,6 +65,27 @@
       }
     },
     {
+      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
+      "stream_timestamp_offset": "01:00:00",
+      "section_range": "*01:00:00-01:01:05",
+      "viral_hook": "IS THIS THE NEW LIBERTY CITY?",
+      "priority": 76,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just spent an hour exploring the streets of GTA 6 and I'm blown away! What do you guys think of the new city? Share your thoughts in the comments below! Let's get the debate started!",
+        "title": "GTA 6 FREE ROAM REACTION! #Shorts #GTA6",
+        "source_views": 2981947,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T20:14:15.611513+00:00",
+        "media_id": "18021630563987750"
+      }
+    },
+    {
       "headline": "40 INSANE Details In GTA 6! #2",
       "creator": "T5G",
       "event_category": "VEHICLE_PHYSICS",
@@ -861,6 +882,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "WHO DUMPED WHOM IN GTA6?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Jason or Lucia? Who do you think made the right choice? Share your thoughts in the comments below! DM me if you think I'm wrong! #GTA6Community #GamingDebates",
+        "title": "GTA 6 Jason vs Lucia Ending Scene #Shorts #GTA6",
+        "source_views": 244781,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - Jason and Lucia Hit Rock Bottom Scene",
       "creator": "Dan Allen Gaming",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -966,25 +1006,6 @@
       }
     },
     {
-      "headline": "GTA 6 - SAD Ending (Lucia & Jason Save $2 Million for Tommy Then Die)",
-      "creator": "Unknown Streamer",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=DBH10qkd6Yk",
-      "stream_timestamp_offset": "00:02:54",
-      "section_range": "*00:02:54-00:03:59",
-      "viral_hook": "WHAT HAPPENS TO TOMMY'S KIDS?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the most heartbreaking ending with Lucia and Jason... I invested $2 million in their business, only for them to die! What do you think the devs were thinking?! Should I've just stuck with Michael's empire? Share your thoughts in the comments!",
-        "title": "GTA 6 - SAD Ending! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Cliff Drops & Jumps (GTA 6 Crashes/Ragdolls) #2",
       "creator": "DestructionNation",
       "event_category": "VEHICLE_PHYSICS",
@@ -1061,6 +1082,25 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "age_gated"
+      }
+    },
+    {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 SECRETS REVEALED LIVE?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "TimTheTatman's unfiltered reaction to the extended GTA 6 look! What do you think? Share your thoughts in the comments below and let's get a discussion going! #GTA6Reactions #GamingCommunity",
+        "title": "GTA 6 EXTENDED LOOK REACTION #Shorts #GTA6",
+        "source_views": 553834,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -1356,6 +1396,26 @@
       }
     },
     {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "IS GTA 6 WORTH THE WAIT?!",
+      "priority": 80,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think? Is it worth the wait? Share your thoughts in the comments below! #GTA6 #Gaming #TrailerReactions",
+        "title": "GTA 6 Gameplay Trailer REACT!",
+        "source_views": 4282265,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T20:14:15.405615+00:00"
+      }
+    },
+    {
       "headline": "GTA 6 Realistic Car Crashes and Physics #1",
       "creator": "Serginko",
       "event_category": "VEHICLE_PHYSICS",
@@ -1501,27 +1561,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-02T20:13:17.033787+00:00",
-        "media_id": "18097383503679323"
-      }
-    },
-    {
-      "headline": "GTA 6 WTF and Funny Moments! #11",
-      "creator": "Zynxize",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=by4ZqU_aQo4",
-      "stream_timestamp_offset": "00:06:55",
-      "section_range": "*00:06:55-00:08:00",
-      "viral_hook": "GTA 6's CRAZIEST Moment REVEALED!",
-      "priority": 68,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "OMG, you won't believe what just happened in GTA 6! Share your thoughts in the comments below! What's the craziest thing you've seen in GTA 6? #GTA6Leaks #GamingCommunity #GTA6Reactions",
-        "title": "GTA 6 Funny Moments! #11 #Shorts #GTA6",
-        "source_views": 193149,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T19:48:36.310079+00:00",
         "media_id": "17926754166261564"
       }
     },
@@ -2279,28 +2318,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 SECRET REVEAL HIDDEN?",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you think about the new storyline? Share your thoughts in the comments below and let's get a debate going! #GTA6Reveal #GamingCommunity",
-        "title": "IShowSpeed REACTS to GTA 6 Extended Look #Shorts #GTA6",
-        "source_views": 1802422,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T19:47:09.086684+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -2392,6 +2409,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:13:14.140792+00:00",
         "media_id": "18100984718672694"
+      }
+    },
+    {
+      "headline": "Jason Confesses Something to Lucia But Only if Relationship is Hot Together! Hidden Dialogue - GTA 6",
+      "creator": "LIVING VILLAINS",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=wtAxTKetyjo",
+      "stream_timestamp_offset": "00:00:46",
+      "section_range": "*00:00:46-00:01:51",
+      "viral_hook": "JASON'S SECRET REVEALED TO LUCIA?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "What's Jason hiding from Lucia? Share your theories in the comments! DM me if you think you know the truth! #GTA6Theories #GamingDebate #LivingVillains",
+        "title": "GTA 6 Hidden Dialogue #Shorts #GTA6",
+        "source_views": 269904,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3027,6 +3063,25 @@
       }
     },
     {
+      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
+      "stream_timestamp_offset": "00:07:06",
+      "section_range": "*00:07:06-00:08:11",
+      "viral_hook": "GTA 6 Cruise Ship SECRET?",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got to the cruise ship in GTA 6 and I'm SHOOK! Who else is loving this new map? Let me know in the comments below! Also, what do you think about the new activities? Share your thoughts with me on Twitter @TypicalGamer",
+        "title": "GTA 6 Cruise Ship Free Roam! #Shorts #GTA6",
+        "source_views": 1092329,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -3419,26 +3474,6 @@
       }
     },
     {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "IS GTA 6 LOST ALREADY?",
-      "priority": 84,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Live Speedy's reaction to GTA 6's official launch trailer is EPIC! What do you think of the new game? Share your thoughts in the comments below and let's get a discussion going! #Gaming #GTA6Reactions #iShowSpeed",
-        "title": "iShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 2399019,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T19:48:36.303912+00:00"
-      }
-    },
-    {
       "headline": "iShowSpeed Reacts To GTA 6's SAD ENDING 💔 (CRIES)",
       "creator": "Speedy Boykins",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -3468,7 +3503,7 @@
       "section_range": "*00:05:19-00:06:24",
       "viral_hook": "WHAT'S NEXT FOR LEO AND ALEX?",
       "priority": 94,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "iShowSpeed reacts to GTA 6 Trailer 2 and I'm SHOOK! What do you think about the new game? DM me your thoughts and let's get the debate started! #GTA6 #GamingReactions #iShowSpeed",
         "title": "GTA 6 REACTION #Shorts #GTA6",
@@ -3478,26 +3513,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-01T19:13:26.619412+00:00",
         "media_id": "18161122690515680"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To Grand Theft Auto VI Trailer 2",
-      "creator": "Unknown Streamer",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=E07OTlhncP0",
-      "stream_timestamp_offset": "00:05:19",
-      "section_range": "*00:05:19-00:06:24",
-      "viral_hook": "WHAT'S NEW IN GTA 6?!?",
-      "priority": 75,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new features? Share your thoughts in the comments below and let's get a debate going! #GTA6 #GamingCommunity #GTAfans",
-        "title": "GTA 6 TRAILER 2 REACTION! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T19:48:36.307126+00:00"
       }
     },
     {
@@ -3688,27 +3703,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T16:13:14.576357+00:00",
         "media_id": "18006046157806525",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "🔴 BEATING GTA 6 RIGHT NOW 100% (FINAL MISSION)",
-      "creator": "IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=OIeLbmyraRQ",
-      "stream_timestamp_offset": "01:00:00",
-      "section_range": "*01:00:00-01:01:05",
-      "viral_hook": "IS HE GOING TO FAIL IT?",
-      "priority": 92,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched IShowSpeed's insane 100% run of GTA 6 and I'm SHAKEN! What do you think he did wrong? Share your theories in the comments below!",
-        "title": "GTA 6 FINAL MISSION FAIL?",
-        "source_views": 25344788,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T19:43:25.883801+00:00",
         "_consecutive_failures": 1
       }
     },
