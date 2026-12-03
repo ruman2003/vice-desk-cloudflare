@@ -1171,6 +1171,26 @@
       }
     },
     {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "WHAT IF GTA 6 IS TOO REAL?",
+      "priority": 76,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just played the new GTA 6 and I'm SHOOK by the police wanted system! 'How do they know I'm in here?' What's your take on this? Share your thoughts in the comments below!",
+        "title": "GTA 6's Insane Wanted System! #Shorts #GTA6",
+        "source_views": 1401572,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T22:14:39.392533+00:00"
+      }
+    },
+    {
       "headline": "GTA 6 I Stole a Fighter Jet & the ENTIRE ARMY Came After Me | PS5 4K",
       "creator": "ZERO FAME",
       "event_category": "5_STAR_POLICE",
@@ -1803,6 +1823,25 @@
       }
     },
     {
+      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
+      "creator": "Unknown Streamer",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
+      "stream_timestamp_offset": "00:05:52",
+      "section_range": "*00:05:52-00:06:57",
+      "viral_hook": "IS NIKO BELLIC COMING BACK?!?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Gamers freak out over Niko Bellic's return in GTA 6! 'Is this a dream or reality?!' - @GamerGirl99 'Niko was my main man!' - @GamingLegend22 Share your thoughts in the comments below! #GTA6Reveal #NikoBellic #Gaming",
+        "title": "GTA 6 Niko Reveal REACTION! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "HOW IS THIS GAME REAL!? | GTA VI First Hours",
       "creator": "YaBoyRoshi Gaming",
       "event_category": "LIVE_STREAM_REACTION",
@@ -2257,6 +2296,28 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 TOO GRAPHIC FOR HIM?",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Live Speedy's reaction to the new GTA 6 look is EPIC! What do you think about the new graphics? DM me your thoughts and let's get the debate started! #Gaming #GTA6",
+        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "source_views": 1802441,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T22:13:12.667251+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -2826,6 +2887,25 @@
       }
     },
     {
+      "headline": "Streamers REACT to GTA 6 First Impressions & Funny Moments",
+      "creator": "Unknown Streamer",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=ilURXQ-4VPg",
+      "stream_timestamp_offset": "00:03:04",
+      "section_range": "*00:03:04-00:04:09",
+      "viral_hook": "IS GTA 6 TOO REALISTIC?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched some of the most EPIC reactions to GTA 6! Who else is hyped?! Let's discuss in the comments below! Which character do you think is the most realistic? Share your thoughts with me in DMs!",
+        "title": "GTA 6 REACT First Impressions #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Streamers REACTS to NickEh30 Most Insane GTA 6 Clips",
       "creator": "Ben Ben Zero",
       "event_category": "LIVE_STREAM_REACTION",
@@ -2886,6 +2966,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T05:42:29.864539+00:00",
         "media_id": "18123426322743841"
+      }
+    },
+    {
+      "headline": "Streamers React to N3on in GTA 6!",
+      "creator": "Unknown Streamer",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=RUYRa_glAj0",
+      "stream_timestamp_offset": "00:04:48",
+      "section_range": "*00:04:48-00:05:53",
+      "viral_hook": "WHAT'S REALLY GOING ON IN GTA 6?",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "The N3on drama is getting wild! Who do you think is in the right? Share your thoughts in the comments below! @UnknownStreamer",
+        "title": "Streamers React to N3on in GTA 6! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T22:14:39.394325+00:00",
+        "media_id": "17888605902529785"
       }
     },
     {
@@ -3607,6 +3708,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T11:13:55.290173+00:00",
         "media_id": "17981995575156029"
+      }
+    },
+    {
+      "headline": "“13 YEARS FOR THIS?!” Streamers React To GTA 6 At 30 FPS",
+      "creator": "Unknown Streamer",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=aWHi9vftSuY",
+      "stream_timestamp_offset": "00:04:05",
+      "section_range": "*00:04:05-00:05:10",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
