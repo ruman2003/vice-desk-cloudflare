@@ -18,7 +18,7 @@
     "TGG": 15,
     "Dattrax Plays": 1,
     "Ducky Reloaded": -1,
-    "Typical Gamer": -2,
+    "Typical Gamer": 0,
     "T5G": 1,
     "LazarBeam": -1,
     "Unknown Streamer": 4,
@@ -70,17 +70,17 @@
     "Champs Network": 2,
     "Techno Gamerz": -1,
     "ARUUU": 2,
-    "AFGuidesHD": -1
+    "AFGuidesHD": -2
   },
   "winning_hooks": [
+    "Just busted into a mega mansion and found the sickest rides. Which car",
     "I'm low-key obsessed with the new characters in GTA 6 Who else is lovi",
     "Just witnessed the CRAZIEST bank heist in GTA 6 history! Jason and Luc",
     "Just watched the creator survive 6 stars in one go... but what's the s",
     "Just watched the worst ending in GTA 6... I'm speechless! Was it inten",
     "Bhai, yeh GTA6 ka ye moment dekh ke total shocked ho gaya! Lagta hai s",
     "Just watched Asmongold's reaction to GTA 6 breaking the internet and I",
-    "Mujhe toh lagta hai yeh GTA6 ka map kuch aur hai! Kya aapke paas koi s",
-    "Mujhe GTA 6 ka wait kar rha hai! Kya aapko bhi is game ka wait kar rha"
+    "Mujhe toh lagta hai yeh GTA6 ka map kuch aur hai! Kya aapke paas koi s"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -108,13 +108,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "boost_ARUUU",
+  "last_mutation_reason": "boost_Typical Gamer",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-02T13:46:16.208298+00:00",
-      "reason": "boost_emerome and PastaroniRavioli",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-02T16:12:36.210485+00:00",
       "reason": "boost_Mythpat",
@@ -195,6 +190,11 @@
     {
       "timestamp_utc": "2026-12-03T07:12:35.470905+00:00",
       "reason": "boost_ARUUU",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-03T09:12:55.856313+00:00",
+      "reason": "boost_Typical Gamer",
       "changed": {}
     }
   ]
