@@ -64,6 +64,25 @@
       }
     },
     {
+      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
+      "stream_timestamp_offset": "01:00:00",
+      "section_range": "*01:00:00-01:01:05",
+      "viral_hook": "WHAT'S GTA 6'S SECRET SURPRISE?",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got done playing an hour of GTA 6 and I'm SHOOK! What's your take on the new map? Let me know in the comments below!",
+        "title": "GTA 6 Free Roam Gameplay #Shorts #GTA6",
+        "source_views": 2976047,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "50 INSANE Details In GTA 6",
       "creator": "T5G",
       "event_category": "VEHICLE_PHYSICS",
@@ -1128,6 +1147,25 @@
       }
     },
     {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:07:56",
+      "section_range": "*00:07:56-00:09:01",
+      "viral_hook": "IS GTA 6'S WANTED SYSTEM FAIR?",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just played GTA 6 and I'm still trying to wrap my head around the new wanted system. It's so much more realistic now! What do you guys think? Is it fair to the player or is it just a way to get you to restart? Share your thoughts in the comments below!",
+        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
+        "source_views": 1398041,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 I Stole a Fighter Jet & the ENTIRE ARMY Came After Me | PS5 4K",
       "creator": "ZERO FAME",
       "event_category": "5_STAR_POLICE",
@@ -1312,26 +1350,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18099749813446247"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
-      "priority": 80,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay mechanics? Share your thoughts in the comments below and let's get a discussion going! #GTA6Reveal #GamingCommunity",
-        "title": "GTA 6 Gameplay Trailer REVEAL! #Shorts #GTA6",
-        "source_views": 4280015,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T09:44:57.607869+00:00"
       }
     },
     {
@@ -2222,17 +2240,17 @@
       "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA6 A GAMING GAME CHANGER?",
+      "viral_hook": "WHAT'S NEW IN GTA 6?",
       "priority": 88,
       "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "Gaming legend Live Speedy reacts to the new GTA 6 extended look! What do you think about the game's graphics and gameplay? Share your thoughts in the comments below! Is this the game of the year? Let's discuss!",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 1802370,
+        "caption": "Just watched the GTA 6 extended look and I'm SHOOK! What do you think about the new features? Share your thoughts in the comments below! Is GTA 6 going to be better than GTA V? Let's discuss!",
+        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
+        "source_views": 1802372,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T09:43:31.161177+00:00",
+        "_processing_started_at": "2026-12-03T10:14:02.979852+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -2963,6 +2981,27 @@
       }
     },
     {
+      "headline": "Testing Everything In GTA 6",
+      "creator": "LazarBeam",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=NwQKirh2dxE",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "IS GTA 6'S NEW CAR TOO SLOW?",
+      "priority": 82,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just got my hands on the new GTA 6 car and I'm SHOOK. Is it too slow? Share your thoughts in the comments below! Let's get the debate started!",
+        "title": "GTA 6 NEW CAR REACTION! #Shorts #GTA6",
+        "source_views": 11203058,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T10:15:29.352573+00:00",
+        "media_id": "18123437372084719"
+      }
+    },
+    {
       "headline": "The CRAZIEST And Funniest GTA 6 Streamer Clips",
       "creator": "GTA 6 Clips",
       "event_category": "LIVE_STREAM_REACTION",
@@ -3352,6 +3391,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:42:29.526663+00:00",
         "media_id": "18113483255217304"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
+      "creator": "Speedy Boykins",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "IS GTA6 WORTH THE WAIT?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA6 extended look and I'm SHOOK! Is this the game we've been waiting for? Share your thoughts in the comments below! DM me your favorite GTA moments!",
+        "title": "GTA6 Extended Look REACTION! #Shorts #GTA6",
+        "source_views": 469385,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
