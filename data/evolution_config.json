@@ -20,7 +20,7 @@
     "Ducky Reloaded": -1,
     "Typical Gamer": 0,
     "T5G": 1,
-    "LazarBeam": 1,
+    "LazarBeam": 3,
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 2,
@@ -57,7 +57,7 @@
     "SayMePsyche": 2,
     "Asmongold Clips and Asmongold TV": 4,
     "MrJayPlays": 2,
-    "Camodo Gaming": -3,
+    "Camodo Gaming": -4,
     "Dan Allen Gaming": 2,
     "Ben-Gun": 2,
     "Braderz": 2,
@@ -108,13 +108,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_LazarBeam",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-02T18:12:38.951494+00:00",
-      "reason": "boost_Mythpat",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-02T20:13:17.028383+00:00",
       "reason": "boost_Asmongold Clips and Asmongold TV",
@@ -196,6 +191,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-03T13:43:02.072612+00:00",
+      "reason": "boost_LazarBeam",
+      "changed": {}
     }
   ]
 }

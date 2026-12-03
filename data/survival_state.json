@@ -5,19 +5,19 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-03T13:12:47.966829+00:00",
+  "last_checkpoint_utc": "2026-12-03T13:43:01.224205+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 269,
-    "total_likes": 5,
+    "total_views": 296,
+    "total_likes": 3,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 89,
-    "likes": 5,
+    "views": 27,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
@@ -29,19 +29,19 @@
     "topic": "Just got my hands on the new GTA 6 car and I'm SHOOK. Is it too slow? ",
     "timestamp": "2026-12-03T10:18:40+0000",
     "views": 147,
-    "reach": 118,
+    "reach": 119,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 13.07,
-    "score": 32.95
+    "avg_watch_time_sec": 13.35,
+    "score": 33.38
   },
   "worst_reel_pattern": {
-    "id": "18036743651884618",
-    "creator": "Speedy Boykins",
-    "topic": "Bruh, Niko Bellic just crashed iShowSpeed's GTA 6 live—what the hell i",
-    "timestamp": "2026-12-03T09:18:58+0000",
+    "id": "18101739635422943",
+    "creator": "Camodo Gaming",
+    "topic": "Just got done playing the new GTA 6 and I'm SHOOK! The police wanted s",
+    "timestamp": "2026-12-03T11:31:01+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-03T11:42:43.440041+00:00"
+  "last_insights_fetch_utc": "2026-12-03T13:42:57.640181+00:00"
 }

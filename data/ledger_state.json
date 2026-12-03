@@ -1129,26 +1129,6 @@
       }
     },
     {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 Police Chases Just Got REAL?",
-      "priority": 76,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "What's the most insane wanted level you've ever gotten in GTA 6? Share your DMs or comments below! I'm still trying to wrap my head around the new police AI. #Gaming #GTA6",
-        "title": "GTA 6 WANTED System REVEALED! #Shorts #GTA6",
-        "source_views": 1398754,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T13:13:39.648222+00:00"
-      }
-    },
-    {
       "headline": "GTA 6 I Stole a Fighter Jet & the ENTIRE ARMY Came After Me | PS5 4K",
       "creator": "ZERO FAME",
       "event_category": "5_STAR_POLICE",
@@ -1292,25 +1272,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-03T05:12:26.254686+00:00",
         "media_id": "17926688031221325"
-      }
-    },
-    {
-      "headline": "GTA 6 MADE ME LOVE MEN!!!!!!!! | Day 1 :3",
-      "creator": "ARUUU",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=P2m0v38WgH0",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 A LOVE STORY?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just spent 15 minutes in GTA 6 and I'm SHOOK! Who else is loving the new romance options? Share your thoughts in the comments below! #GamingRomance #GTA6Story",
-        "title": "GTA 6 DAY 1 REACT! #Shorts #GTA6",
-        "source_views": 107622,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -1647,25 +1608,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-03T03:42:46.161540+00:00",
         "media_id": "18024459749948378"
-      }
-    },
-    {
-      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
-      "creator": "Champs Network",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
-      "stream_timestamp_offset": "00:07:02",
-      "section_range": "*00:07:02-00:08:07",
-      "viral_hook": "WHAT'S INSIDE GTA 6'S BIGGEST BANK?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got ROBBED in GTA 6! Who else is with me? 'Is this the biggest bank heist ever?' Let me know in the comments!",
-        "title": "GTA6 Robbing BIGGEST BANKS! #Shorts #GTA6",
-        "source_views": 222911,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -2659,14 +2601,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT PEANUT SAID ABOUT GTA 6?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched Peanut's final thoughts on GTA 6 and I'm SHOOK! What do you guys think about his predictions? Share your thoughts in the comments below! #GamingCommunity #GTA6Reveal",
         "title": "GTA 6 REACTS! #Shorts #GTA6",
         "source_views": 103411,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T13:43:02.078332+00:00",
+        "media_id": "17919946767521452"
       }
     },
     {
