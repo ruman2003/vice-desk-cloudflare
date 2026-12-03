@@ -474,27 +474,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:26:03.531810+00:00",
-        "media_id": "17899972293416046"
-      }
-    },
-    {
-      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "Kya GTA 6 Ka Sabse Bada Surprise Hai?",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Toh aapke paas abhi tak GTA 6 ka pata nahi hai? Dekhiye yeh video aur comment karein kya aapka man ho raha hai! Share apne doston ke sath aur pata karein kya unka vishwas hai!",
-        "title": "#GTA6 #Shorts",
-        "source_views": 3861765,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T23:43:05.356765+00:00",
         "media_id": "18145534609617527"
       }
     },
@@ -1084,25 +1063,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T13:42:38.998633+00:00",
         "media_id": "18354060535281926"
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6'S WANTED SYSTEM FAKE?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I'm SHOOK by GTA 6's new wanted system! Is it too realistic? Share your thoughts in the comments below! #GTA6 #Gaming #NewFeatures",
-        "title": "GTA 6's Police Wanted System!",
-        "source_views": 1395520,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -2111,26 +2071,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 TOO OVERHYPED?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "I just watched the extended look of GTA 6 and I'm SHOOK! What do you guys think? Is this the game of the century? Let me know in the comments below! Share your thoughts in the DMs and let's get a debate going! #GTA6 #Gaming #IShowSpeed",
-        "title": "ISHOWSPEED REACTS TO GTA 6 #Shorts #GTA6",
-        "source_views": 1802337,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T23:43:05.114304+00:00"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -2527,25 +2467,6 @@
       }
     },
     {
-      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
-      "creator": "MoreSwagg",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
-      "stream_timestamp_offset": "00:03:02",
-      "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "IS iSHOWSPEED'S NEW GAME BETTER?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched iShowSpeed's crazy GTA 6 gameplay and I'm SHOOK! Who else thinks this game is gonna be a masterpiece? Share your thoughts in the comments below! #GamingCommunity #GTA6",
-        "title": "GTA 6 Funny Moments REACTION! #Shorts #GTA6",
-        "source_views": 10861,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Robbing MEGA MANSIONS for RARE CARS! (GTA 6)",
       "creator": "Typical Gamer",
       "event_category": "VEHICLE_PHYSICS",
@@ -2862,14 +2783,17 @@
       "section_range": "*00:04:16-00:05:21",
       "viral_hook": "IS THIS GTA 6 LEAK REAL?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just witnessed the CRAZIEST thing in GTA 6! What do you think about the new gameplay mechanics? Share your thoughts in the comments below!",
         "title": "#GTA6 #Shorts",
         "source_views": 373799,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T00:12:53.690938+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -3155,6 +3079,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18292293811292730"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "IS GTA 6 TOO BIG TO HANDLE?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the official GTA 6 launch trailer and I'm SHOOK! Thoughts? DM me if you think it's going to live up to the hype or if it's a total disappointment! What are your expectations from this game? #Gaming #GTA6 #GTA",
+        "title": "GTA 6 LAUNCH TRAILER REACTION! #Shorts #GTA6",
+        "source_views": 2392257,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T00:15:07.258499+00:00"
       }
     },
     {
