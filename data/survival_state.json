@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 497.96,
+  "credits": 498.52,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-03T00:12:53.686238+00:00",
+  "last_checkpoint_utc": "2026-12-03T00:42:51.001940+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 12,
+    "total_views": 44,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 32,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18058156256814971",
-    "creator": "MythPlays",
-    "topic": "Bhai, yeh GTA6 ka ye moment dekh ke total shocked ho gaya! Lagta hai s",
-    "timestamp": "2026-12-02T21:46:58+0000",
-    "views": 12,
-    "reach": 2,
+    "id": "18102910802423516",
+    "creator": "Unknown Streamer",
+    "topic": "Just watched the worst ending in GTA 6... I'm speechless! Was it inten",
+    "timestamp": "2026-12-02T23:16:28+0000",
+    "views": 20,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 2.48,
-    "score": 4.32
+    "avg_watch_time_sec": 27.47,
+    "score": 42.2
   },
   "worst_reel_pattern": {
-    "id": "18097383503679323",
-    "creator": "Zynxize",
-    "topic": "Just watched the latest GTA 6 leak and I'm SHOOK! What do you think is",
-    "timestamp": "2026-12-02T20:15:23+0000",
+    "id": "18191888308413799",
+    "creator": "Speedy Boykins",
+    "topic": "Just watched the extended look at GTA 6 and I'm MIND. BLOWN. What do y",
+    "timestamp": "2026-12-02T22:17:12+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-02T22:42:39.070149+00:00"
+  "last_insights_fetch_utc": "2026-12-03T00:42:46.908554+00:00"
 }

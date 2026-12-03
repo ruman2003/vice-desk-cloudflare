@@ -11,7 +11,7 @@
   "creator_boosts": {
     "CarryisLive": 2,
     "IShowSpeed": 6,
-    "Mythpat": 13,
+    "Mythpat": 12,
     "Destin": 2,
     "Kreek": -1,
     "RakaZone Gaming": -1,
@@ -21,7 +21,7 @@
     "Typical Gamer": -2,
     "T5G": 1,
     "LazarBeam": -1,
-    "Unknown Streamer": 2,
+    "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 2,
     "Mythpat and MythPlays": 1,
@@ -67,14 +67,14 @@
     "MythPlays": 2
   },
   "winning_hooks": [
+    "Just watched the worst ending in GTA 6... I'm speechless! Was it inten",
     "Bhai, yeh GTA6 ka ye moment dekh ke total shocked ho gaya! Lagta hai s",
     "Just watched Asmongold's reaction to GTA 6 breaking the internet and I",
     "Mujhe toh lagta hai yeh GTA6 ka map kuch aur hai! Kya aapke paas koi s",
     "Mujhe GTA 6 ka wait kar rha hai! Kya aapko bhi is game ka wait kar rha",
     "Reacting to the CRAZIEST GTA 6 glitches I've ever seen! What's the mos",
     "Just watched Braderz get a 6-star wanted level and escape in GTA 6. Wa",
-    "Just watched Phunix's insane GTA 6 clip! Can you really escape 5-star",
-    "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️"
+    "Just watched Phunix's insane GTA 6 clip! Can you really escape 5-star"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -102,13 +102,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Unknown Streamer",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-02T04:42:46.371959+00:00",
-      "reason": "boost_Unknown Streamer",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-02T07:12:30.793364+00:00",
       "reason": "ai_adapted_gen_1",
@@ -190,6 +185,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-03T00:42:51.945791+00:00",
+      "reason": "boost_Unknown Streamer",
+      "changed": {}
     }
   ]
 }
