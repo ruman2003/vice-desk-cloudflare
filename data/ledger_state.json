@@ -806,7 +806,7 @@
       "section_range": "*00:01:28-00:02:33",
       "viral_hook": "WHO DUMPED WHO IN GTA 6?",
       "priority": 64,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just watched the most EPIC dumping scene in #GTA6 and I'm still reeling from the shock! Lucia or Jason, who did you think was getting dumped? Share your thoughts in the comments below! #Gaming #GTA6",
         "title": "GTA 6 Jason vs Lucia DUMPING SCENE!",
@@ -816,26 +816,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "18144184906676324"
-      }
-    },
-    {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHICH LOVE WILL END IN TEARS?",
-      "priority": 64,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "OMG, just watched the ending scene of GTA 6 and I'm SHOOK! Who else thinks Jason made a huge mistake? DM me your thoughts and let's debate! #GTA6Theories #GamingReactions",
-        "title": "GTA 6 Ending Scene SHOCKER! #Shorts #GTA6",
-        "source_views": 243852,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T07:14:47.357364+00:00"
       }
     },
     {
@@ -1697,26 +1677,6 @@
       }
     },
     {
-      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
-      "stream_timestamp_offset": "00:05:52",
-      "section_range": "*00:05:52-00:06:57",
-      "viral_hook": "IS NIKO BELLIC IN GTA 6?!",
-      "priority": 84,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Gamers are losing it after the Niko Bellic reveal in GTA 6! Who else is hyped?! Share your thoughts in the comments below! DM me your reactions!",
-        "title": "GTA 6 Niko Bellic REACTION! #Shorts #GTA6",
-        "source_views": 1262303,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T07:14:47.355171+00:00"
-      }
-    },
-    {
       "headline": "HOW IS THIS GAME REAL!? | GTA VI First Hours",
       "creator": "YaBoyRoshi Gaming",
       "event_category": "LIVE_STREAM_REACTION",
@@ -2171,28 +2131,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 LEAKED! What's Next?",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Gamer reactions are the best! What do you think about the new GTA 6 look? Share your thoughts with me in the comments below! @RockstarGames, can you confirm or deny these leaks? #Gaming #GTA6Leak #GTA6Reveal",
-        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 1802368,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T07:13:20.631389+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -3258,7 +3196,7 @@
       "section_range": "*00:02:52-00:03:57",
       "viral_hook": "ISHOWSPEED GTA 6 ENDING LEAKED 🤯😱🔥",
       "priority": 88,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Speedy Boykins reacts to GTA 6's SHOCKING finale! 😱 IShowSpeed CRIES uncontrollably! 💔 Watch till the end for the CRAZY twist! 😲 #GTA6Leaked #GTA6Ending #GTA6Reveal #GTA6Gameplay #GTA6Story #GTA6Plot #GTA6Game #GTA6News #GTA6Update #GTA6Leaks",
         "title": "GTA 6's SAD ENDING 🤕 #Shorts #GTA6",
@@ -3268,26 +3206,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T10:42:51.823540+00:00",
         "media_id": "17892132381652982"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6's SAD ENDING 💔 (CRIES)",
-      "creator": "Unknown Streamer",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=Cz3AaDWQ_Fs",
-      "stream_timestamp_offset": "00:02:52",
-      "section_range": "*00:02:52-00:03:57",
-      "viral_hook": "GTA 6'S DARK SECRET EXPOSED",
-      "priority": 75,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched iShowSpeed's reaction to GTA 6's heartbreaking ending and I'm SHOOK! 'Why did they do this?!' - Share your thoughts in the comments below!",
-        "title": "iShowSpeed CRIES at GTA 6's ENDING #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T07:15:30.593279+00:00"
       }
     },
     {
