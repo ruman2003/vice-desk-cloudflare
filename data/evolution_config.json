@@ -66,17 +66,19 @@
     "Asmongold Clips": -1,
     "MythPlays": 2,
     "Trojan": 2,
-    "MoreSwagg": -1
+    "MoreSwagg": -1,
+    "Champs Network": 2,
+    "Techno Gamerz": -1
   },
   "winning_hooks": [
+    "Just witnessed the CRAZIEST bank heist in GTA 6 history! Jason and Luc",
     "Just watched the creator survive 6 stars in one go... but what's the s",
     "Just watched the worst ending in GTA 6... I'm speechless! Was it inten",
     "Bhai, yeh GTA6 ka ye moment dekh ke total shocked ho gaya! Lagta hai s",
     "Just watched Asmongold's reaction to GTA 6 breaking the internet and I",
     "Mujhe toh lagta hai yeh GTA6 ka map kuch aur hai! Kya aapke paas koi s",
     "Mujhe GTA 6 ka wait kar rha hai! Kya aapko bhi is game ka wait kar rha",
-    "Reacting to the CRAZIEST GTA 6 glitches I've ever seen! What's the mos",
-    "Just watched Braderz get a 6-star wanted level and escape in GTA 6. Wa"
+    "Reacting to the CRAZIEST GTA 6 glitches I've ever seen! What's the mos"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -104,13 +106,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "boost_Trojan",
+  "last_mutation_reason": "boost_Champs Network",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-02T09:12:32.571214+00:00",
-      "reason": "boost_Phunix",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-02T10:12:47.455636+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -191,6 +188,11 @@
     {
       "timestamp_utc": "2026-12-03T02:43:24.871912+00:00",
       "reason": "boost_Trojan",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-03T05:12:26.249662+00:00",
+      "reason": "boost_Champs Network",
       "changed": {}
     }
   ]

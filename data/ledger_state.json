@@ -1199,14 +1199,16 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "WHAT'S GOING ON IN GTA 6?!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "I'm low-key obsessed with the new characters in GTA 6 Who else is loving the new storyline? DM me your thoughts and let's get this conversation started! #GamingCommunity #GTA6Reactions",
         "title": "GTA 6 DAY 1 REACTION #Shorts #GTA6",
         "source_views": 107044,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T05:12:26.254686+00:00",
+        "media_id": "17926688031221325"
       }
     },
     {
@@ -1238,7 +1240,7 @@
       "section_range": "*00:02:00-00:03:05",
       "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
       "priority": 80,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new storyline? Share your thoughts in the comments below!",
         "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
@@ -1248,26 +1250,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18099749813446247"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6'S TRAILER TOO SHORT?",
-      "priority": 80,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "What do you think about the new GTA 6 trailer? Share your thoughts in the comments below! I'm still trying to process how short it is... Is Rockstar Games trolling us or is there more to come? Let's discuss in the DMs!",
-        "title": "GTA 6 Trailer LEAKED? #Shorts #GTA6",
-        "source_views": 4279802,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T04:44:58.894144+00:00"
       }
     },
     {
@@ -3044,7 +3026,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "MYTHPAT FIRST TIME IN GTA6 CITY 🤯😱🔥",
       "priority": 87,
-      "status": "PUBLISHED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Vice City ka andar jana, sabse pehle! Mythpat GTA 6 mein aaya hai! #GTA6 #GamingIndia #GTA6LIVE #MythpatGTA6 #GTA6India #GamingCommunity #GTA6Gameplay #GTA6Highlights #GTA6ViceCity #GamingLovers",
         "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
@@ -3054,29 +3036,8 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T17:12:56.730594+00:00",
         "media_id": "17944692276384888",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "KISI KO PATA HAI GTA 6 KA SECRET?",
-      "priority": 84,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Arre yeh hai kya? Vice City mein kya ho raha hai? Share apne theory DM mein ya comment kijiye! #GTA6Theories #MythpatGTA #GamingCommunity",
-        "title": "#GTA6 #Shorts",
-        "source_views": 19163723,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T04:43:27.951699+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
+        "_consecutive_failures": 1,
+        "_perm_failed": true
       }
     },
     {
@@ -3185,26 +3146,6 @@
       }
     },
     {
-      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
-      "creator": "Live Speedy and IShowSpeed",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "ISHOWSPEED'S GTA 6 REVEAL SHOCKER!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "OMG, just watched iShowSpeed play GTA 6 for the first time! What's his first impression? DM me your thoughts and let's discuss! #GTA6 #GamingReactions #iShowSpeed",
-        "title": "#GTA6 #Shorts",
-        "source_views": 1450629,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T04:43:27.757736+00:00"
-      }
-    },
-    {
       "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -3276,7 +3217,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -3286,26 +3227,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:42:29.526663+00:00",
         "media_id": "18113483255217304"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
-      "creator": "Speedy Boykins",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA VI REVEAL SHOCKER INSIDE!",
-      "priority": 75,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "I just watched the extended GTA VI look and I'm still reeling from what I saw. What do you guys think about the new setting? DM me your thoughts and let's get a debate going! #GTA6Reveal #GamingReaction #SpeedyBoykins",
-        "title": "GTA6 Extended Look REACTION #Shorts #GTA6",
-        "source_views": 469351,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T04:44:58.896083+00:00"
       }
     },
     {

@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 497.45,
+  "credits": 497.87,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-03T04:42:52.729206+00:00",
+  "last_checkpoint_utc": "2026-12-03T05:12:25.386532+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 13,
+    "total_views": 42,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17904455067609017",
-    "creator": "Trojan",
-    "topic": "Just watched the creator survive 6 stars in one go... but what's the s",
-    "timestamp": "2026-12-03T01:17:42+0000",
-    "views": 13,
-    "reach": 11,
+    "id": "18024459749948378",
+    "creator": "Champs Network",
+    "topic": "Just witnessed the CRAZIEST bank heist in GTA 6 history! Jason and Luc",
+    "timestamp": "2026-12-03T03:47:22+0000",
+    "views": 42,
+    "reach": 34,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 7.33,
-    "score": 11.65
+    "avg_watch_time_sec": 10.12,
+    "score": 17.28
   },
   "worst_reel_pattern": {
-    "id": "18145534609617527",
-    "creator": "Mythpat",
-    "topic": "Toh aapke paas abhi tak GTA 6 ka pata nahi hai? Dekhiye yeh video aur ",
-    "timestamp": "2026-12-02T23:47:07+0000",
+    "id": "17970076677212849",
+    "creator": "Unknown Streamer",
+    "topic": "Just watched iShowSpeed's epic GTA 6 fails and I'm DYING! Did he reall",
+    "timestamp": "2026-12-03T03:17:10+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-03T02:43:20.725206+00:00"
+  "last_insights_fetch_utc": "2026-12-03T05:12:21.916741+00:00"
 }
