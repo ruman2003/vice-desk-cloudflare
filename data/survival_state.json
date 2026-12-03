@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-03T10:42:49.967645+00:00",
+  "last_checkpoint_utc": "2026-12-03T11:42:46.656930+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 180,
-    "total_likes": 0,
+    "total_views": 269,
+    "total_likes": 5,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 165,
-    "likes": 0,
+    "views": 89,
+    "likes": 5,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18027692993706458",
-    "creator": "Typical Gamer",
-    "topic": "Just busted into a mega mansion and found the sickest rides. Which car",
-    "timestamp": "2026-12-03T08:28:39+0000",
-    "views": 143,
-    "reach": 56,
-    "likes": 0,
+    "id": "18123437372084719",
+    "creator": "LazarBeam",
+    "topic": "Just got my hands on the new GTA 6 car and I'm SHOOK. Is it too slow? ",
+    "timestamp": "2026-12-03T10:18:40+0000",
+    "views": 147,
+    "reach": 118,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 12.57,
-    "score": 26.01
+    "avg_watch_time_sec": 13.07,
+    "score": 32.95
   },
   "worst_reel_pattern": {
-    "id": "17998417863115532",
-    "creator": "LazarBeam",
-    "topic": "Bhai, my boat just started smoking the moment I hit the border and the",
-    "timestamp": "2026-12-03T06:21:54+0000",
+    "id": "18036743651884618",
+    "creator": "Speedy Boykins",
+    "topic": "Bruh, Niko Bellic just crashed iShowSpeed's GTA 6 live—what the hell i",
+    "timestamp": "2026-12-03T09:18:58+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-03T09:12:49.095114+00:00"
+  "last_insights_fetch_utc": "2026-12-03T11:42:43.440041+00:00"
 }

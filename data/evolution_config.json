@@ -20,7 +20,7 @@
     "Ducky Reloaded": -1,
     "Typical Gamer": 0,
     "T5G": 1,
-    "LazarBeam": -1,
+    "LazarBeam": 1,
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 2,
@@ -57,7 +57,7 @@
     "SayMePsyche": 2,
     "Asmongold Clips and Asmongold TV": 4,
     "MrJayPlays": 2,
-    "Camodo Gaming": -2,
+    "Camodo Gaming": -3,
     "Dan Allen Gaming": 2,
     "Ben-Gun": 2,
     "Braderz": 2,
@@ -73,14 +73,14 @@
     "AFGuidesHD": -2
   },
   "winning_hooks": [
+    "Just got my hands on the new GTA 6 car and I'm SHOOK. Is it too slow?",
     "Just busted into a mega mansion and found the sickest rides. Which car",
     "I'm low-key obsessed with the new characters in GTA 6 Who else is lovi",
     "Just witnessed the CRAZIEST bank heist in GTA 6 history! Jason and Luc",
     "Just watched the creator survive 6 stars in one go... but what's the s",
     "Just watched the worst ending in GTA 6... I'm speechless! Was it inten",
     "Bhai, yeh GTA6 ka ye moment dekh ke total shocked ho gaya! Lagta hai s",
-    "Just watched Asmongold's reaction to GTA 6 breaking the internet and I",
-    "Mujhe toh lagta hai yeh GTA6 ka map kuch aur hai! Kya aapke paas koi s"
+    "Just watched Asmongold's reaction to GTA 6 breaking the internet and I"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -108,13 +108,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "boost_Typical Gamer",
+  "last_mutation_reason": "boost_LazarBeam",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-02T16:12:36.210485+00:00",
-      "reason": "boost_Mythpat",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-02T16:52:23.927565+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -195,6 +190,11 @@
     {
       "timestamp_utc": "2026-12-03T09:12:55.856313+00:00",
       "reason": "boost_Typical Gamer",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-03T11:42:47.590561+00:00",
+      "reason": "boost_LazarBeam",
       "changed": {}
     }
   ]
