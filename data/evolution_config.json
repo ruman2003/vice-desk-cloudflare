@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 36,
-  "hook_style_preset": "neon_green",
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hot_take_debate",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 2,
     "IShowSpeed": 6,
@@ -94,7 +94,7 @@
   "learned_search_queries": [
     "IShowSpeed GTA 6 gameplay reaction",
     "Live Speedy GTA 6 gameplay reaction",
-    "Speedy Boykins GTA 6 gameplay reaction"
+    "Live Speedy and IShowSpeed GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#fortnite",
@@ -108,22 +108,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "boost_LazarBeam",
+  "last_mutation_reason": "rotate_hook_preset_and_tone",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-02T16:52:23.927565+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-02T18:12:38.951494+00:00",
       "reason": "boost_Mythpat",
@@ -196,6 +182,20 @@
       "timestamp_utc": "2026-12-03T11:42:47.590561+00:00",
       "reason": "boost_LazarBeam",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-03T12:42:48.271133+00:00",
+      "reason": "rotate_hook_preset_and_tone",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_green",
+          "to": "viral_gold"
+        },
+        "caption_tone": {
+          "from": "hot_take_debate",
+          "to": "hinglish_story_curiosity"
+        }
+      }
     }
   ]
 }

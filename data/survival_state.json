@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-03T11:42:46.656930+00:00",
+  "last_checkpoint_utc": "2026-12-03T12:42:47.304125+00:00",
   "last_metrics": {
     "followers": 4,
     "total_views": 269,
@@ -51,13 +51,13 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-03T05:42:50.991469+00:00",
+  "last_niche_analysis_utc": "2026-12-03T12:42:38.145420+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "I GOT THE PIRATE TOKEN!!! #fortnite #typicalgamer",
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "IT FINALLY HAPPENED!!! #fortnite #typicalgamer",
-      "My first look at GTA 6"
+      "What it looks like in the shop! #fortnite #typicalgamer"
     ],
     "ig_niche_hashtags": [
       "#fortnite",
@@ -69,9 +69,9 @@
     "yt_top_creators": [
       "IShowSpeed",
       "Live Speedy",
-      "Speedy Boykins"
+      "Live Speedy and IShowSpeed"
     ],
-    "yt_recommended_short_sec": 0,
+    "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-03T11:42:43.440041+00:00"
