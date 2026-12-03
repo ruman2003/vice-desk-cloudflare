@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 497.92,
+  "credits": 496.27,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-03T18:12:30.936603+00:00",
+  "last_checkpoint_utc": "2026-12-03T19:00:04.853358+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 147,
+    "total_views": 35,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18103174565082080",
-    "creator": "Hazardous",
-    "topic": "Just got my hands on GTA 6 and I'm blown away by the new driving mecha",
-    "timestamp": "2026-12-03T15:00:27+0000",
-    "views": 67,
-    "reach": 36,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "saves": 0,
-    "avg_watch_time_sec": 13.15,
-    "score": 23.08
-  },
-  "worst_reel_pattern": {
     "id": "17980356816173655",
     "creator": "Kinda Funny Games",
     "topic": "Just got back from our epic visit to Rockstar Games! We're still reeli",
     "timestamp": "2026-12-03T16:10:11+0000",
+    "views": 35,
+    "reach": 30,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "avg_watch_time_sec": 6.98,
+    "score": 12.22
+  },
+  "worst_reel_pattern": {
+    "id": "17910736779656227",
+    "creator": "Live Speedy and IShowSpeed",
+    "topic": "Just watched iShowSpeed's full GTA 6 playthrough! Thoughts on the new ",
+    "timestamp": "2026-12-03T16:20:00+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-03T12:42:38.145420+00:00",
+  "last_niche_analysis_utc": "2026-12-03T18:59:55.327941+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "I GOT THE PIRATE TOKEN!!! #fortnite #typicalgamer",
@@ -68,11 +68,15 @@
     ],
     "yt_top_creators": [
       "IShowSpeed",
+      "SpeedUniverse",
       "Live Speedy",
-      "Live Speedy and IShowSpeed"
+      "Skiff"
     ],
-    "yt_recommended_short_sec": 67,
-    "own_peak_hours_utc": []
+    "yt_recommended_short_sec": 0,
+    "own_peak_hours_utc": [
+      16,
+      18
+    ]
   },
-  "last_insights_fetch_utc": "2026-12-03T16:12:50.289337+00:00"
+  "last_insights_fetch_utc": "2026-12-03T18:59:55.327941+00:00"
 }

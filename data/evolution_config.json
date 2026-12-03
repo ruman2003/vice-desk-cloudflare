@@ -19,7 +19,7 @@
     "Dattrax Plays": 1,
     "Ducky Reloaded": -1,
     "Typical Gamer": 0,
-    "T5G": 1,
+    "T5G": 0,
     "LazarBeam": 3,
     "Unknown Streamer": 4,
     "Skiff": -1,
@@ -71,17 +71,17 @@
     "Techno Gamerz": -1,
     "ARUUU": 2,
     "AFGuidesHD": -2,
-    "Kinda Funny Games": -1
+    "Kinda Funny Games": 1
   },
   "winning_hooks": [
+    "Just got back from our epic visit to Rockstar Games! We're still reeli",
     "Just got my hands on GTA 6 and I'm blown away by the new driving mecha",
     "Just got my hands on the new GTA 6 car and I'm SHOOK. Is it too slow?",
     "Just busted into a mega mansion and found the sickest rides. Which car",
     "I'm low-key obsessed with the new characters in GTA 6 Who else is lovi",
     "Just witnessed the CRAZIEST bank heist in GTA 6 history! Jason and Luc",
     "Just watched the creator survive 6 stars in one go... but what's the s",
-    "Just watched the worst ending in GTA 6... I'm speechless! Was it inten",
-    "Bhai, yeh GTA6 ka ye moment dekh ke total shocked ho gaya! Lagta hai s"
+    "Just watched the worst ending in GTA 6... I'm speechless! Was it inten"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -94,8 +94,8 @@
   ],
   "learned_search_queries": [
     "IShowSpeed GTA 6 gameplay reaction",
-    "Live Speedy GTA 6 gameplay reaction",
-    "Live Speedy and IShowSpeed GTA 6 gameplay reaction"
+    "SpeedUniverse GTA 6 gameplay reaction",
+    "Live Speedy GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#fortnite",
@@ -105,17 +105,11 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    0,
-    23,
-    1
+    16,
+    18
   ],
-  "last_mutation_reason": "boost_Hazardous",
+  "last_mutation_reason": "boost_Kinda Funny Games",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-02T22:42:44.832329+00:00",
-      "reason": "boost_MythPlays",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-02T23:12:52.005480+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -196,6 +190,11 @@
     {
       "timestamp_utc": "2026-12-03T16:12:54.619385+00:00",
       "reason": "boost_Hazardous",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-03T19:00:05.802076+00:00",
+      "reason": "boost_Kinda Funny Games",
       "changed": {}
     }
   ]
