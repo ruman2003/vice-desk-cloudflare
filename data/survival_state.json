@@ -1,22 +1,22 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.6,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-03T22:42:33.515064+00:00",
+  "last_checkpoint_utc": "2026-12-03T23:51:49.007092+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 367,
-    "total_likes": 1,
+    "total_views": 162,
+    "total_likes": 2,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 332,
+    "views": 0,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17926754166261564",
-    "creator": "Zynxize",
-    "topic": "OMG, you won't believe what just happened in GTA 6! Share your thought",
-    "timestamp": "2026-12-03T19:53:23+0000",
-    "views": 164,
-    "reach": 94,
-    "likes": 1,
+    "id": "18132107923857532",
+    "creator": "LIVING VILLAINS",
+    "topic": "What's Jason hiding from Lucia? Share your theories in the comments! D",
+    "timestamp": "2026-12-03T20:45:58+0000",
+    "views": 139,
+    "reach": 118,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 16.46,
-    "score": 34.89
+    "avg_watch_time_sec": 11.38,
+    "score": 28.02
   },
   "worst_reel_pattern": {
-    "id": "18122978723070962",
-    "creator": "Flashback Edits",
-    "topic": "Dekhiye kaise Mythpat ka dil dukha gaya GTA live mein! Kya aap bhi iss",
-    "timestamp": "2026-12-03T19:17:46+0000",
+    "id": "17888605902529785",
+    "creator": "N3ON",
+    "topic": "The N3on drama is getting wild! Who do you think is in the right? Shar",
+    "timestamp": "2026-12-03T22:17:50+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -78,5 +78,5 @@
       18
     ]
   },
-  "last_insights_fetch_utc": "2026-12-03T21:12:46.182852+00:00"
+  "last_insights_fetch_utc": "2026-12-03T23:51:46.285642+00:00"
 }
