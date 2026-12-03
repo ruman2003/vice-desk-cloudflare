@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 497.87,
+  "credits": 496.88,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-03T06:44:04.743885+00:00",
+  "last_checkpoint_utc": "2026-12-03T07:12:34.478478+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 42,
+    "total_views": 15,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 29,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18024459749948378",
-    "creator": "Champs Network",
-    "topic": "Just witnessed the CRAZIEST bank heist in GTA 6 history! Jason and Luc",
-    "timestamp": "2026-12-03T03:47:22+0000",
-    "views": 42,
-    "reach": 34,
+    "id": "17926688031221325",
+    "creator": "ARUUU",
+    "topic": "I'm low-key obsessed with the new characters in GTA 6 Who else is lovi",
+    "timestamp": "2026-12-03T05:16:47+0000",
+    "views": 15,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 10.12,
-    "score": 17.28
+    "avg_watch_time_sec": 12.87,
+    "score": 20.05
   },
   "worst_reel_pattern": {
-    "id": "17970076677212849",
-    "creator": "Unknown Streamer",
-    "topic": "Just watched iShowSpeed's epic GTA 6 fails and I'm DYING! Did he reall",
-    "timestamp": "2026-12-03T03:17:10+0000",
+    "id": "17887195896588255",
+    "creator": "Techno Gamerz",
+    "topic": "TECHNO GAMERZ FIRST DAY IN VICE CITY 🚗🔥",
+    "timestamp": "2026-12-03T05:09:46+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-03T05:12:21.916741+00:00"
+  "last_insights_fetch_utc": "2026-12-03T07:12:30.862090+00:00"
 }

@@ -815,7 +815,7 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
-        "media_id": "18023512916953166"
+        "media_id": "18144184906676324"
       }
     },
     {
@@ -825,18 +825,17 @@
       "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
       "stream_timestamp_offset": "00:01:21",
       "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPS WHOM IN GTA 6?",
+      "viral_hook": "WHICH LOVE WILL END IN TEARS?",
       "priority": 64,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Just watched Jason DUMP Lucia in GTA 6! But wait, Lucia had the upper hand too! Who do you think deserves the win? Share your thoughts in the comments below! #GTA6 #GamingDebates #LuciaVsJason",
-        "title": "GTA 6 - Jason vs Lucia (Ending Scene) #Shorts #GTA6",
+        "caption": "OMG, just watched the ending scene of GTA 6 and I'm SHOOK! Who else thinks Jason made a huge mistake? DM me your thoughts and let's debate! #GTA6Theories #GamingReactions",
+        "title": "GTA 6 Ending Scene SHOCKER! #Shorts #GTA6",
         "source_views": 243852,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T06:47:48.107797+00:00",
-        "media_id": "18144184906676324"
+        "_processing_started_at": "2026-12-03T07:14:47.357364+00:00"
       }
     },
     {
@@ -1000,28 +999,6 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "age_gated"
-      }
-    },
-    {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 LEAK REVEALS SHOCKING TRUTH",
-      "priority": 75,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just watched the extended GTA 6 look and I'm MIND BLOWN! What do you guys think about the new features? Share your thoughts in the comments below and let's get a discussion going! #Gaming #GTA6 #Reaction",
-        "title": "GTA 6 Extended Look Live Reaction! #Shorts #GTA6",
-        "source_views": 553825,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T06:46:17.409421+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -1720,6 +1697,26 @@
       }
     },
     {
+      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
+      "creator": "Lobby Reactions",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
+      "stream_timestamp_offset": "00:05:52",
+      "section_range": "*00:05:52-00:06:57",
+      "viral_hook": "IS NIKO BELLIC IN GTA 6?!",
+      "priority": 84,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Gamers are losing it after the Niko Bellic reveal in GTA 6! Who else is hyped?! Share your thoughts in the comments below! DM me your reactions!",
+        "title": "GTA 6 Niko Bellic REACTION! #Shorts #GTA6",
+        "source_views": 1262303,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T07:14:47.355171+00:00"
+      }
+    },
+    {
       "headline": "HOW IS THIS GAME REAL!? | GTA VI First Hours",
       "creator": "YaBoyRoshi Gaming",
       "event_category": "LIVE_STREAM_REACTION",
@@ -2183,17 +2180,17 @@
       "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S NEW IN GTA 6?!",
+      "viral_hook": "GTA 6 LEAKED! What's Next?",
       "priority": 88,
       "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "Live Speedy's reaction to the GTA 6 extended look is EVERYTHING! What do you think about the new gameplay? Share your thoughts in the comments below or DM me! #GamingCommunity #GTA6Reveal",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 1802367,
+        "caption": "Gamer reactions are the best! What do you think about the new GTA 6 look? Share your thoughts with me in the comments below! @RockstarGames, can you confirm or deny these leaks? #Gaming #GTA6Leak #GTA6Reveal",
+        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
+        "source_views": 1802368,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T06:44:51.084737+00:00",
+        "_processing_started_at": "2026-12-03T07:13:20.631389+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -2634,6 +2631,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-28T00:12:35.290100+00:00",
         "media_id": "17925412107462045"
+      }
+    },
+    {
+      "headline": "Speed Reacts to GTA 6 Getting Delayed to November 19, 2026...",
+      "creator": "Unknown Streamer",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mCCsS3GqAys",
+      "stream_timestamp_offset": "00:00:49",
+      "section_range": "*00:00:49-00:01:54",
+      "viral_hook": "GTA 6 DELAYED AGAIN WHY",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just got word that GTA 6 has been delayed to November 19, 2026. I'm SHOOK. What do you guys think? Was this delay expected? DM me your thoughts and let's get the debate going! #GamingCommunity #GTA6Delay",
+        "title": "GTA 6 Delayed to Nov 19, 2026! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T07:15:30.871602+00:00",
+        "media_id": "18126221134946223"
       }
     },
     {
@@ -3253,6 +3271,26 @@
       }
     },
     {
+      "headline": "iShowSpeed Reacts To GTA 6's SAD ENDING 💔 (CRIES)",
+      "creator": "Unknown Streamer",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=Cz3AaDWQ_Fs",
+      "stream_timestamp_offset": "00:02:52",
+      "section_range": "*00:02:52-00:03:57",
+      "viral_hook": "GTA 6'S DARK SECRET EXPOSED",
+      "priority": 75,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed's reaction to GTA 6's heartbreaking ending and I'm SHOOK! 'Why did they do this?!' - Share your thoughts in the comments below!",
+        "title": "iShowSpeed CRIES at GTA 6's ENDING #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T07:15:30.593279+00:00"
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To Grand Theft Auto VI Trailer 2",
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -3292,26 +3330,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:42:29.526663+00:00",
         "media_id": "18113483255217304"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
-      "creator": "Speedy Boykins",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6 A DISASTER WAITING TO HAPPEN?",
-      "priority": 75,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the new GTA6 trailer and I'm SHOOK! What do you guys think about the new gameplay mechanics? Let me know in the comments below! Also, if you're as hyped as I am, send me a DM and we can discuss more!",
-        "title": "GTA6 Extended Look REACTS #Shorts #GTA6",
-        "source_views": 469376,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T06:47:47.922902+00:00"
       }
     },
     {
