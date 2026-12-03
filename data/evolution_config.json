@@ -25,7 +25,7 @@
     "Skiff": -1,
     "Live Insaan": 2,
     "Mythpat and MythPlays": 1,
-    "Zynxize": 4,
+    "Zynxize": 6,
     "Live Speedy": -6,
     "SpeedUniverse": -1,
     "Live Speedy and IShowSpeed": 2,
@@ -71,17 +71,18 @@
     "Techno Gamerz": -1,
     "ARUUU": 2,
     "AFGuidesHD": -2,
-    "Kinda Funny Games": 1
+    "Kinda Funny Games": 1,
+    "LIVING VILLAINS": -1
   },
   "winning_hooks": [
+    "OMG, you won't believe what just happened in GTA 6! Share your thought",
     "Just got back from our epic visit to Rockstar Games! We're still reeli",
     "Just got my hands on GTA 6 and I'm blown away by the new driving mecha",
     "Just got my hands on the new GTA 6 car and I'm SHOOK. Is it too slow?",
     "Just busted into a mega mansion and found the sickest rides. Which car",
     "I'm low-key obsessed with the new characters in GTA 6 Who else is lovi",
     "Just witnessed the CRAZIEST bank heist in GTA 6 history! Jason and Luc",
-    "Just watched the creator survive 6 stars in one go... but what's the s",
-    "Just watched the worst ending in GTA 6... I'm speechless! Was it inten"
+    "Just watched the creator survive 6 stars in one go... but what's the s"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -108,22 +109,8 @@
     16,
     18
   ],
-  "last_mutation_reason": "boost_Kinda Funny Games",
+  "last_mutation_reason": "boost_Zynxize",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-02T23:12:52.005480+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-03T00:42:51.945791+00:00",
       "reason": "boost_Unknown Streamer",
@@ -195,6 +182,11 @@
     {
       "timestamp_utc": "2026-12-03T19:00:05.802076+00:00",
       "reason": "boost_Kinda Funny Games",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-03T21:12:51.072820+00:00",
+      "reason": "boost_Zynxize",
       "changed": {}
     }
   ]
