@@ -60,29 +60,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T19:42:58.554137+00:00",
-        "media_id": "17958462018036723",
+        "media_id": "18021630563987750",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
-      "stream_timestamp_offset": "01:00:00",
-      "section_range": "*01:00:00-01:01:05",
-      "viral_hook": "IS THIS THE NEW LIBERTY CITY?",
-      "priority": 76,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just spent an hour exploring the streets of GTA 6 and I'm blown away! What do you guys think of the new city? Share your thoughts in the comments below! Let's get the debate started!",
-        "title": "GTA 6 FREE ROAM REACTION! #Shorts #GTA6",
-        "source_views": 2981947,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T20:14:15.611513+00:00",
-        "media_id": "18021630563987750"
       }
     },
     {
@@ -882,25 +861,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHOM IN GTA6?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Jason or Lucia? Who do you think made the right choice? Share your thoughts in the comments below! DM me if you think I'm wrong! #GTA6Community #GamingDebates",
-        "title": "GTA 6 Jason vs Lucia Ending Scene #Shorts #GTA6",
-        "source_views": 244781,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason and Lucia Hit Rock Bottom Scene",
       "creator": "Dan Allen Gaming",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1082,25 +1042,6 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "age_gated"
-      }
-    },
-    {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 SECRETS REVEALED LIVE?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "TimTheTatman's unfiltered reaction to the extended GTA 6 look! What do you think? Share your thoughts in the comments below and let's get a discussion going! #GTA6Reactions #GamingCommunity",
-        "title": "GTA 6 EXTENDED LOOK REACTION #Shorts #GTA6",
-        "source_views": 553834,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -1393,26 +1334,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18099749813446247"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 WORTH THE WAIT?!",
-      "priority": 80,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think? Is it worth the wait? Share your thoughts in the comments below! #GTA6 #Gaming #TrailerReactions",
-        "title": "GTA 6 Gameplay Trailer REACT!",
-        "source_views": 4282265,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T20:14:15.405615+00:00"
       }
     },
     {
@@ -2420,14 +2341,16 @@
       "section_range": "*00:00:46-00:01:51",
       "viral_hook": "JASON'S SECRET REVEALED TO LUCIA?",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "What's Jason hiding from Lucia? Share your theories in the comments! DM me if you think you know the truth! #GTA6Theories #GamingDebate #LivingVillains",
         "title": "GTA 6 Hidden Dialogue #Shorts #GTA6",
         "source_views": 269904,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T20:42:38.150944+00:00",
+        "media_id": "18132107923857532"
       }
     },
     {
@@ -3060,25 +2983,6 @@
         "_processing_started_at": "2026-11-30T23:44:41.410329+00:00",
         "media_id": "18048152444839239",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "GTA 6 Cruise Ship SECRET?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got to the cruise ship in GTA 6 and I'm SHOOK! Who else is loving this new map? Let me know in the comments below! Also, what do you think about the new activities? Share your thoughts with me on Twitter @TypicalGamer",
-        "title": "GTA 6 Cruise Ship Free Roam! #Shorts #GTA6",
-        "source_views": 1092329,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
