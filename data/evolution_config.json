@@ -37,7 +37,7 @@
     "MoreClipsForYou": -1,
     "Jameson_Gaming": 2,
     "N3ON": -1,
-    "Hazardous": 2,
+    "Hazardous": 4,
     "Asmongold TV": 1,
     "AS Gaming": -1,
     "RetroTrack™": 2,
@@ -70,17 +70,18 @@
     "Champs Network": 2,
     "Techno Gamerz": -1,
     "ARUUU": 2,
-    "AFGuidesHD": -2
+    "AFGuidesHD": -2,
+    "Kinda Funny Games": -1
   },
   "winning_hooks": [
+    "Just got my hands on GTA 6 and I'm blown away by the new driving mecha",
     "Just got my hands on the new GTA 6 car and I'm SHOOK. Is it too slow?",
     "Just busted into a mega mansion and found the sickest rides. Which car",
     "I'm low-key obsessed with the new characters in GTA 6 Who else is lovi",
     "Just witnessed the CRAZIEST bank heist in GTA 6 history! Jason and Luc",
     "Just watched the creator survive 6 stars in one go... but what's the s",
     "Just watched the worst ending in GTA 6... I'm speechless! Was it inten",
-    "Bhai, yeh GTA6 ka ye moment dekh ke total shocked ho gaya! Lagta hai s",
-    "Just watched Asmongold's reaction to GTA 6 breaking the internet and I"
+    "Bhai, yeh GTA6 ka ye moment dekh ke total shocked ho gaya! Lagta hai s"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -108,13 +109,8 @@
     23,
     1
   ],
-  "last_mutation_reason": "boost_LazarBeam",
+  "last_mutation_reason": "boost_Hazardous",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-02T20:13:17.028383+00:00",
-      "reason": "boost_Asmongold Clips and Asmongold TV",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-02T22:42:44.832329+00:00",
       "reason": "boost_MythPlays",
@@ -195,6 +191,11 @@
     {
       "timestamp_utc": "2026-12-03T13:43:02.072612+00:00",
       "reason": "boost_LazarBeam",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-03T16:12:54.619385+00:00",
+      "reason": "boost_Hazardous",
       "changed": {}
     }
   ]

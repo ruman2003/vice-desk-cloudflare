@@ -1,22 +1,22 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 497.92,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-03T15:12:58.075173+00:00",
+  "last_checkpoint_utc": "2026-12-03T16:12:53.779337+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 296,
-    "total_likes": 3,
+    "total_views": 147,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 27,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18123437372084719",
-    "creator": "LazarBeam",
-    "topic": "Just got my hands on the new GTA 6 car and I'm SHOOK. Is it too slow? ",
-    "timestamp": "2026-12-03T10:18:40+0000",
-    "views": 147,
-    "reach": 119,
-    "likes": 3,
+    "id": "18103174565082080",
+    "creator": "Hazardous",
+    "topic": "Just got my hands on GTA 6 and I'm blown away by the new driving mecha",
+    "timestamp": "2026-12-03T15:00:27+0000",
+    "views": 67,
+    "reach": 36,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 13.35,
-    "score": 33.38
+    "avg_watch_time_sec": 13.15,
+    "score": 23.08
   },
   "worst_reel_pattern": {
-    "id": "18101739635422943",
-    "creator": "Camodo Gaming",
-    "topic": "Just got done playing the new GTA 6 and I'm SHOOK! The police wanted s",
-    "timestamp": "2026-12-03T11:31:01+0000",
+    "id": "17980356816173655",
+    "creator": "Kinda Funny Games",
+    "topic": "Just got back from our epic visit to Rockstar Games! We're still reeli",
+    "timestamp": "2026-12-03T16:10:11+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-03T13:42:57.640181+00:00"
+  "last_insights_fetch_utc": "2026-12-03T16:12:50.289337+00:00"
 }
