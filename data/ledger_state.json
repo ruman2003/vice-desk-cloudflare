@@ -3099,14 +3099,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 Leaks Exposed By Streamers?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "I'm still trying to process how some streamers just LEAKED GTA 6... What's next? Share your thoughts in the comments below!",
         "title": "Tray Reacts To GTA6 #Shorts #GTA6",
         "source_views": 72353,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-03T14:12:34.481853+00:00",
+        "media_id": "18138458407735711"
       }
     },
     {
