@@ -27,7 +27,7 @@
     "Mythpat and MythPlays": 1,
     "Zynxize": 6,
     "Live Speedy": -8,
-    "SpeedUniverse": -1,
+    "SpeedUniverse": -2,
     "Live Speedy and IShowSpeed": 2,
     "NextGenPlayz": -2,
     "Shirrako": 2,
@@ -73,17 +73,18 @@
     "AFGuidesHD": -2,
     "Kinda Funny Games": 1,
     "LIVING VILLAINS": 1,
-    "best cliper": 2
+    "best cliper": 2,
+    "Apex Films": 2
   },
   "winning_hooks": [
+    "Yo, tried to romance Mandy in GTA 6 and the sink spat out something st",
     "Just played the new GTA 6 stealth mission and I'm SHOOK! Is this too h",
     "What's Jason hiding from Lucia? Share your theories in the comments! D",
     "OMG, you won't believe what just happened in GTA 6! Share your thought",
     "Just got back from our epic visit to Rockstar Games! We're still reeli",
     "Just got my hands on GTA 6 and I'm blown away by the new driving mecha",
     "Just got my hands on the new GTA 6 car and I'm SHOOK. Is it too slow?",
-    "Just busted into a mega mansion and found the sickest rides. Which car",
-    "I'm low-key obsessed with the new characters in GTA 6 Who else is lovi"
+    "Just busted into a mega mansion and found the sickest rides. Which car"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -110,22 +111,8 @@
     16,
     18
   ],
-  "last_mutation_reason": "boost_best cliper",
+  "last_mutation_reason": "boost_Apex Films",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-03T05:42:57.423707+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-03T07:12:35.470905+00:00",
       "reason": "boost_ARUUU",
@@ -197,6 +184,11 @@
     {
       "timestamp_utc": "2026-12-04T02:42:50.103446+00:00",
       "reason": "boost_best cliper",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-04T05:12:51.805362+00:00",
+      "reason": "boost_Apex Films",
       "changed": {}
     }
   ]
