@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 498.6,
+  "credits": 496.51,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-04T01:42:42.873200+00:00",
+  "last_checkpoint_utc": "2026-12-04T02:42:49.366511+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 162,
-    "total_likes": 2,
+    "total_views": 91,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -17,31 +17,31 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 1,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18132107923857532",
-    "creator": "LIVING VILLAINS",
-    "topic": "What's Jason hiding from Lucia? Share your theories in the comments! D",
-    "timestamp": "2026-12-03T20:45:58+0000",
-    "views": 139,
-    "reach": 118,
-    "likes": 2,
+    "id": "18362530228171770",
+    "creator": "best cliper",
+    "topic": "Just played the new GTA 6 stealth mission and I'm SHOOK! Is this too h",
+    "timestamp": "2026-12-04T00:47:09+0000",
+    "views": 55,
+    "reach": 52,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 11.38,
-    "score": 28.02
+    "avg_watch_time_sec": 8.61,
+    "score": 15.66
   },
   "worst_reel_pattern": {
-    "id": "17888605902529785",
-    "creator": "N3ON",
-    "topic": "The N3on drama is getting wild! Who do you think is in the right? Shar",
-    "timestamp": "2026-12-03T22:17:50+0000",
+    "id": "18139111099638902",
+    "creator": "L321",
+    "topic": "Bruh, that GTA 6 cop rolled up faster than my pizza delivery! 😂 How le",
+    "timestamp": "2026-12-04T02:26:40+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-03T23:51:46.285642+00:00"
+  "last_insights_fetch_utc": "2026-12-04T02:42:43.480937+00:00"
 }

@@ -26,7 +26,7 @@
     "Live Insaan": 2,
     "Mythpat and MythPlays": 1,
     "Zynxize": 6,
-    "Live Speedy": -7,
+    "Live Speedy": -8,
     "SpeedUniverse": -1,
     "Live Speedy and IShowSpeed": 2,
     "NextGenPlayz": -2,
@@ -72,17 +72,18 @@
     "ARUUU": 2,
     "AFGuidesHD": -2,
     "Kinda Funny Games": 1,
-    "LIVING VILLAINS": 1
+    "LIVING VILLAINS": 1,
+    "best cliper": 2
   },
   "winning_hooks": [
+    "Just played the new GTA 6 stealth mission and I'm SHOOK! Is this too h",
     "What's Jason hiding from Lucia? Share your theories in the comments! D",
     "OMG, you won't believe what just happened in GTA 6! Share your thought",
     "Just got back from our epic visit to Rockstar Games! We're still reeli",
     "Just got my hands on GTA 6 and I'm blown away by the new driving mecha",
     "Just got my hands on the new GTA 6 car and I'm SHOOK. Is it too slow?",
     "Just busted into a mega mansion and found the sickest rides. Which car",
-    "I'm low-key obsessed with the new characters in GTA 6 Who else is lovi",
-    "Just witnessed the CRAZIEST bank heist in GTA 6 history! Jason and Luc"
+    "I'm low-key obsessed with the new characters in GTA 6 Who else is lovi"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -109,13 +110,8 @@
     16,
     18
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_best cliper",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-03T05:12:26.249662+00:00",
-      "reason": "boost_Champs Network",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-03T05:42:57.423707+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -197,6 +193,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-04T02:42:50.103446+00:00",
+      "reason": "boost_best cliper",
+      "changed": {}
     }
   ]
 }
