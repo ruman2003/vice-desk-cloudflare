@@ -1234,25 +1234,6 @@
       }
     },
     {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 WORTH THE WAIT?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got a glimpse of GTA 6 and I'm SHOOK! What do you guys think? Should Rockstar Games have released this earlier? Share your thoughts and let's get the debate going in the comments! #GTA6 #Gaming #TimTheTatman",
-        "title": "#GTA6 #Shorts",
-        "source_views": 553840,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Ending – Jason and Lucia Have a Baby! Emotional Final Scene (PS5)",
       "creator": "WarFuel Gaming",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1542,25 +1523,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18178852441456642"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 Gameplay REVEAL SHOCKER!",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm still reeling from the plot twist! What do you guys think about the new storyline? Share your thoughts in the comments below!",
-        "title": "#GTA6 #Shorts Gameplay Leaked?",
-        "source_views": 4285582,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -2268,14 +2230,16 @@
       "section_range": "*00:05:18-00:06:23",
       "viral_hook": "WHAT'S ON THESE SECRET ISLANDS?!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just spent 10 hours exploring every remote island in GTA 6 and I'm SHOOK! What's the craziest thing you've found on these islands? Share your theories in the comments below! #GTA6Secrets #GamingCommunity",
         "title": "GTA 6 Remote Island Exploration #Shorts #GTA6",
         "source_views": 727543,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T22:42:39.998888+00:00",
+        "media_id": "18119716223029923"
       }
     },
     {
@@ -2629,28 +2593,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S IN THE GTA 6 LEAK?",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just dropped! Live Speedy's reaction to the GTA 6 extended look! What do you think of the new gameplay? DM me your thoughts! #GTA6 #GamingReactions #IShowSpeed",
-        "title": "ISHO SPEED REACTS TO GTA 6",
-        "source_views": 1802579,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-04T22:14:35.209291+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -4043,25 +3985,6 @@
         "_processing_started_at": "2026-11-27T03:42:26.618479+00:00",
         "media_id": "18148482811580894",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "we need to talk about animals in GTA 6",
-      "creator": "Maya",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=Is0geNyXdRc",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "ARE ANIMALS COMING TO GTA 6?",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just heard about potential animal friends in GTA 6... What do you guys think? DM me your theories! #GTA6Rumors #GamingDebates",
-        "title": "GTA 6 Animal Rumors #Shorts #GTA6",
-        "source_views": 2522514,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
