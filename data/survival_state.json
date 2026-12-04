@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 499.01,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-04T19:42:35.624371+00:00",
+  "last_checkpoint_utc": "2026-12-04T20:12:45.801345+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 23,
-    "total_likes": 0,
+    "total_views": 98,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 23,
-    "likes": 0,
+    "views": 75,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18233101897334038",
-    "creator": "Asmongold Clips and Asmongold TV",
-    "topic": "Yo fam, just peeped the leak and the PS5 is choking at 30FPS. 🤯 Who el",
-    "timestamp": "2026-12-04T16:18:15+0000",
-    "views": 9,
-    "reach": 3,
-    "likes": 0,
+    "id": "17920824570264472",
+    "creator": "toaster",
+    "topic": "OMG, you guys! I just infiltrated the military base in GTA 6 and what ",
+    "timestamp": "2026-12-04T19:17:39+0000",
+    "views": 98,
+    "reach": 28,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 29.61,
-    "score": 44.87
+    "avg_watch_time_sec": 15.66,
+    "score": 30.39
   },
   "worst_reel_pattern": {
-    "id": "18031820933860893",
-    "creator": "Asmongold Clips",
-    "topic": "Just watched Asmongold's stream and I'm SHOOK! What do you guys think ",
-    "timestamp": "2026-12-04T15:49:18+0000",
+    "id": "18138910499493577",
+    "creator": "Techno Gamerz",
+    "topic": "TECHNO GAMERZ KA YE REACTION MISS MAT KARO! 😱🔥",
+    "timestamp": "2026-12-04T19:36:45+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,13 +51,13 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-04T14:12:33.274699+00:00",
+  "last_niche_analysis_utc": "2026-12-04T20:12:37.484646+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
-      "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "Never give up #fortnite #typicalgamer",
+      "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "What it looks like in the shop! #fortnite #typicalgamer",
-      "I love you all! #fortnite #typicalgamer"
+      "My first look at GTA 6"
     ],
     "ig_niche_hashtags": [
       "#fortnite",
@@ -69,12 +69,12 @@
     "yt_top_creators": [
       "IShowSpeed",
       "Speedy Boykins",
-      "Asmongold Clips and Asmongold TV  ",
-      "Jameson_Gaming",
-      "SpeedUniverse"
+      "Unknown"
     ],
-    "yt_recommended_short_sec": 61,
-    "own_peak_hours_utc": []
+    "yt_recommended_short_sec": 0,
+    "own_peak_hours_utc": [
+      19
+    ]
   },
-  "last_insights_fetch_utc": "2026-12-04T17:43:42.090575+00:00"
+  "last_insights_fetch_utc": "2026-12-04T20:12:37.484646+00:00"
 }

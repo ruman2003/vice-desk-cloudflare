@@ -17,7 +17,7 @@
     "RakaZone Gaming": -1,
     "TGG": 14,
     "Dattrax Plays": 1,
-    "Ducky Reloaded": -1,
+    "Ducky Reloaded": -2,
     "Typical Gamer": 0,
     "T5G": 0,
     "LazarBeam": 3,
@@ -77,17 +77,18 @@
     "Apex Films": 2,
     "Mike The Goon": 2,
     "KreekCraft": -1,
-    "TheRadBrad": -1
+    "TheRadBrad": -1,
+    "toaster": 2
   },
   "winning_hooks": [
+    "OMG, you guys! I just infiltrated the military base in GTA 6 and what",
     "Yo fam, just peeped the leak and the PS5 is choking at 30FPS. 🤯 Who el",
     "iShowSpeed is back with his reactions! What do you think about GTA 6's",
     "Mind blown! What do you guys think about the new GTA 6 trailer? Share",
     "Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho",
     "Yo, tried to romance Mandy in GTA 6 and the sink spat out something st",
     "Just played the new GTA 6 stealth mission and I'm SHOOK! Is this too h",
-    "What's Jason hiding from Lucia? Share your theories in the comments! D",
-    "OMG, you won't believe what just happened in GTA 6! Share your thought"
+    "What's Jason hiding from Lucia? Share your theories in the comments! D"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -101,7 +102,7 @@
   "learned_search_queries": [
     "IShowSpeed GTA 6 gameplay reaction",
     "Speedy Boykins GTA 6 gameplay reaction",
-    "Asmongold Clips and Asmongold TV   GTA 6 gameplay reaction"
+    "Unknown GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#fortnite",
@@ -111,16 +112,10 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    6,
-    7
+    19
   ],
-  "last_mutation_reason": "boost_Asmongold Clips and Asmongold TV",
+  "last_mutation_reason": "boost_toaster",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-03T16:12:54.619385+00:00",
-      "reason": "boost_Hazardous",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-03T19:00:05.802076+00:00",
       "reason": "boost_Kinda Funny Games",
@@ -202,6 +197,11 @@
     {
       "timestamp_utc": "2026-12-04T17:43:47.688019+00:00",
       "reason": "boost_Asmongold Clips and Asmongold TV",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-04T20:12:46.820430+00:00",
+      "reason": "boost_toaster",
       "changed": {}
     }
   ]

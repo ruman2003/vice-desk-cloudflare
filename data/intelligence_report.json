@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T14:12:39.558166+00:00",
+  "generated_at_utc": "2026-12-04T20:12:46.822815+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -15,22 +15,137 @@
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": false,
+    "available": true,
     "account": {
-      "followers_count": 0,
-      "reach_day": 5376,
-      "profile_views_day": 12,
-      "accounts_engaged_day": 69,
-      "total_interactions_day": 63,
-      "peak_active_hours_utc": []
+      "followers_count": 4,
+      "reach_day": 5748,
+      "profile_views_day": 15,
+      "accounts_engaged_day": 75,
+      "total_interactions_day": 71,
+      "peak_active_hours_utc": [
+        19
+      ]
     },
     "avg_share_rate_pct": 0.0,
-    "avg_like_rate_pct": 0.0,
+    "avg_like_rate_pct": 0.2,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {},
-    "top_reel": null,
-    "worst_reel": null,
-    "reel_breakdowns": []
+    "creator_scores": {
+      "Ducky Reloaded": 0.0,
+      "NextGenPlayz": 0.0,
+      "TGG": 0.0,
+      "Techno Gamerz": 0.0,
+      "toaster": 30.39
+    },
+    "top_reel": {
+      "id": "17920824570264472",
+      "creator": "toaster",
+      "topic": "OMG, you guys! I just infiltrated the military base in GTA 6 and what ",
+      "timestamp": "2026-12-04T19:17:39+0000",
+      "views": 98,
+      "reach": 28,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 15.66,
+      "score": 30.39
+    },
+    "worst_reel": {
+      "id": "18138910499493577",
+      "creator": "Techno Gamerz",
+      "topic": "TECHNO GAMERZ KA YE REACTION MISS MAT KARO! 😱🔥",
+      "timestamp": "2026-12-04T19:36:45+0000",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 0.0,
+      "score": 0.0
+    },
+    "reel_breakdowns": [
+      {
+        "id": "17920824570264472",
+        "creator": "toaster",
+        "topic": "OMG, you guys! I just infiltrated the military base in GTA 6 and what ",
+        "views": 98,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 15.66,
+        "score": 30.39,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 1.02,
+        "views_per_follower": 24.5
+      },
+      {
+        "id": "18146056513609457",
+        "creator": "Ducky Reloaded",
+        "topic": "ROCKSTAR ACTUALLY PUT THIS IN VICE CITY?! 🤯",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "18098283131174595",
+        "creator": "NextGenPlayz",
+        "topic": "Just stole a fighter jet from the military base in GTA 6 and now I'm g",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "17907315198607815",
+        "creator": "TGG",
+        "topic": "TGG WAS NOT EXPECTING THIS IN GTA 6! 😱",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "18138910499493577",
+        "creator": "Techno Gamerz",
+        "topic": "TECHNO GAMERZ KA YE REACTION MISS MAT KARO! 😱🔥",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      }
+    ]
   },
   "niche_instagram": {
     "available": true,
@@ -42,11 +157,11 @@
     ],
     "niche_posts_analyzed": 10,
     "top_hooks": [
-      "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "Never give up #fortnite #typicalgamer",
+      "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "What it looks like in the shop! #fortnite #typicalgamer",
-      "I love you all! #fortnite #typicalgamer",
-      "My first look at GTA 6"
+      "My first look at GTA 6",
+      "And how it looks when you find it sypherpk #fortnite #typicalgamer"
     ],
     "top_hashtags": [
       "#fortnite",
@@ -61,14 +176,27 @@
       "save": 1,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 54.12,
+    "avg_engagement_per_1k_followers": 52.48,
     "top_examples": [
+      {
+        "handle": "typicalgamer",
+        "media_product_type": "REELS",
+        "likes": 136342,
+        "comments": 808,
+        "eng_per_1k": 134.55,
+        "lead": "Never give up #fortnite #typicalgamer",
+        "hashtags": [
+          "#fortnite",
+          "#typicalgamer"
+        ],
+        "permalink": "https://www.instagram.com/reel/DgfzalYOn07/"
+      },
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431984,
+        "likes": 431999,
         "comments": 1416,
-        "eng_per_1k": 129.57,
+        "eng_per_1k": 129.58,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -79,22 +207,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 123714,
-        "comments": 745,
-        "eng_per_1k": 122.19,
-        "lead": "Never give up #fortnite #typicalgamer",
-        "hashtags": [
-          "#fortnite",
-          "#typicalgamer"
-        ],
-        "permalink": "https://www.instagram.com/reel/DgfzalYOn07/"
-      },
-      {
-        "handle": "typicalgamer",
-        "media_product_type": "REELS",
-        "likes": 101871,
-        "comments": 556,
-        "eng_per_1k": 100.44,
+        "likes": 102346,
+        "comments": 558,
+        "eng_per_1k": 100.85,
         "lead": "What it looks like in the shop! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -103,27 +218,27 @@
         "permalink": "https://www.instagram.com/reel/DgePya9u4ND/"
       },
       {
+        "handle": "ishowspeed",
+        "media_product_type": "REELS",
+        "likes": 2370068,
+        "comments": 10036,
+        "eng_per_1k": 49.62,
+        "lead": "My first look at GTA 6",
+        "hashtags": [],
+        "permalink": "https://www.instagram.com/reel/Df5Fpjru2TW/"
+      },
+      {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 53162,
-        "comments": 811,
-        "eng_per_1k": 53.93,
-        "lead": "I love you all! #fortnite #typicalgamer",
+        "likes": 29333,
+        "comments": 194,
+        "eng_per_1k": 29.0,
+        "lead": "And how it looks when you find it sypherpk #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
           "#typicalgamer"
         ],
-        "permalink": "https://www.instagram.com/reel/DgePXAfO2QF/"
-      },
-      {
-        "handle": "ishowspeed",
-        "media_product_type": "REELS",
-        "likes": 2369889,
-        "comments": 10034,
-        "eng_per_1k": 49.61,
-        "lead": "My first look at GTA 6",
-        "hashtags": [],
-        "permalink": "https://www.instagram.com/reel/Df5Fpjru2TW/"
+        "permalink": "https://www.instagram.com/reel/DggLiIbSO4a/"
       }
     ]
   },
@@ -132,82 +247,80 @@
     "own_channel": {
       "available": false
     },
-    "videos_analyzed": 9,
-    "recommended_short_duration_sec": 61,
+    "videos_analyzed": 6,
+    "recommended_short_duration_sec": 0,
     "top_niche_creators": [
       "IShowSpeed",
       "Speedy Boykins",
-      "Asmongold Clips and Asmongold TV  ",
-      "Jameson_Gaming",
-      "SpeedUniverse"
+      "Unknown"
     ],
     "top_niche_titles": [
-      "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
-      "GTA 6 is exposing ALL of them..",
-      "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "🔴EXPLORING VICE CITY - GTA 6 STREAM (EASTER EGGS)",
+      "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
       "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
-      "iShowSpeed Finds His LOOKALIKE In GTA 6 🤯"
+      "iShowSpeed Reacts To GTA 6 Getting Delayed..",
+      "IShowSpeed Reacts To The GTA 6 Extended Look.."
     ],
     "top_videos": [
       {
-        "id": "qSyo5d-dVzA",
-        "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
+        "id": "izXcd-bU72k",
+        "title": "🔴EXPLORING VICE CITY - GTA 6 STREAM (EASTER EGGS)",
         "uploader": "IShowSpeed",
-        "views": 72211213,
+        "views": 10962561,
         "likes": 0,
-        "duration": 85542,
+        "duration": 20702,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=qSyo5d-dVzA"
+        "url": "https://www.youtube.com/watch?v=izXcd-bU72k"
       },
       {
-        "id": "rR-VFGuL_GA",
-        "title": "GTA 6 is exposing ALL of them..",
-        "uploader": "Asmongold Clips and Asmongold TV  ",
-        "views": 2914040,
+        "id": "miGclAow9KI",
+        "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
+        "uploader": "IShowSpeed",
+        "views": 4467282,
         "likes": 0,
-        "duration": 217,
+        "duration": 3374,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=rR-VFGuL_GA"
-      },
-      {
-        "id": "WRmFAdM9Y7o",
-        "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-        "uploader": "Jameson_Gaming",
-        "views": 2428913,
-        "likes": 0,
-        "duration": 510,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
+        "url": "https://www.youtube.com/watch?v=miGclAow9KI"
       },
       {
         "id": "u4sqswaGNrY",
         "title": "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
         "uploader": "Speedy Boykins",
-        "views": 1464636,
+        "views": 1472172,
         "likes": 0,
         "duration": 113,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=u4sqswaGNrY"
       },
       {
-        "id": "tiBb0GZ6aQQ",
-        "title": "iShowSpeed Finds His LOOKALIKE In GTA 6 🤯",
+        "id": "yX5W309C71I",
+        "title": "iShowSpeed Reacts To GTA 6 Getting Delayed..",
         "uploader": "Speedy Boykins",
-        "views": 1250077,
+        "views": 573448,
         "likes": 0,
-        "duration": 45,
+        "duration": 171,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=tiBb0GZ6aQQ"
+        "url": "https://www.youtube.com/watch?v=yX5W309C71I"
       },
       {
-        "id": "MRlz84PjaAc",
-        "title": "iShowSpeed BREAKS HIS SETUP While Playing GTA 6 💀 (CRASHES OUT)",
-        "uploader": "Speedy Boykins",
-        "views": 233903,
+        "id": "-Ty0HRzrY4k",
+        "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+        "uploader": "Unknown",
+        "views": 0,
         "likes": 0,
-        "duration": 77,
+        "duration": 1592,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=MRlz84PjaAc"
+        "url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k"
+      },
+      {
+        "id": "qSyo5d-dVzA",
+        "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
+        "uploader": "Unknown",
+        "views": 0,
+        "likes": 0,
+        "duration": 85542,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=qSyo5d-dVzA"
       }
     ]
   },
@@ -218,13 +331,19 @@
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "yt_niche_pacing->48s",
+    "last_mutation_reason": "boost_toaster",
     "applied_mutations": {
-      "clip_duration_target_sec": 48,
+      "winning_hooks": [
+        "OMG, you guys! I just infiltrated the military base in GTA 6 and what "
+      ],
+      "creator_boosts_delta": {
+        "toaster": 2,
+        "Ducky Reloaded": -1
+      },
       "learned_search_queries": [
         "IShowSpeed GTA 6 gameplay reaction",
         "Speedy Boykins GTA 6 gameplay reaction",
-        "Asmongold Clips and Asmongold TV   GTA 6 gameplay reaction"
+        "Unknown GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#fortnite",
@@ -232,12 +351,15 @@
         "#gta6",
         "#gta5",
         "#carryminati"
+      ],
+      "preferred_posting_hours_utc": [
+        19
       ]
     },
     "suggested_search_queries": [
       "IShowSpeed GTA 6 gameplay reaction",
       "Speedy Boykins GTA 6 gameplay reaction",
-      "Asmongold Clips and Asmongold TV   GTA 6 gameplay reaction"
+      "Unknown GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#typicalgamer",
@@ -246,7 +368,8 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (10 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 54.12 eng/1k followers; top tags=#fortnite, #typicalgamer, #gta6, #gta5.",
-    "YouTube Niche Benchmark (9 GTA 6 videos): top creators=IShowSpeed, Speedy Boykins, Asmongold Clips and Asmongold TV  , avg short length=61s."
+    "Best Own Reel: 'OMG, you guys! I just infiltrated the military base in GTA 6 and what ' (98 views, 1 likes, 0 shares, avg_watch=15.66s).",
+    "Niche IG Benchmark (10 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 52.48 eng/1k followers; top tags=#fortnite, #typicalgamer, #gta6, #gta5.",
+    "YouTube Niche Benchmark (6 GTA 6 videos): top creators=IShowSpeed, Speedy Boykins, Unknown, avg short length=48s."
   ]
 }
