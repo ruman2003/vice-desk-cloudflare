@@ -973,15 +973,17 @@
       "stream_timestamp_offset": "00:02:46",
       "section_range": "*00:02:46-00:03:51",
       "viral_hook": "IS JASON FINALLY HAPPY?",
-      "priority": 78,
-      "status": "SCHEDULED",
+      "priority": 80,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just witnessed the most insane ending in GTA 6! I'm SHOOK! What do you think about this new ending? Share your thoughts in the comments below! #GTA6 #GamingCommunity #GTA6Theories",
         "title": "GTA 6 - Jason's BEST Ending EVER! #Shorts #GTA6",
         "source_views": 1156092,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T17:12:32.589335+00:00",
+        "media_id": "18321387256303027"
       }
     },
     {
