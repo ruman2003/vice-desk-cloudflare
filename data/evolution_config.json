@@ -55,7 +55,7 @@
     "CashNastyReacts": 2,
     "Toxicity GameooYT": 2,
     "SayMePsyche": 2,
-    "Asmongold Clips and Asmongold TV": 4,
+    "Asmongold Clips and Asmongold TV": 6,
     "MrJayPlays": 2,
     "Camodo Gaming": -4,
     "Dan Allen Gaming": 2,
@@ -76,17 +76,18 @@
     "best cliper": 2,
     "Apex Films": 2,
     "Mike The Goon": 2,
-    "KreekCraft": -1
+    "KreekCraft": -1,
+    "TheRadBrad": -1
   },
   "winning_hooks": [
+    "Yo fam, just peeped the leak and the PS5 is choking at 30FPS. 🤯 Who el",
     "iShowSpeed is back with his reactions! What do you think about GTA 6's",
     "Mind blown! What do you guys think about the new GTA 6 trailer? Share",
     "Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho",
     "Yo, tried to romance Mandy in GTA 6 and the sink spat out something st",
     "Just played the new GTA 6 stealth mission and I'm SHOOK! Is this too h",
     "What's Jason hiding from Lucia? Share your theories in the comments! D",
-    "OMG, you won't believe what just happened in GTA 6! Share your thought",
-    "Just got back from our epic visit to Rockstar Games! We're still reeli"
+    "OMG, you won't believe what just happened in GTA 6! Share your thought"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -113,13 +114,8 @@
     6,
     7
   ],
-  "last_mutation_reason": "yt_niche_pacing->48s",
+  "last_mutation_reason": "boost_Asmongold Clips and Asmongold TV",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-03T13:43:02.072612+00:00",
-      "reason": "boost_LazarBeam",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-03T16:12:54.619385+00:00",
       "reason": "boost_Hazardous",
@@ -202,6 +198,11 @@
           "to": 48
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-04T17:43:47.688019+00:00",
+      "reason": "boost_Asmongold Clips and Asmongold TV",
+      "changed": {}
     }
   ]
 }
