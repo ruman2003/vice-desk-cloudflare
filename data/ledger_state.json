@@ -966,25 +966,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHOM IN GTA 6?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the ending scene of GTA 6 and I'm SHOOK! Who do you think dumped who? Share your thoughts in the comments below! @AFGuidesHD",
-        "title": "GTA 6 - Lucia vs Jason (Ending Scene) #Shorts #GTA6",
-        "source_views": 246768,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Lives Happily Ever After (NEW Best Ending) | The Last Ending 100%",
       "creator": "Ben-Gun",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1574,7 +1555,7 @@
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WILL I GET CAUGHT IN FLIGHT?",
-      "priority": 62,
+      "priority": 60,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Just stole a fighter jet from the military base in GTA 6 and now I'm getting chased by the cops! Can I outrun them? Share your thoughts in the comments below! #GTA6Gaming #GTA6Chase",
@@ -1731,27 +1712,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T20:43:06.907091+00:00",
-        "media_id": "18233101897334038"
-      }
-    },
-    {
-      "headline": "GTA 6 just broke the entire internet..",
-      "creator": "Asmongold Clips",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=YQsxP_YEFTQ",
-      "stream_timestamp_offset": "00:01:12",
-      "section_range": "*00:01:12-00:02:17",
-      "viral_hook": "WHAT'S GOING ON WITH GTA 6?!",
-      "priority": 88,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched Asmongold's reaction to GTA 6 and I'm SHOOK! What's your take on it? Share your thoughts in the comments below! #GTA6Reveal #GamingCommunity",
-        "title": "GTA 6 BREAKS THE INTERNET! #Shorts #GTA6",
-        "source_views": 4500975,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-04T18:13:14.649131+00:00",
         "media_id": "18117847124617447"
       }
     },
@@ -2524,25 +2484,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 1802537,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -3407,14 +3348,16 @@
       "section_range": "*00:04:44-00:05:49",
       "viral_hook": "WHAT'S REAL IN GTA 6?",
       "priority": 68,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just played the new GTA 6 and I'm SHOOK! Is this the most realistic open-world game ever? Share your thoughts in the comments below! What do you think about the new gameplay mechanics? Let's discuss!",
         "title": "GTA 6 REALISM REVEALED! #Shorts #GTA6",
         "source_views": 629154,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T18:42:26.588717+00:00",
+        "media_id": "18107988704560333"
       }
     },
     {
