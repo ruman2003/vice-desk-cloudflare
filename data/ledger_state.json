@@ -1555,15 +1555,17 @@
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WILL I GET CAUGHT IN FLIGHT?",
-      "priority": 58,
-      "status": "SCHEDULED",
+      "priority": 56,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just stole a fighter jet from the military base in GTA 6 and now I'm getting chased by the cops! Can I outrun them? Share your thoughts in the comments below! #GTA6Gaming #GTA6Chase",
         "title": "GTA 6 INSANE Fighter Jet Heist #Shorts #GTA6",
         "source_views": 472348,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T19:42:35.630612+00:00",
+        "media_id": "18098283131174595"
       }
     },
     {
