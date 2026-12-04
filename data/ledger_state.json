@@ -65,6 +65,25 @@
       }
     },
     {
+      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
+      "stream_timestamp_offset": "01:00:00",
+      "section_range": "*01:00:00-01:01:05",
+      "viral_hook": "WHAT'S NEW IN GTA 6?",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just spent an hour in GTA 6 and I'm SHOOK! What's your take on the new city layout? DM me your thoughts!",
+        "title": "GTA 6 Free Roam Gameplay! #Shorts #GTA6",
+        "source_views": 2987042,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "40 INSANE Details In GTA 6! #2",
       "creator": "T5G",
       "event_category": "VEHICLE_PHYSICS",
@@ -241,6 +260,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-01T20:18:33.611157+00:00",
         "media_id": "18132087149486207"
+      }
+    },
+    {
+      "headline": "CARRYMINATI PLAYS GTA VI",
+      "creator": "CarryisLive",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=irNhWMG560k",
+      "stream_timestamp_offset": "00:05:00",
+      "section_range": "*00:05:00-00:06:05",
+      "viral_hook": "KABHI KABHI GTA VI KI KAHANI?",
+      "priority": 86,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "GTA 6 mein kya naya hai? Kya CarryMinati isse jeetega? Share apne vichar DM par ya comment mein!",
+        "title": "GTA 6 Gameplay Kya Hai? #Shorts #GTA6",
+        "source_views": 19058343,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T07:14:16.395834+00:00",
+        "media_id": "18141477451634263"
       }
     },
     {
@@ -2365,6 +2405,28 @@
       }
     },
     {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 TOO MUCH TO HANDLE?",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! Thoughts? DM me your reactions and let's get a debate going! #GamingCommunity #GTA6Reactions",
+        "title": "ISHPD Reacts To GTA 6 Extended Look! #Shorts #GTA6",
+        "source_views": 1802482,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T07:12:50.173579+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3419,6 +3481,25 @@
       }
     },
     {
+      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "WHAT JUST HAPPENED IN VICE CITY?",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Arre yeh kya ho raha hai Vice City mein? Kya aapne yeh cheez dekhi hai? Share apne vichar DM mein ya comment box mein!",
+        "title": "GTA 6 LIVE REACTION | Mythpat",
+        "source_views": 19170753,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "What Happens If You Get 6 Stars in GTA 6",
       "creator": "Lootward",
       "event_category": "5_STAR_POLICE",
@@ -3546,6 +3627,25 @@
       }
     },
     {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "WHAT'S GOING ON IN GTA 6?",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "iShowSpeed's reaction to the official GTA 6 launch trailer is EPIC! What do you think about the new game? Let's discuss in the comments! DM me your thoughts!",
+        "title": "iShowSpeed Reacts To GTA 6 #Shorts #GTA6",
+        "source_views": 2401980,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To GTA 6's SAD ENDING 💔 (CRIES)",
       "creator": "Speedy Boykins",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -3669,6 +3769,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
         "media_id": "18115938596127487"
+      }
+    },
+    {
+      "headline": "iShowSpeed's First Time Playing GTA 6!",
+      "creator": "SpeedUniverse",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "iShowSpeed's face says it all! What do you think about GTA 6 so far? Share your thoughts in the comments below!",
+        "title": "iShowSpeed Reacts to GTA 6 #Shorts #GTA6",
+        "source_views": 2174126,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T07:12:49.538541+00:00"
       }
     },
     {
