@@ -966,25 +966,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHOM IN GTA 6?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the latest GTA 6 leak and I'm SHOOK! Who dumped Lucia and who got dumped? Share your thoughts in the comments below and let's get the debate started! #GTA6Leaks #GamingDebates",
-        "title": "GTA 6 Ending Scene EXPOSED! #Shorts #GTA6",
-        "source_views": 246630,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Lives Happily Ever After (NEW Best Ending) | The Last Ending 100%",
       "creator": "Ben-Gun",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -992,7 +973,7 @@
       "stream_timestamp_offset": "00:02:46",
       "section_range": "*00:02:46-00:03:51",
       "viral_hook": "IS JASON FINALLY HAPPY?",
-      "priority": 76,
+      "priority": 78,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Just witnessed the most insane ending in GTA 6! I'm SHOOK! What do you think about this new ending? Share your thoughts in the comments below! #GTA6 #GamingCommunity #GTA6Theories",
@@ -1680,14 +1661,16 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "WHAT'S BEHIND THE GTA 6 FRENZY?",
       "priority": 88,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched Asmongold's reaction to the GTA 6 leaks and I'm SHOOK. What do you guys think about the latest developments? Is this the end of GTA V or just the beginning of a new era? Share your thoughts in the comments below!",
         "title": "GTA 6 LEAKS Spark Chaos! #Shorts #GTA6",
         "source_views": 3004230,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T16:43:35.186618+00:00",
+        "media_id": "18441477163194607"
       }
     },
     {
@@ -1708,27 +1691,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T20:43:06.907091+00:00",
-        "media_id": "18031820933860893"
-      }
-    },
-    {
-      "headline": "GTA 6 just broke the entire internet..",
-      "creator": "Asmongold Clips",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=YQsxP_YEFTQ",
-      "stream_timestamp_offset": "00:01:12",
-      "section_range": "*00:01:12-00:02:17",
-      "viral_hook": "GTA 6 LEAKED EARLY? WAIT!",
-      "priority": 88,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just got done watching the GTA 6 leak and I'm SHOOK. What do you guys think? Is Rockstar going to get in trouble for this? Let me know in the comments below!",
-        "title": "GTA 6 JUST BROKE THE INTERNET! #Shorts #GTA6",
-        "source_views": 4500725,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-04T16:13:34.225875+00:00",
         "media_id": "18233101897334038"
       }
     },
@@ -3274,25 +3236,6 @@
       }
     },
     {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "GTA 6 CRUISE SHIP REVEAL INSIDE!",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on the new GTA 6 cruise ship and I'm SHOOK! What do you guys think of this new addition? Should Rockstar add more ships to the game? Share your thoughts in the comments below!",
-        "title": "GTA 6 Cruise Ship TAKEOVER! #Shorts #GTA6",
-        "source_views": 1115508,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -3682,25 +3625,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18242602867316758"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "WHAT'S THE DEAL WITH GTA 6?",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Reacting to the GTA 6 trailer for the first time! What do you guys think of the new storyline? Share your thoughts in the comments below! Let's discuss in the DMs too!",
-        "title": "iShowSpeed REACTS To GTA 6 #Shorts #GTA6",
-        "source_views": 2404882,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
