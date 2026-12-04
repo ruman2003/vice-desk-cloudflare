@@ -1555,7 +1555,7 @@
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WILL I GET CAUGHT IN FLIGHT?",
-      "priority": 60,
+      "priority": 58,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Just stole a fighter jet from the military base in GTA 6 and now I'm getting chased by the cops! Can I outrun them? Share your thoughts in the comments below! #GTA6Gaming #GTA6Chase",
@@ -2082,14 +2082,16 @@
       "section_range": "*00:03:27-00:04:32",
       "viral_hook": "WHAT I FOUND INSIDE BASE?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, you guys! I just infiltrated the military base in GTA 6 and what I found is CRAZY! Who else has been here? Share your reactions in the comments below! @GTA 6 fans, let's discuss in DMs!",
         "title": "GTA 6 Military Base Invasion #Shorts #GTA6",
         "source_views": 155965,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T19:12:36.461062+00:00",
+        "media_id": "17920824570264472"
       }
     },
     {
