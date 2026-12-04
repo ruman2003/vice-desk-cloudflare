@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 48,
+  "clip_duration_target_sec": 52,
   "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
@@ -16,7 +16,7 @@
     "Kreek": -1,
     "RakaZone Gaming": -1,
     "TGG": 14,
-    "Dattrax Plays": 1,
+    "Dattrax Plays": 0,
     "Ducky Reloaded": -2,
     "Typical Gamer": 0,
     "T5G": 0,
@@ -78,17 +78,18 @@
     "Mike The Goon": 2,
     "KreekCraft": -1,
     "TheRadBrad": -1,
-    "toaster": 2
+    "toaster": 2,
+    "Could You Survive History?": 2
   },
   "winning_hooks": [
+    "Just got word that Rockstar's finally responded to the GTA 6 leaks! Wh",
     "OMG, you guys! I just infiltrated the military base in GTA 6 and what",
     "Yo fam, just peeped the leak and the PS5 is choking at 30FPS. 🤯 Who el",
     "iShowSpeed is back with his reactions! What do you think about GTA 6's",
     "Mind blown! What do you guys think about the new GTA 6 trailer? Share",
     "Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho",
     "Yo, tried to romance Mandy in GTA 6 and the sink spat out something st",
-    "Just played the new GTA 6 stealth mission and I'm SHOOK! Is this too h",
-    "What's Jason hiding from Lucia? Share your theories in the comments! D"
+    "Just played the new GTA 6 stealth mission and I'm SHOOK! Is this too h"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -114,13 +115,8 @@
   "preferred_posting_hours_utc": [
     19
   ],
-  "last_mutation_reason": "boost_toaster",
+  "last_mutation_reason": "strong_watch_20.09s->allow_payoff, boost_Could You Survive History?",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-03T19:00:05.802076+00:00",
-      "reason": "boost_Kinda Funny Games",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-03T21:12:51.072820+00:00",
       "reason": "boost_Zynxize",
@@ -203,6 +199,16 @@
       "timestamp_utc": "2026-12-04T20:12:46.820430+00:00",
       "reason": "boost_toaster",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-04T22:13:53.974617+00:00",
+      "reason": "strong_watch_20.09s->allow_payoff, boost_Could You Survive History?",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 48,
+          "to": 52
+        }
+      }
     }
   ]
 }
