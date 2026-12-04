@@ -1318,25 +1318,6 @@
       }
     },
     {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6'S POLICE TOO OP?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on GTA 6 and I'm SHOOK by the new police wanted system! Is it too OP or is it just right? Let me know in the comments below and we can debate! #GTA6 #Gaming",
-        "title": "GTA 6 Police Wanted System REACTED! #Shorts #GTA6",
-        "source_views": 1407413,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 I Stole a Fighter Jet & the ENTIRE ARMY Came After Me | PS5 4K",
       "creator": "ZERO FAME",
       "event_category": "5_STAR_POLICE",
@@ -2054,25 +2035,6 @@
       }
     },
     {
-      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
-      "stream_timestamp_offset": "00:05:52",
-      "section_range": "*00:05:52-00:06:57",
-      "viral_hook": "IS NIKO BELLIC IN GTA 6?",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Gamers freak out as Niko Bellic is revealed in GTA 6! 'Is this a dream or reality?' Share your thoughts in the comments below! DM us your reaction! #GTA6Reveal #NikoBellic #Gaming",
-        "title": "GTA 6 Niko Bellic Reveal! #Shorts #GTA6",
-        "source_views": 1363517,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "HOW IS THIS GAME REAL!? | GTA VI First Hours",
       "creator": "YaBoyRoshi Gaming",
       "event_category": "LIVE_STREAM_REACTION",
@@ -2413,14 +2375,16 @@
       "section_range": "*00:06:10-00:07:15",
       "viral_hook": "I SAW HIM DO SOMETHING WEIRD!",
       "priority": 88,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Watching NPCs in GTA 6 for 24 hours straight... what did he do?! Share your craziest NPC encounters in the comments below! #GTA6 #GamingCommunity #NPCMystery",
         "title": "GTA 6 NPC 24 HR FOLLOW",
         "source_views": 1661324,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T21:12:47.386280+00:00",
+        "media_id": "18132715042905262"
       }
     },
     {
@@ -3955,25 +3919,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
         "media_id": "18115938596127487"
-      }
-    },
-    {
-      "headline": "iShowSpeed's First Time Playing GTA 6!",
-      "creator": "SpeedUniverse",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS ISHOWSPEED GOING INSANE?",
-      "priority": 86,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched iShowSpeed's reaction to GTA 6 and I'm SHOOK! What do you guys think about the new game? Share your thoughts in the comments below!",
-        "title": "iShowSpeed's GTA 6 Reaction! #Shorts #GTA6",
-        "source_views": 2185359,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
