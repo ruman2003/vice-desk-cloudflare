@@ -966,6 +966,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "WHO DUMPED WHOM IN GTA 6?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the ending scene of GTA 6 and I'm SHOOK! Who do you think dumped who? Share your thoughts in the comments below! @AFGuidesHD",
+        "title": "GTA 6 - Lucia vs Jason (Ending Scene) #Shorts #GTA6",
+        "source_views": 246768,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - Jason Lives Happily Ever After (NEW Best Ending) | The Last Ending 100%",
       "creator": "Ben-Gun",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1297,25 +1316,6 @@
       }
     },
     {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS THIS THE END FOR ME?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got caught in a shootout and now I'm on the run! Can anyone survive this insane police wanted system? Share your worst wanted experience in the comments below! #Gaming #GTA6",
-        "title": "GTA 6 Police Wanted System #Shorts #GTA6",
-        "source_views": 1406020,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 I Stole a Fighter Jet & the ENTIRE ARMY Came After Me | PS5 4K",
       "creator": "ZERO FAME",
       "event_category": "5_STAR_POLICE",
@@ -1499,27 +1499,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
-        "media_id": "18291724696295055"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:00:30",
-      "section_range": "*00:00:30-00:01:35",
-      "viral_hook": "WHAT'S BEHIND GTA 6'S BIG SECRET?",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "I just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new storyline? Share your thoughts in the comments below!",
-        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4284400,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-04T17:47:28.015572+00:00",
         "media_id": "18178852441456642"
       }
     },
@@ -1585,6 +1564,25 @@
         "_processing_started_at": "2026-11-27T08:49:53.464067+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Stealing a Fighter Jet From the Military Base | INSANE 6-STAR Chase [4K 60FPS] PS5 PRO",
+      "creator": "NextGenPlayz",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=HOlRTu5Jy9o",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WILL I GET CAUGHT IN FLIGHT?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just stole a fighter jet from the military base in GTA 6 and now I'm getting chased by the cops! Can I outrun them? Share your thoughts in the comments below! #GTA6Gaming #GTA6Chase",
+        "title": "GTA 6 INSANE Fighter Jet Heist #Shorts #GTA6",
+        "source_views": 472348,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -1734,6 +1732,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T20:43:06.907091+00:00",
         "media_id": "18233101897334038"
+      }
+    },
+    {
+      "headline": "GTA 6 just broke the entire internet..",
+      "creator": "Asmongold Clips",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=YQsxP_YEFTQ",
+      "stream_timestamp_offset": "00:01:12",
+      "section_range": "*00:01:12-00:02:17",
+      "viral_hook": "WHAT'S GOING ON WITH GTA 6?!",
+      "priority": 88,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched Asmongold's reaction to GTA 6 and I'm SHOOK! What's your take on it? Share your thoughts in the comments below! #GTA6Reveal #GamingCommunity",
+        "title": "GTA 6 BREAKS THE INTERNET! #Shorts #GTA6",
+        "source_views": 4500975,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T18:13:14.649131+00:00",
+        "media_id": "18117847124617447"
       }
     },
     {
@@ -1926,28 +1945,6 @@
       }
     },
     {
-      "headline": "GTA 6: EXTENDED LOOK - LIVE REACTION & BREAKDOWN!",
-      "creator": "TGG",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=BTfzszKgRKc",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "IS GTA 6'S STORYLINE REALISTIC?",
-      "priority": 84,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "OMG, you guys! I just got my hands on the new GTA 6 extended look and I'm SHOOK! Is the storyline realistic? Let me know in the comments below! Also, share your thoughts with me on DM and let's get a conversation going! #GamingCommunity #GTA6Storyline",
-        "title": "GTA 6 Extended Look Reaction! #Shorts #GTA6",
-        "source_views": 2413029,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-04T17:45:57.548751+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "GTA VI IS UNPREDICTABLE😲",
       "creator": "CarryisLive",
       "event_category": "CARRY_VICE_CITY",
@@ -2114,6 +2111,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T23:12:37.245965+00:00",
         "media_id": "18122421746600211"
+      }
+    },
+    {
+      "headline": "I Destroyed GTA 6's Military Base",
+      "creator": "toaster",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=krl080ofH_I",
+      "stream_timestamp_offset": "00:03:27",
+      "section_range": "*00:03:27-00:04:32",
+      "viral_hook": "WHAT I FOUND INSIDE BASE?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, you guys! I just infiltrated the military base in GTA 6 and what I found is CRAZY! Who else has been here? Share your reactions in the comments below! @GTA 6 fans, let's discuss in DMs!",
+        "title": "GTA 6 Military Base Invasion #Shorts #GTA6",
+        "source_views": 155965,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -2519,17 +2535,14 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 88,
-      "status": "FAILED_PERMANENT",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
         "source_views": 1802537,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-04T17:44:30.747448+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
+        "duration_sec": 65
       }
     },
     {
@@ -3322,25 +3335,6 @@
       }
     },
     {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "IS THIS CRUISE SHIP HACKED?!",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just witnessed the craziest thing on the GTA 6 cruise ship! Is this a glitch or intentional? Let me know in the comments below! DM me if you think you can hack this thing too!",
-        "title": "GTA 6 Cruise Ship TAKEOVER! #Shorts #GTA6",
-        "source_views": 1117348,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -3402,6 +3396,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T09:31:19.776693+00:00",
         "media_id": "18031972256698327"
+      }
+    },
+    {
+      "headline": "The Ridiculous Realism of GTA 6",
+      "creator": "TBAG [Epic Gaming]",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=l6viJCimpS4",
+      "stream_timestamp_offset": "00:04:44",
+      "section_range": "*00:04:44-00:05:49",
+      "viral_hook": "WHAT'S REAL IN GTA 6?",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just played the new GTA 6 and I'm SHOOK! Is this the most realistic open-world game ever? Share your thoughts in the comments below! What do you think about the new gameplay mechanics? Let's discuss!",
+        "title": "GTA 6 REALISM REVEALED! #Shorts #GTA6",
+        "source_views": 629154,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3730,26 +3743,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18242602867316758"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "GTA 6 LAUNCH TRAILER LEAKED?",
-      "priority": 84,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the GTA 6 launch trailer and I'm SHOOK! What do you guys think? Is this the end of the GTA series? Share your thoughts in the comments below!",
-        "title": "GTA 6 Official Launch Trailer REACTION #Shorts #GTA6",
-        "source_views": 2405572,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-04T17:47:27.747017+00:00"
       }
     },
     {
