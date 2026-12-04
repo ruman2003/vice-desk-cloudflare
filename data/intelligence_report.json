@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-03T19:00:05.804316+00:00",
+  "generated_at_utc": "2026-12-04T01:12:43.113696+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,143 +9,28 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 496.27,
+    "credits": 498.6,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": true,
+    "available": false,
     "account": {
-      "followers_count": 4,
-      "reach_day": 4478,
-      "profile_views_day": 3,
-      "accounts_engaged_day": 42,
-      "total_interactions_day": 35,
-      "peak_active_hours_utc": [
-        16,
-        18
-      ]
+      "followers_count": 0,
+      "reach_day": 5955,
+      "profile_views_day": 5,
+      "accounts_engaged_day": 74,
+      "total_interactions_day": 68,
+      "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
     "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {
-      "T5G": 0.0,
-      "Maya": 0.0,
-      "Live Speedy and IShowSpeed": 0.0,
-      "Kinda Funny Games": 12.22
-    },
-    "top_reel": {
-      "id": "17980356816173655",
-      "creator": "Kinda Funny Games",
-      "topic": "Just got back from our epic visit to Rockstar Games! We're still reeli",
-      "timestamp": "2026-12-03T16:10:11+0000",
-      "views": 35,
-      "reach": 30,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 6.98,
-      "score": 12.22
-    },
-    "worst_reel": {
-      "id": "17910736779656227",
-      "creator": "Live Speedy and IShowSpeed",
-      "topic": "Just watched iShowSpeed's full GTA 6 playthrough! Thoughts on the new ",
-      "timestamp": "2026-12-03T16:20:00+0000",
-      "views": 0,
-      "reach": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 0.0,
-      "score": 0.0
-    },
-    "reel_breakdowns": [
-      {
-        "id": "17980356816173655",
-        "creator": "Kinda Funny Games",
-        "topic": "Just got back from our epic visit to Rockstar Games! We're still reeli",
-        "views": 35,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 6.98,
-        "score": 12.22,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 8.75
-      },
-      {
-        "id": "17921493303533827",
-        "creator": "T5G",
-        "topic": "Just watched the latest GTA 6 stream and I'm SHAKING! What do you guys",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.0,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
-      },
-      {
-        "id": "18124039163038278",
-        "creator": "Maya",
-        "topic": "Just got a rumor about GTA 6 and I'm SHOOK! Are they finally adding an",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.0,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
-      },
-      {
-        "id": "17991821766089030",
-        "creator": "Live Speedy and IShowSpeed",
-        "topic": "Bhai, iShowSpeed ne GTA6 ka full game khela aur scene dekh ke dimag ka",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.0,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
-      },
-      {
-        "id": "17910736779656227",
-        "creator": "Live Speedy and IShowSpeed",
-        "topic": "Just watched iShowSpeed's full GTA 6 playthrough! Thoughts on the new ",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.0,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
-      }
-    ]
+    "creator_scores": {},
+    "top_reel": null,
+    "worst_reel": null,
+    "reel_breakdowns": []
   },
   "niche_instagram": {
     "available": true,
@@ -157,11 +42,11 @@
     ],
     "niche_posts_analyzed": 10,
     "top_hooks": [
-      "I GOT THE PIRATE TOKEN!!! #fortnite #typicalgamer",
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
-      "IT FINALLY HAPPENED!!! #fortnite #typicalgamer",
       "What it looks like in the shop! #fortnite #typicalgamer",
-      "I love you all! #fortnite #typicalgamer"
+      "Never give up #fortnite #typicalgamer",
+      "I love you all! #fortnite #typicalgamer",
+      "My first look at GTA 6"
     ],
     "top_hashtags": [
       "#fortnite",
@@ -172,30 +57,17 @@
     ],
     "winning_cta_traits": {
       "share": 0,
-      "debate": 2,
+      "debate": 1,
       "save": 1,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 92.1,
+    "avg_engagement_per_1k_followers": 45.18,
     "top_examples": [
-      {
-        "handle": "typicalgamer",
-        "media_product_type": "REELS",
-        "likes": 434367,
-        "comments": 4741,
-        "eng_per_1k": 436.77,
-        "lead": "I GOT THE PIRATE TOKEN!!! #fortnite #typicalgamer",
-        "hashtags": [
-          "#fortnite",
-          "#typicalgamer"
-        ],
-        "permalink": "https://www.instagram.com/reel/Dgdk6g1yvlF/"
-      },
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 432016,
-        "comments": 1413,
+        "likes": 431997,
+        "comments": 1414,
         "eng_per_1k": 129.56,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
@@ -207,22 +79,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 108682,
-        "comments": 1524,
-        "eng_per_1k": 110.27,
-        "lead": "IT FINALLY HAPPENED!!! #fortnite #typicalgamer",
-        "hashtags": [
-          "#fortnite",
-          "#typicalgamer"
-        ],
-        "permalink": "https://www.instagram.com/reel/DgdnXLYyRm9/"
-      },
-      {
-        "handle": "typicalgamer",
-        "media_product_type": "REELS",
-        "likes": 89501,
-        "comments": 493,
-        "eng_per_1k": 88.58,
+        "likes": 98244,
+        "comments": 531,
+        "eng_per_1k": 97.0,
         "lead": "What it looks like in the shop! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -233,15 +92,38 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 49350,
-        "comments": 744,
-        "eng_per_1k": 50.22,
+        "likes": 75120,
+        "comments": 487,
+        "eng_per_1k": 74.41,
+        "lead": "Never give up #fortnite #typicalgamer",
+        "hashtags": [
+          "#fortnite",
+          "#typicalgamer"
+        ],
+        "permalink": "https://www.instagram.com/reel/DgfzalYOn07/"
+      },
+      {
+        "handle": "typicalgamer",
+        "media_product_type": "REELS",
+        "likes": 52090,
+        "comments": 790,
+        "eng_per_1k": 52.91,
         "lead": "I love you all! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
           "#typicalgamer"
         ],
         "permalink": "https://www.instagram.com/reel/DgePXAfO2QF/"
+      },
+      {
+        "handle": "ishowspeed",
+        "media_product_type": "REELS",
+        "likes": 2369280,
+        "comments": 10031,
+        "eng_per_1k": 49.61,
+        "lead": "My first look at GTA 6",
+        "hashtags": [],
+        "permalink": "https://www.instagram.com/reel/Df5Fpjru2TW/"
       }
     ]
   },
@@ -250,27 +132,27 @@
     "own_channel": {
       "available": false
     },
-    "videos_analyzed": 5,
+    "videos_analyzed": 6,
     "recommended_short_duration_sec": 0,
     "top_niche_creators": [
       "IShowSpeed",
       "SpeedUniverse",
       "Live Speedy",
-      "Skiff"
+      "RetroTrack™"
     ],
     "top_niche_titles": [
       "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
       "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
       "iShowSpeed's First Time Playing GTA 6!",
       "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "Streamers react (cry) to GTA 6 release date"
+      "iShowSpeed Reacts to GTA 6 Trailer 2"
     ],
     "top_videos": [
       {
         "id": "qSyo5d-dVzA",
         "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
         "uploader": "IShowSpeed",
-        "views": 72160356,
+        "views": 72181234,
         "likes": 0,
         "duration": 85542,
         "like_ratio_pct": 0.0,
@@ -280,7 +162,7 @@
         "id": "miGclAow9KI",
         "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
         "uploader": "IShowSpeed",
-        "views": 4467013,
+        "views": 4467082,
         "likes": 0,
         "duration": 3374,
         "like_ratio_pct": 0.0,
@@ -290,7 +172,7 @@
         "id": "kR8bhkVAgBY",
         "title": "iShowSpeed's First Time Playing GTA 6!",
         "uploader": "SpeedUniverse",
-        "views": 2167876,
+        "views": 2171747,
         "likes": 0,
         "duration": 2091,
         "like_ratio_pct": 0.0,
@@ -300,40 +182,45 @@
         "id": "-Ty0HRzrY4k",
         "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
         "uploader": "Live Speedy",
-        "views": 1802421,
+        "views": 1802446,
         "likes": 0,
         "duration": 1592,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k"
       },
       {
-        "id": "exLUmtajc0Y",
-        "title": "Streamers react (cry) to GTA 6 release date",
-        "uploader": "Skiff",
-        "views": 1780062,
+        "id": "mKOShHBqx8o",
+        "title": "iShowSpeed Reacts to GTA 6 Trailer 2",
+        "uploader": "SpeedUniverse",
+        "views": 376190,
         "likes": 0,
-        "duration": 194,
+        "duration": 699,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=exLUmtajc0Y"
+        "url": "https://www.youtube.com/watch?v=mKOShHBqx8o"
+      },
+      {
+        "id": "DoNBazemN1o",
+        "title": "IShowSpeed GTAVI – Trailer 1 Reaction (Original Video) #ishowspeed #gta6",
+        "uploader": "RetroTrack™",
+        "views": 76364,
+        "likes": 0,
+        "duration": 169,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=DoNBazemN1o"
       }
     ]
   },
   "evolution": {
     "clip_duration_target_sec": 36,
-    "hook_style_preset": "viral_gold",
-    "caption_tone": "hinglish_story_curiosity",
+    "hook_style_preset": "neon_cyan",
+    "caption_tone": "duo_share_banter",
     "zoom_factor": 1.21,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "boost_Kinda Funny Games",
+    "last_mutation_reason": "rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "winning_hooks": [
-        "Just got back from our epic visit to Rockstar Games! We're still reeli"
-      ],
-      "creator_boosts_delta": {
-        "Kinda Funny Games": 2,
-        "T5G": -1
-      },
+      "hook_style_preset": "neon_cyan",
+      "caption_tone": "duo_share_banter",
       "learned_search_queries": [
         "IShowSpeed GTA 6 gameplay reaction",
         "SpeedUniverse GTA 6 gameplay reaction",
@@ -345,10 +232,6 @@
         "#gta6",
         "#gta5",
         "#carryminati"
-      ],
-      "preferred_posting_hours_utc": [
-        16,
-        18
       ]
     },
     "suggested_search_queries": [
@@ -363,8 +246,7 @@
     ]
   },
   "lessons": [
-    "Best Own Reel: 'Just got back from our epic visit to Rockstar Games! We're still reeli' (35 views, 0 likes, 0 shares, avg_watch=6.98s).",
-    "Niche IG Benchmark (10 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 92.1 eng/1k followers; top tags=#fortnite, #typicalgamer, #gta6, #gta5.",
-    "YouTube Niche Benchmark (5 GTA 6 videos): top creators=IShowSpeed, SpeedUniverse, Live Speedy, avg short length=48s."
+    "Niche IG Benchmark (10 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 45.18 eng/1k followers; top tags=#fortnite, #typicalgamer, #gta6, #gta5.",
+    "YouTube Niche Benchmark (6 GTA 6 videos): top creators=IShowSpeed, SpeedUniverse, Live Speedy, avg short length=48s."
   ]
 }

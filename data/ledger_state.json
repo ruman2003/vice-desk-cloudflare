@@ -827,14 +827,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "YOU WON'T BELIEVE THE CHAOS!",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just witnessed the craziest 5-star police chase in GTA 6 and I'm still shaking! Who else has managed to get away with a rocket launcher? Share your own crazy GTA 6 moments in the comments below! #GTA6 #GamingCommunity",
         "title": "GTA 6 5-Star Police Chase! #Shorts #GTA6",
         "source_views": 101646,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T01:12:43.119177+00:00",
+        "media_id": "18085700705355620"
       }
     },
     {

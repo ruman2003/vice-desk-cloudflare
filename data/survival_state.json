@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-04T00:43:18.804901+00:00",
+  "last_checkpoint_utc": "2026-12-04T01:12:41.954240+00:00",
   "last_metrics": {
     "followers": 4,
     "total_views": 162,
@@ -51,13 +51,13 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-03T18:59:55.327941+00:00",
+  "last_niche_analysis_utc": "2026-12-04T01:12:38.227672+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
-      "I GOT THE PIRATE TOKEN!!! #fortnite #typicalgamer",
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
-      "IT FINALLY HAPPENED!!! #fortnite #typicalgamer",
-      "What it looks like in the shop! #fortnite #typicalgamer"
+      "What it looks like in the shop! #fortnite #typicalgamer",
+      "Never give up #fortnite #typicalgamer",
+      "I love you all! #fortnite #typicalgamer"
     ],
     "ig_niche_hashtags": [
       "#fortnite",
@@ -70,13 +70,10 @@
       "IShowSpeed",
       "SpeedUniverse",
       "Live Speedy",
-      "Skiff"
+      "RetroTrack™"
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": [
-      16,
-      18
-    ]
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-03T23:51:46.285642+00:00"
 }
