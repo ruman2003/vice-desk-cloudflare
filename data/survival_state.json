@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-04T13:42:38.709439+00:00",
+  "last_checkpoint_utc": "2026-12-04T14:12:38.199692+00:00",
   "last_metrics": {
     "followers": 4,
     "total_views": 214,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-04T07:42:50.355744+00:00",
+  "last_niche_analysis_utc": "2026-12-04T14:12:33.274699+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -68,15 +68,13 @@
     ],
     "yt_top_creators": [
       "IShowSpeed",
-      "SpeedUniverse",
-      "Live Speedy",
-      "Speedy Boykins"
+      "Speedy Boykins",
+      "Asmongold Clips and Asmongold TV  ",
+      "Jameson_Gaming",
+      "SpeedUniverse"
     ],
-    "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": [
-      6,
-      7
-    ]
+    "yt_recommended_short_sec": 61,
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-04T12:43:22.180514+00:00"
 }

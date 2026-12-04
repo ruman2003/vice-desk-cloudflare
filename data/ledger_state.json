@@ -966,25 +966,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHO IN GTA 6?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, just watched the ending scene of GTA 6! Lucia dumped Jason, but he's still got feelings for her. What do you guys think? Should he have taken her back? Share your thoughts in the comments below! #GTA6Drama #GamingCommunity",
-        "title": "GTA 6 Ending Scene - Lucia vs Jason #Shorts #GTA6",
-        "source_views": 246421,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason and Lucia Hit Rock Bottom Scene",
       "creator": "Dan Allen Gaming",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1013,15 +994,17 @@
       "stream_timestamp_offset": "00:01:47",
       "section_range": "*00:01:47-00:02:52",
       "viral_hook": "LUCIA BETRAYS JASON IN GTA 6!",
-      "priority": 64,
-      "status": "SCHEDULED",
+      "priority": 66,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just witnessed the most savage breakup in GTA 6 history! What's your lowest relationship level? Share with me in the comments below! #GTA6 #Gaming",
         "title": "GTA 6 Lowest Relationship Level REVEALED! #Shorts #GTA6",
         "source_views": 560,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T14:12:39.563776+00:00",
+        "media_id": "18005175426040666"
       }
     },
     {
@@ -2424,25 +2407,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA6 LIVING UP TO HYPE?",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Live Speedy's honest thoughts on the GTA 6 extended look! What do you think, guys? Share your thoughts in the comments below! #GTA6 #GamingReactions #IShowSpeed",
-        "title": "ISHOWSPEED REACTS TO GTA 6",
-        "source_views": 1802509,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3253,25 +3217,6 @@
       }
     },
     {
-      "headline": "Testing Everything In GTA 6",
-      "creator": "LazarBeam",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=NwQKirh2dxE",
-      "stream_timestamp_offset": "00:05:00",
-      "section_range": "*00:05:00-00:06:05",
-      "viral_hook": "IS GTA 6'S NEW FEATURE TOO OP?",
-      "priority": 82,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just tested the new grappling hook in GTA 6 and I'm SHOOK! Is it too overpowered? Let me know in the comments below and I'll respond in the DMs!",
-        "title": "GTA 6: EPIC NEW GAMEPLAY? #Shorts #GTA6",
-        "source_views": 11396357,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "The CRAZIEST And Funniest GTA 6 Streamer Clips",
       "creator": "GTA 6 Clips",
       "event_category": "LIVE_STREAM_REACTION",
@@ -3681,27 +3626,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-01T19:13:26.619412+00:00",
-        "media_id": "18074607395623050"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To Grand Theft Auto VI Trailer 2",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=E07OTlhncP0",
-      "stream_timestamp_offset": "00:05:00",
-      "section_range": "*00:05:00-00:06:05",
-      "viral_hook": "GTA 6 REVEAL CHANGES EVERYTHING?",
-      "priority": 94,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Live Speedy's reaction to the new GTA 6 trailer! What do you think about the changes? Share your thoughts in the comments below! DM me if you think the new setting is a good addition to the series! #GTA6 #GamingReactions #GTA",
-        "title": "GTA 6 Reveal Reaction! #Shorts #GTA6",
-        "source_views": 5122708,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-04T13:43:31.443965+00:00",
         "media_id": "17875891542648868"
       }
     },

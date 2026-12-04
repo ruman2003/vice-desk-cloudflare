@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T07:42:58.519745+00:00",
+  "generated_at_utc": "2026-12-04T14:12:39.558166+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,144 +9,28 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 498.94,
+    "credits": 500.0,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": true,
+    "available": false,
     "account": {
-      "followers_count": 4,
-      "reach_day": 6820,
-      "profile_views_day": 9,
-      "accounts_engaged_day": 80,
-      "total_interactions_day": 72,
-      "peak_active_hours_utc": [
-        6,
-        7
-      ]
+      "followers_count": 0,
+      "reach_day": 5376,
+      "profile_views_day": 12,
+      "accounts_engaged_day": 69,
+      "total_interactions_day": 63,
+      "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
     "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {
-      "TGG": 0.0,
-      "CarryisLive": 0.0,
-      "Techno Gamerz": 0.75,
-      "Dattrax Plays": 0.75,
-      "Mike The Goon": 21.56
-    },
-    "top_reel": {
-      "id": "18487627213112276",
-      "creator": "Mike The Goon",
-      "topic": "Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho",
-      "timestamp": "2026-12-04T06:48:05+0000",
-      "views": 113,
-      "reach": 66,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 10.61,
-      "score": 21.56
-    },
-    "worst_reel": {
-      "id": "18141477451634263",
-      "creator": "CarryisLive",
-      "topic": "GTA 6 mein kya naya hai? Kya CarryMinati isse jeetega? Share apne vich",
-      "timestamp": "2026-12-04T07:17:57+0000",
-      "views": 0,
-      "reach": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 0.0,
-      "score": 0.0
-    },
-    "reel_breakdowns": [
-      {
-        "id": "18487627213112276",
-        "creator": "Mike The Goon",
-        "topic": "Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho",
-        "views": 113,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 10.61,
-        "score": 21.56,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 28.25
-      },
-      {
-        "id": "18111615092458799",
-        "creator": "Techno Gamerz",
-        "topic": "TECHNO GAMERZ KA YE REACTION MISS MAT KARO! 😱🔥",
-        "views": 15,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.75,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 3.75
-      },
-      {
-        "id": "17897141577616118",
-        "creator": "Dattrax Plays",
-        "topic": "DATTRAX PLAYS KA YE REACTION MISS MAT KARO! 😱🔥",
-        "views": 15,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.75,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 3.75
-      },
-      {
-        "id": "18133008151878583",
-        "creator": "TGG",
-        "topic": "TGG WAS NOT EXPECTING THIS IN GTA 6! 😱",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.0,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
-      },
-      {
-        "id": "18141477451634263",
-        "creator": "CarryisLive",
-        "topic": "GTA 6 mein kya naya hai? Kya CarryMinati isse jeetega? Share apne vich",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.0,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
-      }
-    ]
+    "creator_scores": {},
+    "top_reel": null,
+    "worst_reel": null,
+    "reel_breakdowns": []
   },
   "niche_instagram": {
     "available": true,
@@ -177,13 +61,13 @@
       "save": 1,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 50.94,
+    "avg_engagement_per_1k_followers": 54.12,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431982,
-        "comments": 1415,
+        "likes": 431984,
+        "comments": 1416,
         "eng_per_1k": 129.57,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
@@ -195,9 +79,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 107037,
-        "comments": 666,
-        "eng_per_1k": 105.85,
+        "likes": 123714,
+        "comments": 745,
+        "eng_per_1k": 122.19,
         "lead": "Never give up #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -208,9 +92,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 101168,
-        "comments": 551,
-        "eng_per_1k": 99.82,
+        "likes": 101871,
+        "comments": 556,
+        "eng_per_1k": 100.44,
         "lead": "What it looks like in the shop! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -221,9 +105,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 52807,
-        "comments": 802,
-        "eng_per_1k": 53.6,
+        "likes": 53162,
+        "comments": 811,
+        "eng_per_1k": 53.93,
         "lead": "I love you all! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -234,8 +118,8 @@
       {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2369657,
-        "comments": 10033,
+        "likes": 2369889,
+        "comments": 10034,
         "eng_per_1k": 49.61,
         "lead": "My first look at GTA 6",
         "hashtags": [],
@@ -248,94 +132,99 @@
     "own_channel": {
       "available": false
     },
-    "videos_analyzed": 5,
-    "recommended_short_duration_sec": 0,
+    "videos_analyzed": 9,
+    "recommended_short_duration_sec": 61,
     "top_niche_creators": [
       "IShowSpeed",
-      "SpeedUniverse",
-      "Live Speedy",
-      "Speedy Boykins"
+      "Speedy Boykins",
+      "Asmongold Clips and Asmongold TV  ",
+      "Jameson_Gaming",
+      "SpeedUniverse"
     ],
     "top_niche_titles": [
       "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
-      "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
-      "iShowSpeed's First Time Playing GTA 6!",
-      "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)"
+      "GTA 6 is exposing ALL of them..",
+      "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
+      "iShowSpeed Finds His LOOKALIKE In GTA 6 🤯"
     ],
     "top_videos": [
       {
         "id": "qSyo5d-dVzA",
         "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
         "uploader": "IShowSpeed",
-        "views": 72194325,
+        "views": 72211213,
         "likes": 0,
         "duration": 85542,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=qSyo5d-dVzA"
       },
       {
-        "id": "miGclAow9KI",
-        "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
-        "uploader": "IShowSpeed",
-        "views": 4467146,
+        "id": "rR-VFGuL_GA",
+        "title": "GTA 6 is exposing ALL of them..",
+        "uploader": "Asmongold Clips and Asmongold TV  ",
+        "views": 2914040,
         "likes": 0,
-        "duration": 3374,
+        "duration": 217,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=miGclAow9KI"
+        "url": "https://www.youtube.com/watch?v=rR-VFGuL_GA"
       },
       {
-        "id": "kR8bhkVAgBY",
-        "title": "iShowSpeed's First Time Playing GTA 6!",
-        "uploader": "SpeedUniverse",
-        "views": 2174382,
+        "id": "WRmFAdM9Y7o",
+        "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+        "uploader": "Jameson_Gaming",
+        "views": 2428913,
         "likes": 0,
-        "duration": 2091,
+        "duration": 510,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=kR8bhkVAgBY"
-      },
-      {
-        "id": "-Ty0HRzrY4k",
-        "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-        "uploader": "Live Speedy",
-        "views": 1802490,
-        "likes": 0,
-        "duration": 1592,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k"
+        "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
         "id": "u4sqswaGNrY",
         "title": "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
         "uploader": "Speedy Boykins",
-        "views": 1459420,
+        "views": 1464636,
         "likes": 0,
         "duration": 113,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=u4sqswaGNrY"
+      },
+      {
+        "id": "tiBb0GZ6aQQ",
+        "title": "iShowSpeed Finds His LOOKALIKE In GTA 6 🤯",
+        "uploader": "Speedy Boykins",
+        "views": 1250077,
+        "likes": 0,
+        "duration": 45,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=tiBb0GZ6aQQ"
+      },
+      {
+        "id": "MRlz84PjaAc",
+        "title": "iShowSpeed BREAKS HIS SETUP While Playing GTA 6 💀 (CRASHES OUT)",
+        "uploader": "Speedy Boykins",
+        "views": 233903,
+        "likes": 0,
+        "duration": 77,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=MRlz84PjaAc"
       }
     ]
   },
   "evolution": {
-    "clip_duration_target_sec": 36,
+    "clip_duration_target_sec": 48,
     "hook_style_preset": "neon_cyan",
     "caption_tone": "duo_share_banter",
-    "zoom_factor": 1.21,
+    "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "boost_Mike The Goon",
+    "last_mutation_reason": "yt_niche_pacing->48s",
     "applied_mutations": {
-      "winning_hooks": [
-        "Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho"
-      ],
-      "creator_boosts_delta": {
-        "Mike The Goon": 2,
-        "TGG": -1
-      },
+      "clip_duration_target_sec": 48,
       "learned_search_queries": [
         "IShowSpeed GTA 6 gameplay reaction",
-        "SpeedUniverse GTA 6 gameplay reaction",
-        "Live Speedy GTA 6 gameplay reaction"
+        "Speedy Boykins GTA 6 gameplay reaction",
+        "Asmongold Clips and Asmongold TV   GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#fortnite",
@@ -343,16 +232,12 @@
         "#gta6",
         "#gta5",
         "#carryminati"
-      ],
-      "preferred_posting_hours_utc": [
-        6,
-        7
       ]
     },
     "suggested_search_queries": [
       "IShowSpeed GTA 6 gameplay reaction",
-      "SpeedUniverse GTA 6 gameplay reaction",
-      "Live Speedy GTA 6 gameplay reaction"
+      "Speedy Boykins GTA 6 gameplay reaction",
+      "Asmongold Clips and Asmongold TV   GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#typicalgamer",
@@ -361,8 +246,7 @@
     ]
   },
   "lessons": [
-    "Best Own Reel: 'Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho' (113 views, 0 likes, 0 shares, avg_watch=10.61s).",
-    "Niche IG Benchmark (10 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 50.94 eng/1k followers; top tags=#fortnite, #typicalgamer, #gta6, #gta5.",
-    "YouTube Niche Benchmark (5 GTA 6 videos): top creators=IShowSpeed, SpeedUniverse, Live Speedy, avg short length=48s."
+    "Niche IG Benchmark (10 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 54.12 eng/1k followers; top tags=#fortnite, #typicalgamer, #gta6, #gta5.",
+    "YouTube Niche Benchmark (9 GTA 6 videos): top creators=IShowSpeed, Speedy Boykins, Asmongold Clips and Asmongold TV  , avg short length=61s."
   ]
 }
