@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 40,
+  "clip_duration_target_sec": 34,
   "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
-  "zoom_factor": 1.21,
+  "zoom_factor": 1.22,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "duo_share_banter",
@@ -26,7 +26,7 @@
     "Live Insaan": 1,
     "Mythpat and MythPlays": 3,
     "Zynxize": 6,
-    "Live Speedy": -8,
+    "Live Speedy": -6,
     "SpeedUniverse": -2,
     "Live Speedy and IShowSpeed": 2,
     "NextGenPlayz": -2,
@@ -75,17 +75,18 @@
     "LIVING VILLAINS": 1,
     "best cliper": 2,
     "Apex Films": 2,
-    "Mike The Goon": 2
+    "Mike The Goon": 2,
+    "KreekCraft": -1
   },
   "winning_hooks": [
+    "iShowSpeed is back with his reactions! What do you think about GTA 6's",
     "Mind blown! What do you guys think about the new GTA 6 trailer? Share",
     "Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho",
     "Yo, tried to romance Mandy in GTA 6 and the sink spat out something st",
     "Just played the new GTA 6 stealth mission and I'm SHOOK! Is this too h",
     "What's Jason hiding from Lucia? Share your theories in the comments! D",
     "OMG, you won't believe what just happened in GTA 6! Share your thought",
-    "Just got back from our epic visit to Rockstar Games! We're still reeli",
-    "Just got my hands on GTA 6 and I'm blown away by the new driving mecha"
+    "Just got back from our epic visit to Rockstar Games! We're still reeli"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -112,13 +113,8 @@
     6,
     7
   ],
-  "last_mutation_reason": "strong_watch_20.27s->allow_payoff, boost_Mythpat and MythPlays",
+  "last_mutation_reason": "low_watch_6.38s->tighter_pacing, boost_Live Speedy",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-03T11:42:47.590561+00:00",
-      "reason": "boost_LazarBeam",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-03T12:42:48.271133+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -194,6 +190,20 @@
         "clip_duration_target_sec": {
           "from": 36,
           "to": 40
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-04T12:43:26.660345+00:00",
+      "reason": "low_watch_6.38s->tighter_pacing, boost_Live Speedy",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 40,
+          "to": 34
+        },
+        "zoom_factor": {
+          "from": 1.21,
+          "to": 1.22
         }
       }
     }
