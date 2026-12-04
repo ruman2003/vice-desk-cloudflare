@@ -3043,14 +3043,16 @@
       "section_range": "*00:02:00-00:03:05",
       "viral_hook": "GTA 6 LEAKED? Rockstar's Secret Revealed!",
       "priority": 88,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just got word that Rockstar's finally responded to the GTA 6 leaks! What does this mean for the game's release date? Share your thoughts in the comments below and let's get the conversation started! #GamingCommunity #GTA6Leak",
         "title": "GTA 6 LEAKS: What's Next? #Shorts #GTA6",
         "source_views": 1303244,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T21:42:50.266385+00:00",
+        "media_id": "18109826843005028"
       }
     },
     {
