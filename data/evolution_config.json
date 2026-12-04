@@ -15,7 +15,7 @@
     "Destin": 2,
     "Kreek": -1,
     "RakaZone Gaming": -1,
-    "TGG": 15,
+    "TGG": 14,
     "Dattrax Plays": 1,
     "Ducky Reloaded": -1,
     "Typical Gamer": 0,
@@ -74,17 +74,18 @@
     "Kinda Funny Games": 1,
     "LIVING VILLAINS": 1,
     "best cliper": 2,
-    "Apex Films": 2
+    "Apex Films": 2,
+    "Mike The Goon": 2
   },
   "winning_hooks": [
+    "Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho",
     "Yo, tried to romance Mandy in GTA 6 and the sink spat out something st",
     "Just played the new GTA 6 stealth mission and I'm SHOOK! Is this too h",
     "What's Jason hiding from Lucia? Share your theories in the comments! D",
     "OMG, you won't believe what just happened in GTA 6! Share your thought",
     "Just got back from our epic visit to Rockstar Games! We're still reeli",
     "Just got my hands on GTA 6 and I'm blown away by the new driving mecha",
-    "Just got my hands on the new GTA 6 car and I'm SHOOK. Is it too slow?",
-    "Just busted into a mega mansion and found the sickest rides. Which car"
+    "Just got my hands on the new GTA 6 car and I'm SHOOK. Is it too slow?"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -108,16 +109,11 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    16,
-    18
+    6,
+    7
   ],
-  "last_mutation_reason": "boost_Apex Films",
+  "last_mutation_reason": "boost_Mike The Goon",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-03T07:12:35.470905+00:00",
-      "reason": "boost_ARUUU",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-03T09:12:55.856313+00:00",
       "reason": "boost_Typical Gamer",
@@ -189,6 +185,11 @@
     {
       "timestamp_utc": "2026-12-04T05:12:51.805362+00:00",
       "reason": "boost_Apex Films",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-04T07:42:58.518320+00:00",
+      "reason": "boost_Mike The Goon",
       "changed": {}
     }
   ]
