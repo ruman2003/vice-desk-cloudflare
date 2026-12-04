@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.94,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-04T14:42:44.539677+00:00",
+  "last_checkpoint_utc": "2026-12-04T15:13:12.740987+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 214,
+    "total_views": 0,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 163,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18074607395623050",
-    "creator": "Live Speedy",
-    "topic": "iShowSpeed is back with his reactions! What do you think about GTA 6's",
-    "timestamp": "2026-12-04T10:47:12+0000",
-    "views": 121,
-    "reach": 104,
+    "id": "18137048848773774",
+    "creator": "IShowSpeed",
+    "topic": "ISHOWSPEED WAS NOT EXPECTING THIS IN GTA 6! 😱",
+    "timestamp": "2026-12-04T15:02:49+0000",
+    "views": 0,
+    "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 11.28,
-    "score": 22.97
+    "avg_watch_time_sec": 0.0,
+    "score": 0.0
   },
   "worst_reel_pattern": {
-    "id": "18140310457638136",
-    "creator": "Ben-Gun",
-    "topic": "Just watched the TRUE ENDING of GTA 6 and I'm SHOOK! What's your take ",
-    "timestamp": "2026-12-04T10:17:05+0000",
+    "id": "18118638920188176",
+    "creator": "Live Insaan",
+    "topic": "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
+    "timestamp": "2026-12-04T14:41:53+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 61,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-04T12:43:22.180514+00:00"
+  "last_insights_fetch_utc": "2026-12-04T15:13:08.134371+00:00"
 }

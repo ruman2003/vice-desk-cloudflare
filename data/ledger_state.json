@@ -966,25 +966,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHO IN GTA6?!",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, I'm still reeling from this ending! Who do you think deserved better? Share your thoughts in the comments below! @AFGuidesHD #GTA6Theories #LuciaVsJason",
-        "title": "GTA6 - Lucia vs Jason Ending #Shorts #GTA6",
-        "source_views": 246494,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason and Lucia Hit Rock Bottom Scene",
       "creator": "Dan Allen Gaming",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1482,25 +1463,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 A DISASTER?!",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Mythpat and MythPlays react to the new GTA 6 trailer! What do you think about the new gameplay? Share your thoughts in the comments below! DM me if you think this is a good direction for the series!",
-        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4283768,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Realistic Car Crashes and Physics #1",
       "creator": "Serginko",
       "event_category": "VEHICLE_PHYSICS",
@@ -1648,25 +1610,6 @@
         "_processing_started_at": "2026-12-02T20:13:17.033787+00:00",
         "media_id": "17926754166261564",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 WTF and Funny Moments! #11",
-      "creator": "Zynxize",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=by4ZqU_aQo4",
-      "stream_timestamp_offset": "00:06:55",
-      "section_range": "*00:06:55-00:08:00",
-      "viral_hook": "IS GTA 6 A GAME CHANGER?",
-      "priority": 68,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just witnessed the CRAZIEST thing in GTA 6! What's your take on the new gameplay? Share your thoughts in the comments below!",
-        "title": "GTA 6 Funny Moments! #11 #Shorts #GTA6",
-        "source_views": 201822,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -3313,27 +3256,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T09:31:19.776693+00:00",
-        "media_id": "18183871048427811"
-      }
-    },
-    {
-      "headline": "The GTA 6 backlash is getting out of hand..",
-      "creator": "Asmongold TV  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=4RqYHJmmmuw",
-      "stream_timestamp_offset": "00:05:56",
-      "section_range": "*00:05:56-00:07:01",
-      "viral_hook": "WHAT'S BEHIND GTA 6 BACKLASH?",
-      "priority": 94,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Asmongold TV shares his thoughts on the GTA 6 backlash. Share your thoughts in the comments below! What do you think is causing the backlash? Let's discuss in the DMs!",
-        "title": "GTA 6 Backlash Explained #Shorts #GTA6",
-        "source_views": 5366900,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-04T14:43:36.998811+00:00",
         "media_id": "18031972256698327"
       }
     },
@@ -3673,15 +3595,17 @@
       "stream_timestamp_offset": "00:00:57",
       "section_range": "*00:00:57-00:02:02",
       "viral_hook": "GTA 6 DELAYED WHEN? REASONS!",
-      "priority": 75,
-      "status": "SCHEDULED",
+      "priority": 72,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just got the news about GTA 6 getting delayed... What's going on, Rockstar? Did they finally realize they can't deliver on time? I'm hyped but also super frustrated. Share your thoughts in the comments below! DM me if you think it's a good idea to delay the release.",
         "title": "GTA 6 DELAYED? WHY? #Shorts #GTA6",
         "source_views": 573389,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-04T15:13:13.600260+00:00",
+        "media_id": "17995056203858654"
       }
     },
     {
