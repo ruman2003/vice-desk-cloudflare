@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 36,
+  "clip_duration_target_sec": 40,
   "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
@@ -23,8 +23,8 @@
     "LazarBeam": 3,
     "Unknown Streamer": 4,
     "Skiff": -1,
-    "Live Insaan": 2,
-    "Mythpat and MythPlays": 1,
+    "Live Insaan": 1,
+    "Mythpat and MythPlays": 3,
     "Zynxize": 6,
     "Live Speedy": -8,
     "SpeedUniverse": -2,
@@ -78,14 +78,14 @@
     "Mike The Goon": 2
   },
   "winning_hooks": [
+    "Mind blown! What do you guys think about the new GTA 6 trailer? Share",
     "Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho",
     "Yo, tried to romance Mandy in GTA 6 and the sink spat out something st",
     "Just played the new GTA 6 stealth mission and I'm SHOOK! Is this too h",
     "What's Jason hiding from Lucia? Share your theories in the comments! D",
     "OMG, you won't believe what just happened in GTA 6! Share your thought",
     "Just got back from our epic visit to Rockstar Games! We're still reeli",
-    "Just got my hands on GTA 6 and I'm blown away by the new driving mecha",
-    "Just got my hands on the new GTA 6 car and I'm SHOOK. Is it too slow?"
+    "Just got my hands on GTA 6 and I'm blown away by the new driving mecha"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -112,13 +112,8 @@
     6,
     7
   ],
-  "last_mutation_reason": "boost_Mike The Goon",
+  "last_mutation_reason": "strong_watch_20.27s->allow_payoff, boost_Mythpat and MythPlays",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-03T09:12:55.856313+00:00",
-      "reason": "boost_Typical Gamer",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-03T11:42:47.590561+00:00",
       "reason": "boost_LazarBeam",
@@ -191,6 +186,16 @@
       "timestamp_utc": "2026-12-04T07:42:58.518320+00:00",
       "reason": "boost_Mike The Goon",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-04T10:13:12.220218+00:00",
+      "reason": "strong_watch_20.27s->allow_payoff, boost_Mythpat and MythPlays",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 36,
+          "to": 40
+        }
+      }
     }
   ]
 }

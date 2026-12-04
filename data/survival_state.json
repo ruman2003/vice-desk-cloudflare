@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 498.94,
+  "credits": 497.88,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-04T09:42:35.687613+00:00",
+  "last_checkpoint_utc": "2026-12-04T10:13:11.326618+00:00",
   "last_metrics": {
     "followers": 4,
-    "total_views": 143,
+    "total_views": 51,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18487627213112276",
-    "creator": "Mike The Goon",
-    "topic": "Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho",
-    "timestamp": "2026-12-04T06:48:05+0000",
-    "views": 113,
-    "reach": 66,
+    "id": "17897968164436357",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Mind blown! What do you guys think about the new GTA 6 trailer? Share ",
+    "timestamp": "2026-12-04T09:16:56+0000",
+    "views": 51,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 10.61,
-    "score": 21.56
+    "avg_watch_time_sec": 20.27,
+    "score": 32.95
   },
   "worst_reel_pattern": {
-    "id": "18141477451634263",
-    "creator": "CarryisLive",
-    "topic": "GTA 6 mein kya naya hai? Kya CarryMinati isse jeetega? Share apne vich",
-    "timestamp": "2026-12-04T07:17:57+0000",
+    "id": "18242602867316758",
+    "creator": "Live Speedy",
+    "topic": "What's up chat, just watched the official GTA 6 launch trailer and I'm",
+    "timestamp": "2026-12-04T09:47:29+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -78,5 +78,5 @@
       7
     ]
   },
-  "last_insights_fetch_utc": "2026-12-04T07:42:50.355744+00:00"
+  "last_insights_fetch_utc": "2026-12-04T10:13:06.849928+00:00"
 }
