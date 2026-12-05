@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T15:42:26.685279+00:00",
+  "generated_at_utc": "2026-12-05T21:43:26.179667+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -18,10 +18,10 @@
     "available": false,
     "account": {
       "followers_count": 0,
-      "reach_day": 7740,
-      "profile_views_day": 45,
-      "accounts_engaged_day": 116,
-      "total_interactions_day": 124,
+      "reach_day": 8187,
+      "profile_views_day": 48,
+      "accounts_engaged_day": 122,
+      "total_interactions_day": 130,
       "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
@@ -42,46 +42,33 @@
     ],
     "niche_posts_analyzed": 10,
     "top_hooks": [
-      "Never give up #fortnite #typicalgamer",
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "My first look at GTA 6",
-      "And how it looks when you find it sypherpk #fortnite #typicalgamer",
-      "Treasure hours have been extended! #fortnite #typicalgamer"
+      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
+      "I got Secret GTA 6 Package #gta6",
+      "How to get the FREE gold skin! #fortnite #typicalgamer"
     ],
     "top_hashtags": [
-      "#fortnite",
-      "#typicalgamer",
       "#gta6",
       "#gta5",
+      "#fortnite",
+      "#typicalgamer",
       "#carryminati"
     ],
     "winning_cta_traits": {
       "share": 0,
-      "debate": 1,
+      "debate": 0,
       "save": 1,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 46.29,
+    "avg_engagement_per_1k_followers": 23.29,
     "top_examples": [
-      {
-        "handle": "typicalgamer",
-        "media_product_type": "REELS",
-        "likes": 143249,
-        "comments": 863,
-        "eng_per_1k": 141.29,
-        "lead": "Never give up #fortnite #typicalgamer",
-        "hashtags": [
-          "#fortnite",
-          "#typicalgamer"
-        ],
-        "permalink": "https://www.instagram.com/reel/DgfzalYOn07/"
-      },
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 432047,
+        "likes": 432037,
         "comments": 1419,
-        "eng_per_1k": 129.63,
+        "eng_per_1k": 129.64,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -92,7 +79,7 @@
       {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2370230,
+        "likes": 2370204,
         "comments": 10055,
         "eng_per_1k": 49.63,
         "lead": "My first look at GTA 6",
@@ -100,30 +87,42 @@
         "permalink": "https://www.instagram.com/reel/Df5Fpjru2TW/"
       },
       {
-        "handle": "typicalgamer",
-        "media_product_type": "REELS",
-        "likes": 36982,
-        "comments": 221,
-        "eng_per_1k": 36.47,
-        "lead": "And how it looks when you find it sypherpk #fortnite #typicalgamer",
+        "handle": "carryminati",
+        "media_product_type": "FEED",
+        "likes": 398368,
+        "comments": 1091,
+        "eng_per_1k": 19.06,
+        "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
-          "#fortnite",
-          "#typicalgamer"
+          "#gta6",
+          "#carryminati"
         ],
-        "permalink": "https://www.instagram.com/reel/DggLiIbSO4a/"
+        "permalink": "https://www.instagram.com/p/Df7An-MEtzh/"
+      },
+      {
+        "handle": "mythpat",
+        "media_product_type": "REELS",
+        "likes": 48700,
+        "comments": 315,
+        "eng_per_1k": 14.75,
+        "lead": "I got Secret GTA 6 Package #gta6",
+        "hashtags": [
+          "#gta6"
+        ],
+        "permalink": "https://www.instagram.com/reel/De_49sSMGoS/"
       },
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 32423,
-        "comments": 318,
-        "eng_per_1k": 32.34,
-        "lead": "Treasure hours have been extended! #fortnite #typicalgamer",
+        "likes": 11934,
+        "comments": 83,
+        "eng_per_1k": 11.8,
+        "lead": "How to get the FREE gold skin! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
           "#typicalgamer"
         ],
-        "permalink": "https://www.instagram.com/reel/DgiWWLnOzEQ/"
+        "permalink": "https://www.instagram.com/reel/DgklcStuLCE/"
       }
     ]
   },
@@ -132,8 +131,8 @@
     "own_channel": {
       "available": false
     },
-    "videos_analyzed": 6,
-    "recommended_short_duration_sec": 67,
+    "videos_analyzed": 5,
+    "recommended_short_duration_sec": 0,
     "top_niche_creators": [
       "IShowSpeed",
       "SpeedUniverse",
@@ -142,37 +141,27 @@
     ],
     "top_niche_titles": [
       "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
-      "iSHOWSPEED x GTA 6 | OFFICIAL TRAILER",
       "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
       "iShowSpeed's First Time Playing GTA 6!",
-      "IShowSpeed Reacts To The GTA 6 Extended Look.."
+      "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)"
     ],
     "top_videos": [
       {
         "id": "qSyo5d-dVzA",
         "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
         "uploader": "IShowSpeed",
-        "views": 72293352,
+        "views": 72314823,
         "likes": 0,
-        "duration": 85542,
+        "duration": 85469,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=qSyo5d-dVzA"
-      },
-      {
-        "id": "2BRL4ALMCyA",
-        "title": "iSHOWSPEED x GTA 6 | OFFICIAL TRAILER",
-        "uploader": "IShowSpeed",
-        "views": 4519344,
-        "likes": 0,
-        "duration": 67,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=2BRL4ALMCyA"
       },
       {
         "id": "miGclAow9KI",
         "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
         "uploader": "IShowSpeed",
-        "views": 4467562,
+        "views": 4467642,
         "likes": 0,
         "duration": 3374,
         "like_ratio_pct": 0.0,
@@ -182,7 +171,7 @@
         "id": "kR8bhkVAgBY",
         "title": "iShowSpeed's First Time Playing GTA 6!",
         "uploader": "SpeedUniverse",
-        "views": 2196953,
+        "views": 2202389,
         "likes": 0,
         "duration": 2091,
         "like_ratio_pct": 0.0,
@@ -192,7 +181,7 @@
         "id": "-Ty0HRzrY4k",
         "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
         "uploader": "Live Speedy",
-        "views": 1802668,
+        "views": 1802709,
         "likes": 0,
         "duration": 1592,
         "like_ratio_pct": 0.0,
@@ -202,7 +191,7 @@
         "id": "u4sqswaGNrY",
         "title": "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
         "uploader": "Speedy Boykins",
-        "views": 1488917,
+        "views": 1494051,
         "likes": 0,
         "duration": 113,
         "like_ratio_pct": 0.0,
@@ -212,25 +201,25 @@
   },
   "evolution": {
     "clip_duration_target_sec": 34,
-    "hook_style_preset": "neon_green",
-    "caption_tone": "hot_take_debate",
+    "hook_style_preset": "viral_gold",
+    "caption_tone": "hinglish_story_curiosity",
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
     "last_mutation_reason": "rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "hook_style_preset": "neon_green",
-      "caption_tone": "hot_take_debate",
+      "hook_style_preset": "viral_gold",
+      "caption_tone": "hinglish_story_curiosity",
       "learned_search_queries": [
         "IShowSpeed GTA 6 gameplay reaction",
         "SpeedUniverse GTA 6 gameplay reaction",
         "Live Speedy GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
-        "#fortnite",
-        "#typicalgamer",
         "#gta6",
         "#gta5",
+        "#fortnite",
+        "#typicalgamer",
         "#carryminati"
       ]
     },
@@ -240,13 +229,13 @@
       "Live Speedy GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
-      "#typicalgamer",
       "#gta6",
-      "#gta5"
+      "#gta5",
+      "#typicalgamer"
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (10 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 46.29 eng/1k followers; top tags=#fortnite, #typicalgamer, #gta6, #gta5.",
-    "YouTube Niche Benchmark (6 GTA 6 videos): top creators=IShowSpeed, SpeedUniverse, Live Speedy, avg short length=67s."
+    "Niche IG Benchmark (10 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 23.29 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (5 GTA 6 videos): top creators=IShowSpeed, SpeedUniverse, Live Speedy, avg short length=48s."
   ]
 }

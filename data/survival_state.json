@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-05T21:12:45.925202+00:00",
+  "last_checkpoint_utc": "2026-12-05T21:43:25.424588+00:00",
   "last_metrics": {
     "followers": 7,
     "total_views": 265,
@@ -51,19 +51,19 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-05T15:42:20.738840+00:00",
+  "last_niche_analysis_utc": "2026-12-05T21:43:20.797242+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
-      "Never give up #fortnite #typicalgamer",
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "My first look at GTA 6",
-      "And how it looks when you find it sypherpk #fortnite #typicalgamer"
+      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
+      "I got Secret GTA 6 Package #gta6"
     ],
     "ig_niche_hashtags": [
-      "#fortnite",
-      "#typicalgamer",
       "#gta6",
       "#gta5",
+      "#fortnite",
+      "#typicalgamer",
       "#carryminati"
     ],
     "yt_top_creators": [
@@ -72,7 +72,7 @@
       "Live Speedy",
       "Speedy Boykins"
     ],
-    "yt_recommended_short_sec": 67,
+    "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-05T21:12:42.141656+00:00"

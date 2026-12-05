@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 34,
-  "hook_style_preset": "neon_green",
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.22,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hot_take_debate",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 1,
     "IShowSpeed": 5,
@@ -112,28 +112,18 @@
     "Live Speedy GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
-    "#fortnite",
-    "#typicalgamer",
     "#gta6",
     "#gta5",
+    "#fortnite",
+    "#typicalgamer",
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
     7,
     8
   ],
-  "last_mutation_reason": "boost_Clooless Reacts",
+  "last_mutation_reason": "rotate_hook_preset_and_tone",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-04T22:13:53.974617+00:00",
-      "reason": "strong_watch_20.09s->allow_payoff, boost_Could You Survive History?",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 48,
-          "to": 52
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-05T00:42:19.148110+00:00",
       "reason": "low_watch_1.39s->tighter_pacing, boost_Live Insaan",
@@ -212,6 +202,20 @@
       "timestamp_utc": "2026-12-05T21:12:46.829886+00:00",
       "reason": "boost_Clooless Reacts",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-05T21:43:26.178651+00:00",
+      "reason": "rotate_hook_preset_and_tone",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_green",
+          "to": "viral_gold"
+        },
+        "caption_tone": {
+          "from": "hot_take_debate",
+          "to": "hinglish_story_curiosity"
+        }
+      }
     }
   ]
 }
