@@ -1248,14 +1248,16 @@
       "section_range": "*00:02:49-00:03:54",
       "viral_hook": "GTA 6 JUMP FAILS LEAKED NOW!",
       "priority": 68,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just saw the craziest GTA 6 parkour fails and I'm SHOOK! What's your take on the new jumps? Share your thoughts in the comments below! #GTA6Leaks #GamingCommunity",
         "title": "GTA 6 CRAZY PARKOUR FAILS! #Shorts #GTA6",
         "source_views": 33157,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T10:12:26.602311+00:00",
+        "media_id": "18199254127394705"
       }
     },
     {
@@ -1409,7 +1411,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 POLICE CHASE IS OUT OF CONTROL 🚨💥🔥",
       "priority": 76,
-      "status": "SKIPPED_DEDUP",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "You won't believe what happens when you get a 6-star wanted level! 🤯 Police swarms, roadblocks, and more! 😱",
         "title": "GTA 6's CRAZY Police Wanted System! #Shorts #GTA6",
@@ -1418,27 +1420,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T13:42:38.998633+00:00",
-        "media_id": "18354060535281926"
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:07:56",
-      "section_range": "*00:07:56-00:09:01",
-      "viral_hook": "WHAT IF GTA 6 POLICE GET SMART?",
-      "priority": 76,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched Camodo Gaming's stream and I'm SHOOK! 'What if the police in GTA 6 are actually intelligent and adapt to your gameplay?' Mind. Blown. Share your thoughts! What's the most epic heist you've pulled off in GTA? Let me know in the comments!",
-        "title": "GTA 6's Police Wanted System #Shorts #GTA6",
-        "source_views": 1411060,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-05T09:43:30.795059+00:00",
         "media_id": "18132208123867086"
       }
     },
@@ -4065,26 +4046,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "17919714576472159"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 84,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 2411995,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-05T09:43:30.376329+00:00"
       }
     },
     {
