@@ -9,14 +9,16 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "WHAT'S MISSING FROM GTA 6?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just got my hands on the NEW GTA 6 city leak and I'm SHOOK. What do you guys think about this new city? Let me know in the comments below! DM me your thoughts too!",
         "title": "GTA 6 REACTS | New City Leak #Shorts #GTA6",
         "source_views": 347988,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T02:12:32.295686+00:00",
+        "media_id": "17971247988195205"
       }
     },
     {
@@ -1400,25 +1402,6 @@
       }
     },
     {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "WHAT IF GTA 6 POLICE HUNT YOU?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on the new GTA 6 police system and I'm SHOOK! Can they really track me down everywhere? Share your thoughts in the comments below! #GTA6Leaks #GamingCommunity",
-        "title": "GTA 6 Police Wanted System #Shorts #GTA6",
-        "source_views": 1408910,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 I Stole a Fighter Jet & the ENTIRE ARMY Came After Me | PS5 4K",
       "creator": "ZERO FAME",
       "event_category": "5_STAR_POLICE",
@@ -2663,7 +2646,7 @@
       "section_range": "*00:08:50-00:09:55",
       "viral_hook": "IS GTA 6 LIVING UP TO HYPE?",
       "priority": 86,
-      "status": "FAILED_PERMANENT",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think? DM me your thoughts and let's get the debate going! #GTA6Reactions #GamingCommunity",
         "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
@@ -2673,26 +2656,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S NEW IN GTA 6?!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the extended look and I'm SHOOK! What do you guys think about the new features? Share your thoughts in the comments below! Let's get the debate started! #GTA6 #GamingReactions #IShowSpeed",
-        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 1802594,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-05T01:43:03.716075+00:00"
       }
     },
     {
@@ -3506,25 +3469,6 @@
       }
     },
     {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "WHAT'S INSIDE THE CRUISE SHIP?!",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on the new GTA 6 cruise ship! It's HUGE! I'm exploring every nook and cranny, but I'm still finding new things... What do you think is inside the ship?! Share your theories in the comments below! #GTA6 #Gaming #FreeRoam",
-        "title": "GTA 6 Cruise Ship Free Roam #Shorts #GTA6",
-        "source_views": 1135302,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -4019,25 +3963,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:42:29.526663+00:00",
         "media_id": "18113483255217304"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
-      "creator": "Speedy Boykins",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA VI LEAKS BUT IS IT REAL?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 leak and I'm SHOOK! What do you guys think? Is this the real deal or just another fake? Share your thoughts in the comments below!",
-        "title": "GTA 6 LEAK REACT | #Shorts #GTA6",
-        "source_views": 469936,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
