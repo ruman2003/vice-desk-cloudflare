@@ -57,7 +57,7 @@
     "SayMePsyche": 2,
     "Asmongold Clips and Asmongold TV": 6,
     "MrJayPlays": 2,
-    "Camodo Gaming": -4,
+    "Camodo Gaming": -2,
     "Dan Allen Gaming": 2,
     "Ben-Gun": 2,
     "Braderz": 2,
@@ -66,7 +66,7 @@
     "Asmongold Clips": -1,
     "MythPlays": 2,
     "Trojan": 2,
-    "MoreSwagg": -1,
+    "MoreSwagg": -2,
     "Champs Network": 2,
     "Techno Gamerz": -1,
     "ARUUU": 2,
@@ -86,14 +86,14 @@
     "GrayStillPlays": 2
   },
   "winning_hooks": [
+    "Just played through the new GTA 6 police system and I'm SHOOK! What's",
     "Just played GTA 6 and I'm SHOOK by the car damage! What do you guys th",
     "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in",
     "Yo squad, the new GTA 6 map just dropped and we’re losing it! 🤯 Who’s",
     "Just watched DiduKnow play IShowSpeed's crazy GTA 6 reactions! What's",
     "Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you guys",
     "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
-    "Just got word that Rockstar's finally responded to the GTA 6 leaks! Wh",
-    "OMG, you guys! I just infiltrated the military base in GTA 6 and what"
+    "Just got word that Rockstar's finally responded to the GTA 6 leaks! Wh"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -120,18 +120,8 @@
     7,
     8
   ],
-  "last_mutation_reason": "low_watch_9.02s->tighter_pacing, boost_GrayStillPlays",
+  "last_mutation_reason": "boost_Camodo Gaming",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-04T10:13:12.220218+00:00",
-      "reason": "strong_watch_20.27s->allow_payoff, boost_Mythpat and MythPlays",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 36,
-          "to": 40
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-04T12:43:26.660345+00:00",
       "reason": "low_watch_6.38s->tighter_pacing, boost_Live Speedy",
@@ -220,6 +210,11 @@
           "to": 34
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-05T13:42:44.163003+00:00",
+      "reason": "boost_Camodo Gaming",
+      "changed": {}
     }
   ]
 }

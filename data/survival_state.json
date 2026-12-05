@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 498.96,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-05T13:12:31.071692+00:00",
+  "last_checkpoint_utc": "2026-12-05T13:42:42.984408+00:00",
   "last_metrics": {
     "followers": 6,
-    "total_views": 120,
-    "total_likes": 0,
+    "total_views": 342,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
-    "likes": 0,
+    "views": 222,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18093746465678061",
-    "creator": "GrayStillPlays",
-    "topic": "Just played GTA 6 and I'm SHOOK by the car damage! What do you guys th",
-    "timestamp": "2026-12-05T10:45:07+0000",
-    "views": 120,
-    "reach": 84,
-    "likes": 0,
+    "id": "18117694970170953",
+    "creator": "Camodo Gaming",
+    "topic": "Just played through the new GTA 6 police system and I'm SHOOK! What's ",
+    "timestamp": "2026-12-05T11:46:28+0000",
+    "views": 150,
+    "reach": 118,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 9.02,
-    "score": 19.53
+    "avg_watch_time_sec": 11.11,
+    "score": 26.16
   },
   "worst_reel_pattern": {
-    "id": "18003628703993420",
-    "creator": "KreekCraft",
-    "topic": "KREEKCRAFT WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "timestamp": "2026-12-05T11:14:22+0000",
+    "id": "18120047743832750",
+    "creator": "MoreSwagg",
+    "topic": "Just watched iShowSpeed's CRAZY GTA 6 gameplay and I'm DYING over here",
+    "timestamp": "2026-12-05T13:18:15+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -79,5 +79,5 @@
       8
     ]
   },
-  "last_insights_fetch_utc": "2026-12-05T11:42:17.602088+00:00"
+  "last_insights_fetch_utc": "2026-12-05T13:42:39.196955+00:00"
 }
