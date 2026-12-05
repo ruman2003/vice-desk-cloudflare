@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-05T15:42:25.755418+00:00",
+  "last_checkpoint_utc": "2026-12-05T16:48:16.821732+00:00",
   "last_metrics": {
-    "followers": 6,
-    "total_views": 342,
-    "total_likes": 1,
+    "followers": 7,
+    "total_views": 143,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
-    "followers": 0,
-    "views": 222,
-    "likes": 1,
+    "followers": 1,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18117694970170953",
-    "creator": "Camodo Gaming",
-    "topic": "Just played through the new GTA 6 police system and I'm SHOOK! What's ",
-    "timestamp": "2026-12-05T11:46:28+0000",
-    "views": 150,
-    "reach": 118,
-    "likes": 1,
+    "id": "18349382539248485",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
+    "timestamp": "2026-12-05T14:48:53+0000",
+    "views": 139,
+    "reach": 115,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 11.11,
-    "score": 26.16
+    "avg_watch_time_sec": 10.45,
+    "score": 22.62
   },
   "worst_reel_pattern": {
-    "id": "18120047743832750",
-    "creator": "MoreSwagg",
-    "topic": "Just watched iShowSpeed's CRAZY GTA 6 gameplay and I'm DYING over here",
-    "timestamp": "2026-12-05T13:18:15+0000",
+    "id": "18132091943297760",
+    "creator": "IShowSpeed",
+    "topic": "ISHOWSPEED WAS NOT EXPECTING THIS IN GTA 6! 😱",
+    "timestamp": "2026-12-05T14:17:29+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-05T13:42:39.196955+00:00"
+  "last_insights_fetch_utc": "2026-12-05T16:48:13.206278+00:00"
 }

@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 3,
-    "Mythpat and MythPlays": 2,
+    "Mythpat and MythPlays": 4,
     "Zynxize": 6,
     "Live Speedy": -6,
     "SpeedUniverse": -2,
@@ -76,7 +76,7 @@
     "best cliper": 2,
     "Apex Films": 2,
     "Mike The Goon": 2,
-    "KreekCraft": -1,
+    "KreekCraft": -2,
     "TheRadBrad": -2,
     "toaster": 2,
     "Could You Survive History?": 2,
@@ -86,14 +86,14 @@
     "GrayStillPlays": 2
   },
   "winning_hooks": [
+    "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
     "Just played through the new GTA 6 police system and I'm SHOOK! What's",
     "Just played GTA 6 and I'm SHOOK by the car damage! What do you guys th",
     "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in",
     "Yo squad, the new GTA 6 map just dropped and we’re losing it! 🤯 Who’s",
     "Just watched DiduKnow play IShowSpeed's crazy GTA 6 reactions! What's",
     "Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you guys",
-    "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
-    "Just got word that Rockstar's finally responded to the GTA 6 leaks! Wh"
+    "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -120,18 +120,8 @@
     7,
     8
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Mythpat and MythPlays",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-04T14:12:39.557007+00:00",
-      "reason": "yt_niche_pacing->48s",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 34,
-          "to": 48
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-04T17:43:47.688019+00:00",
       "reason": "boost_Asmongold Clips and Asmongold TV",
@@ -215,6 +205,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-05T16:48:17.862407+00:00",
+      "reason": "boost_Mythpat and MythPlays",
+      "changed": {}
     }
   ]
 }
