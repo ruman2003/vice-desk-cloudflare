@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 40,
+  "clip_duration_target_sec": 34,
   "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
@@ -9,7 +9,7 @@
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "duo_share_banter",
   "creator_boosts": {
-    "CarryisLive": 2,
+    "CarryisLive": 1,
     "IShowSpeed": 5,
     "Mythpat": 12,
     "Destin": 2,
@@ -82,17 +82,18 @@
     "Could You Survive History?": 2,
     "COMEDY STYLE GAMES": 2,
     "DiduKnow": 2,
-    "CouRage Reacts": -1
+    "CouRage Reacts": -1,
+    "GrayStillPlays": 2
   },
   "winning_hooks": [
+    "Just played GTA 6 and I'm SHOOK by the car damage! What do you guys th",
     "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in",
     "Yo squad, the new GTA 6 map just dropped and we’re losing it! 🤯 Who’s",
     "Just watched DiduKnow play IShowSpeed's crazy GTA 6 reactions! What's",
     "Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you guys",
     "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just got word that Rockstar's finally responded to the GTA 6 leaks! Wh",
-    "OMG, you guys! I just infiltrated the military base in GTA 6 and what",
-    "Yo fam, just peeped the leak and the PS5 is choking at 30FPS. 🤯 Who el"
+    "OMG, you guys! I just infiltrated the military base in GTA 6 and what"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -119,13 +120,8 @@
     7,
     8
   ],
-  "last_mutation_reason": "boost_Phunix",
+  "last_mutation_reason": "low_watch_9.02s->tighter_pacing, boost_GrayStillPlays",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-04T07:42:58.518320+00:00",
-      "reason": "boost_Mike The Goon",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-04T10:13:12.220218+00:00",
       "reason": "strong_watch_20.27s->allow_payoff, boost_Mythpat and MythPlays",
@@ -214,6 +210,16 @@
       "timestamp_utc": "2026-12-05T09:13:02.503524+00:00",
       "reason": "boost_Phunix",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-05T11:42:21.928461+00:00",
+      "reason": "low_watch_9.02s->tighter_pacing, boost_GrayStillPlays",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 40,
+          "to": 34
+        }
+      }
     }
   ]
 }

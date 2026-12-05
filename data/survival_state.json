@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.96,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-05T11:12:30.900186+00:00",
+  "last_checkpoint_utc": "2026-12-05T11:42:20.979996+00:00",
   "last_metrics": {
     "followers": 6,
-    "total_views": 157,
-    "total_likes": 2,
+    "total_views": 120,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 111,
-    "likes": 1,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18043763870851257",
-    "creator": "Phunix",
-    "topic": "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in",
-    "timestamp": "2026-12-05T07:48:11+0000",
-    "views": 135,
-    "reach": 113,
-    "likes": 2,
+    "id": "18093746465678061",
+    "creator": "GrayStillPlays",
+    "topic": "Just played GTA 6 and I'm SHOOK by the car damage! What do you guys th",
+    "timestamp": "2026-12-05T10:45:07+0000",
+    "views": 120,
+    "reach": 84,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 14.36,
-    "score": 32.29
+    "avg_watch_time_sec": 9.02,
+    "score": 19.53
   },
   "worst_reel_pattern": {
-    "id": "17970653727216348",
-    "creator": "IShowSpeed",
-    "topic": "ISHOWSPEED WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "timestamp": "2026-12-05T07:59:43+0000",
+    "id": "18003628703993420",
+    "creator": "KreekCraft",
+    "topic": "KREEKCRAFT WAS NOT EXPECTING THIS IN GTA 6! 😱",
+    "timestamp": "2026-12-05T11:14:22+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -79,5 +79,5 @@
       8
     ]
   },
-  "last_insights_fetch_utc": "2026-12-05T09:12:53.204125+00:00"
+  "last_insights_fetch_utc": "2026-12-05T11:42:17.602088+00:00"
 }
