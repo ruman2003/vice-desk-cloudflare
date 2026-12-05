@@ -2522,14 +2522,16 @@
       "section_range": "*00:02:39-00:03:44",
       "viral_hook": "IS SHOWSPEED GOING INSANE?!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched DiduKnow play IShowSpeed's crazy GTA 6 reactions! What's your take on the new game? Share your thoughts in the comments below!",
         "title": "GTA 6 Gameplay Reveal #Shorts #GTA6",
         "source_views": 1243,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T03:43:04.828312+00:00",
+        "media_id": "18128413774927808"
       }
     },
     {
