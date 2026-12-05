@@ -3685,14 +3685,16 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "GTA 6 FAILS LEAVE ME SPEECHLESS!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the craziest GTA 6 fails and I'm SHOOK! Who else is with me? Share your own fails in the comments below and let's get this conversation started!",
         "title": "GTA 6 FAILS EPIC REACTION! #Shorts #GTA6",
         "source_views": 361199,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T18:13:35.652997+00:00",
+        "media_id": "18123442306754630"
       }
     },
     {
