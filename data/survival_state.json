@@ -1,21 +1,21 @@
 {
   "generation": 1,
-  "credits": 498.92,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-04T23:42:28.775197+00:00",
+  "last_checkpoint_utc": "2026-12-05T00:42:18.229101+00:00",
   "last_metrics": {
-    "followers": 4,
-    "total_views": 94,
-    "total_likes": 1,
+    "followers": 5,
+    "total_views": 32,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
-    "followers": 0,
+    "followers": 1,
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18109826843005028",
-    "creator": "Could You Survive History?",
-    "topic": "Just got word that Rockstar's finally responded to the GTA 6 leaks! Wh",
-    "timestamp": "2026-12-04T21:46:20+0000",
-    "views": 2,
-    "reach": 1,
+    "id": "18120852997825901",
+    "creator": "Live Insaan",
+    "topic": "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
+    "timestamp": "2026-12-04T23:38:14+0000",
+    "views": 16,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 31.43,
-    "score": 47.24
+    "avg_watch_time_sec": 2.61,
+    "score": 4.71
   },
   "worst_reel_pattern": {
-    "id": "17921526489497331",
-    "creator": "Live Insaan",
-    "topic": "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
-    "timestamp": "2026-12-04T21:59:54+0000",
+    "id": "18160619986523507",
+    "creator": "Mythpat and MythPlays",
+    "topic": "WHAT'S GOING ON?!?! I just saw the most insane GTA 6 gameplay trailer ",
+    "timestamp": "2026-12-05T00:35:13+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
       19
     ]
   },
-  "last_insights_fetch_utc": "2026-12-04T22:13:47.728527+00:00"
+  "last_insights_fetch_utc": "2026-12-05T00:42:16.044121+00:00"
 }

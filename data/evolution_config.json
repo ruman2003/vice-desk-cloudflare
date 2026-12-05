@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 52,
+  "clip_duration_target_sec": 46,
   "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
@@ -23,8 +23,8 @@
     "LazarBeam": 3,
     "Unknown Streamer": 4,
     "Skiff": -1,
-    "Live Insaan": 1,
-    "Mythpat and MythPlays": 3,
+    "Live Insaan": 3,
+    "Mythpat and MythPlays": 2,
     "Zynxize": 6,
     "Live Speedy": -6,
     "SpeedUniverse": -2,
@@ -82,14 +82,14 @@
     "Could You Survive History?": 2
   },
   "winning_hooks": [
+    "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just got word that Rockstar's finally responded to the GTA 6 leaks! Wh",
     "OMG, you guys! I just infiltrated the military base in GTA 6 and what",
     "Yo fam, just peeped the leak and the PS5 is choking at 30FPS. 🤯 Who el",
     "iShowSpeed is back with his reactions! What do you think about GTA 6's",
     "Mind blown! What do you guys think about the new GTA 6 trailer? Share",
     "Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho",
-    "Yo, tried to romance Mandy in GTA 6 and the sink spat out something st",
-    "Just played the new GTA 6 stealth mission and I'm SHOOK! Is this too h"
+    "Yo, tried to romance Mandy in GTA 6 and the sink spat out something st"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -115,13 +115,8 @@
   "preferred_posting_hours_utc": [
     19
   ],
-  "last_mutation_reason": "strong_watch_20.09s->allow_payoff, boost_Could You Survive History?",
+  "last_mutation_reason": "low_watch_1.39s->tighter_pacing, boost_Live Insaan",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-03T21:12:51.072820+00:00",
-      "reason": "boost_Zynxize",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-03T23:51:49.985657+00:00",
       "reason": "boost_LIVING VILLAINS",
@@ -207,6 +202,16 @@
         "clip_duration_target_sec": {
           "from": 48,
           "to": 52
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-05T00:42:19.148110+00:00",
+      "reason": "low_watch_1.39s->tighter_pacing, boost_Live Insaan",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 52,
+          "to": 46
         }
       }
     }
