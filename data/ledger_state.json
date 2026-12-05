@@ -379,14 +379,16 @@
       "section_range": "*00:04:19-00:05:24",
       "viral_hook": "WILL I GET CAUGHT NOW?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just got 5 stars and a military chase in GTA 6! What's the craziest thing you've done in the game? DM me your wildest stories! #GamingCommunity #GTA6",
         "title": "GTA 6: Military Chase FAIL! #Shorts #GTA6",
         "source_views": 11,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T20:12:37.143168+00:00",
+        "media_id": "17916472533664150"
       }
     },
     {
@@ -1067,25 +1069,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "18144184906676324"
-      }
-    },
-    {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHO IN GTA 6?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, just watched the ending scene! Who do you think won? Share your thoughts in the comments below! @AFGuidesHD #GTA6 #GamingDebates #LuciaVsJason",
-        "title": "GTA 6 Jason vs Lucia Dumps",
-        "source_views": 249325,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -2887,28 +2870,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 LEAKED? WHAT'S NEXT?",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "IShowSpeed's reaction is EPIC! 'GTA 6 is gonna change the game!' Share your thoughts in the comments below! DM me your favorite GTA moment! #GamingCommunity #GTA6Reveal #IShowSpeed",
-        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 1802709,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-05T19:16:45.120631+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3601,25 +3562,6 @@
       }
     },
     {
-      "headline": "Streamers REACT to GTA 6 First Impressions & Funny Moments",
-      "creator": "Unknown Streamer",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=ilURXQ-4VPg",
-      "stream_timestamp_offset": "00:03:04",
-      "section_range": "*00:03:04-00:04:09",
-      "viral_hook": "GTA 6 LEAKS: WHAT'S THE TRUTH?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the most epic GTA 6 stream and I'm SHAKING! Who else is hyped for the new game? Share your thoughts in the comments below! Let's get the conversation started!",
-        "title": "GTA 6 REACT | First Impressions & Funny Moments #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Streamers REACTS to NickEh30 Most Insane GTA 6 Clips",
       "creator": "Ben Ben Zero",
       "event_category": "LIVE_STREAM_REACTION",
@@ -3680,25 +3622,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T05:42:29.864539+00:00",
         "media_id": "17888605902529785"
-      }
-    },
-    {
-      "headline": "Streamers React to N3on in GTA 6!",
-      "creator": "Unknown Streamer",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=RUYRa_glAj0",
-      "stream_timestamp_offset": "00:04:48",
-      "section_range": "*00:04:48-00:05:53",
-      "viral_hook": "WHAT'S N3ON'S REAL GTA 6 ROLE?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Gaming legends react to the shocking N3on reveal in GTA 6! 'What do you think N3on's role is?' Share your thoughts in the comments below! #GTA6Reactions #GamingCommunity",
-        "title": "Streamers React to N3on! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -4546,25 +4469,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T11:13:55.290173+00:00",
         "media_id": "17981995575156029"
-      }
-    },
-    {
-      "headline": "“13 YEARS FOR THIS?!” Streamers React To GTA 6 At 30 FPS",
-      "creator": "Unknown Streamer",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=aWHi9vftSuY",
-      "stream_timestamp_offset": "00:04:05",
-      "section_range": "*00:04:05-00:05:10",
-      "viral_hook": "IS 30 FPS WORTH THE WAIT?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Unknown Streamer's EPIC reaction to GTA 6 at 30 FPS! 'Is this really what we've been waiting 13 years for?!' Share your thoughts in the comments below! #GamingCommunity #GTA6Reveal",
-        "title": "GTA 6 REACTS! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
