@@ -3604,14 +3604,16 @@
       "section_range": "*00:03:13-00:04:18",
       "viral_hook": "NICK EH 30'S GTA6 DOMINATION REASON?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched Variety Roleplay's stream and I'm shook! 'Why is everyone scared of Nick Eh 30 in GTA 6?' DM me your theories! #GTA6 #GamingCommunity #NickEh30",
         "title": "Why Streamers Fear Nick Eh 30 #GTA6 #Shorts",
         "source_views": 79952,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T07:12:48.946623+00:00",
+        "media_id": "18192707929372199"
       }
     },
     {

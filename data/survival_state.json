@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 499.95,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-05T06:42:28.976791+00:00",
+  "last_checkpoint_utc": "2026-12-05T07:12:48.148825+00:00",
   "last_metrics": {
     "followers": 6,
-    "total_views": 72,
-    "total_likes": 0,
+    "total_views": 46,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
-    "followers": 1,
+    "followers": 0,
     "views": 0,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18128413774927808",
-    "creator": "DiduKnow",
-    "topic": "Just watched DiduKnow play IShowSpeed's crazy GTA 6 reactions! What's ",
-    "timestamp": "2026-12-05T03:47:16+0000",
-    "views": 59,
-    "reach": 47,
-    "likes": 0,
+    "id": "17962382916303022",
+    "creator": "Lobby Reactions",
+    "topic": "Yo squad, the new GTA 6 map just dropped and we’re losing it! 🤯 Who’s ",
+    "timestamp": "2026-12-05T06:16:47+0000",
+    "views": 13,
+    "reach": 6,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 8.14,
-    "score": 15.16
+    "avg_watch_time_sec": 11.79,
+    "score": 20.33
   },
   "worst_reel_pattern": {
-    "id": "18174137794475587",
-    "creator": "Live Speedy and IShowSpeed",
-    "topic": "Live Speedy and IShowSpeed's reactions are UNREAL! Who else thinks the",
-    "timestamp": "2026-12-05T04:18:24+0000",
+    "id": "17867673387693349",
+    "creator": "Lobby Reactions",
+    "topic": "Gamers went WILD when Niko Bellic was revealed in! 'Is this a dream?' ",
+    "timestamp": "2026-12-05T05:45:06+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -78,5 +78,5 @@
       2
     ]
   },
-  "last_insights_fetch_utc": "2026-12-05T05:12:38.213848+00:00"
+  "last_insights_fetch_utc": "2026-12-05T07:12:45.654248+00:00"
 }

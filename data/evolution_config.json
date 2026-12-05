@@ -62,7 +62,7 @@
     "Ben-Gun": 2,
     "Braderz": 2,
     "emerome and PastaroniRavioli": 2,
-    "Lobby Reactions": -2,
+    "Lobby Reactions": 0,
     "Asmongold Clips": -1,
     "MythPlays": 2,
     "Trojan": 2,
@@ -81,17 +81,18 @@
     "toaster": 2,
     "Could You Survive History?": 2,
     "COMEDY STYLE GAMES": 2,
-    "DiduKnow": 2
+    "DiduKnow": 2,
+    "CouRage Reacts": -1
   },
   "winning_hooks": [
+    "Yo squad, the new GTA 6 map just dropped and we’re losing it! 🤯 Who’s",
     "Just watched DiduKnow play IShowSpeed's crazy GTA 6 reactions! What's",
     "Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you guys",
     "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just got word that Rockstar's finally responded to the GTA 6 leaks! Wh",
     "OMG, you guys! I just infiltrated the military base in GTA 6 and what",
     "Yo fam, just peeped the leak and the PS5 is choking at 30FPS. 🤯 Who el",
-    "iShowSpeed is back with his reactions! What do you think about GTA 6's",
-    "Mind blown! What do you guys think about the new GTA 6 trailer? Share"
+    "iShowSpeed is back with his reactions! What do you think about GTA 6's"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -118,13 +119,8 @@
     1,
     2
   ],
-  "last_mutation_reason": "low_watch_7.03s->tighter_pacing, boost_DiduKnow",
+  "last_mutation_reason": "boost_Lobby Reactions",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-04T02:42:50.103446+00:00",
-      "reason": "boost_best cliper",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-04T05:12:51.805362+00:00",
       "reason": "boost_Apex Films",
@@ -213,6 +209,11 @@
           "to": 40
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-05T07:12:48.941327+00:00",
+      "reason": "boost_Lobby Reactions",
+      "changed": {}
     }
   ]
 }
