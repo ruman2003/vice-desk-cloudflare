@@ -3391,25 +3391,6 @@
       }
     },
     {
-      "headline": "Streamers react (cry) to GTA 6 release date",
-      "creator": "Unknown Streamer",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=exLUmtajc0Y",
-      "stream_timestamp_offset": "00:01:04",
-      "section_range": "*00:01:04-00:02:09",
-      "viral_hook": "IS GTA 6 RELEASE DATE LIE?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "The wait is OVER, but is it REALLY over? Watch as streamers react to the latest GTA 6 news and find out what they REALLY think! Share your thoughts in the comments below! What's your take on the release date? #GamingCommunity #GTA6",
-        "title": "GTA 6 Release Date REACTION! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Surviving 6 Stars in GTA 6",
       "creator": "Trojan",
       "event_category": "5_STAR_POLICE",
@@ -3856,25 +3837,6 @@
       }
     },
     {
-      "headline": "iShowSpeed Finds A HULK-LIKE MONSTER In GTA 6 😱",
-      "creator": "Unknown Streamer",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=JEaW9KnTijQ",
-      "stream_timestamp_offset": "00:00:43",
-      "section_range": "*00:00:43-00:01:48",
-      "viral_hook": "WHAT'S BEHIND THAT ENORMOUS DOOR? 🤔",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just when I thought I'd seen it all... iShowSpeed stumbles upon a HULK-LIKE MONSTER in GTA 6! Share your theories in the comments below! What do you think this beast is? #GTA6Leak #GamingCommunity",
-        "title": "GTA 6 MONSTER DISCOVERY! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "iShowSpeed Finds BIGFOOT In GTA 6 😱💀",
       "creator": "Unknown Streamer",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -3882,15 +3844,17 @@
       "stream_timestamp_offset": "00:01:00",
       "section_range": "*00:01:00-00:02:05",
       "viral_hook": "BIGFOOT SPOTTED IN GTA6?! 🤯",
-      "priority": 75,
-      "status": "SCHEDULED",
+      "priority": 79,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "iShowSpeed just found BIGFOOT in GTA6 and I'm SHOOK! What do you think is real and what's just a game? Share your theories in the comments below!",
         "title": "GTA6 BIGFOOT FIND iShowSpeed 😱 #Shorts #GTA6",
         "source_views": 0,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T03:12:18.324025+00:00",
+        "media_id": "18122764712078092"
       }
     },
     {
@@ -3932,29 +3896,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T18:42:35.506241+00:00",
-        "media_id": "18114840611163153",
+        "media_id": "18137286364761211",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
-      "creator": "Live Speedy and IShowSpeed",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "IS ISHOWSPEED BEAT THE GAME?",
-      "priority": 88,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched iShowSpeed play GTA 6 from start to finish! What's your take on the ending? Share your thoughts in the comments or DM me your reactions!",
-        "title": "iShowSpeed GTA 6 Gameplay #Shorts #GTA6",
-        "source_views": 1518937,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-05T02:43:42.003084+00:00",
-        "media_id": "18137286364761211"
       }
     },
     {
@@ -3976,25 +3919,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "17919714576472159"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "GTA 6 SECRET REVEALED YET?",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "What's the REAL deal with GTA 6?! Share your thoughts in the comments below! DM me your top 3 features you want to see in the game! #GTA6Reactions #GamingCommunity",
-        "title": "iShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 2409864,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
