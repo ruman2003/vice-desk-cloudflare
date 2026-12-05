@@ -2212,14 +2212,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 BOYCOTT BACKLASH REVEALED?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Asmongold and xQC react to GTA 6 gameplay on PS5 and Xbox! 'Is the boycott working?' DM me your thoughts! #GamingCommunity #GTA6Controversy #GamerReactions",
         "title": "GTA 6 Boycott Explained #Shorts #GTA6",
         "source_views": 88119,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T12:43:07.833842+00:00",
+        "media_id": "18224734567342623"
       }
     },
     {
