@@ -2075,25 +2075,6 @@
       }
     },
     {
-      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
-      "creator": "Champs Network",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
-      "stream_timestamp_offset": "00:07:02",
-      "section_range": "*00:07:02-00:08:07",
-      "viral_hook": "GTA 6 BANK HEIST EXPOSED?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just witnessed Jason and Lucia get 5-starred by the cops while robbing the biggest banks in GTA 6! Can they escape or will they get busted? Share your thoughts in the comments below and let's get a debate going! #GTA6 #Gaming #BankHeist",
-        "title": "GTA6 Bank Heist Fail! #Shorts #GTA6",
-        "source_views": 254087,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 – Stealing a Military Humvee & Escaping 5 Star Wanted Level (4K 60FPS) PS5",
       "creator": "H&AHoney Gaming BG",
       "event_category": "5_STAR_POLICE",
@@ -3118,14 +3099,16 @@
       "section_range": "*00:03:32-00:04:37",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
         "source_views": 211592,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T22:42:29.800323+00:00",
+        "media_id": "18137298283823529"
       }
     },
     {
@@ -4463,29 +4446,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T03:42:26.618479+00:00",
-        "media_id": "18148482811580894",
+        "media_id": "18231673162327535",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "we need to talk about animals in GTA 6",
-      "creator": "Maya",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=Is0geNyXdRc",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS LUCY THE DOG COMING BACK?",
-      "priority": 84,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just heard rumors about a beloved GTA pet making a comeback! What do you guys think? Should we see Lucy the dog or other iconic animals in GTA 6? Share your thoughts in the comments below or DM me! #GTA6Pets #GamingCommunity",
-        "title": "GTA 6 Animal Rumors #Shorts #GTA6",
-        "source_views": 2534886,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-05T22:13:19.071129+00:00",
-        "media_id": "18231673162327535"
       }
     },
     {
