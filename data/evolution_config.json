@@ -10,7 +10,7 @@
   "caption_tone": "duo_share_banter",
   "creator_boosts": {
     "CarryisLive": 2,
-    "IShowSpeed": 6,
+    "IShowSpeed": 5,
     "Mythpat": 12,
     "Destin": 2,
     "Kreek": -1,
@@ -49,7 +49,7 @@
     "GAMINGwithTZ": 1,
     "Zanar": -1,
     "Jynxzi Live": 2,
-    "Phunix": 1,
+    "Phunix": 3,
     "Serginko": 2,
     "WarFuel Gaming": 2,
     "CashNastyReacts": 2,
@@ -85,14 +85,14 @@
     "CouRage Reacts": -1
   },
   "winning_hooks": [
+    "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in",
     "Yo squad, the new GTA 6 map just dropped and we’re losing it! 🤯 Who’s",
     "Just watched DiduKnow play IShowSpeed's crazy GTA 6 reactions! What's",
     "Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you guys",
     "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just got word that Rockstar's finally responded to the GTA 6 leaks! Wh",
     "OMG, you guys! I just infiltrated the military base in GTA 6 and what",
-    "Yo fam, just peeped the leak and the PS5 is choking at 30FPS. 🤯 Who el",
-    "iShowSpeed is back with his reactions! What do you think about GTA 6's"
+    "Yo fam, just peeped the leak and the PS5 is choking at 30FPS. 🤯 Who el"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -106,7 +106,7 @@
   "learned_search_queries": [
     "IShowSpeed GTA 6 gameplay reaction",
     "SpeedUniverse GTA 6 gameplay reaction",
-    "Speedy Boykins GTA 6 gameplay reaction"
+    "Live Speedy GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#fortnite",
@@ -116,16 +116,11 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    1,
-    2
+    7,
+    8
   ],
-  "last_mutation_reason": "boost_Lobby Reactions",
+  "last_mutation_reason": "boost_Phunix",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-04T05:12:51.805362+00:00",
-      "reason": "boost_Apex Films",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-04T07:42:58.518320+00:00",
       "reason": "boost_Mike The Goon",
@@ -213,6 +208,11 @@
     {
       "timestamp_utc": "2026-12-05T07:12:48.941327+00:00",
       "reason": "boost_Lobby Reactions",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-05T09:13:02.503524+00:00",
+      "reason": "boost_Phunix",
       "changed": {}
     }
   ]

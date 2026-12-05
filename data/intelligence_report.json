@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T02:42:55.253706+00:00",
+  "generated_at_utc": "2026-12-05T09:13:02.504476+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -17,45 +17,44 @@
   "own_instagram": {
     "available": true,
     "account": {
-      "followers_count": 5,
-      "reach_day": 8656,
-      "profile_views_day": 36,
-      "accounts_engaged_day": 122,
-      "total_interactions_day": 117,
+      "followers_count": 6,
+      "reach_day": 5920,
+      "profile_views_day": 33,
+      "accounts_engaged_day": 88,
+      "total_interactions_day": 95,
       "peak_active_hours_utc": [
-        1,
-        2
+        7,
+        8
       ]
     },
     "avg_share_rate_pct": 0.0,
-    "avg_like_rate_pct": 0.22,
+    "avg_like_rate_pct": 0.3,
     "avg_save_rate_pct": 0.0,
     "creator_scores": {
-      "Luke Stephens LIVE": 0.05,
-      "TheRadBrad": 0.0,
-      "KreekCraft": 0.0,
       "IShowSpeed": 0.0,
-      "COMEDY STYLE GAMES": 23.25
+      "Mythpat and MythPlays": 10.97,
+      "KreekCraft": 0.0,
+      "Phunix": 32.29
     },
     "top_reel": {
-      "id": "18122209946097395",
-      "creator": "COMEDY STYLE GAMES",
-      "topic": "Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you guys",
-      "timestamp": "2026-12-05T01:48:48+0000",
-      "views": 92,
-      "reach": 16,
-      "likes": 1,
+      "id": "18043763870851257",
+      "creator": "Phunix",
+      "topic": "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in",
+      "timestamp": "2026-12-05T07:48:11+0000",
+      "views": 135,
+      "reach": 113,
+      "likes": 2,
       "comments": 0,
       "shares": 0,
       "saves": 0,
-      "avg_watch_time_sec": 11.1,
-      "score": 23.25
+      "avg_watch_time_sec": 14.36,
+      "score": 32.29
     },
     "worst_reel": {
-      "id": "18402126814205726",
+      "id": "17970653727216348",
       "creator": "IShowSpeed",
       "topic": "ISHOWSPEED WAS NOT EXPECTING THIS IN GTA 6! 😱",
-      "timestamp": "2026-12-05T01:50:51+0000",
+      "timestamp": "2026-12-05T07:59:43+0000",
       "views": 0,
       "reach": 0,
       "likes": 0,
@@ -67,41 +66,41 @@
     },
     "reel_breakdowns": [
       {
-        "id": "18122209946097395",
-        "creator": "COMEDY STYLE GAMES",
-        "topic": "Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you guys",
-        "views": 92,
-        "likes": 1,
+        "id": "18043763870851257",
+        "creator": "Phunix",
+        "topic": "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in",
+        "views": 135,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_time_sec": 11.1,
-        "score": 23.25,
+        "avg_watch_time_sec": 14.36,
+        "score": 32.29,
         "share_rate_pct": 0.0,
         "save_rate_pct": 0.0,
-        "like_rate_pct": 1.09,
-        "views_per_follower": 18.4
+        "like_rate_pct": 1.48,
+        "views_per_follower": 22.5
       },
       {
-        "id": "17971247988195205",
-        "creator": "Luke Stephens LIVE",
-        "topic": "Just got my hands on the NEW GTA 6 city leak and I'm SHOOK. What do yo",
-        "views": 1,
+        "id": "17988973077003966",
+        "creator": "Mythpat and MythPlays",
+        "topic": "Yo Mythpat and MythPlays just lost it over that insane GTA 6 trailer 😱",
+        "views": 22,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.05,
+        "avg_watch_time_sec": 6.58,
+        "score": 10.97,
         "share_rate_pct": 0.0,
         "save_rate_pct": 0.0,
         "like_rate_pct": 0.0,
-        "views_per_follower": 0.2
+        "views_per_follower": 3.67
       },
       {
-        "id": "18106598171354302",
-        "creator": "TheRadBrad",
-        "topic": "THERADBRAD WAS NOT EXPECTING THIS IN GTA 6! 😱",
+        "id": "18145714405716833",
+        "creator": "IShowSpeed",
+        "topic": "Just got my new haircut and I'm feeling fresh! But is this a hint at s",
         "views": 0,
         "likes": 0,
         "comments": 0,
@@ -115,7 +114,7 @@
         "views_per_follower": 0.0
       },
       {
-        "id": "18097716401187614",
+        "id": "18114517925631712",
         "creator": "KreekCraft",
         "topic": "KREEKCRAFT WAS NOT EXPECTING THIS IN GTA 6! 😱",
         "views": 0,
@@ -131,7 +130,7 @@
         "views_per_follower": 0.0
       },
       {
-        "id": "18402126814205726",
+        "id": "17970653727216348",
         "creator": "IShowSpeed",
         "topic": "ISHOWSPEED WAS NOT EXPECTING THIS IN GTA 6! 😱",
         "views": 0,
@@ -177,14 +176,14 @@
       "save": 1,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 55.29,
+    "avg_engagement_per_1k_followers": 55.9,
     "top_examples": [
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 140640,
-        "comments": 845,
-        "eng_per_1k": 138.75,
+        "likes": 142076,
+        "comments": 858,
+        "eng_per_1k": 140.15,
         "lead": "Never give up #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -195,9 +194,9 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431982,
-        "comments": 1416,
-        "eng_per_1k": 129.58,
+        "likes": 432033,
+        "comments": 1417,
+        "eng_per_1k": 129.6,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -208,9 +207,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 102768,
-        "comments": 559,
-        "eng_per_1k": 101.21,
+        "likes": 103064,
+        "comments": 561,
+        "eng_per_1k": 101.49,
         "lead": "What it looks like in the shop! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -221,8 +220,8 @@
       {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2370037,
-        "comments": 10035,
+        "likes": 2370140,
+        "comments": 10049,
         "eng_per_1k": 49.62,
         "lead": "My first look at GTA 6",
         "hashtags": [],
@@ -231,9 +230,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 33542,
-        "comments": 202,
-        "eng_per_1k": 33.1,
+        "likes": 35590,
+        "comments": 211,
+        "eng_per_1k": 35.1,
         "lead": "And how it looks when you find it sypherpk #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -248,16 +247,17 @@
     "own_channel": {
       "available": false
     },
-    "videos_analyzed": 6,
+    "videos_analyzed": 7,
     "recommended_short_duration_sec": 0,
     "top_niche_creators": [
       "IShowSpeed",
       "SpeedUniverse",
+      "Live Speedy",
       "Speedy Boykins",
-      "Live Speedy"
+      "RetroTrack™"
     ],
     "top_niche_titles": [
-      "🔴EXPLORING VICE CITY - GTA 6 STREAM (EASTER EGGS)",
+      "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
       "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
       "iShowSpeed's First Time Playing GTA 6!",
       "IShowSpeed Reacts To The GTA 6 Extended Look..",
@@ -265,20 +265,20 @@
     ],
     "top_videos": [
       {
-        "id": "izXcd-bU72k",
-        "title": "🔴EXPLORING VICE CITY - GTA 6 STREAM (EASTER EGGS)",
+        "id": "qSyo5d-dVzA",
+        "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
         "uploader": "IShowSpeed",
-        "views": 10968472,
+        "views": 72272513,
         "likes": 0,
-        "duration": 20702,
+        "duration": 85542,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=izXcd-bU72k"
+        "url": "https://www.youtube.com/watch?v=qSyo5d-dVzA"
       },
       {
         "id": "miGclAow9KI",
         "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
         "uploader": "IShowSpeed",
-        "views": 4467394,
+        "views": 4467479,
         "likes": 0,
         "duration": 3374,
         "like_ratio_pct": 0.0,
@@ -288,7 +288,7 @@
         "id": "kR8bhkVAgBY",
         "title": "iShowSpeed's First Time Playing GTA 6!",
         "uploader": "SpeedUniverse",
-        "views": 2188616,
+        "views": 2191984,
         "likes": 0,
         "duration": 2091,
         "like_ratio_pct": 0.0,
@@ -298,7 +298,7 @@
         "id": "-Ty0HRzrY4k",
         "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
         "uploader": "Live Speedy",
-        "views": 1802598,
+        "views": 1802625,
         "likes": 0,
         "duration": 1592,
         "like_ratio_pct": 0.0,
@@ -308,44 +308,44 @@
         "id": "u4sqswaGNrY",
         "title": "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
         "uploader": "Speedy Boykins",
-        "views": 1479766,
+        "views": 1484091,
         "likes": 0,
         "duration": 113,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=u4sqswaGNrY"
       },
       {
-        "id": "yX5W309C71I",
-        "title": "iShowSpeed Reacts To GTA 6 Getting Delayed..",
-        "uploader": "Speedy Boykins",
-        "views": 573481,
+        "id": "mKOShHBqx8o",
+        "title": "iShowSpeed Reacts to GTA 6 Trailer 2",
+        "uploader": "SpeedUniverse",
+        "views": 376231,
         "likes": 0,
-        "duration": 171,
+        "duration": 699,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=yX5W309C71I"
+        "url": "https://www.youtube.com/watch?v=mKOShHBqx8o"
       }
     ]
   },
   "evolution": {
-    "clip_duration_target_sec": 46,
+    "clip_duration_target_sec": 40,
     "hook_style_preset": "neon_cyan",
     "caption_tone": "duo_share_banter",
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "boost_COMEDY STYLE GAMES",
+    "last_mutation_reason": "boost_Phunix",
     "applied_mutations": {
       "winning_hooks": [
-        "Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you guys"
+        "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in"
       ],
       "creator_boosts_delta": {
-        "COMEDY STYLE GAMES": 2,
-        "TheRadBrad": -1
+        "Phunix": 2,
+        "IShowSpeed": -1
       },
       "learned_search_queries": [
         "IShowSpeed GTA 6 gameplay reaction",
         "SpeedUniverse GTA 6 gameplay reaction",
-        "Speedy Boykins GTA 6 gameplay reaction"
+        "Live Speedy GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#fortnite",
@@ -355,14 +355,14 @@
         "#carryminati"
       ],
       "preferred_posting_hours_utc": [
-        1,
-        2
+        7,
+        8
       ]
     },
     "suggested_search_queries": [
       "IShowSpeed GTA 6 gameplay reaction",
       "SpeedUniverse GTA 6 gameplay reaction",
-      "Speedy Boykins GTA 6 gameplay reaction"
+      "Live Speedy GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#typicalgamer",
@@ -371,8 +371,8 @@
     ]
   },
   "lessons": [
-    "Best Own Reel: 'Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you guys' (92 views, 1 likes, 0 shares, avg_watch=11.1s).",
-    "Niche IG Benchmark (10 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 55.29 eng/1k followers; top tags=#fortnite, #typicalgamer, #gta6, #gta5.",
-    "YouTube Niche Benchmark (6 GTA 6 videos): top creators=IShowSpeed, SpeedUniverse, Speedy Boykins, avg short length=48s."
+    "Best Own Reel: 'WHOA, did he just jump that car?! Share your craziest GTA 6 moments in' (135 views, 2 likes, 0 shares, avg_watch=14.36s).",
+    "Niche IG Benchmark (10 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 55.9 eng/1k followers; top tags=#fortnite, #typicalgamer, #gta6, #gta5.",
+    "YouTube Niche Benchmark (7 GTA 6 videos): top creators=IShowSpeed, SpeedUniverse, Live Speedy, avg short length=48s."
   ]
 }

@@ -1,22 +1,22 @@
 {
   "generation": 1,
-  "credits": 499.95,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-05T08:42:18.398457+00:00",
+  "last_checkpoint_utc": "2026-12-05T09:13:01.481322+00:00",
   "last_metrics": {
     "followers": 6,
-    "total_views": 46,
-    "total_likes": 1,
+    "total_views": 157,
+    "total_likes": 2,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 111,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17962382916303022",
-    "creator": "Lobby Reactions",
-    "topic": "Yo squad, the new GTA 6 map just dropped and we’re losing it! 🤯 Who’s ",
-    "timestamp": "2026-12-05T06:16:47+0000",
-    "views": 13,
-    "reach": 6,
-    "likes": 1,
+    "id": "18043763870851257",
+    "creator": "Phunix",
+    "topic": "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in",
+    "timestamp": "2026-12-05T07:48:11+0000",
+    "views": 135,
+    "reach": 113,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 11.79,
-    "score": 20.33
+    "avg_watch_time_sec": 14.36,
+    "score": 32.29
   },
   "worst_reel_pattern": {
-    "id": "17867673387693349",
-    "creator": "Lobby Reactions",
-    "topic": "Gamers went WILD when Niko Bellic was revealed in! 'Is this a dream?' ",
-    "timestamp": "2026-12-05T05:45:06+0000",
+    "id": "17970653727216348",
+    "creator": "IShowSpeed",
+    "topic": "ISHOWSPEED WAS NOT EXPECTING THIS IN GTA 6! 😱",
+    "timestamp": "2026-12-05T07:59:43+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-05T02:42:45.390591+00:00",
+  "last_niche_analysis_utc": "2026-12-05T09:12:53.204125+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "Never give up #fortnite #typicalgamer",
@@ -69,14 +69,15 @@
     "yt_top_creators": [
       "IShowSpeed",
       "SpeedUniverse",
+      "Live Speedy",
       "Speedy Boykins",
-      "Live Speedy"
+      "RetroTrack™"
     ],
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": [
-      1,
-      2
+      7,
+      8
     ]
   },
-  "last_insights_fetch_utc": "2026-12-05T07:12:45.654248+00:00"
+  "last_insights_fetch_utc": "2026-12-05T09:12:53.204125+00:00"
 }
