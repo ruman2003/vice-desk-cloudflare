@@ -1591,25 +1591,6 @@
       }
     },
     {
-      "headline": "GTA 6 MADE ME LOVE MEN!!!!!!!! | Day 1 :3",
-      "creator": "ARUUU",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=P2m0v38WgH0",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S BEHIND GTA 6'S LGBTQ+ SURGE?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just spent 15 minutes in GTA 6 and I'm SHOOK. The new character developments have me questioning everything. Who else is feeling this way? Share your thoughts in the comments below! #GTA6 #LGBTQ+representation #GamingCommunity",
-        "title": "GTA 6 LGBTQ+ Twist? #Shorts #GTA6",
-        "source_views": 111229,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 MARATHON | Official Trailer",
       "creator": "Kai Cenat Live",
       "event_category": "LIVE_STREAM_REACTION",
@@ -1666,27 +1647,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
-        "media_id": "18349382539248485"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 A GAME CHANGER?",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay features? Share your thoughts in the comments below!",
-        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4288211,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-05T17:18:21.193875+00:00",
         "media_id": "18460093960192652"
       }
     },
@@ -2887,28 +2847,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S NEW IN GTA 6?",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "GTA 6 Extended Look REACTION! IShowSpeed's honest thoughts on the new gameplay and features! Share your thoughts in the comments below! What do you think about the new map and characters? DM me your theories!",
-        "title": "IShowSpeed Reacts To GTA 6 Extended Look #Shorts #GTA6",
-        "source_views": 1802671,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-05T17:16:54.526936+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3354,14 +3292,16 @@
       "section_range": "*00:06:51-00:07:56",
       "viral_hook": "IS GTA 6 TOO REALISTIC?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the craziest GTA 6 clip and I'm SHOOK! What do you guys think about the new graphics? Share your thoughts in the comments below! @GTA6devs, can you confirm if this is actually in the game? #GTA6 #GamingReactions #NewGTA6",
         "title": "GTA 6 REACTS! #Shorts #GTA6",
         "source_views": 587166,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T17:42:37.674700+00:00",
+        "media_id": "18040925897897070"
       }
     },
     {
