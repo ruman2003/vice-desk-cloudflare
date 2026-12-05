@@ -1466,6 +1466,25 @@
       }
     },
     {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "WHAT IF GTA 6 POLICE GET TOO SMART?",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just when I thought I was the king of GTA, the cops got smarter and it's GAME OVER! Who else has had a 10-minute chase? Share your worst cop encounters in the comments below!",
+        "title": "GTA 6 Police Wanted System REACT!",
+        "source_views": 1414192,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 I Stole a Fighter Jet & the ENTIRE ARMY Came After Me | PS5 4K",
       "creator": "ZERO FAME",
       "event_category": "5_STAR_POLICE",
@@ -1671,6 +1690,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18460093960192652"
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:00:30",
+      "section_range": "*00:00:30-00:01:35",
+      "viral_hook": "GTA 6 Gameplay Trailer LEAKED SOON?",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, you guys! I just got my hands on the latest GTA 6 trailer leak and I'm SHAKING! What do you think is coming in this new game? Share your thoughts in the comments below and let's get the debate going! #GTA6 #GamingLeaks #Mythpat",
+        "title": "GTA 6 Gameplay Trailer? #Shorts #GTA6",
+        "source_views": 4289214,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -2091,8 +2129,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-05T19:12:45.639344+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-05T20:42:36.516134+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -2867,6 +2905,28 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WHAT'S THE DEAL WITH GTA 6?",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "GTA 6 Extended Look just dropped and IShowSpeed is LIVE REACTING! What do you guys think about the new gameplay? Share your thoughts in the comments below! DM me your reactions and let's get the conversation started!",
+        "title": "IShowspeed Reacts To GTA 6 #Shorts #GTA6",
+        "source_views": 1802709,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T20:46:21.491972+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -4089,6 +4149,27 @@
         "media_id": "17944692276384888",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "GTA 6 Kya Hai Yah?",
+      "priority": 84,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Maine Vice City mein pahuncha aur lagta hai ki yeh GTA 6 ka teaser hai! Kya aapko lagta hai yeh kaisa game hoga? Share kijiye apne vichar aur comment mein kya khaana hai?",
+        "title": "#GTA6 #Shorts",
+        "source_views": 19182594,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T20:57:25.358329+00:00",
+        "media_id": "18077382686774755"
       }
     },
     {
