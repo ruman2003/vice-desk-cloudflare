@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-05T04:42:30.228108+00:00",
+  "last_checkpoint_utc": "2026-12-05T05:12:40.134319+00:00",
   "last_metrics": {
-    "followers": 5,
-    "total_views": 93,
-    "total_likes": 1,
+    "followers": 6,
+    "total_views": 72,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
-    "followers": 0,
-    "views": 61,
-    "likes": 1,
+    "followers": 1,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18122209946097395",
-    "creator": "COMEDY STYLE GAMES",
-    "topic": "Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you guys",
-    "timestamp": "2026-12-05T01:48:48+0000",
-    "views": 92,
-    "reach": 16,
-    "likes": 1,
+    "id": "18128413774927808",
+    "creator": "DiduKnow",
+    "topic": "Just watched DiduKnow play IShowSpeed's crazy GTA 6 reactions! What's ",
+    "timestamp": "2026-12-05T03:47:16+0000",
+    "views": 59,
+    "reach": 47,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 11.1,
-    "score": 23.25
+    "avg_watch_time_sec": 8.14,
+    "score": 15.16
   },
   "worst_reel_pattern": {
-    "id": "18402126814205726",
-    "creator": "IShowSpeed",
-    "topic": "ISHOWSPEED WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "timestamp": "2026-12-05T01:50:51+0000",
+    "id": "18174137794475587",
+    "creator": "Live Speedy and IShowSpeed",
+    "topic": "Live Speedy and IShowSpeed's reactions are UNREAL! Who else thinks the",
+    "timestamp": "2026-12-05T04:18:24+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -78,5 +78,5 @@
       2
     ]
   },
-  "last_insights_fetch_utc": "2026-12-05T02:42:45.390591+00:00"
+  "last_insights_fetch_utc": "2026-12-05T05:12:38.213848+00:00"
 }
