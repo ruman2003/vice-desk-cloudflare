@@ -1050,25 +1050,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHICH GTA6 ROMANCE ENDS TRAGICALLY?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the GTA6 ending scene and I'm SHOOK! Lucia or Jason, who did you ship? Share your thoughts in the comments below! Let's get the debate going!",
-        "title": "GTA6 Ending Scene REACTION! #Shorts #GTA6",
-        "source_views": 248380,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Lives Happily Ever After (NEW Best Ending) | The Last Ending 100%",
       "creator": "Ben-Gun",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1564,25 +1545,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-03T05:12:26.254686+00:00",
         "media_id": "17926688031221325"
-      }
-    },
-    {
-      "headline": "GTA 6 MADE ME LOVE MEN!!!!!!!! | Day 1 :3",
-      "creator": "ARUUU",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=P2m0v38WgH0",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S BEHIND GTA 6'S SHOCKING TWIST?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 for the first time and I'm SHOOK! I never saw that coming! What do you think about the new storyline? Let me know in the comments! #GTA6Reactions #GamingCommunity",
-        "title": "GTA 6 Day 1 Reactions #Shorts #GTA6",
-        "source_views": 110686,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -2739,26 +2701,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 A GAMING DISASTER?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "I just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think about the new gameplay? Let me know in the comments below and I'll share my thoughts in the DMs! #GamingCommunity #GTA6Reveal",
-        "title": "GTA 6 Extended Look REACTION #Shorts #GTA6",
-        "source_views": 1802614,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-05T06:13:03.435648+00:00"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3049,14 +2991,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS NICKEH30 A PSYCHO?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, I just watched NickEh30's most evil moments in GTA 6 and I'm SHOOK! What do you guys think? Was he too far or was it just a prank? Share your thoughts in the comments below! #GTA6 #GamingCommunity #NickEh30",
         "title": "GTA 6: NickEh30's Darkest Moments! #Shorts #GTA6",
         "source_views": 62337,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T06:42:28.981636+00:00",
+        "media_id": "17977560573158278"
       }
     },
     {
