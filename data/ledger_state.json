@@ -1782,6 +1782,25 @@
       }
     },
     {
+      "headline": "GTA 6 WTF and Funny Moments! #11",
+      "creator": "Zynxize",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=by4ZqU_aQo4",
+      "stream_timestamp_offset": "00:06:55",
+      "section_range": "*00:06:55-00:08:00",
+      "viral_hook": "GTA 6 LEAKS ARE REAL?!",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 leaks and I'm SHOOK! What do you guys think about the new gameplay? Share your thoughts in the comments below! DM me if you have any theories about the story! #GTA6Leaks #GamingCommunity #GTA6Theories",
+        "title": "GTA 6 Funny Moments! #11 #Shorts #GTA6",
+        "source_views": 212541,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 WTF and Funny Moments! #3",
       "creator": "Zynxize",
       "event_category": "VEHICLE_PHYSICS",
@@ -3264,6 +3283,27 @@
         "_processing_started_at": "2026-11-30T13:42:54.118833+00:00",
         "media_id": "17970076677212849",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
+      "creator": "MoreSwagg",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
+      "stream_timestamp_offset": "00:03:02",
+      "section_range": "*00:03:02-00:04:07",
+      "viral_hook": "IS iShowSpeed's GTA6 TOO MUCH?",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed's CRAZY GTA 6 gameplay and I'm DYING over here! What's your favorite funny moment? Share with me in the comments!",
+        "title": "Reacting to iShowSpeed GTA 6 Funny Moments! #Shorts #GTA6",
+        "source_views": 11576,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T13:13:14.037985+00:00",
+        "media_id": "18120047743832750"
       }
     },
     {
