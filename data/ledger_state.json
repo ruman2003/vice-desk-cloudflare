@@ -1619,14 +1619,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "CAN I SURVIVE 6 WANTED STARS?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched Mogi attempt to escape the GTA 6 map with 6 wanted stars! Mind blown. Can he do it? Share your thoughts in the comments below! #GTA6Map #WantedStars",
         "title": "GTA 6 Map Escape #Shorts #GTA6",
         "source_views": 3718,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T18:42:45.472023+00:00",
+        "media_id": "18085509923357880"
       }
     },
     {
