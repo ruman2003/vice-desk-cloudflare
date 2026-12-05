@@ -77,23 +77,24 @@
     "Apex Films": 2,
     "Mike The Goon": 2,
     "KreekCraft": -2,
-    "TheRadBrad": -2,
+    "TheRadBrad": 0,
     "toaster": 2,
     "Could You Survive History?": 2,
     "COMEDY STYLE GAMES": 2,
     "DiduKnow": 2,
     "CouRage Reacts": -1,
-    "GrayStillPlays": 2
+    "GrayStillPlays": 2,
+    "Mogi": -1
   },
   "winning_hooks": [
+    "THERADBRAD WAS NOT EXPECTING THIS IN GTA 6! 😱",
     "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
     "Just played through the new GTA 6 police system and I'm SHOOK! What's",
     "Just played GTA 6 and I'm SHOOK by the car damage! What do you guys th",
     "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in",
     "Yo squad, the new GTA 6 map just dropped and we’re losing it! 🤯 Who’s",
     "Just watched DiduKnow play IShowSpeed's crazy GTA 6 reactions! What's",
-    "Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you guys",
-    "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥"
+    "Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you guys"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -120,13 +121,8 @@
     7,
     8
   ],
-  "last_mutation_reason": "boost_Mythpat and MythPlays",
+  "last_mutation_reason": "boost_TheRadBrad",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-04T17:43:47.688019+00:00",
-      "reason": "boost_Asmongold Clips and Asmongold TV",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-04T20:12:46.820430+00:00",
       "reason": "boost_toaster",
@@ -209,6 +205,11 @@
     {
       "timestamp_utc": "2026-12-05T16:48:17.862407+00:00",
       "reason": "boost_Mythpat and MythPlays",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-05T19:12:45.633870+00:00",
+      "reason": "boost_TheRadBrad",
       "changed": {}
     }
   ]

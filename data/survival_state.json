@@ -1,21 +1,21 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.96,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-05T18:42:45.467311+00:00",
+  "last_checkpoint_utc": "2026-12-05T19:12:44.730005+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 143,
+    "total_views": 36,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
-    "followers": 1,
+    "followers": 0,
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18349382539248485",
-    "creator": "Mythpat and MythPlays",
-    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
-    "timestamp": "2026-12-05T14:48:53+0000",
-    "views": 139,
-    "reach": 115,
+    "id": "18064403096551941",
+    "creator": "TheRadBrad",
+    "topic": "THERADBRAD WAS NOT EXPECTING THIS IN GTA 6! 😱",
+    "timestamp": "2026-12-05T18:02:24+0000",
+    "views": 34,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 10.45,
-    "score": 22.62
+    "avg_watch_time_sec": 1.89,
+    "score": 4.54
   },
   "worst_reel_pattern": {
-    "id": "18132091943297760",
-    "creator": "IShowSpeed",
-    "topic": "ISHOWSPEED WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "timestamp": "2026-12-05T14:17:29+0000",
+    "id": "18347404330256996",
+    "creator": "Live Insaan",
+    "topic": "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
+    "timestamp": "2026-12-05T18:08:55+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-05T16:48:13.206278+00:00"
+  "last_insights_fetch_utc": "2026-12-05T19:12:40.992590+00:00"
 }
