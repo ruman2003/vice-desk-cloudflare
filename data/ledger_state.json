@@ -223,6 +223,27 @@
       }
     },
     {
+      "headline": "A Normal GTA 6 Police Chase Turned Into 6-Star Chaos",
+      "creator": "Phunix",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=iWrYrsVXTS0",
+      "stream_timestamp_offset": "00:08:30",
+      "section_range": "*00:08:30-00:09:35",
+      "viral_hook": "CHASE GOES OFF THE RAILS!",
+      "priority": 62,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in the comments below! #GTA6 #GamingReactions #GTA6Chaos",
+        "title": "GTA 6 6-STAR CHAOS!",
+        "source_views": 179270,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T07:44:37.051539+00:00",
+        "media_id": "18043763870851257"
+      }
+    },
+    {
       "headline": "BIG CHANGES GTA 6 vs GTA 5",
       "creator": "COMEDY STYLE GAMES",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -1047,6 +1068,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "18144184906676324"
+      }
+    },
+    {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "WHO DUMPED WHO IN GTA 6?",
+      "priority": 64,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the ending scene of GTA 6 and I'm SHOOK! Who do you think dumped who? Share your thoughts in the comments below! DM me your favorite GTA moments!",
+        "title": "GTA 6 Jason vs Lucia Ending #Shorts #GTA6",
+        "source_views": 248525,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T07:44:37.049664+00:00"
       }
     },
     {
@@ -2701,6 +2742,26 @@
       }
     },
     {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LOOKS INSANE BUT WAIT",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Gaming legend IShowSpeed's jaw drops as he sees GTA 6 extended look for the first time! What do you think about the new features? Share your thoughts in the comments below!",
+        "title": "IShowSpeed REACTS #GTA6 #Shorts",
+        "source_views": 1802616,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T07:43:10.012848+00:00"
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3836,6 +3897,28 @@
         "media_id": "17944692276384888",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "Kya Vice City Mein Hoga? ",
+      "priority": 84,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Arre yeh kya ho raha hai! Vice City mein kuch bhi ho sakta hai. Share apne vichaar DM mein ya comment mein aur humein pata chalega ki aapke vichaar kitne sahi hain! #Gaming #GTA6 #ViceCity",
+        "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
+        "source_views": 19177188,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T07:43:10.378417+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
