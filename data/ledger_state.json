@@ -1874,14 +1874,16 @@
       "section_range": "*00:04:45-00:05:50",
       "viral_hook": "IS GTA 6 CAR DAMAGE WORSE?",
       "priority": 68,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just played GTA 6 and I'm SHOOK by the car damage! What do you guys think? Is it worse than GTA 5? Share your thoughts in the comments below! #GTA6VsGTA5 #GamingDebate",
         "title": "GTA 6 vs GTA 5 Car Damage #Shorts #GTA6",
         "source_views": 753827,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-05T10:42:41.780720+00:00",
+        "media_id": "18093746465678061"
       }
     },
     {
