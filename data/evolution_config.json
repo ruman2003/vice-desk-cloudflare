@@ -77,19 +77,20 @@
     "Apex Films": 2,
     "Mike The Goon": 2,
     "KreekCraft": -1,
-    "TheRadBrad": -1,
+    "TheRadBrad": -2,
     "toaster": 2,
-    "Could You Survive History?": 2
+    "Could You Survive History?": 2,
+    "COMEDY STYLE GAMES": 2
   },
   "winning_hooks": [
+    "Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you guys",
     "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just got word that Rockstar's finally responded to the GTA 6 leaks! Wh",
     "OMG, you guys! I just infiltrated the military base in GTA 6 and what",
     "Yo fam, just peeped the leak and the PS5 is choking at 30FPS. 🤯 Who el",
     "iShowSpeed is back with his reactions! What do you think about GTA 6's",
     "Mind blown! What do you guys think about the new GTA 6 trailer? Share",
-    "Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho",
-    "Yo, tried to romance Mandy in GTA 6 and the sink spat out something st"
+    "Yo, just blew the roof off the new GTA 6 airport with a 6‑star cop sho"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -102,8 +103,8 @@
   ],
   "learned_search_queries": [
     "IShowSpeed GTA 6 gameplay reaction",
-    "Speedy Boykins GTA 6 gameplay reaction",
-    "Unknown GTA 6 gameplay reaction"
+    "SpeedUniverse GTA 6 gameplay reaction",
+    "Speedy Boykins GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#fortnite",
@@ -113,15 +114,11 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    19
+    1,
+    2
   ],
-  "last_mutation_reason": "low_watch_1.39s->tighter_pacing, boost_Live Insaan",
+  "last_mutation_reason": "boost_COMEDY STYLE GAMES",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-03T23:51:49.985657+00:00",
-      "reason": "boost_LIVING VILLAINS",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-04T01:12:43.112527+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -214,6 +211,11 @@
           "to": 46
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-05T02:42:55.252448+00:00",
+      "reason": "boost_COMEDY STYLE GAMES",
+      "changed": {}
     }
   ]
 }
