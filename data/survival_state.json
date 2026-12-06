@@ -1,18 +1,18 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.95,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-06T23:12:33.381974+00:00",
+  "last_checkpoint_utc": "2026-12-06T23:42:39.504221+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 154,
+    "total_views": 35,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
-    "total_saves": 1
+    "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
@@ -20,28 +20,28 @@
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "saves": 1
+    "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17924355309459626",
-    "creator": "Cortes do Ludgero",
-    "topic": "I'm still trying to wrap my head around some of these moments! What do",
-    "timestamp": "2026-12-06T20:46:38+0000",
-    "views": 81,
-    "reach": 33,
+    "id": "18402494023165874",
+    "creator": "Live Insaan",
+    "topic": "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
+    "timestamp": "2026-12-06T23:04:50+0000",
+    "views": 17,
+    "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "saves": 1,
-    "avg_watch_time_sec": 7.5,
-    "score": 21.3
+    "saves": 0,
+    "avg_watch_time_sec": 0.0,
+    "score": 0.85
   },
   "worst_reel_pattern": {
-    "id": "18145049110616538",
-    "creator": "SpeedUniverse",
-    "topic": "Speed ka reaction dekh ke dimag ka dahi ho gaya! 😂 Kya yeh bug hai ya ",
-    "timestamp": "2026-12-06T19:49:10+0000",
+    "id": "17915330394396738",
+    "creator": "TGG",
+    "topic": "TGG WAS NOT EXPECTING THIS IN GTA 6! 😱",
+    "timestamp": "2026-12-06T22:59:46+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,33 +51,32 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-06T17:12:52.565696+00:00",
+  "last_niche_analysis_utc": "2026-12-06T23:42:31.255471+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "My first look at GTA 6",
-      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
-      "Thor skin has a major glitch #fortnite #typicalgamer"
+      "Thor skin has a major glitch #fortnite #typicalgamer",
+      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati"
     ],
     "ig_niche_hashtags": [
       "#gta6",
       "#gta5",
-      "#typicalgamer",
       "#fortnite",
+      "#typicalgamer",
       "#carryminati"
     ],
     "yt_top_creators": [
       "IShowSpeed",
+      "Jameson_Gaming",
       "Live Speedy",
-      "Live Speedy and IShowSpeed",
-      "Speedy Boykins",
-      "Variety Roleplay"
+      "Speedy Boykins"
     ],
-    "yt_recommended_short_sec": 0,
+    "yt_recommended_short_sec": 67,
     "own_peak_hours_utc": [
-      17,
-      16
+      23,
+      22
     ]
   },
-  "last_insights_fetch_utc": "2026-12-06T21:42:29.828351+00:00"
+  "last_insights_fetch_utc": "2026-12-06T23:42:31.255471+00:00"
 }

@@ -23,10 +23,10 @@
     "LazarBeam": 5,
     "Unknown Streamer": 4,
     "Skiff": -1,
-    "Live Insaan": 3,
+    "Live Insaan": 5,
     "Mythpat and MythPlays": 3,
     "Zynxize": 6,
-    "Live Speedy": -6,
+    "Live Speedy": -7,
     "SpeedUniverse": -2,
     "Live Speedy and IShowSpeed": 0,
     "NextGenPlayz": -2,
@@ -93,14 +93,14 @@
     "StoryDriven": -1
   },
   "winning_hooks": [
+    "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
     "I'm still trying to wrap my head around some of these moments! What do",
     "OMG, just witnessed the craziest glitch in GTA 6! Is this a bug or a f",
     "OMG, you guys! I just got out of the beta and I'm SHAKEN! What do you",
     "What's your favorite GTA 6 voice line so far? Share your thoughts in t",
     "OMG, I just witnessed the biggest heist in GTA 6 history! What do you",
     "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
-    "Just tried every GTA 6 cheat code... but did I unlock the REAL secrets",
-    "Watch till the end to see the full reaction... 🤯"
+    "Just tried every GTA 6 cheat code... but did I unlock the REAL secrets"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -113,27 +113,22 @@
   ],
   "learned_search_queries": [
     "IShowSpeed GTA 6 gameplay reaction",
-    "Live Speedy GTA 6 gameplay reaction",
-    "Live Speedy and IShowSpeed GTA 6 gameplay reaction"
+    "Jameson_Gaming GTA 6 gameplay reaction",
+    "Live Speedy GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
     "#gta5",
-    "#typicalgamer",
     "#fortnite",
+    "#typicalgamer",
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    17,
-    16
+    23,
+    22
   ],
-  "last_mutation_reason": "boost_Cortes do Ludgero",
+  "last_mutation_reason": "boost_Live Insaan",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-05T23:42:56.655314+00:00",
-      "reason": "boost_Buzzline",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-06T02:12:35.996048+00:00",
       "reason": "boost_LazarBeam",
@@ -214,6 +209,11 @@
     {
       "timestamp_utc": "2026-12-06T21:42:34.538367+00:00",
       "reason": "boost_Cortes do Ludgero",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-06T23:42:40.399181+00:00",
+      "reason": "boost_Live Insaan",
       "changed": {}
     }
   ]
