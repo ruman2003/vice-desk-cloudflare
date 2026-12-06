@@ -670,6 +670,25 @@
       }
     },
     {
+      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "GTA 6 MAP REVEAL KA SECRET!",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Maine dekha hai GTA 6 ki map kuch naya hai? Kya aapko lagta hai ki yeh kuch special hai? Comment karein aur mujhe pata chalaen! #GTA6 #GamingReactions",
+        "title": "#GTA6 #Shorts",
+        "source_views": 3885700,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Exploring GTA 6’s Driving Mechanics",
       "creator": "Hazardous",
       "event_category": "VEHICLE_PHYSICS",
@@ -1199,6 +1218,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Lucia Apologises To Jason For Mistreating Him",
+      "creator": "Unknown Streamer",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=kS-A-AYSIuk",
+      "stream_timestamp_offset": "00:01:18",
+      "section_range": "*00:01:18-00:02:23",
+      "viral_hook": "WHY DID LUCIA MISTREAT JASON?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched Lucia apologize to Jason for her past behavior. What's going on in her head? Share your thoughts in the comments below! Is this a genuine apology or just a PR stunt? Let's discuss! #GTA6Lucia #GamerReactions",
+        "title": "GTA 6: Lucia's Shocking Apology! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - Lucia Breaks Up With Jason Scene (Lowest Relationship Level)",
       "creator": "Dan Allen Gaming",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1217,6 +1255,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-04T14:12:39.563776+00:00",
         "media_id": "18005175426040666"
+      }
+    },
+    {
+      "headline": "GTA 6 - Lucia Breaks Up With Jason Scene (Lowest Relationship Level)",
+      "creator": "Unknown Streamer",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=s74R7LD41eA",
+      "stream_timestamp_offset": "00:01:47",
+      "section_range": "*00:01:47-00:02:52",
+      "viral_hook": "IS JASON GONE FOR GOOD?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the lowest relationship level breakup in GTA 6 and I'm SHOOK. What's your take on Lucia and Jason's relationship? Share your thoughts in the comments below!",
+        "title": "GTA 6 Lowest Relationship Level",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -1259,6 +1316,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T00:42:30.536547+00:00",
         "media_id": "18392426743238569"
+      }
+    },
+    {
+      "headline": "GTA 6 - Lucia reveals the Truth to Jason Scene",
+      "creator": "Unknown Streamer",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=WtKDnL0Anco",
+      "stream_timestamp_offset": "00:01:25",
+      "section_range": "*00:01:25-00:02:30",
+      "viral_hook": "GTA 6 SECRET REVEALED NOW?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the most insane scene in GTA 6! Lucia spills the beans on Jason... what does it mean?! Share your thoughts in the comments below! DM me your theories!",
+        "title": "GTA6 Lucia Exposes Jason #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -1422,25 +1498,6 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "age_gated"
-      }
-    },
-    {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6 REALLY WORTH IT?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "TimTheTatman's unfiltered thoughts on the new GTA 6 extended look! Share your thoughts in the comments below! Is it a must-play or a disappointment? Let's discuss!",
-        "title": "GTA 6 EXTENDED LOOK REACTION #Shorts #GTA6",
-        "source_views": 553861,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -1774,7 +1831,7 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
-        "media_id": "18126824369286578"
+        "media_id": "18445478188148742"
       }
     },
     {
@@ -1784,18 +1841,18 @@
       "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
       "stream_timestamp_offset": "00:05:40",
       "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 THE END OF GTA? 🤯",
+      "viral_hook": "WHAT'S ROCKING GTA 6'S UNDERWORLD?",
       "priority": 80,
       "status": "PUBLISHED",
       "metadata_json": {
-        "caption": "Mythpat's mind is BLOWN! GTA 6 gameplay trailer just dropped and I'm speechless! What do you guys think about the new features? Share your thoughts in the comments below and let's get the debate going! #Gaming #GTA6",
-        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4291274,
+        "caption": "Mind blown! Mythpat and MythPlays react to GTA 6's jaw-dropping gameplay trailer! Share your thoughts in the comments below! Is this the GTA game we've been waiting for? #GamingCommunity #GTA6Trailer",
+        "title": "#GTA6 #Shorts",
+        "source_views": 4291390,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T12:15:15.728364+00:00",
-        "media_id": "18445478188148742"
+        "_processing_started_at": "2026-12-06T12:44:29.950562+00:00",
+        "media_id": "18124360606983853"
       }
     },
     {
@@ -2414,26 +2471,6 @@
       }
     },
     {
-      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
-      "stream_timestamp_offset": "00:05:52",
-      "section_range": "*00:05:52-00:06:57",
-      "viral_hook": "IS NIKO BELLIC IN GTA 6?!",
-      "priority": 84,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Gamers freak out over Niko Bellic reveal in GTA 6! Share your thoughts in the comments below! Who else is hyped for this game? #GamingCommunity #GTA6Reveal",
-        "title": "GTA 6 REACTS #Shorts #GTA6",
-        "source_views": 1452281,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T12:15:15.725700+00:00"
-      }
-    },
-    {
       "headline": "Gamers WON... GTA 6 Boycott & PlayStation Refunds‼️😭 - Asmongold, xQC on GTA 6 Gameplay PS5 & Xbox",
       "creator": "SKizzle",
       "event_category": "LIVE_STREAM_REACTION",
@@ -3043,17 +3080,17 @@
       "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 LEAK: WHAT'S GOING ON?",
+      "viral_hook": "GTA 6 Extended Look REVEALED TODAY?",
       "priority": 88,
       "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "IShowSpeed's jaw drops as he reacts to the GTA 6 extended look! What do you guys think about the new gameplay features? Let's discuss in the comments below! #GTA6Reveal #GamingCommunity",
-        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
+        "caption": "ISHOWSPEED REACTS TO GTA 6 Extended Look! What do you think about the new features? Share your thoughts in the comments below! DM me your favorite GTA 6 moment! #GamingReactions #GTA6",
+        "title": "GTA 6 Extended Look #Shorts #GTA6",
         "source_views": 1802813,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T12:13:49.153078+00:00",
+        "_processing_started_at": "2026-12-06T12:43:03.359354+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
