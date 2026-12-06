@@ -64,7 +64,7 @@
     "emerome and PastaroniRavioli": 2,
     "Lobby Reactions": 0,
     "Asmongold Clips": -1,
-    "MythPlays": 2,
+    "MythPlays": 4,
     "Trojan": 2,
     "MoreSwagg": -3,
     "Champs Network": 2,
@@ -77,7 +77,7 @@
     "Apex Films": 2,
     "Mike The Goon": 2,
     "KreekCraft": -2,
-    "TheRadBrad": 0,
+    "TheRadBrad": -1,
     "toaster": 2,
     "Could You Survive History?": 2,
     "COMEDY STYLE GAMES": 2,
@@ -90,14 +90,14 @@
     "Kai Cenat Gaming": 2
   },
   "winning_hooks": [
+    "OMG, you guys! I just got out of the beta and I'm SHAKEN! What do you",
     "What's your favorite GTA 6 voice line so far? Share your thoughts in t",
     "OMG, I just witnessed the biggest heist in GTA 6 history! What do you",
     "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
     "Just tried every GTA 6 cheat code... but did I unlock the REAL secrets",
     "Watch till the end to see the full reaction... 🤯",
     "Just watched the craziest GTA 6 fails and I'm SHOOK! Who else is with",
-    "THERADBRAD WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi"
+    "THERADBRAD WAS NOT EXPECTING THIS IN GTA 6! 😱"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -124,22 +124,8 @@
     7,
     8
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_MythPlays",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-05T15:42:26.683629+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-05T16:48:17.862407+00:00",
       "reason": "boost_Mythpat and MythPlays",
@@ -221,6 +207,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-06T11:43:14.957382+00:00",
+      "reason": "boost_MythPlays",
+      "changed": {}
     }
   ]
 }
