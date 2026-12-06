@@ -231,15 +231,18 @@
       "stream_timestamp_offset": "00:02:00",
       "section_range": "*00:02:00-00:03:05",
       "viral_hook": "WHAT'S NEW IN VICE CITY?!",
-      "priority": 83,
-      "status": "SCHEDULED",
+      "priority": 84,
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just got back from a wild ride in Vice City! What do you think is coming in GTA 6? DM me your theories! #GTA6 #ViceCity #GamingLeaks",
         "title": "GTA 6 Leaks?!",
         "source_views": 4265875,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T10:42:35.484703+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
