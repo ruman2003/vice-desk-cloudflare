@@ -1099,16 +1099,18 @@
       "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
       "stream_timestamp_offset": "00:01:21",
       "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHICH ONE GETS THE LAST WORD?",
+      "viral_hook": "WHO GETS THE LAST LAUGH?",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
-        "caption": "Who said the last insult? Jason or Lucia? DM me your thoughts! I'm still reeling from this intense scene. What do you think about Lucia's reaction? #GTA6Theories #GamingDebates",
-        "title": "GTA 6 - Jason vs Lucia #Shorts #GTA6",
-        "source_views": 250777,
+        "caption": "OMG, did Jason finally get his revenge or was it just another Lucia twist? Share your thoughts in the comments below and let's get the debate started! #GTA6Lucia #GTA6Jason #GamingDebates",
+        "title": "GTA 6 Jason vs Lucia ENDING SCENE #Shorts #GTA6",
+        "source_views": 250836,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T09:15:03.816485+00:00",
+        "media_id": "17965962324252822"
       }
     },
     {
@@ -1426,19 +1428,19 @@
       "creator": "TimTheTatman",
       "event_category": "LIVE_STREAM_REACTION",
       "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 REVEAL TEASED AGAIN?",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 AS GOOD AS EXPECTED?",
       "priority": 75,
       "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "TimTheTatman's face says it all! What do you think about the new GTA 6 leak? Share your thoughts in the comments below or DM me! #GamingCommunity #GTA6Leak",
+        "caption": "TimTheTatman's reaction to the extended look of GTA 6! 'Is it worth the hype?' Share your thoughts in the comments below! #Gaming #GTA6Reveal",
         "title": "#GTA6 #Shorts",
         "source_views": 553860,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T08:43:18.434628+00:00",
+        "_processing_started_at": "2026-12-06T09:13:37.040249+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -1906,25 +1908,6 @@
       }
     },
     {
-      "headline": "GTA 6 WTF and Funny Moments! #1",
-      "creator": "Unknown Streamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=IO9NlaC1yGw",
-      "stream_timestamp_offset": "00:03:48",
-      "section_range": "*00:03:48-00:04:53",
-      "viral_hook": "GTA 6's CRAZIEST Moment REVEALED!",
-      "priority": 68,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the most insane thing in GTA 6! What do you think about this new game? Share your thoughts in the comments below! #GTA6 #Gaming #GTA6Leaks",
-        "title": "GTA6 Funny Moments! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 WTF and Funny Moments! #11",
       "creator": "Zynxize",
       "event_category": "VEHICLE_PHYSICS",
@@ -2174,6 +2157,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-03T03:42:46.161540+00:00",
         "media_id": "18024459749948378"
+      }
+    },
+    {
+      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
+      "creator": "Champs Network",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
+      "stream_timestamp_offset": "00:07:02",
+      "section_range": "*00:07:02-00:08:07",
+      "viral_hook": "GTA 6 BANK HEIST: IS IT WORTH IT?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just robbed the biggest bank in Liberty City with Jason and Lucia! Worth the 5-star police chase? Share your thoughts in the comments below! What's the craziest heist you've pulled off in GTA 6? #GamingCommunity #GTA6",
+        "title": "GTA6 BIGGEST BANK HEIST! #Shorts #GTA6",
+        "source_views": 256776,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3616,29 +3618,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T13:42:54.118833+00:00",
-        "media_id": "18120047743832750",
+        "media_id": "17900602917613689",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
-      "creator": "MoreSwagg",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
-      "stream_timestamp_offset": "00:03:02",
-      "section_range": "*00:03:02-00:04:07",
-      "viral_hook": "IS iSHOWSPEED'S GTA6 TOO MUCH?",
-      "priority": 75,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched iShowSpeed's crazy GTA 6 reactions and I'm DYING What's your take on these funny moments? Share your thoughts in the comments below!",
-        "title": "GTA 6 Funny Moments! #Shorts #GTA6",
-        "source_views": 11804,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T08:54:22.614575+00:00",
-        "media_id": "17900602917613689"
       }
     },
     {
@@ -4052,25 +4033,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T18:15:21.589782+00:00",
         "media_id": "18100833170407013"
-      }
-    },
-    {
-      "headline": "Testing Everything In GTA 6",
-      "creator": "Unknown Streamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=NwQKirh2dxE",
-      "stream_timestamp_offset": "00:04:40",
-      "section_range": "*00:04:40-00:05:45",
-      "viral_hook": "IS GTA 6'S NEW CAR LOOTED?",
-      "priority": 68,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just tried the new GTA 6 car and it's either super rare or I'm just that good! DM me if you think I'm cheating or if you have a strategy to get this car legit! #GTA6 #Gaming",
-        "title": "GTA 6 Testing Everything! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
