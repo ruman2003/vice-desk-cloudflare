@@ -89,14 +89,14 @@
     "Buzzline": 2
   },
   "winning_hooks": [
+    "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
     "Just tried every GTA 6 cheat code... but did I unlock the REAL secrets",
     "Watch till the end to see the full reaction... 🤯",
     "Just watched the craziest GTA 6 fails and I'm SHOOK! Who else is with",
     "THERADBRAD WAS NOT EXPECTING THIS IN GTA 6! 😱",
     "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
     "Just played through the new GTA 6 police system and I'm SHOOK! What's",
-    "Just played GTA 6 and I'm SHOOK by the car damage! What do you guys th",
-    "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in"
+    "Just played GTA 6 and I'm SHOOK by the car damage! What do you guys th"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -123,13 +123,8 @@
     7,
     8
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "steady_state_check",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-05T07:12:48.941327+00:00",
-      "reason": "boost_Lobby Reactions",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-05T09:13:02.503524+00:00",
       "reason": "boost_Phunix",
@@ -216,6 +211,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-06T04:42:40.036532+00:00",
+      "reason": "steady_state_check",
+      "changed": {}
     }
   ]
 }

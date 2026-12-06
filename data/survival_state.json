@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 498.96,
+  "credits": 497.91,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-06T04:12:21.700003+00:00",
+  "last_checkpoint_utc": "2026-12-06T04:42:38.910748+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 127,
-    "total_likes": 1,
+    "total_views": 1,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18132077912482048",
-    "creator": "LazarBeam",
-    "topic": "Just tried every GTA 6 cheat code... but did I unlock the REAL secrets",
-    "timestamp": "2026-12-06T01:19:52+0000",
-    "views": 127,
-    "reach": 78,
-    "likes": 1,
+    "id": "18093684344311514",
+    "creator": null,
+    "topic": "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
+    "timestamp": "2026-12-06T04:01:23+0000",
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 8.93,
-    "score": 21.75
+    "avg_watch_time_sec": 0.0,
+    "score": 0.05
   },
   "worst_reel_pattern": {
-    "id": "18347892508274819",
-    "creator": "Mythpat and MythPlays",
-    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
-    "timestamp": "2026-12-05T23:47:27+0000",
+    "id": "18137879950821301",
+    "creator": "Live Speedy and IShowSpeed",
+    "topic": "Just watched iShowSpeed's FULL GTA 6 playthrough and I'm SHOOK! What's",
+    "timestamp": "2026-12-06T04:18:36+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-06T02:12:30.668940+00:00"
+  "last_insights_fetch_utc": "2026-12-06T04:42:35.894611+00:00"
 }
