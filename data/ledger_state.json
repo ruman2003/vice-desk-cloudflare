@@ -1093,6 +1093,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "WHICH ONE GETS THE LAST WORD?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Who said the last insult? Jason or Lucia? DM me your thoughts! I'm still reeling from this intense scene. What do you think about Lucia's reaction? #GTA6Theories #GamingDebates",
+        "title": "GTA 6 - Jason vs Lucia #Shorts #GTA6",
+        "source_views": 250777,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - Jason Lives Happily Ever After (NEW Best Ending) | The Last Ending 100%",
       "creator": "Ben-Gun",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1400,6 +1419,28 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "age_gated"
+      }
+    },
+    {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "GTA 6 REVEAL TEASED AGAIN?",
+      "priority": 75,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "TimTheTatman's face says it all! What do you think about the new GTA 6 leak? Share your thoughts in the comments below or DM me! #GamingCommunity #GTA6Leak",
+        "title": "#GTA6 #Shorts",
+        "source_views": 553860,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T08:43:18.434628+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -1865,6 +1906,25 @@
       }
     },
     {
+      "headline": "GTA 6 WTF and Funny Moments! #1",
+      "creator": "Unknown Streamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=IO9NlaC1yGw",
+      "stream_timestamp_offset": "00:03:48",
+      "section_range": "*00:03:48-00:04:53",
+      "viral_hook": "GTA 6's CRAZIEST Moment REVEALED!",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the most insane thing in GTA 6! What do you think about this new game? Share your thoughts in the comments below! #GTA6 #Gaming #GTA6Leaks",
+        "title": "GTA6 Funny Moments! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 WTF and Funny Moments! #11",
       "creator": "Zynxize",
       "event_category": "VEHICLE_PHYSICS",
@@ -1882,29 +1942,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-02T20:13:17.033787+00:00",
-        "media_id": "18421729594082320",
+        "media_id": "18123577715102161",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 WTF and Funny Moments! #11",
-      "creator": "Zynxize",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=by4ZqU_aQo4",
-      "stream_timestamp_offset": "00:06:55",
-      "section_range": "*00:06:55-00:08:00",
-      "viral_hook": "IS GTA 6'S NEW CITY REAL?",
-      "priority": 68,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just played the new GTA 6 update and I'm SHOOK! Is this the new city they've been teasing? Share your thoughts in the comments below! DM me your favorite GTA 6 moment!",
-        "title": "GTA 6's New City EXPOSED! #Shorts #GTA6",
-        "source_views": 216652,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T08:14:53.057832+00:00",
-        "media_id": "18123577715102161"
       }
     },
     {
@@ -2135,25 +2174,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-03T03:42:46.161540+00:00",
         "media_id": "18024459749948378"
-      }
-    },
-    {
-      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
-      "creator": "Champs Network",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
-      "stream_timestamp_offset": "00:07:02",
-      "section_range": "*00:07:02-00:08:07",
-      "viral_hook": "CRAZY GTA 6 BANK HEIST SCENES!",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just pulled off the sickest bank heist with Jason and Lucia, but 5-star police are HOT on our tail! What's the craziest heist you've ever pulled off in GTA? Share your reactions in the comments below! #GamingCommunity #GTA6",
-        "title": "GTA6 Robbing BIGGEST BANKS! #Shorts #GTA6",
-        "source_views": 256585,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -2974,28 +2994,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 1802795,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T08:13:26.059256+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3623,6 +3621,27 @@
       }
     },
     {
+      "headline": "Reacting to iShowSpeed GTA 6 Funny Moments!",
+      "creator": "MoreSwagg",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=kx0ydDORs6k",
+      "stream_timestamp_offset": "00:03:02",
+      "section_range": "*00:03:02-00:04:07",
+      "viral_hook": "IS iSHOWSPEED'S GTA6 TOO MUCH?",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed's crazy GTA 6 reactions and I'm DYING What's your take on these funny moments? Share your thoughts in the comments below!",
+        "title": "GTA 6 Funny Moments! #Shorts #GTA6",
+        "source_views": 11804,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T08:54:22.614575+00:00",
+        "media_id": "17900602917613689"
+      }
+    },
+    {
       "headline": "Robbing MEGA MANSIONS for RARE CARS! (GTA 6)",
       "creator": "Typical Gamer",
       "event_category": "VEHICLE_PHYSICS",
@@ -4033,6 +4052,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T18:15:21.589782+00:00",
         "media_id": "18100833170407013"
+      }
+    },
+    {
+      "headline": "Testing Everything In GTA 6",
+      "creator": "Unknown Streamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=NwQKirh2dxE",
+      "stream_timestamp_offset": "00:04:40",
+      "section_range": "*00:04:40-00:05:45",
+      "viral_hook": "IS GTA 6'S NEW CAR LOOTED?",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just tried the new GTA 6 car and it's either super rare or I'm just that good! DM me if you think I'm cheating or if you have a strategy to get this car legit! #GTA6 #Gaming",
+        "title": "GTA 6 Testing Everything! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
