@@ -1612,25 +1612,6 @@
       }
     },
     {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6'S WANTED SYSTEM TOO REAL?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 and I'm SHOOK by the new police wanted system! Can it actually get this intense in real life? Share your thoughts in the comments below! #GTA6 #Gaming #PoliceWanted",
-        "title": "GTA 6 Police Wanted System REACT!",
-        "source_views": 1421121,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 I Stole a Fighter Jet & the ENTIRE ARMY Came After Me | PS5 4K",
       "creator": "ZERO FAME",
       "event_category": "5_STAR_POLICE",
@@ -3397,27 +3378,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-06T02:43:16.172689+00:00",
-        "media_id": "17998959345025088"
-      }
-    },
-    {
-      "headline": "Meet GTA 6’s BEST Player! (6 STAR ESCAPE)",
-      "creator": "Swagg",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=LNuVDM-bApA",
-      "stream_timestamp_offset": "00:07:19",
-      "section_range": "*00:07:19-00:08:24",
-      "viral_hook": "CAN HE ESCAPE THE 6-STAR?",
-      "priority": 84,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched Swagg pull off the impossible! Can he keep this up? Share your thoughts in the comments below! What do you think about GTA 6's new gameplay mechanics? #GTA6Gaming #GamingCommunity #SwaggGTA",
-        "title": "GTA 6 6-STAR ESCAPE! #Shorts #GTA6",
-        "source_views": 1354862,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T20:17:05.085209+00:00",
         "media_id": "17891793219622340"
       }
     },
@@ -4123,14 +4083,16 @@
       "section_range": "*00:05:34-00:06:39",
       "viral_hook": "GTA 6 LAUGHING STOCK OR NOT?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "I'm still trying to wrap my head around some of these moments! What do you guys think? Share your thoughts in the comments below! #GamingReact #GTA6Controversy",
         "title": "GTA 6 FUNNY MOMENTS #Shorts #GTA6",
         "source_views": 207,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T20:42:20.283986+00:00",
+        "media_id": "17924355309459626"
       }
     },
     {
@@ -4671,26 +4633,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "17876279223641121"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "GTA 6 LAUNCH TRAILER LEAKED?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the GTA 6 official launch trailer and I'M SHOOK! What do you guys think? Should I play as a female protagonist? Share your thoughts in the comments below!",
-        "title": "GTA 6 REACTION! #Shorts #GTA6",
-        "source_views": 2424643,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T20:17:04.889380+00:00"
       }
     },
     {
