@@ -111,7 +111,7 @@
   "learned_search_queries": [
     "IShowSpeed GTA 6 gameplay reaction",
     "Live Speedy GTA 6 gameplay reaction",
-    "Speedy Boykins GTA 6 gameplay reaction"
+    "Live Speedy and IShowSpeed GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -121,16 +121,11 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    7,
-    8
+    17,
+    16
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "steady_state_check",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-05T19:12:45.633870+00:00",
-      "reason": "boost_TheRadBrad",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-05T21:12:46.829886+00:00",
       "reason": "boost_Clooless Reacts",
@@ -221,6 +216,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-06T17:13:03.360016+00:00",
+      "reason": "steady_state_check",
+      "changed": {}
     }
   ]
 }

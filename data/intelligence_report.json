@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T10:12:36.039268+00:00",
+  "generated_at_utc": "2026-12-06T17:13:03.361190+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,28 +9,144 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 500.0,
+    "credits": 494.72,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": false,
+    "available": true,
     "account": {
-      "followers_count": 0,
-      "reach_day": 6100,
+      "followers_count": 7,
+      "reach_day": 7179,
       "profile_views_day": 41,
-      "accounts_engaged_day": 91,
-      "total_interactions_day": 103,
-      "peak_active_hours_utc": []
+      "accounts_engaged_day": 115,
+      "total_interactions_day": 126,
+      "peak_active_hours_utc": [
+        17,
+        16
+      ]
     },
     "avg_share_rate_pct": 0.0,
     "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {},
-    "top_reel": null,
-    "worst_reel": null,
-    "reel_breakdowns": []
+    "creator_scores": {
+      "Ducky Reloaded": 0.0,
+      "Live Insaan": 0.0,
+      "TGG": 0.0,
+      "Mythpat and MythPlays": 0.0,
+      "CarryisLive": 0.0
+    },
+    "top_reel": {
+      "id": "18136466899805840",
+      "creator": "Ducky Reloaded",
+      "topic": "DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱",
+      "timestamp": "2026-12-06T17:09:15+0000",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 0.0,
+      "score": 0.0
+    },
+    "worst_reel": {
+      "id": "18118093007161232",
+      "creator": "CarryisLive",
+      "topic": "GTA 6 MEIN YE SECRET KISNE DEKHA?! 🤯",
+      "timestamp": "2026-12-06T16:51:28+0000",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 0.0,
+      "score": 0.0
+    },
+    "reel_breakdowns": [
+      {
+        "id": "18136466899805840",
+        "creator": "Ducky Reloaded",
+        "topic": "DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "18123903353000922",
+        "creator": "Live Insaan",
+        "topic": "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "18655480123056190",
+        "creator": "TGG",
+        "topic": "TGG WAS NOT EXPECTING THIS IN GTA 6! 😱",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "18131303765478821",
+        "creator": "Mythpat and MythPlays",
+        "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "18118093007161232",
+        "creator": "CarryisLive",
+        "topic": "GTA 6 MEIN YE SECRET KISNE DEKHA?! 🤯",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      }
+    ]
   },
   "niche_instagram": {
     "available": true,
@@ -45,7 +161,7 @@
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "My first look at GTA 6",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
-      "I got Secret GTA 6 Package #gta6",
+      "Thor skin has a major glitch #fortnite #typicalgamer",
       "Fortnite is changing heals! #fortnite #typicalgamer"
     ],
     "top_hashtags": [
@@ -61,14 +177,14 @@
       "save": 1,
       "question": 2
     },
-    "avg_engagement_per_1k_followers": 26.27,
+    "avg_engagement_per_1k_followers": 27.66,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 432074,
+        "likes": 432084,
         "comments": 1421,
-        "eng_per_1k": 129.66,
+        "eng_per_1k": 129.69,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -79,8 +195,8 @@
       {
         "handle": "ishowspeed",
         "media_product_type": "REELS",
-        "likes": 2370103,
-        "comments": 10060,
+        "likes": 2370076,
+        "comments": 10064,
         "eng_per_1k": 49.63,
         "lead": "My first look at GTA 6",
         "hashtags": [],
@@ -89,9 +205,9 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398342,
-        "comments": 1092,
-        "eng_per_1k": 19.06,
+        "likes": 398383,
+        "comments": 1093,
+        "eng_per_1k": 19.07,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
           "#gta6",
@@ -100,23 +216,24 @@
         "permalink": "https://www.instagram.com/p/Df7An-MEtzh/"
       },
       {
-        "handle": "mythpat",
+        "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 48718,
-        "comments": 315,
-        "eng_per_1k": 14.75,
-        "lead": "I got Secret GTA 6 Package #gta6",
+        "likes": 17274,
+        "comments": 105,
+        "eng_per_1k": 17.02,
+        "lead": "Thor skin has a major glitch #fortnite #typicalgamer",
         "hashtags": [
-          "#gta6"
+          "#fortnite",
+          "#typicalgamer"
         ],
-        "permalink": "https://www.instagram.com/reel/De_49sSMGoS/"
+        "permalink": "https://www.instagram.com/reel/Dgl76YpuXPP/"
       },
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 14407,
-        "comments": 174,
-        "eng_per_1k": 14.46,
+        "likes": 14962,
+        "comments": 181,
+        "eng_per_1k": 15.01,
         "lead": "Fortnite is changing heals! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -131,20 +248,20 @@
     "own_channel": {
       "available": false
     },
-    "videos_analyzed": 7,
+    "videos_analyzed": 6,
     "recommended_short_duration_sec": 0,
     "top_niche_creators": [
       "IShowSpeed",
       "Live Speedy",
+      "Live Speedy and IShowSpeed",
       "Speedy Boykins",
-      "SpeedUniverse",
-      "RetroTrack™"
+      "Variety Roleplay"
     ],
     "top_niche_titles": [
       "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
-      "🔴EXPLORING VICE CITY - GTA 6 STREAM (EASTER EGGS)",
       "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
       "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "iShowSpeed Plays GTA 6 *FULL GAME*",
       "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)"
     ],
     "top_videos": [
@@ -152,27 +269,17 @@
         "id": "qSyo5d-dVzA",
         "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
         "uploader": "IShowSpeed",
-        "views": 72339846,
+        "views": 72359961,
         "likes": 0,
         "duration": 85469,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=qSyo5d-dVzA"
       },
       {
-        "id": "izXcd-bU72k",
-        "title": "🔴EXPLORING VICE CITY - GTA 6 STREAM (EASTER EGGS)",
-        "uploader": "IShowSpeed",
-        "views": 10993916,
-        "likes": 0,
-        "duration": 20702,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=izXcd-bU72k"
-      },
-      {
         "id": "miGclAow9KI",
         "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
         "uploader": "IShowSpeed",
-        "views": 4467760,
+        "views": 4467854,
         "likes": 0,
         "duration": 3374,
         "like_ratio_pct": 0.0,
@@ -182,49 +289,57 @@
         "id": "-Ty0HRzrY4k",
         "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
         "uploader": "Live Speedy",
-        "views": 1802800,
+        "views": 1802834,
         "likes": 0,
         "duration": 1592,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k"
       },
       {
+        "id": "M2qGeO7OvHM",
+        "title": "iShowSpeed Plays GTA 6 *FULL GAME*",
+        "uploader": "Live Speedy and IShowSpeed",
+        "views": 1574700,
+        "likes": 0,
+        "duration": 43119,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=M2qGeO7OvHM"
+      },
+      {
         "id": "u4sqswaGNrY",
         "title": "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
         "uploader": "Speedy Boykins",
-        "views": 1500869,
+        "views": 1505591,
         "likes": 0,
         "duration": 113,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=u4sqswaGNrY"
       },
       {
-        "id": "mKOShHBqx8o",
-        "title": "iShowSpeed Reacts to GTA 6 Trailer 2",
-        "uploader": "SpeedUniverse",
-        "views": 376274,
+        "id": "f-BnujFRF7w",
+        "title": "The Real Reason Streamers Are Terrified of Nick Eh 30 in GTA 6",
+        "uploader": "Variety Roleplay",
+        "views": 151850,
         "likes": 0,
-        "duration": 699,
+        "duration": 579,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=mKOShHBqx8o"
+        "url": "https://www.youtube.com/watch?v=f-BnujFRF7w"
       }
     ]
   },
   "evolution": {
     "clip_duration_target_sec": 34,
-    "hook_style_preset": "neon_green",
-    "caption_tone": "hot_take_debate",
+    "hook_style_preset": "viral_gold",
+    "caption_tone": "hinglish_story_curiosity",
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "rotate_hook_preset_and_tone",
+    "last_mutation_reason": "steady_state_check",
     "applied_mutations": {
-      "hook_style_preset": "neon_green",
-      "caption_tone": "hot_take_debate",
       "learned_search_queries": [
         "IShowSpeed GTA 6 gameplay reaction",
         "Live Speedy GTA 6 gameplay reaction",
-        "Speedy Boykins GTA 6 gameplay reaction"
+        "Live Speedy and IShowSpeed GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
@@ -232,12 +347,16 @@
         "#typicalgamer",
         "#fortnite",
         "#carryminati"
+      ],
+      "preferred_posting_hours_utc": [
+        17,
+        16
       ]
     },
     "suggested_search_queries": [
       "IShowSpeed GTA 6 gameplay reaction",
       "Live Speedy GTA 6 gameplay reaction",
-      "Speedy Boykins GTA 6 gameplay reaction"
+      "Live Speedy and IShowSpeed GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -246,7 +365,8 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (10 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 26.27 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.",
-    "YouTube Niche Benchmark (7 GTA 6 videos): top creators=IShowSpeed, Live Speedy, Speedy Boykins, avg short length=48s."
+    "Best Own Reel: 'DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱' (0 views, 0 likes, 0 shares, avg_watch=0.0s).",
+    "Niche IG Benchmark (10 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 27.66 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.",
+    "YouTube Niche Benchmark (6 GTA 6 videos): top creators=IShowSpeed, Live Speedy, Live Speedy and IShowSpeed, avg short length=48s."
   ]
 }
