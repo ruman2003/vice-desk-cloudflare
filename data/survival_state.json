@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-06T21:12:50.692750+00:00",
+  "last_checkpoint_utc": "2026-12-06T21:42:33.595942+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 253,
-    "total_likes": 1,
+    "total_views": 154,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
-    "total_saves": 0
+    "total_saves": 1
   },
   "last_deltas": {
     "followers": 0,
-    "views": 253,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saves": 0
-  },
-  "deaths_history": [],
-  "top_reel_pattern": {
-    "id": "18137893456833808",
-    "creator": "Red Arcade",
-    "topic": "OMG, just witnessed the craziest glitch in GTA 6! Is this a bug or a f",
-    "timestamp": "2026-12-06T17:18:53+0000",
-    "views": 134,
-    "reach": 112,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "saves": 0,
-    "avg_watch_time_sec": 12.84,
-    "score": 25.96
+    "saves": 1
+  },
+  "deaths_history": [],
+  "top_reel_pattern": {
+    "id": "17924355309459626",
+    "creator": "Cortes do Ludgero",
+    "topic": "I'm still trying to wrap my head around some of these moments! What do",
+    "timestamp": "2026-12-06T20:46:38+0000",
+    "views": 81,
+    "reach": 33,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 1,
+    "avg_watch_time_sec": 7.5,
+    "score": 21.3
   },
   "worst_reel_pattern": {
-    "id": "18119220824030525",
-    "creator": "Mythpat and MythPlays",
-    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
-    "timestamp": "2026-12-06T19:21:44+0000",
+    "id": "18145049110616538",
+    "creator": "SpeedUniverse",
+    "topic": "Speed ka reaction dekh ke dimag ka dahi ho gaya! 😂 Kya yeh bug hai ya ",
+    "timestamp": "2026-12-06T19:49:10+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -79,5 +79,5 @@
       16
     ]
   },
-  "last_insights_fetch_utc": "2026-12-06T19:42:16.340915+00:00"
+  "last_insights_fetch_utc": "2026-12-06T21:42:29.828351+00:00"
 }

@@ -1843,6 +1843,27 @@
       }
     },
     {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "GTA 6 TRAILER LEAKED? IS IT REAL?",
+      "priority": 80,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "I just got my hands on the GTA 6 gameplay trailer leak and I'm SHOOK! What do you think about the new features? Share your thoughts in the comments below and let's get the conversation started! #Gaming #GTA6",
+        "title": "GTA6 Gameplay Trailer LEAKED? #Shorts #GTA6",
+        "source_views": 4292930,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T21:50:30.169939+00:00",
+        "media_id": "18039266276904805"
+      }
+    },
+    {
       "headline": "GTA 6 Realistic Car Crashes and Physics #1",
       "creator": "Serginko",
       "event_category": "VEHICLE_PHYSICS",
@@ -2832,6 +2853,25 @@
       }
     },
     {
+      "headline": "I Tried GTA 6 Stunts",
+      "creator": "Unknown Streamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=lmqgksLErYA",
+      "stream_timestamp_offset": "00:06:17",
+      "section_range": "*00:06:17-00:07:22",
+      "viral_hook": "CAN GTA 6 HANDLE THIS?",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just tried the craziest stunt in GTA 6 and I'm SHAKEN. What do you think I should try next? Share your favorite GTA 6 stunts in the comments below! #Gaming #GTA6Stunts",
+        "title": "GTA 6 Stunt Attempt! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I am in BIG PROBLEM!! Urmila vs Lucia Hogaya 😭 GTA 6",
       "creator": "Mythpat and MythPlays",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -3061,6 +3101,28 @@
       }
     },
     {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 TOO REALISTIC NOW?",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched the GTA 6 extended look and I'm SHOOK! What do you guys think about the new gameplay features? DM me your thoughts and let's get the debate started! #GamingCommunity #GTA6Reveal",
+        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "source_views": 1802862,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T21:49:04.049183+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3191,8 +3253,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T20:12:40.773515+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-06T21:45:09.270550+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -3204,14 +3266,16 @@
       "section_range": "*00:03:26-00:04:31",
       "viral_hook": "WHO SHOT JASON & LUCIA?!",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "OMG, did they really have to go?! I'm still reeling from this intense scene! Share your thoughts: did the lover's song add to the emotional impact? #GTA6 #GamingReactions #JeffBuckley",
         "title": "GTA6 Jason & Lucia DEATH SCENE",
         "source_views": 268,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T21:42:34.543440+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -3547,6 +3611,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-05T06:42:28.981636+00:00",
         "media_id": "17977560573158278"
+      }
+    },
+    {
+      "headline": "Our First Reaction to GTA VI!",
+      "creator": "Cinna",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=6i84_ZH-gTA",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA VI LEAKS ARE REAL NOW!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "We just got our hands on the latest GTA VI leak and we can't believe what we're seeing! What do you guys think about the new map and gameplay features? Share your thoughts in the comments below and let's get the debate started! #GamingCommunity #GTA6Reveal",
+        "title": "GTA 6 LEAKS REACTION! #Shorts #GTA6",
+        "source_views": 860526,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -4162,6 +4245,25 @@
       }
     },
     {
+      "headline": "Testing Everything In GTA 6",
+      "creator": "Unknown Streamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=NwQKirh2dxE",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "WHAT'S NEW IN GTA 6?!",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, just tried the new driving mechanics in GTA 6 and I'm SHOOK! What do you think about the new features? Should Rockstar add more realism to the game? Let me know in the comments below!",
+        "title": "GTA 6 Testing Gameplay #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "The BIGGEST Heist In GTA 6...",
       "creator": "Kai Cenat Gaming",
       "event_category": "SPEED_STREAM_HIGHLIGHT",
@@ -4635,6 +4737,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "17876279223641121"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "GTA 6 LEAKED IN NEW TRAILER?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "What's your take on GTA 6's new features? Share your thoughts in the comments below! Let's discuss in the DMs! #GamingCommunity #GTA6",
+        "title": "iShowSpeed REACTS to GTA 6! #Shorts #GTA6",
+        "source_views": 2425169,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T21:49:03.710536+00:00"
       }
     },
     {
