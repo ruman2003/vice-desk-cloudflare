@@ -1291,14 +1291,16 @@
       "section_range": "*00:01:59-00:03:04",
       "viral_hook": "WHAT REALLY HAPPENS IN PRISON?",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 prison ending and I'm SHOOK! What's the point of even escaping if the prison is just gonna be the same? Share your thoughts in the comments or DM me! #GTA6Theories #GamingCommunity",
         "title": "GTA 6 Prison Ending #Shorts #GTA6",
         "source_views": 37735,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T21:12:50.697107+00:00",
+        "media_id": "18140850262631509"
       }
     },
     {
