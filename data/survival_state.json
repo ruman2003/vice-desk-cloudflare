@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 494.72,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-06T19:12:29.775143+00:00",
+  "last_checkpoint_utc": "2026-12-06T19:42:23.563268+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 0,
-    "total_likes": 0,
+    "total_views": 253,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
-    "likes": 0,
+    "views": 253,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18136466899805840",
-    "creator": "Ducky Reloaded",
-    "topic": "DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "timestamp": "2026-12-06T17:09:15+0000",
-    "views": 0,
-    "reach": 0,
+    "id": "18137893456833808",
+    "creator": "Red Arcade",
+    "topic": "OMG, just witnessed the craziest glitch in GTA 6! Is this a bug or a f",
+    "timestamp": "2026-12-06T17:18:53+0000",
+    "views": 134,
+    "reach": 112,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 0.0,
-    "score": 0.0
+    "avg_watch_time_sec": 12.84,
+    "score": 25.96
   },
   "worst_reel_pattern": {
-    "id": "18118093007161232",
-    "creator": "CarryisLive",
-    "topic": "GTA 6 MEIN YE SECRET KISNE DEKHA?! 🤯",
-    "timestamp": "2026-12-06T16:51:28+0000",
+    "id": "18119220824030525",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
+    "timestamp": "2026-12-06T19:21:44+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -79,5 +79,5 @@
       16
     ]
   },
-  "last_insights_fetch_utc": "2026-12-06T17:12:52.565696+00:00"
+  "last_insights_fetch_utc": "2026-12-06T19:42:16.340915+00:00"
 }
