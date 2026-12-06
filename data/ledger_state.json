@@ -1887,6 +1887,27 @@
       }
     },
     {
+      "headline": "GTA 6 WTF and Funny Moments! #11",
+      "creator": "Zynxize",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=by4ZqU_aQo4",
+      "stream_timestamp_offset": "00:06:55",
+      "section_range": "*00:06:55-00:08:00",
+      "viral_hook": "IS GTA 6'S NEW CITY REAL?",
+      "priority": 68,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just played the new GTA 6 update and I'm SHOOK! Is this the new city they've been teasing? Share your thoughts in the comments below! DM me your favorite GTA 6 moment!",
+        "title": "GTA 6's New City EXPOSED! #Shorts #GTA6",
+        "source_views": 216652,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T08:14:53.057832+00:00",
+        "media_id": "18123577715102161"
+      }
+    },
+    {
       "headline": "GTA 6 WTF and Funny Moments! #3",
       "creator": "Zynxize",
       "event_category": "VEHICLE_PHYSICS",
@@ -2114,6 +2135,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-03T03:42:46.161540+00:00",
         "media_id": "18024459749948378"
+      }
+    },
+    {
+      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
+      "creator": "Champs Network",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
+      "stream_timestamp_offset": "00:07:02",
+      "section_range": "*00:07:02-00:08:07",
+      "viral_hook": "CRAZY GTA 6 BANK HEIST SCENES!",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just pulled off the sickest bank heist with Jason and Lucia, but 5-star police are HOT on our tail! What's the craziest heist you've ever pulled off in GTA? Share your reactions in the comments below! #GamingCommunity #GTA6",
+        "title": "GTA6 Robbing BIGGEST BANKS! #Shorts #GTA6",
+        "source_views": 256585,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -2931,6 +2971,28 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 1802795,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T08:13:26.059256+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
