@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 498.89,
+  "credits": 496.82,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-06T13:42:48.157187+00:00",
+  "last_checkpoint_utc": "2026-12-06T14:42:24.846788+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 24,
-    "total_likes": 1,
+    "total_views": 0,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -17,31 +17,31 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 1,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18460163866124512",
-    "creator": "MythPlays",
-    "topic": "OMG, you guys! I just got out of the beta and I'm SHAKEN! What do you ",
-    "timestamp": "2026-12-06T10:16:35+0000",
-    "views": 23,
-    "reach": 17,
-    "likes": 1,
+    "id": "18376910614244541",
+    "creator": "IShowSpeed",
+    "topic": "ISHOWSPEED WAS NOT EXPECTING THIS IN GTA 6! 😱",
+    "timestamp": "2026-12-06T14:35:06+0000",
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 5.45,
-    "score": 11.33
+    "avg_watch_time_sec": 0.0,
+    "score": 0.0
   },
   "worst_reel_pattern": {
-    "id": "17876279223641121",
-    "creator": "Live Speedy",
-    "topic": "iShowSpeed's reaction to GTA 6 official launch trailer! What do you gu",
-    "timestamp": "2026-12-06T09:46:08+0000",
+    "id": "18232081171331808",
+    "creator": "AS Gaming",
+    "topic": "AS GAMING KA YE REACTION MISS MAT KARO! 😱🔥",
+    "timestamp": "2026-12-06T14:01:37+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-06T11:43:11.063795+00:00"
+  "last_insights_fetch_utc": "2026-12-06T14:42:19.546708+00:00"
 }
