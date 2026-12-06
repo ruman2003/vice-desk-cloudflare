@@ -1425,6 +1425,25 @@
       }
     },
     {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA 6 REALLY WORTH IT?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "TimTheTatman's unfiltered thoughts on the new GTA 6 extended look! Share your thoughts in the comments below! Is it a must-play or a disappointment? Let's discuss!",
+        "title": "GTA 6 EXTENDED LOOK REACTION #Shorts #GTA6",
+        "source_views": 553861,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Ending – Jason and Lucia Have a Baby! Emotional Final Scene (PS5)",
       "creator": "WarFuel Gaming",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1755,7 +1774,7 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
-        "media_id": "17891192223680776"
+        "media_id": "18126824369286578"
       }
     },
     {
@@ -1765,18 +1784,18 @@
       "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
       "stream_timestamp_offset": "00:05:40",
       "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 FINALLY REVEALED? ",
+      "viral_hook": "IS GTA 6 THE END OF GTA? 🤯",
       "priority": 80,
       "status": "PUBLISHED",
       "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay mechanics? DM me your thoughts and let's get a debate going! #Gaming #GTA6",
-        "title": "GTA 6 Gameplay Trailer LEAKED? #Shorts #GTA6",
-        "source_views": 4291187,
+        "caption": "Mythpat's mind is BLOWN! GTA 6 gameplay trailer just dropped and I'm speechless! What do you guys think about the new features? Share your thoughts in the comments below and let's get the debate going! #Gaming #GTA6",
+        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
+        "source_views": 4291274,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T11:45:23.751552+00:00",
-        "media_id": "18126824369286578"
+        "_processing_started_at": "2026-12-06T12:15:15.728364+00:00",
+        "media_id": "18445478188148742"
       }
     },
     {
@@ -2395,6 +2414,26 @@
       }
     },
     {
+      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
+      "creator": "Lobby Reactions",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
+      "stream_timestamp_offset": "00:05:52",
+      "section_range": "*00:05:52-00:06:57",
+      "viral_hook": "IS NIKO BELLIC IN GTA 6?!",
+      "priority": 84,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Gamers freak out over Niko Bellic reveal in GTA 6! Share your thoughts in the comments below! Who else is hyped for this game? #GamingCommunity #GTA6Reveal",
+        "title": "GTA 6 REACTS #Shorts #GTA6",
+        "source_views": 1452281,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T12:15:15.725700+00:00"
+      }
+    },
+    {
       "headline": "Gamers WON... GTA 6 Boycott & PlayStation Refunds‼️😭 - Asmongold, xQC on GTA 6 Gameplay PS5 & Xbox",
       "creator": "SKizzle",
       "event_category": "LIVE_STREAM_REACTION",
@@ -3004,17 +3043,17 @@
       "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 LEAKED? SPEEDY REACTS!",
+      "viral_hook": "GTA 6 LEAK: WHAT'S GOING ON?",
       "priority": 88,
       "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think about the new gameplay? Share your thoughts in the comments below! DM me your favorite GTA game and why!",
-        "title": "GTA6 Leaked? Speedy Reacts #Shorts #GTA6",
+        "caption": "IShowSpeed's jaw drops as he reacts to the GTA 6 extended look! What do you guys think about the new gameplay features? Let's discuss in the comments below! #GTA6Reveal #GamingCommunity",
+        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
         "source_views": 1802813,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T11:43:57.339403+00:00",
+        "_processing_started_at": "2026-12-06T12:13:49.153078+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -3879,25 +3918,6 @@
       }
     },
     {
-      "headline": "Streamers React to N3on in GTA 6!",
-      "creator": "Unknown Streamer",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=RUYRa_glAj0",
-      "stream_timestamp_offset": "00:04:48",
-      "section_range": "*00:04:48-00:05:53",
-      "viral_hook": "WHAT'S N3ON'S REAL ROLE IN GTA 6?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the craziest streamer reaction to N3on in GTA 6! What's your take on it? DM me your thoughts! I'm still trying to wrap my head around this plot twist... #GTA6Theories #N3onGTA6 #GamingCommunity",
-        "title": "Streamers React to N3on! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Streamers React to the GTA 6 Ending… Only ONE Got the Good Ending 😭",
       "creator": "That Was Peak",
       "event_category": "LIVE_STREAM_REACTION",
@@ -4055,25 +4075,6 @@
         "_processing_started_at": "2026-11-30T23:44:41.410329+00:00",
         "media_id": "18048152444839239",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "WHAT'S ON THE CRUISE SHIP?!",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just found the craziest thing on the GTA 6 cruise ship! Is this a game-changer or just a bunch of hype? Let me know in the comments below! #GTA6Gaming #GamingReactions #RockstarGames",
-        "title": "GTA 6 Cruise Ship TAKEOVER! #Shorts #GTA6",
-        "source_views": 1165098,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -4803,25 +4804,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T11:13:55.290173+00:00",
         "media_id": "17981995575156029"
-      }
-    },
-    {
-      "headline": "“13 YEARS FOR THIS?!” Streamers React To GTA 6 At 30 FPS",
-      "creator": "Unknown Streamer",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=aWHi9vftSuY",
-      "stream_timestamp_offset": "00:04:05",
-      "section_range": "*00:04:05-00:05:10",
-      "viral_hook": "IS 30 FPS ENOUGH FOR GTA 6?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the streamer's reaction to GTA 6 at 30 FPS... and I'm SHOOK. What do you think, is 30 FPS enough for the next-gen GTA? Share your thoughts in the comments below!",
-        "title": "GTA 6 30 FPS REACTION! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
