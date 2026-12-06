@@ -648,6 +648,26 @@
       }
     },
     {
+      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "GTA 6 MAP SECRETS UNCOVERED NOW?",
+      "priority": 80,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "क्या आप जानते हैं कि GTA 6 में क्या नया है? मैंने सुपरकार और पूरा मैप देखा है और मुझे लगता है कि यह बहुत बड़ा बदलाव होगा! क्या आप इसके साथ हैं? मुझे बताएं कि आपको क्या पसंद है और क्या नहीं! #GTA6 #Gaming #Mythpat",
+        "title": "#GTA6 #Shorts के सुपरकार और पूरा मैप!",
+        "source_views": 3882294,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T00:13:12.181262+00:00"
+      }
+    },
+    {
       "headline": "Exploring GTA 6’s Driving Mechanics",
       "creator": "Hazardous",
       "event_category": "VEHICLE_PHYSICS",
@@ -1078,13 +1098,13 @@
       "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
       "stream_timestamp_offset": "00:01:21",
       "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "GTA 6 LUCIA BETRAYAL REVEALED",
+      "viral_hook": "WHICH FANDOM IS MORE TOXIC?",
       "priority": 64,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "OMG, did Lucia just dump Jason?! Share your thoughts in the comments below! Also, who else is low-key rooting for Lucia? #GTA6LuciaDumpsJason #GamingReactions #GTA6Theories",
-        "title": "GTA6 Jason vs Lucia Ending #Shorts #GTA6",
-        "source_views": 249985,
+        "caption": "Just watched the new GTA 6 ending scene and I'm SHOOK! Lucia vs Jason, who did it better? Share your thoughts in the comments below! And to those who think I'm wrong, DM me and let's debate!",
+        "title": "GTA6 Lucia vs Jason ENDING Scene #Shorts #GTA6",
+        "source_views": 250041,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65
@@ -1386,16 +1406,19 @@
       "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 LEAKS REVEAL SHOCKING TRUTH",
+      "viral_hook": "GTA 6 SECRET REVEAL TODAY?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "TimTheTatman's reaction to the extended GTA 6 look is EPIC! What do you think about the new features? Share your thoughts in the comments below!",
+        "caption": "Just got my hands on the extended look of GTA 6! Mind. Blown. What do you guys think is the most surprising feature? Share your thoughts in the comments below! I want to see your theories! #GamingCommunity #GTA6Reveal",
         "title": "GTA 6 EXTENDED LOOK REACTION #Shorts #GTA6",
         "source_views": 553847,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T00:13:12.186331+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -1501,6 +1524,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T13:42:38.998633+00:00",
         "media_id": "18117694970170953"
+      }
+    },
+    {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA 6'S WANTED SYSTEM FAKE?",
+      "priority": 76,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just played GTA 6 and I'm SHOOK by the new police wanted system! But is it too good to be true? Share your thoughts in the comments below and let's get the debate started! #GTA6Reactions #GamingCommunity",
+        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
+        "source_views": 1415274,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T00:13:12.183745+00:00"
       }
     },
     {
@@ -1708,27 +1751,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
-        "media_id": "18460093960192652"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "IS GTA 6 TOO GRAPHIC FOR GAMERS?",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think? Is this too much for the gaming world? Share your thoughts in the comments below!",
-        "title": "GTA 6 Gameplay Trailer REACTS #Shorts #GTA6",
-        "source_views": 4289321,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-05T23:43:38.003783+00:00",
         "media_id": "18347892508274819"
       }
     },
@@ -3907,6 +3929,27 @@
       }
     },
     {
+      "headline": "Testing Everything In GTA 6",
+      "creator": "Unknown Streamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=NwQKirh2dxE",
+      "stream_timestamp_offset": "00:04:40",
+      "section_range": "*00:04:40-00:05:45",
+      "viral_hook": "IS GTA 6'S NEW MECHANIC TOO OP?",
+      "priority": 68,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just tried GTA 6's new mechanic and I'm SHOOK! What do you think about it? Share your thoughts in the comments below! #GTA6 #GamingReactions #NewMechanic",
+        "title": "GTA 6 NEW MECHANIC TEST!",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T00:14:38.580903+00:00",
+        "media_id": "18100833170407013"
+      }
+    },
+    {
       "headline": "The CRAZIEST And Funniest GTA 6 Streamer Clips",
       "creator": "GTA 6 Clips",
       "event_category": "LIVE_STREAM_REACTION",
@@ -4404,6 +4447,26 @@
       }
     },
     {
+      "headline": "iShowSpeed Reacts To Grand Theft Auto VI Trailer 2",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=E07OTlhncP0",
+      "stream_timestamp_offset": "00:01:00",
+      "section_range": "*00:01:00-00:02:05",
+      "viral_hook": "WHAT'S NEW IN GTA 6?!",
+      "priority": 94,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new map and gameplay features? Let's discuss in the comments!",
+        "title": "GTA 6 TRAILER 2 REACTION! #Shorts #GTA6",
+        "source_views": 5124295,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T00:13:11.871531+00:00"
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
       "creator": "Speedy Boykins",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -4422,25 +4485,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:42:29.526663+00:00",
         "media_id": "18133860460866951"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
-      "creator": "Speedy Boykins",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "WHAT'S THE DEAL WITH GROUSE?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA6 extended look and I'm SHOOK! What do you guys think about the new setting? Should they've stuck with Liberty City? Share your thoughts in the comments below! Let's get the conversation started! #GTA6Reactions #GamingCommunity",
-        "title": "GTA6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 470257,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
