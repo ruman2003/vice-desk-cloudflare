@@ -1467,6 +1467,25 @@
       }
     },
     {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LEAKED? WATCH NOW!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got my hands on the new GTA 6 extended look! What do you guys think of the new features? Share your thoughts in the comments below! Let's discuss in the DMs! #GamingCommunity #GTA6Reveal",
+        "title": "GTA 6 Extended Look REACTION #Shorts #GTA6",
+        "source_views": 553861,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1611,6 +1630,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T13:42:38.998633+00:00",
         "media_id": "18117694970170953"
+      }
+    },
+    {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "WILL GTA 6 CRUSH MY LIFE?",
+      "priority": 76,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "I just got a 10-star wanted level in GTA 6 and I'm FUMING! Who else thinks the new wanted system is too harsh? Share your thoughts in the comments below!",
+        "title": "GTA 6's Police Wanted System! #Shorts #GTA6",
+        "source_views": 1422057,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T22:51:44.626968+00:00",
+        "media_id": "17956413747083779"
       }
     },
     {
@@ -3061,6 +3101,28 @@
       }
     },
     {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 1802869,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T22:50:18.335980+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3191,8 +3253,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T21:45:09.270550+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-06T22:42:34.330279+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -3212,8 +3274,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T21:42:34.543440+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-06T22:46:16.059790+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -4658,6 +4720,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "17876279223641121"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:00",
+      "section_range": "*00:01:00-00:02:05",
+      "viral_hook": "IS GTA 6 WORTH THE WAIT?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the official GTA 6 launch trailer and I'm SHOOK! What do you guys think? Is it worth the hype? DM me your thoughts and let's get the debate going! #GTA6Launch #GamingReactions #iShowSpeed",
+        "title": "GTA 6 REACTS | #Shorts #GTA6",
+        "source_views": 2425488,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T22:50:17.849969+00:00"
       }
     },
     {
