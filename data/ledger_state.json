@@ -3055,15 +3055,17 @@
       "stream_timestamp_offset": "00:00:35",
       "section_range": "*00:00:35-00:01:40",
       "viral_hook": "WHAT HAPPENS IF JASON FAILS?",
-      "priority": 62,
-      "status": "SCHEDULED",
+      "priority": 60,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, I didn't see that coming! Share your thoughts in the comments below! Is this a game over ending or just a plot twist? #GTA6Secrets #GamingCommunity",
         "title": "GTA 6 Secret Game Over Ending! #Shorts #GTA6",
         "source_views": 40621,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-06T05:12:33.238174+00:00",
+        "media_id": "18047038937839667"
       }
     },
     {
