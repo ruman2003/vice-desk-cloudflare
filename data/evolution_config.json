@@ -20,11 +20,11 @@
     "Ducky Reloaded": -2,
     "Typical Gamer": 0,
     "T5G": 0,
-    "LazarBeam": 3,
+    "LazarBeam": 5,
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 3,
-    "Mythpat and MythPlays": 4,
+    "Mythpat and MythPlays": 3,
     "Zynxize": 6,
     "Live Speedy": -6,
     "SpeedUniverse": -2,
@@ -89,14 +89,14 @@
     "Buzzline": 2
   },
   "winning_hooks": [
+    "Just tried every GTA 6 cheat code... but did I unlock the REAL secrets",
     "Watch till the end to see the full reaction... 🤯",
     "Just watched the craziest GTA 6 fails and I'm SHOOK! Who else is with",
     "THERADBRAD WAS NOT EXPECTING THIS IN GTA 6! 😱",
     "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
     "Just played through the new GTA 6 police system and I'm SHOOK! What's",
     "Just played GTA 6 and I'm SHOOK by the car damage! What do you guys th",
-    "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in",
-    "Yo squad, the new GTA 6 map just dropped and we’re losing it! 🤯 Who’s"
+    "WHOA, did he just jump that car?! Share your craziest GTA 6 moments in"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -123,13 +123,8 @@
     7,
     8
   ],
-  "last_mutation_reason": "boost_Buzzline",
+  "last_mutation_reason": "boost_LazarBeam",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-05T02:42:55.252448+00:00",
-      "reason": "boost_COMEDY STYLE GAMES",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-05T05:12:40.896683+00:00",
       "reason": "low_watch_7.03s->tighter_pacing, boost_DiduKnow",
@@ -211,6 +206,11 @@
     {
       "timestamp_utc": "2026-12-05T23:42:56.655314+00:00",
       "reason": "boost_Buzzline",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-06T02:12:35.996048+00:00",
+      "reason": "boost_LazarBeam",
       "changed": {}
     }
   ]

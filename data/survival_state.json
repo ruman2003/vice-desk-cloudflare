@@ -1,18 +1,18 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.96,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-06T01:42:43.025274+00:00",
+  "last_checkpoint_utc": "2026-12-06T02:12:35.058873+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 206,
+    "total_views": 127,
     "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
-    "total_saves": 1
+    "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
@@ -20,28 +20,28 @@
     "likes": 0,
     "comments": 0,
     "shares": 0,
-    "saves": 1
+    "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18137298283823529",
-    "creator": "Buzzline",
-    "topic": "Watch till the end to see the full reaction... 🤯",
-    "timestamp": "2026-12-05T22:46:17+0000",
-    "views": 141,
-    "reach": 70,
+    "id": "18132077912482048",
+    "creator": "LazarBeam",
+    "topic": "Just tried every GTA 6 cheat code... but did I unlock the REAL secrets",
+    "timestamp": "2026-12-06T01:19:52+0000",
+    "views": 127,
+    "reach": 78,
     "likes": 1,
     "comments": 0,
     "shares": 0,
-    "saves": 1,
-    "avg_watch_time_sec": 14.87,
-    "score": 37.36
+    "saves": 0,
+    "avg_watch_time_sec": 8.93,
+    "score": 21.75
   },
   "worst_reel_pattern": {
-    "id": "17965264608079669",
-    "creator": "Live Insaan",
-    "topic": "LIVE INSAAN GTA 6 FIRST REACTION 🛑🤯",
-    "timestamp": "2026-12-05T22:23:09+0000",
+    "id": "18347892508274819",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
+    "timestamp": "2026-12-05T23:47:27+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-05T23:42:53.910703+00:00"
+  "last_insights_fetch_utc": "2026-12-06T02:12:30.668940+00:00"
 }
