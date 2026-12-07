@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 497.86,
+  "credits": 496.91,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-07T17:12:44.541552+00:00",
+  "last_checkpoint_utc": "2026-12-07T17:47:17.765783+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 0,
+    "total_views": 5,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18079685840767239",
-    "creator": null,
-    "topic": "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
-    "timestamp": "2026-12-07T15:32:12+0000",
-    "views": 0,
-    "reach": 0,
+    "id": "18122059310102815",
+    "creator": "EKW the gamer",
+    "topic": "EKW THE GAMER WAS NOT EXPECTING THIS IN GTA 6! 😱",
+    "timestamp": "2026-12-07T17:01:11+0000",
+    "views": 5,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 0.0,
-    "score": 0.0
+    "avg_watch_time_sec": 0.84,
+    "score": 1.51
   },
   "worst_reel_pattern": {
-    "id": "18081923417446672",
-    "creator": "KreekCraft",
-    "topic": "KREEKCRAFT WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "timestamp": "2026-12-07T14:09:26+0000",
+    "id": "18133478500829747",
+    "creator": "AFGuidesHD",
+    "topic": "Bhai, Jason ne Rocco ke saath escape kiya... kya yeh GTA 6 ka ultimate",
+    "timestamp": "2026-12-07T17:16:04+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-07T15:43:31.698448+00:00"
+  "last_insights_fetch_utc": "2026-12-07T17:47:14.186550+00:00"
 }
