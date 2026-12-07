@@ -10,8 +10,8 @@
   "caption_tone": "duo_share_banter",
   "creator_boosts": {
     "CarryisLive": 1,
-    "IShowSpeed": 5,
-    "Mythpat": 10,
+    "IShowSpeed": 4,
+    "Mythpat": 12,
     "Destin": 2,
     "Kreek": -1,
     "RakaZone Gaming": -1,
@@ -95,14 +95,14 @@
     "Lucia Simp": 2
   },
   "winning_hooks": [
+    "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just watched Lucia Simp's How to Become Irredeemable in GTA 6 and I'm",
     "Just witnessed the craziest thing in GTA 6! Can't believe what those t",
     "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
     "I'm still trying to wrap my head around some of these moments! What do",
     "OMG, just witnessed the craziest glitch in GTA 6! Is this a bug or a f",
     "OMG, you guys! I just got out of the beta and I'm SHAKEN! What do you",
-    "What's your favorite GTA 6 voice line so far? Share your thoughts in t",
-    "OMG, I just witnessed the biggest heist in GTA 6 history! What do you"
+    "What's your favorite GTA 6 voice line so far? Share your thoughts in t"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -129,13 +129,8 @@
     23,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Mythpat",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-06T06:42:41.980753+00:00",
-      "reason": "boost_Kai Cenat Gaming",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-06T09:12:50.197054+00:00",
       "reason": "boost_Dan Allen Gaming",
@@ -217,6 +212,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-07T06:42:47.752060+00:00",
+      "reason": "boost_Mythpat",
+      "changed": {}
     }
   ]
 }
