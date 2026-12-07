@@ -253,14 +253,16 @@
       "section_range": "*00:03:24-00:04:29",
       "viral_hook": "ANDERSON COOPER'S GTA6 SHOCKER",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched Anderson Cooper's crazy gamer reaction to GTA 6! 'Did he just do that?' Share your thoughts in the comments below! #GTA6 #GamingCommunity #AndersonCooper",
         "title": "Anderson Cooper Plays GTA 6 #Shorts #GTA6",
         "source_views": 526849,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T13:43:21.222754+00:00",
+        "media_id": "18028515353955012"
       }
     },
     {
@@ -728,25 +730,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:26:03.531810+00:00",
         "media_id": "17876346606640562"
-      }
-    },
-    {
-      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 MAP KAB HAI ISKE BAARE ME?",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Jab tak nahi dekh liya maine to aapko bhi dekhne wala nahi hai! Kya aapko GTA 6 ki supercar aur full map dekhne ka wait hai? Share apne vichar DM mein!",
-        "title": "GTA 6 MAP KAB HAI? #Shorts #GTA6",
-        "source_views": 3891104,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -1736,25 +1719,6 @@
       }
     },
     {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "WHAT IF GTA 6 POLICE CHASE KILLS?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 gameplay and I'm SHOOK! What if the police wanted system is actually more punishing than ever? Should Rockstar Games tone it down or leave it as is? Share your thoughts in the comments below!",
-        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
-        "source_views": 1425431,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 How to Steal a Military Jet and Escape 5 Star Police Chase",
       "creator": "VikanGaming",
       "event_category": "5_STAR_POLICE",
@@ -2043,25 +2007,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "17958902232274167"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 REALLY HAPPENING? 🤔",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the GTA 6 gameplay trailer and I'm SHOOK! What do you guys think about the new features? Share your thoughts in the comments below! I'm low-key excited but also a bit skeptical... DM me if you think I'm being too harsh!",
-        "title": "GTA 6 Gameplay Trailer Leaks #Shorts #GTA6",
-        "source_views": 4294340,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -3301,25 +3246,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 TOO REALISTIC?!",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I just watched the new GTA 6 extended look and I'm SHOOK! The graphics are insane! What do you guys think? Share your thoughts in the comments below! #Gaming #GTA6",
-        "title": "ISHOWSPEED REACTS TO GTA 6 #Shorts #GTA6",
-        "source_views": 1802916,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {

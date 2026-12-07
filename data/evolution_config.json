@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 5,
-    "Mythpat and MythPlays": 2,
+    "Mythpat and MythPlays": 1,
     "Zynxize": 6,
     "Live Speedy": -8,
     "SpeedUniverse": -2,
@@ -92,17 +92,18 @@
     "Cortes do Ludgero": 2,
     "StoryDriven": -1,
     "Santasy": 2,
-    "Lucia Simp": 2
+    "Lucia Simp": 2,
+    "Snax Gaming": 2
   },
   "winning_hooks": [
+    "Just found a possible secret car in! What do you guys think it is? DM",
     "DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱",
     "DATTRAX PLAYS KA YE REACTION MISS MAT KARO! 😱🔥",
     "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just watched Lucia Simp's How to Become Irredeemable in GTA 6 and I'm",
     "Just witnessed the craziest thing in GTA 6! Can't believe what those t",
     "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
-    "I'm still trying to wrap my head around some of these moments! What do",
-    "OMG, just witnessed the craziest glitch in GTA 6! Is this a bug or a f"
+    "I'm still trying to wrap my head around some of these moments! What do"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -129,22 +130,8 @@
     23,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Snax Gaming",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-06T14:42:25.639480+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-06T17:13:03.360016+00:00",
       "reason": "steady_state_check",
@@ -217,6 +204,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-07T13:43:21.215697+00:00",
+      "reason": "boost_Snax Gaming",
+      "changed": {}
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.93,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-07T13:12:39.184726+00:00",
+  "last_checkpoint_utc": "2026-12-07T13:43:20.059035+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 102,
+    "total_views": 2,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 53,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18123502274615947",
-    "creator": "Ducky Reloaded",
-    "topic": "DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "timestamp": "2026-12-07T10:29:37+0000",
-    "views": 5,
-    "reach": 1,
+    "id": "18101498762648239",
+    "creator": "Snax Gaming",
+    "topic": "Just found a possible secret car in! What do you guys think it is? DM ",
+    "timestamp": "2026-12-07T13:17:13+0000",
+    "views": 2,
+    "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 27.81,
-    "score": 41.96
+    "avg_watch_time_sec": 0.0,
+    "score": 0.1
   },
   "worst_reel_pattern": {
-    "id": "17917398645581757",
-    "creator": "CarryisLive",
-    "topic": "GTA 6 MEIN YE SECRET KISNE DEKHA?! 🤯",
-    "timestamp": "2026-12-07T10:55:11+0000",
+    "id": "17901036396683466",
+    "creator": "Live Speedy",
+    "topic": "Yo, that trailer just blew my mind 🤯! Who else spotted that secret car",
+    "timestamp": "2026-12-07T11:31:26+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-07T11:42:49.707502+00:00"
+  "last_insights_fetch_utc": "2026-12-07T13:43:16.720846+00:00"
 }
