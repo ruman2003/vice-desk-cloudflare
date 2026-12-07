@@ -712,25 +712,6 @@
       }
     },
     {
-      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 MAP KE LIYE KUTTA HAI?",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "GTA 6 ke supercars aur full map ko dekha to aap bhi shock honge! Share karein apne reaction aur comment mein kya socha hai GTA 6 ke map ke baare mein? #GTA6Theories #GamingCommunity #Mythpat",
-        "title": "#GTA6 #Shorts",
-        "source_views": 3889483,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Exploring GTA 6’s Driving Mechanics",
       "creator": "Hazardous",
       "event_category": "VEHICLE_PHYSICS",
@@ -1960,27 +1941,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
-        "media_id": "17886174507627571"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 A DISAPPOINTMENT?",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the gameplay? Share your thoughts in the comments below! @MythPlays is still salty about the lack of a playable female lead... Is it a good or bad move? Let's discuss!",
-        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4293337,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-07T08:24:45.355240+00:00",
         "media_id": "17933340723429630"
       }
     },
@@ -3224,28 +3184,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 EXTENDED LOOK LEAKED NOW!",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "I just watched the extended look of GTA 6 and I'm SHOOK! What do you think about the new gameplay? DM me your thoughts and let's get a debate going! #GTA6Gaming #GamingReactions #IShowSpeed",
-        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
-        "source_views": 1802889,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-07T08:13:35.620760+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3539,14 +3477,16 @@
       "section_range": "*00:00:49-00:01:54",
       "viral_hook": "IS LUCIA'S MISSION DOOMED FROM THE START?",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched Lucia ride through the night to save Jason! Is she crazy or just desperate? Share your thoughts in the comments below! #GTA6 #GamingCommunity #LuciaForPresident",
         "title": "GTA 6: Lucia Saves Jason #Shorts #GTA6",
         "source_views": 17147,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T08:42:26.639941+00:00",
+        "media_id": "18031048343946666"
       }
     },
     {
@@ -5202,25 +5142,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18485781343113593"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 Hack Found in ROBLOX?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on the GTA 6 hack inside Roblox Live! Mind blown! What do you think, is this legit? DM me your thoughts and let's discuss! #GamingLeaks #GTA6Hacks",
-        "title": "GTA 6 Hacked in ROBLOX?! #Shorts #GTA6",
-        "source_views": 670,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
