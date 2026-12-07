@@ -956,15 +956,17 @@
       "stream_timestamp_offset": "00:30:00",
       "section_range": "*00:30:00-00:31:05",
       "viral_hook": "WHAT HAPPENS TO JASON IN GTA 6?",
-      "priority": 64,
-      "status": "SCHEDULED",
+      "priority": 65,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Mind blown! I didn't see that coming! Share your thoughts in the comments below! Who do you think is the real hero? #GamingCommunity #GTA6Theories",
         "title": "GTA 6 ENDINGS EXPLAINED #Shorts #GTA6",
         "source_views": 263307,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T04:42:28.609837+00:00",
+        "media_id": "17915548617481337"
       }
     },
     {
@@ -1152,25 +1154,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "17965962324252822"
-      }
-    },
-    {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHOM IN GTA 6?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the ending scene of GTA 6 and I'm still reeling from the Lucia vs Jason twist! Who do you think made the right move? Share your thoughts in the comments below! DM me if you think I'm wrong! #GamingDebates #GTA6Theories",
-        "title": "GTA 6 Lucia vs Jason Ending #Shorts #GTA6",
-        "source_views": 252735,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -1669,27 +1652,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T13:42:38.998633+00:00",
-        "media_id": "17956413747083779"
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS THIS THE END OF GTA?",
-      "priority": 76,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just witnessed the CRAZIEST police chase in GTA 6 and I'm SHOOK! 'Is this the end of my gaming session?' Share your thoughts in the comments below and let's get the debate going! #GamingCommunity #GTA6Reactions",
-        "title": "GTA 6 Police System REVEALED! #Shorts #GTA6",
-        "source_views": 1423641,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-07T04:15:12.512011+00:00",
         "media_id": "18185506843428292"
       }
     },
@@ -2341,25 +2303,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-03T03:42:46.161540+00:00",
         "media_id": "18024459749948378"
-      }
-    },
-    {
-      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
-      "creator": "Champs Network",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
-      "stream_timestamp_offset": "00:07:02",
-      "section_range": "*00:07:02-00:08:07",
-      "viral_hook": "WHAT IF WE GET CAUGHT?!",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got robbed by Jason and Lucia... I'm DEAD! Who else thinks they could've escaped? Share your reactions in the comments below!",
-        "title": "GTA 6 Bank Heist Chaos! #Shorts #GTA6",
-        "source_views": 259964,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -3198,28 +3141,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 AS EXPECTED? ",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "What's your take on the new GTA 6 look? Share your thoughts in the comments below! DM me your predictions for the game's release date!",
-        "title": "ISHOWSPEED REACTS TO GTA 6 #Shorts #GTA6",
-        "source_views": 1802883,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-07T04:13:46.143588+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -4906,25 +4827,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:42:29.526663+00:00",
         "media_id": "18133860460866951"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
-      "creator": "Speedy Boykins",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
-      "stream_timestamp_offset": "00:10:00",
-      "section_range": "*00:10:00-00:11:05",
-      "viral_hook": "IS GTA 6 WORTH THE WAIT?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, Speedy Boykins just got an extended look at GTA 6 and I'M SHAKING!!! What do you guys think? Is it finally worth the wait? Share your thoughts in the comments below!",
-        "title": "GTA 6 Extended Look REACTION #Shorts #GTA6",
-        "source_views": 470680,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
