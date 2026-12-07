@@ -4858,14 +4858,16 @@
       "section_range": "*00:04:51-00:05:56",
       "viral_hook": "WHAT HAPPENS AT 15 MINUTES IN?!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, you won't believe what happens in the first 15 minutes of GTA 6! Who else is hyped for this game? Share your thoughts in the comments below! #GTA6 #GamingCommunity #FunnyMoments",
         "title": "GTA 6 EP 1 FUNNY MOMENTS! #Shorts #GTA6",
         "source_views": 0,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T01:12:29.565776+00:00",
+        "media_id": "18490224679115085"
       }
     },
     {
