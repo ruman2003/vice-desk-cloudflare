@@ -1706,14 +1706,15 @@
       "section_range": "*00:03:24-00:04:29",
       "viral_hook": "GTA 6 LAUNCH NIGHT SHOCKS!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just witnessed the craziest moments on GTA 6 launch night! Was the new game worth the hype? Share your thoughts! Let's debate in the DMs!",
         "title": "GTA 6 LAUNCH NIGHT Chaos! #Shorts #GTA6",
         "source_views": 15,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T00:42:57.967317+00:00"
       }
     },
     {
@@ -4836,14 +4837,16 @@
       "section_range": "*00:04:37-00:05:42",
       "viral_hook": "WHAT JUST WENT DOWN IN GTA 6?!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just witnessed the craziest thing in GTA 6! Can't believe what those twins just pulled off! Share your thoughts in the comments below and let's get this debate going! #GamingCommunity #GTA6Gameplay",
         "title": "GTA 6 Gameplay Ep 4 #Shorts #GTA6",
         "source_views": 0,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T00:42:58.143545+00:00",
+        "media_id": "17902513569682040"
       }
     },
     {
