@@ -86,25 +86,6 @@
       }
     },
     {
-      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
-      "stream_timestamp_offset": "01:00:00",
-      "section_range": "*01:00:00-01:01:05",
-      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just witnessed the craziest thing in GTA 6! What do you think it means? Share your theories in the comments below! #GTA6 #GamingReactions #RockstarGames",
-        "title": "GTA 6 Free Roam Gameplay!",
-        "source_views": 3018188,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "10 IShowSpeed GTA VI Moments That Went Sideways",
       "creator": "Vice City Highlights",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -1528,6 +1509,25 @@
       }
     },
     {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LEAKED - IS IT REAL?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the extended look at GTA 6 and I'm SHOOK! What do you guys think? Share your thoughts in the comments below and let's get the debate going! #GamingCommunity #GTA6Reveal #TimTheTatman",
+        "title": "GTA 6 Extended Look REACTION #Shorts #GTA6",
+        "source_views": 553862,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1930,13 +1930,13 @@
       "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
       "stream_timestamp_offset": "00:05:40",
       "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 TOO REALISTIC?",
+      "viral_hook": "IS GTA 6 A DISASTER? 🤯",
       "priority": 80,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "OMG, just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think? Is this the most realistic GTA yet? Share your thoughts in the comments below! #GTA6 #GamingReactions #GTA6Trailer",
-        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4293089,
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think? Is this the end of the GTA series? Share your thoughts in the comments below!",
+        "title": "#GTA6 Gameplay Trailer #Shorts",
+        "source_views": 4293122,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65
@@ -2427,25 +2427,6 @@
         "_processing_started_at": "2026-11-26T20:12:26.794553+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "GTA 6: EXTENDED LOOK - LIVE REACTION & BREAKDOWN!",
-      "creator": "TGG",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=BTfzszKgRKc",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "IS GTA 6 A DISAPPOINTMENT?",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the extended look at GTA 6 and I'm SHOOK! Is this the game we've been waiting for? Let me know in the comments below! Share your thoughts with me on DMs!",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 2413097,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -3198,28 +3179,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 TOO REALISTIC?",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Reacting to the new GTA 6 gameplay and I'm SHOOK! What do you think about the new graphics? Let's discuss in the comments below! Share your thoughts with me and let's get the conversation started!",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 1802887,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-07T05:13:50.007739+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -4790,7 +4749,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "ISHOWSPEED'S GTA 6 SHOCKING MOMENT?",
       "priority": 75,
-      "status": "SKIPPED_DEDUP",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched iShowSpeed's insane GTA 6 gameplay and I'm still reeling from that one moment! What do you think about the new GTA 6? Share your thoughts in the comments below! #GTA6Gameplay #GamingCommunity",
         "title": "GTA 6 Full Game Reaction! #Shorts #GTA6",
@@ -4799,7 +4758,7 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T18:42:35.506241+00:00",
-        "media_id": "18024609668952704",
+        "media_id": "17960994342328291",
         "_consecutive_failures": 1
       }
     },
@@ -4810,18 +4769,18 @@
       "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
       "stream_timestamp_offset": "00:30:00",
       "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "ISHOWSPEED GTA 6 SHOCKING ENDING?",
+      "viral_hook": "ISHOWSPEED'S GTA 6 SHOCKER REVEAL",
       "priority": 88,
       "status": "PUBLISHED",
       "metadata_json": {
-        "caption": "WHAT'S THE REAL REASON iShowSpeed stopped playing? Share your theories in the comments! Also, DM me if you think he's a good gamer or not! #GTA6Community #GamingReactions",
-        "title": "iShowSpeed Plays GTA 6 #Shorts #GTA6",
-        "source_views": 1590591,
+        "caption": "Just witnessed the craziest moment in GTA 6! What's your take on this game-changer? Share your thoughts in the comments below!",
+        "title": "GTA 6 Gameplay Reaction #Shorts #GTA6",
+        "source_views": 1591187,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-07T05:15:16.995483+00:00",
-        "media_id": "17960994342328291"
+        "_processing_started_at": "2026-12-07T05:43:18.368873+00:00",
+        "media_id": "18359690731270075"
       }
     },
     {
@@ -4843,25 +4802,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18031153385869073"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "IS GTA 6 TOO GRAPHIC?",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the GTA 6 launch trailer and I'm SHOOK! What do you guys think about the new graphics? DM me your thoughts and let's get a debate going! #Gaming #GTA6Reactions #GTA6Trailer",
-        "title": "GTA 6 LAUNCH TRAILER REACTION! #Shorts #GTA6",
-        "source_views": 2427076,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -5200,6 +5140,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18485781343113593"
+      }
+    },
+    {
+      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 INSIDE ROBLOX?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I just hacked into GTA 6 INSIDE ROBLOX and I'm SHAKING! What do you think? Is this a new way to play GTA 6? Share your thoughts in the comments below! #Gaming #GTA6Hacks",
+        "title": "GTA 6 Roblox Hack! #Shorts #GTA6",
+        "source_views": 670,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
