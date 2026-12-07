@@ -4879,14 +4879,16 @@
       "section_range": "*00:04:40-00:05:45",
       "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just when you thought you knew what was going on in GTA 6... 😂 Agent Try and NiCKEH30's reactions are UNBELIEVABLE! What do you think happened? Share your theories in the comments below!",
         "title": "GTA 6 EP 7 REACTION #Shorts #GTA6",
         "source_views": 1,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T01:42:39.444900+00:00",
+        "media_id": "18119414513029815"
       }
     },
     {

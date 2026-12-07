@@ -11,7 +11,7 @@
   "creator_boosts": {
     "CarryisLive": 1,
     "IShowSpeed": 5,
-    "Mythpat": 11,
+    "Mythpat": 10,
     "Destin": 2,
     "Kreek": -1,
     "RakaZone Gaming": -1,
@@ -90,17 +90,18 @@
     "Kai Cenat Gaming": 2,
     "Red Arcade": 2,
     "Cortes do Ludgero": 2,
-    "StoryDriven": -1
+    "StoryDriven": -1,
+    "Santasy": 2
   },
   "winning_hooks": [
+    "Just witnessed the craziest thing in GTA 6! Can't believe what those t",
     "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
     "I'm still trying to wrap my head around some of these moments! What do",
     "OMG, just witnessed the craziest glitch in GTA 6! Is this a bug or a f",
     "OMG, you guys! I just got out of the beta and I'm SHAKEN! What do you",
     "What's your favorite GTA 6 voice line so far? Share your thoughts in t",
     "OMG, I just witnessed the biggest heist in GTA 6 history! What do you",
-    "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️",
-    "Just tried every GTA 6 cheat code... but did I unlock the REAL secrets"
+    "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -127,13 +128,8 @@
     23,
     22
   ],
-  "last_mutation_reason": "boost_Live Insaan",
+  "last_mutation_reason": "boost_Santasy",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-06T02:12:35.996048+00:00",
-      "reason": "boost_LazarBeam",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-06T04:12:22.531663+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -214,6 +210,11 @@
     {
       "timestamp_utc": "2026-12-06T23:42:40.399181+00:00",
       "reason": "boost_Live Insaan",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-07T01:42:39.439338+00:00",
+      "reason": "boost_Santasy",
       "changed": {}
     }
   ]

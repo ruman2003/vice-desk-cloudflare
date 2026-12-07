@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 498.95,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-07T01:12:29.559922+00:00",
+  "last_checkpoint_utc": "2026-12-07T01:42:38.356549+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 35,
+    "total_views": 160,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 125,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18402494023165874",
-    "creator": "Live Insaan",
-    "topic": "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
-    "timestamp": "2026-12-06T23:04:50+0000",
-    "views": 17,
-    "reach": 0,
+    "id": "17902513569682040",
+    "creator": "LabyrinthLaughs",
+    "topic": "Just witnessed the craziest thing in GTA 6! Can't believe what those t",
+    "timestamp": "2026-12-07T00:47:11+0000",
+    "views": 107,
+    "reach": 91,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 0.0,
-    "score": 0.85
+    "avg_watch_time_sec": 12.53,
+    "score": 24.14
   },
   "worst_reel_pattern": {
-    "id": "17915330394396738",
-    "creator": "TGG",
-    "topic": "TGG WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "timestamp": "2026-12-06T22:59:46+0000",
+    "id": "18193998064413557",
+    "creator": "Mythpat",
+    "topic": "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
+    "timestamp": "2026-12-07T01:23:55+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -78,5 +78,5 @@
       22
     ]
   },
-  "last_insights_fetch_utc": "2026-12-06T23:42:31.255471+00:00"
+  "last_insights_fetch_utc": "2026-12-07T01:42:36.593133+00:00"
 }
