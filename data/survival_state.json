@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-07T05:42:27.011337+00:00",
+  "last_checkpoint_utc": "2026-12-07T06:12:28.576752+00:00",
   "last_metrics": {
     "followers": 7,
     "total_views": 276,
@@ -51,12 +51,12 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-06T23:42:31.255471+00:00",
+  "last_niche_analysis_utc": "2026-12-07T06:12:22.707975+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "My first look at GTA 6",
-      "Thor skin has a major glitch #fortnite #typicalgamer",
+      "How to blow up the bridge! #fortnite #typicalgamer",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati"
     ],
     "ig_niche_hashtags": [
@@ -70,13 +70,11 @@
       "IShowSpeed",
       "Jameson_Gaming",
       "Live Speedy",
-      "Speedy Boykins"
+      "Speedy Boykins",
+      "Santasy"
     ],
-    "yt_recommended_short_sec": 67,
-    "own_peak_hours_utc": [
-      23,
-      22
-    ]
+    "yt_recommended_short_sec": 0,
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-07T04:13:05.099067+00:00"
 }
