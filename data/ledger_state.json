@@ -1248,15 +1248,17 @@
       "stream_timestamp_offset": "00:02:12",
       "section_range": "*00:02:12-00:03:17",
       "viral_hook": "IS JASON'S FATE FINALLY SEALED?",
-      "priority": 62,
-      "status": "SCHEDULED",
+      "priority": 60,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "What's the best GTA 6 ending? Share your thoughts in the comments! DM me if you think Jason's escape with Rocco is the new best ending! #GTA6Endings #GamingDebate",
         "title": "GTA 6 Jason Escapes with Rocco #Shorts #GTA6",
         "source_views": 814145,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T17:12:44.547879+00:00",
+        "media_id": "18133478500829747"
       }
     },
     {
