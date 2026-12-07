@@ -2590,14 +2590,16 @@
       "section_range": "*00:02:36-00:03:41",
       "viral_hook": "IS THERE A WAY TO BREAK GTA?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched Lucia Simp's How to Become Irredeemable in GTA 6 and I'm FREAKING OUT!!! Can you actually get banned in GTA 6? Share your thoughts in the comments below!",
         "title": "GTA 6 Loophole EXPOSED! #Shorts #GTA6",
         "source_views": 86,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T03:12:28.952538+00:00",
+        "media_id": "18044537606847756"
       }
     },
     {
