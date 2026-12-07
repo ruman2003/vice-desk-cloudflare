@@ -86,6 +86,25 @@
       }
     },
     {
+      "headline": "10 IShowSpeed GTA VI Moments That Went Sideways",
+      "creator": "Vice City Highlights",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=LQh6mKt95C4",
+      "stream_timestamp_offset": "00:01:29",
+      "section_range": "*00:01:29-00:02:34",
+      "viral_hook": "ISHOWSPEED GTA VI FURY UNLEASHED",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "WHAT DID ISHOWSPEED DO?!? Share your reactions in the comments below! Is he a genius or a madman? Let's discuss! #GTA6 #GamingFails #IShowSpeed",
+        "title": "GTA 6 Speed Moments Gone Wrong #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "100+ Features You Didn't Know Existed In GTA 6!",
       "creator": "MrRoflWaffles",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -2561,6 +2580,25 @@
       }
     },
     {
+      "headline": "How to Become Irredeemable in GTA 6 (Every Way + The Loophole)",
+      "creator": "Lucia Simp",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=0JgyD30uq30",
+      "stream_timestamp_offset": "00:02:36",
+      "section_range": "*00:02:36-00:03:41",
+      "viral_hook": "IS THERE A WAY TO BREAK GTA?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched Lucia Simp's How to Become Irredeemable in GTA 6 and I'm FREAKING OUT!!! Can you actually get banned in GTA 6? Share your thoughts in the comments below!",
+        "title": "GTA 6 Loophole EXPOSED! #Shorts #GTA6",
+        "source_views": 86,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I Busted 50 Extreme Myths in GTA 6..",
       "creator": "mau",
       "event_category": "VEHICLE_PHYSICS",
@@ -3081,6 +3119,28 @@
       }
     },
     {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 EXTENDED LOOK LEAKED?!",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Gaming legend @IShowSpeed reacts to the GTA 6 extended look! What are his thoughts on the new gameplay features? Share your thoughts in the comments below and let's get the conversation started! #GTA6 #GamingReactions #IShowSpeed",
+        "title": "IShowSpeed Reacts To GTA 6 #Shorts #GTA6",
+        "source_views": 1802882,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T02:15:27.706166+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3233,8 +3293,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T23:42:40.407504+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-07T02:12:18.992410+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -4185,6 +4245,25 @@
       }
     },
     {
+      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
+      "stream_timestamp_offset": "00:07:06",
+      "section_range": "*00:07:06-00:08:11",
+      "viral_hook": "I JUST SPOTTED SOMETHING",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got to the cruise ship and I'm already finding the craziest stuff! What's your favorite GTA 6 location so far? Share your thoughts in the comments below!",
+        "title": "GTA 6 Cruise Ship TAKEOVER! #Shorts #GTA6",
+        "source_views": 1180397,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -4682,6 +4761,27 @@
       }
     },
     {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "GTA 6 LAUNCH TRAILER LEAKED?",
+      "priority": 84,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you think about the new storyline? Share your thoughts in the comments below! #GamingCommunity #GTA6",
+        "title": "GTA 6 REACTION #Shorts #GTA6",
+        "source_views": 2426388,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T02:16:54.292860+00:00",
+        "media_id": "18031153385869073"
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To GTA 6 Getting Delayed..",
       "creator": "Speedy Boykins",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -5017,6 +5117,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18485781343113593"
+      }
+    },
+    {
+      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 INSIDE ROBLOX?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, you guys! I just found out that GTA 6 might be hidden inside Roblox! What do you think? Should we try to hack it out? Let me know in the comments below!",
+        "title": "GTA 6 Hacking in Roblox! #Shorts #GTA6",
+        "source_views": 670,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
