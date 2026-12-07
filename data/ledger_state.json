@@ -1614,25 +1614,6 @@
       }
     },
     {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S NEW IN GTA 6?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "TimTheTatman's face says it all! Share your thoughts in the comments below! What do you think about the new GTA 6 features? #GamingCommunity #GTA6",
-        "title": "#GTA6 Extended Look Live Reaction! #Shorts",
-        "source_views": 553870,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2686,26 +2667,6 @@
       }
     },
     {
-      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
-      "stream_timestamp_offset": "00:05:52",
-      "section_range": "*00:05:52-00:06:57",
-      "viral_hook": "IS NIKO BELLIC IN GTA 6?!?",
-      "priority": 84,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Gamers are SHOOK after the Niko Bellic reveal in GTA 6! Who else is hyped for this game? Let's discuss in the comments below! Share your thoughts and reactions with me! #GTA6Reveal #NikoBellic #GamingCommunity",
-        "title": "GTA 6 REACTION PART 1 #Shorts #GTA6",
-        "source_views": 1523657,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-07T20:16:49.488005+00:00"
-      }
-    },
-    {
       "headline": "Gamers WON... GTA 6 Boycott & PlayStation Refunds‼️😭 - Asmongold, xQC on GTA 6 Gameplay PS5 & Xbox",
       "creator": "SKizzle",
       "event_category": "LIVE_STREAM_REACTION",
@@ -3330,6 +3291,25 @@
       }
     },
     {
+      "headline": "IShowSpeed Played GTA 6 Live for 23 Hours — 147,000 People Watched",
+      "creator": "Unknown Streamer",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=7IxxeWEz39M",
+      "stream_timestamp_offset": "00:01:27",
+      "section_range": "*00:01:27-00:02:32",
+      "viral_hook": "GTA 6 Live Stream SHOCKING",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "IShowSpeed's insane 23-hour GTA 6 live stream drew in 147k viewers. I was on the edge of my seat the whole time! What's the most epic gaming marathon you've ever witnessed? Share your thoughts in the comments below!",
+        "title": "IShowSpeed's 23-Hour GTA 6 Marathon #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -3348,6 +3328,28 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LEAKS? SPEEDY REACTS!",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "ISHOWSPEED REACTS TO THE GTA 6 EXTENDED LOOK! What do you think about the new gameplay? DM me your thoughts and let's get a debate going! #Gaming #GTA6Leak #GamerReactions",
+        "title": "GTA6 REACTION! #Shorts #GTA6",
+        "source_views": 1802956,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T20:43:57.961641+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -3430,16 +3432,18 @@
       "stream_url": "https://www.youtube.com/watch?v=cKhTalR3Guw",
       "stream_timestamp_offset": "00:01:56",
       "section_range": "*00:01:56-00:03:01",
-      "viral_hook": "WHAT'S THE CRAZIEST GTA6 MOMENT?",
+      "viral_hook": "IS IShowSpeed's GTA 6 SECRET REVEALED?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
-        "caption": "I just saw the funniest thing in GTA 6 and I'm still laughing! What's the craziest moment you've seen IShowSpeed play? Share your thoughts in the comments below! #GTA6 #IShowspeed #Gaming",
-        "title": "IShowspeed's FUNNIEST Moments! #Shorts #GTA6",
-        "source_views": 21660,
+        "caption": "OMG what's going on here?! Is IShowSpeed trolling us or is this a legit GTA 6 secret?! Let me know in the comments below! Share your thoughts in the DMs!",
+        "title": "IShowspeed's FUNNIEST GTA6 Moments! #Shorts #GTA6",
+        "source_views": 21678,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T20:45:24.367020+00:00",
+        "media_id": "18199188088397671"
       }
     },
     {
@@ -4513,29 +4517,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T23:44:41.410329+00:00",
-        "media_id": "18048152444839239",
+        "media_id": "18080354672478580",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "IS THIS THE ULTIMATE CRUISE?",
-      "priority": 76,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just had the craziest moment in GTA 6! Who else thinks the cruise ship is the most underrated location? DM me your favorite GTA 6 spot and let's get this debate going! #GTA6Community #GamingReactions",
-        "title": "GTA 6 Cruise Ship TAKEOVER! #Shorts #GTA6",
-        "source_views": 1196418,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-07T20:16:49.490739+00:00",
-        "media_id": "18080354672478580"
       }
     },
     {
@@ -4867,6 +4850,26 @@
       }
     },
     {
+      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "KAUNSI YEH GTA 6?",
+      "priority": 84,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Arre bhai, yeh to pata hi nahi tha! GTA 6 Vice City mein live streaming hai! Kya aapko lagta hai yeh game kaisa hoga? Share karein apne vichar DM mein ya comment section mein! #GTA6 #ViceCity #Gaming",
+        "title": "GTA 6 LIVE | Vice City mein kya hai? #Shorts #GTA6",
+        "source_views": 19204008,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T20:45:24.364276+00:00"
+      }
+    },
+    {
       "headline": "What Happened to Nick Eh 30 in GTA 6... (Streamers React)",
       "creator": "Unknown Streamer",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -5033,26 +5036,6 @@
         "_processing_started_at": "2026-11-26T18:42:35.506241+00:00",
         "media_id": "17886531054652006",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
-      "creator": "Live Speedy and IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "ISHOWSPEED'S GTA 6 SECRETS EXPOSED",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "I'm SHOOK after watching iShowSpeed's insane GTA 6 gameplay! What do you think about the new game? Share your thoughts in the comments below!",
-        "title": "#Shorts #GTA6 GTA 6 FULL GAME PLAYTHROUGH",
-        "source_views": 1610617,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-07T20:16:48.300693+00:00"
       }
     },
     {
@@ -5421,12 +5404,12 @@
       "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS ROBLOX GTA 6 LEAK REAL?",
+      "viral_hook": "WHAT'S INSIDE GTA 6 ROBLOX?",
       "priority": 75,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched Jameson_Gaming hack into GTA 6 in Roblox and I'm SHOOK! Is this a legit leak or just a sick gaming trick? DM me your thoughts and let's get the debate started! #GTA6Leaks #RobloxHacks #GamingCommunity",
-        "title": "GTA 6 Hacking in Roblox! #Shorts #GTA6",
+        "caption": "I just got my hands on GTA 6 inside Roblox and I'm SHOOK! Is this real or is it just a hack? Share your thoughts in the comments below! #GamingCommunity #RobloxHacks",
+        "title": "GTA 6 Hacked Inside Roblox! #Shorts #GTA6",
         "source_views": 674,
         "is_live": false,
         "has_facecam": false,
