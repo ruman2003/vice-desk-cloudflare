@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 499.1,
+  "credits": 497.53,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-07T21:42:35.219759+00:00",
+  "last_checkpoint_utc": "2026-12-07T22:27:50.486055+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 72,
+    "total_views": 0,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 67,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18140354140745661",
-    "creator": "Typical Gamer",
-    "topic": "Yo fam, I just roamed GTA 6 for a full hour and the map is INSANE 🤯. T",
-    "timestamp": "2026-12-07T18:22:35+0000",
-    "views": 69,
-    "reach": 55,
+    "id": "17962988952258046",
+    "creator": "Ducky Reloaded",
+    "topic": "DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱",
+    "timestamp": "2026-12-07T21:57:36+0000",
+    "views": 0,
+    "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 8.12,
-    "score": 15.63
+    "avg_watch_time_sec": 0.0,
+    "score": 0.0
   },
   "worst_reel_pattern": {
-    "id": "18127417439512952",
-    "creator": "Lobby Reactions",
-    "topic": "Gamers are SHOOK after the first look at Niko Bellic in GTA 6! Who els",
-    "timestamp": "2026-12-07T18:52:58+0000",
+    "id": "18114291346923506",
+    "creator": "IShowSpeed",
+    "topic": "ISHOWSPEED WAS NOT EXPECTING THIS IN GTA 6! 😱",
+    "timestamp": "2026-12-07T20:54:27+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-07T20:15:47.137149+00:00"
+  "last_insights_fetch_utc": "2026-12-07T22:27:47.132968+00:00"
 }
