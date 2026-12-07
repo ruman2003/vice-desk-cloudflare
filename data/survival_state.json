@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 498.95,
+  "credits": 498.88,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-07T08:42:26.635946+00:00",
+  "last_checkpoint_utc": "2026-12-07T09:13:14.015272+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 53,
-    "total_likes": 0,
+    "total_views": 49,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -17,31 +17,31 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17958311895325843",
-    "creator": "Mythpat",
-    "topic": "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
-    "timestamp": "2026-12-07T05:48:32+0000",
-    "views": 53,
-    "reach": 0,
+    "id": "18118923077012441",
+    "creator": "Dattrax Plays",
+    "topic": "DATTRAX PLAYS KA YE REACTION MISS MAT KARO! 😱🔥",
+    "timestamp": "2026-12-07T06:51:20+0000",
+    "views": 43,
+    "reach": 28,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 0.0,
-    "score": 2.65
+    "avg_watch_time_sec": 3.18,
+    "score": 6.92
   },
   "worst_reel_pattern": {
-    "id": "18359690731270075",
-    "creator": "Live Speedy and IShowSpeed",
-    "topic": "Just witnessed the craziest moment in GTA 6! What's your take on this ",
-    "timestamp": "2026-12-07T05:47:28+0000",
+    "id": "18061473257574166",
+    "creator": "Live Speedy",
+    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
+    "timestamp": "2026-12-07T07:18:57+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-07T06:42:43.087590+00:00"
+  "last_insights_fetch_utc": "2026-12-07T09:13:11.196667+00:00"
 }

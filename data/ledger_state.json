@@ -1685,14 +1685,16 @@
       "section_range": "*00:04:45-00:05:50",
       "viral_hook": "MILITARY JET HEIST IN PROGRESS?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just pulled off the craziest heist in GTA 6! Who else thinks the 5-star police chase was INSANE? Share your thoughts in the comments below! #GTA6Gaming #GamingCommunity",
         "title": "GTA 6 Jet Heist 5 Star Chase! #Shorts #GTA6",
         "source_views": 199,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T09:13:14.860121+00:00",
+        "media_id": "18667959076001210"
       }
     },
     {

@@ -16,7 +16,7 @@
     "Kreek": -1,
     "RakaZone Gaming": -1,
     "TGG": 14,
-    "Dattrax Plays": 0,
+    "Dattrax Plays": 2,
     "Ducky Reloaded": -2,
     "Typical Gamer": 0,
     "T5G": 0,
@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 5,
-    "Mythpat and MythPlays": 3,
+    "Mythpat and MythPlays": 2,
     "Zynxize": 6,
     "Live Speedy": -7,
     "SpeedUniverse": -2,
@@ -95,14 +95,14 @@
     "Lucia Simp": 2
   },
   "winning_hooks": [
+    "DATTRAX PLAYS KA YE REACTION MISS MAT KARO! 😱🔥",
     "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just watched Lucia Simp's How to Become Irredeemable in GTA 6 and I'm",
     "Just witnessed the craziest thing in GTA 6! Can't believe what those t",
     "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
     "I'm still trying to wrap my head around some of these moments! What do",
     "OMG, just witnessed the craziest glitch in GTA 6! Is this a bug or a f",
-    "OMG, you guys! I just got out of the beta and I'm SHAKEN! What do you",
-    "What's your favorite GTA 6 voice line so far? Share your thoughts in t"
+    "OMG, you guys! I just got out of the beta and I'm SHAKEN! What do you"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -129,13 +129,8 @@
     23,
     22
   ],
-  "last_mutation_reason": "boost_Mythpat",
+  "last_mutation_reason": "boost_Dattrax Plays",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-06T09:12:50.197054+00:00",
-      "reason": "boost_Dan Allen Gaming",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-06T10:12:36.037569+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -216,6 +211,11 @@
     {
       "timestamp_utc": "2026-12-07T06:42:47.752060+00:00",
       "reason": "boost_Mythpat",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-07T09:13:14.855149+00:00",
+      "reason": "boost_Dattrax Plays",
       "changed": {}
     }
   ]
