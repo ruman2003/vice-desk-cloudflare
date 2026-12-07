@@ -15,10 +15,10 @@
     "Destin": 2,
     "Kreek": -1,
     "RakaZone Gaming": -1,
-    "TGG": 14,
+    "TGG": 13,
     "Dattrax Plays": 2,
     "Ducky Reloaded": 0,
-    "Typical Gamer": 0,
+    "Typical Gamer": 2,
     "T5G": 0,
     "LazarBeam": 5,
     "Unknown Streamer": 4,
@@ -97,14 +97,14 @@
     "EKW the gamer": 2
   },
   "winning_hooks": [
+    "Yo fam, I just roamed GTA 6 for a full hour and the map is INSANE 🤯. T",
     "EKW THE GAMER WAS NOT EXPECTING THIS IN GTA 6! 😱",
     "Just found a possible secret car in! What do you guys think it is? DM",
     "DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱",
     "DATTRAX PLAYS KA YE REACTION MISS MAT KARO! 😱🔥",
     "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just watched Lucia Simp's How to Become Irredeemable in GTA 6 and I'm",
-    "Just witnessed the craziest thing in GTA 6! Can't believe what those t",
-    "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥"
+    "Just witnessed the craziest thing in GTA 6! Can't believe what those t"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -131,13 +131,8 @@
     23,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Typical Gamer",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-06T23:42:40.399181+00:00",
-      "reason": "boost_Live Insaan",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-07T01:42:39.439338+00:00",
       "reason": "boost_Santasy",
@@ -228,6 +223,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-07T20:15:52.532621+00:00",
+      "reason": "boost_Typical Gamer",
+      "changed": {}
     }
   ]
 }
