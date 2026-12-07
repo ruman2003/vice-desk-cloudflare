@@ -1858,27 +1858,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
-        "media_id": "18039266276904805"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 LEAKING EARLY THIS YEAR?",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "WHAT DO YOU THINK ABOUT GTA 6? DM me your thoughts! I'm still trying to process this insane trailer. Share your reactions in the comments below! #GTA6 #Gaming #Mythpat",
-        "title": "#GTA6 Gameplay Trailer #Shorts",
-        "source_views": 4292930,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-06T23:46:35.010015+00:00",
         "media_id": "17886174507627571"
       }
     },
@@ -5020,15 +4999,17 @@
       "stream_timestamp_offset": "00:20:00",
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 IN ROBLOX? LEAKED?",
-      "priority": 75,
-      "status": "SCHEDULED",
+      "priority": 77,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, you guys! I just hacked into Roblox and I think I found something HUGE! Is GTA 6 actually inside Roblox?!?! I need your guys' theories in the comments below! Share your thoughts and let's get to the bottom of this! #GamingCommunity #GTA6Leak",
         "title": "GTA 6 Leaked in Roblox! #Shorts #GTA6",
         "source_views": 669,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
+        "media_id": "18485781343113593"
       }
     },
     {
