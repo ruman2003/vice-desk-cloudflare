@@ -2499,6 +2499,27 @@
       }
     },
     {
+      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
+      "creator": "Lobby Reactions",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
+      "stream_timestamp_offset": "00:05:52",
+      "section_range": "*00:05:52-00:06:57",
+      "viral_hook": "GTA 6 SECRET REVEAL SHOCKS GAMERS!",
+      "priority": 84,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Gamers freak out as Niko Bellic is finally revealed in GTA 6! What's your take on this? Share your thoughts in the comments below! #GTA6 #GamingReactions #GTA6Reveal",
+        "title": "GTA6 REACT: Niko Bellic Reveal!",
+        "source_views": 1489484,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T03:44:41.739345+00:00",
+        "media_id": "18124751404944411"
+      }
+    },
+    {
       "headline": "Gamers WON... GTA 6 Boycott & PlayStation Refunds‼️😭 - Asmongold, xQC on GTA 6 Gameplay PS5 & Xbox",
       "creator": "SKizzle",
       "event_category": "LIVE_STREAM_REACTION",
@@ -3123,6 +3144,28 @@
       }
     },
     {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WHAT'S NEW IN GTA 6?!",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "ISHOWSPEED'S TAKE ON GTA 6! What do you guys think of the new features? Share your thoughts in the comments below and let's get the conversation started! #GTA6 #GamingReactions #GTA6Reveal",
+        "title": "GTA 6 Extended Look REACT!",
+        "source_views": 1802883,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-07T03:43:13.949250+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3267,7 +3310,7 @@
       "section_range": "*00:03:26-00:04:31",
       "viral_hook": "WHO SHOT JASON & LUCIA?!",
       "priority": 64,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "OMG, did they really have to go?! I'm still reeling from this intense scene! Share your thoughts: did the lover's song add to the emotional impact? #GTA6 #GamingReactions #JeffBuckley",
         "title": "GTA6 Jason & Lucia DEATH SCENE",
@@ -3276,7 +3319,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T02:12:18.992410+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -4808,6 +4852,25 @@
       }
     },
     {
+      "headline": "iShowSpeed Reacts To Grand Theft Auto VI: An Extended Look",
+      "creator": "Speedy Boykins",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=7wTJfzQ-pQ8",
+      "stream_timestamp_offset": "00:10:00",
+      "section_range": "*00:10:00-00:11:05",
+      "viral_hook": "IS GTA6'S STORYLINE TOO SHOCKING?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA6 extended look and I'm SHOOK! What do you guys think about the new storyline? Share your thoughts in the comments below! #GTA6Reveal #GamingCommunity",
+        "title": "GTA6: Speedy Boykins' Reaction #Shorts #GTA6",
+        "source_views": 470649,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
       "creator": "Speedy Boykins",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -5059,6 +5122,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18485781343113593"
+      }
+    },
+    {
+      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 HIDDEN IN ROBLOX?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got hacked in Roblox and it's a GTA 6 tease! What do you guys think? Is this the real deal or just a clever prank? Share your thoughts in the comments below!",
+        "title": "GTA 6 HACKED IN ROBLOX! #Shorts #GTA6",
+        "source_views": 670,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
