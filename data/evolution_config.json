@@ -62,7 +62,7 @@
     "Ben-Gun": 2,
     "Braderz": 2,
     "emerome and PastaroniRavioli": 2,
-    "Lobby Reactions": 0,
+    "Lobby Reactions": -1,
     "Asmongold Clips": -1,
     "MythPlays": 4,
     "Trojan": 2,
@@ -91,17 +91,18 @@
     "Red Arcade": 2,
     "Cortes do Ludgero": 2,
     "StoryDriven": -1,
-    "Santasy": 2
+    "Santasy": 2,
+    "Lucia Simp": 2
   },
   "winning_hooks": [
+    "Just watched Lucia Simp's How to Become Irredeemable in GTA 6 and I'm",
     "Just witnessed the craziest thing in GTA 6! Can't believe what those t",
     "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
     "I'm still trying to wrap my head around some of these moments! What do",
     "OMG, just witnessed the craziest glitch in GTA 6! Is this a bug or a f",
     "OMG, you guys! I just got out of the beta and I'm SHAKEN! What do you",
     "What's your favorite GTA 6 voice line so far? Share your thoughts in t",
-    "OMG, I just witnessed the biggest heist in GTA 6 history! What do you",
-    "REAL MIAMI VS GTA 6 VICE CITY (UNREAL 1:1 GRAPHICS) 🌴🏙️"
+    "OMG, I just witnessed the biggest heist in GTA 6 history! What do you"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -128,22 +129,8 @@
     23,
     22
   ],
-  "last_mutation_reason": "boost_Santasy",
+  "last_mutation_reason": "boost_Lucia Simp",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-06T04:12:22.531663+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-06T04:42:40.036532+00:00",
       "reason": "steady_state_check",
@@ -215,6 +202,11 @@
     {
       "timestamp_utc": "2026-12-07T01:42:39.439338+00:00",
       "reason": "boost_Santasy",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-07T04:13:08.295281+00:00",
+      "reason": "boost_Lucia Simp",
       "changed": {}
     }
   ]
