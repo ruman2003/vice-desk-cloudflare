@@ -138,22 +138,8 @@
     13,
     10
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "steady_state_check",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-07T18:16:28.793842+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-07T20:15:52.532621+00:00",
       "reason": "boost_Typical Gamer",
@@ -226,6 +212,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-08T19:43:34.184773+00:00",
+      "reason": "steady_state_check",
+      "changed": {}
     }
   ]
 }

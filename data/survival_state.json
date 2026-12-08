@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-08T19:13:35.943568+00:00",
+  "last_checkpoint_utc": "2026-12-08T19:43:33.307761+00:00",
   "last_metrics": {
     "followers": 7,
     "total_views": 0,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-08T13:13:40.467766+00:00",
+  "last_niche_analysis_utc": "2026-12-08T19:43:28.119423+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -70,16 +70,10 @@
       "IShowSpeed",
       "Jameson_Gaming",
       "Live Speedy",
-      "Speedy Boykins",
-      "Santasy"
+      "LabyrinthLaughs"
     ],
-    "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": [
-      12,
-      11,
-      13,
-      10
-    ]
+    "yt_recommended_short_sec": 67,
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-08T18:12:37.463599+00:00"
 }

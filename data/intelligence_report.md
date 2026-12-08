@@ -1,21 +1,20 @@
 # ViceDesk Self-Healing & Self-Learning Intelligence Report
 
-- **Generated (UTC):** `2026-12-08T13:13:49.067529+00:00`
+- **Generated (UTC):** `2026-12-08T19:43:34.185869+00:00`
 - **Niche Scope:** GTA 6 / Gaming Creator Reactions & Clips
 - **Platform Health:** `HEALTHY`
-- **Survival Engine:** Gen `#1` | `498.91/500.0` Credits (`THRIVING`) | Strategy: `curiosity_gap_share` | Deaths: `0`
+- **Survival Engine:** Gen `#1` | `498.95/500.0` Credits (`THRIVING`) | Strategy: `curiosity_gap_share` | Deaths: `0`
 
 ## Key Cross-Platform Learnings
-- Best Own Reel: 'When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha' (14 views, 0 likes, 0 shares, avg_watch=7.7s).
-- Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 23.66 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.
-- YouTube Niche Benchmark (9 GTA 6 videos): top creators=IShowSpeed, Jameson_Gaming, Live Speedy, avg short length=48s.
+- Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 24.96 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.
+- YouTube Niche Benchmark (9 GTA 6 videos): top creators=IShowSpeed, Jameson_Gaming, Live Speedy, avg short length=67s.
 
 ## Self-Tuned Pipeline Parameters (`data/evolution_config.json`)
 - Clip Target Duration: `34s`
-- Hook Preset / Tone: `neon_green` / `hot_take_debate`
+- Hook Preset / Tone: `viral_gold` / `hinglish_story_curiosity`
 - Split Ratio / Zoom: `30/70` (`top_facecam_pct=0.3`) / `1.22x`
 - Subtitles Gate: `verified_lip_sync_only`
-- Mutation Reason: `boost_NoahSensei`
+- Mutation Reason: `steady_state_check`
 
 ## Health & Recovery Status
 - Last Error: `None`
