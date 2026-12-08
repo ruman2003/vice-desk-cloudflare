@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 496.5,
+  "credits": 495.61,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-08T02:12:50.733479+00:00",
+  "last_checkpoint_utc": "2026-12-08T02:42:44.973253+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 0,
+    "total_views": 3,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18090210011319968",
-    "creator": "TGG",
-    "topic": "TGG WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "timestamp": "2026-12-08T00:39:15+0000",
-    "views": 0,
-    "reach": 0,
+    "id": "18173710708467676",
+    "creator": "The Boys Gaming",
+    "topic": "Just got my hands on GTA 6 and I'm blown away! What do you think about",
+    "timestamp": "2026-12-08T01:25:53+0000",
+    "views": 3,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 0.0,
-    "score": 0.0
+    "avg_watch_time_sec": 4.28,
+    "score": 6.57
   },
   "worst_reel_pattern": {
-    "id": "17914568361670471",
-    "creator": "Jameson_Gaming",
-    "topic": "Just dropped into a Roblox server and I'm SHAKING! Is this the real de",
-    "timestamp": "2026-12-08T00:02:01+0000",
+    "id": "17985430833131103",
+    "creator": "Ducky Reloaded",
+    "topic": "DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱",
+    "timestamp": "2026-12-08T00:51:09+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -78,5 +78,5 @@
       0
     ]
   },
-  "last_insights_fetch_utc": "2026-12-08T00:42:36.186848+00:00"
+  "last_insights_fetch_utc": "2026-12-08T02:42:39.487164+00:00"
 }
