@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T07:12:47.968691+00:00",
+  "generated_at_utc": "2026-12-08T13:13:49.067529+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 497.46,
+    "credits": 498.91,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,45 +18,46 @@
     "available": true,
     "account": {
       "followers_count": 7,
-      "reach_day": 5711,
-      "profile_views_day": 16,
-      "accounts_engaged_day": 70,
-      "total_interactions_day": 71,
+      "reach_day": 2723,
+      "profile_views_day": 6,
+      "accounts_engaged_day": 29,
+      "total_interactions_day": 28,
       "peak_active_hours_utc": [
-        6,
-        7,
-        5
+        12,
+        11,
+        13,
+        10
       ]
     },
     "avg_share_rate_pct": 0.0,
-    "avg_like_rate_pct": 1.25,
+    "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
     "creator_scores": {
-      "Ducky Reloaded": 0.0,
-      "Show Mik": 0.05,
-      "NotYourAverageFlight": 17.16,
-      "Mythpat and MythPlays": 0.0,
-      "Techno Gamerz": 0.0
+      "KreekCraft": 0.0,
+      "NoahSensei": 12.25,
+      "TheRadBrad": 11.56,
+      "Live Speedy": 0.0,
+      "Lobby Reactions": 0.0
     },
     "top_reel": {
-      "id": "18124307725999194",
-      "creator": "NotYourAverageFlight",
-      "topic": "Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you",
-      "timestamp": "2026-12-08T06:26:55+0000",
-      "views": 16,
-      "reach": 6,
-      "likes": 1,
+      "id": "18119218919152996",
+      "creator": "NoahSensei",
+      "topic": "When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha",
+      "timestamp": "2026-12-08T12:17:08+0000",
+      "views": 14,
+      "reach": 7,
+      "likes": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
-      "avg_watch_time_sec": 9.57,
-      "score": 17.16
+      "avg_watch_time_sec": 7.7,
+      "score": 12.25
     },
     "worst_reel": {
-      "id": "18147947671589649",
-      "creator": "Techno Gamerz",
-      "topic": "TECHNO GAMERZ FIRST DAY IN VICE CITY 🚗🔥",
-      "timestamp": "2026-12-08T05:08:01+0000",
+      "id": "18435036280150924",
+      "creator": "Lobby Reactions",
+      "topic": "Gamers are going CRAZY over the new GTA 6 reveal! Niko Bellic is back ",
+      "timestamp": "2026-12-08T10:48:48+0000",
       "views": 0,
       "reach": 0,
       "likes": 0,
@@ -68,41 +69,41 @@
     },
     "reel_breakdowns": [
       {
-        "id": "18124307725999194",
-        "creator": "NotYourAverageFlight",
-        "topic": "Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you",
-        "views": 16,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 9.57,
-        "score": 17.16,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 6.25,
-        "views_per_follower": 2.29
-      },
-      {
-        "id": "18156434416476490",
-        "creator": "Show Mik",
-        "topic": "Yo fam, just smashed a ride in GTA 6 and it *didn't* explode like in t",
-        "views": 1,
+        "id": "18119218919152996",
+        "creator": "NoahSensei",
+        "topic": "When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha",
+        "views": 14,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.05,
+        "avg_watch_time_sec": 7.7,
+        "score": 12.25,
         "share_rate_pct": 0.0,
         "save_rate_pct": 0.0,
         "like_rate_pct": 0.0,
-        "views_per_follower": 0.14
+        "views_per_follower": 2.0
       },
       {
-        "id": "18141333631641482",
-        "creator": "Ducky Reloaded",
-        "topic": "DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱",
+        "id": "18125772998069147",
+        "creator": "TheRadBrad",
+        "topic": "THERADBRAD WAS NOT EXPECTING THIS IN GTA 6! 😱",
+        "views": 50,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 6.04,
+        "score": 11.56,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 7.14
+      },
+      {
+        "id": "17921037999537681",
+        "creator": "KreekCraft",
+        "topic": "KREEKCRAFT WAS NOT EXPECTING THIS IN GTA 6! 😱",
         "views": 0,
         "likes": 0,
         "comments": 0,
@@ -116,9 +117,9 @@
         "views_per_follower": 0.0
       },
       {
-        "id": "18175519012478323",
-        "creator": "Mythpat and MythPlays",
-        "topic": "Bro, that trailer just blew my mind 🤯 Mythpat and I are split—some ins",
+        "id": "18110867282201303",
+        "creator": "Live Speedy",
+        "topic": "Just watched the GTA 6 trailer and I'm SHOOK! What do you guys think a",
         "views": 0,
         "likes": 0,
         "comments": 0,
@@ -132,9 +133,9 @@
         "views_per_follower": 0.0
       },
       {
-        "id": "18147947671589649",
-        "creator": "Techno Gamerz",
-        "topic": "TECHNO GAMERZ FIRST DAY IN VICE CITY 🚗🔥",
+        "id": "18435036280150924",
+        "creator": "Lobby Reactions",
+        "topic": "Gamers are going CRAZY over the new GTA 6 reveal! Niko Bellic is back ",
         "views": 0,
         "likes": 0,
         "comments": 0,
@@ -160,8 +161,8 @@
     "niche_posts_analyzed": 9,
     "top_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
-      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
       "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
+      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
       "I got Secret GTA 6 Package #gta6",
       "The best landing spot in Fortnite history #fortnite #typicalgamer"
     ],
@@ -178,14 +179,14 @@
       "save": 3,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 22.17,
+    "avg_engagement_per_1k_followers": 23.66,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 432069,
+        "likes": 432053,
         "comments": 1421,
-        "eng_per_1k": 129.73,
+        "eng_per_1k": 129.72,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -194,10 +195,23 @@
         "permalink": "https://www.instagram.com/reel/Df2XGnYBwDF/"
       },
       {
+        "handle": "typicalgamer",
+        "media_product_type": "REELS",
+        "likes": 23713,
+        "comments": 128,
+        "eng_per_1k": 23.15,
+        "lead": "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
+        "hashtags": [
+          "#fortnite",
+          "#typicalgamer"
+        ],
+        "permalink": "https://www.instagram.com/reel/DgqxPtXOYCd/"
+      },
+      {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398418,
-        "comments": 1105,
+        "likes": 398428,
+        "comments": 1106,
         "eng_per_1k": 19.08,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
@@ -207,24 +221,11 @@
         "permalink": "https://www.instagram.com/p/Df7An-MEtzh/"
       },
       {
-        "handle": "typicalgamer",
-        "media_product_type": "REELS",
-        "likes": 15794,
-        "comments": 101,
-        "eng_per_1k": 15.49,
-        "lead": "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
-        "hashtags": [
-          "#fortnite",
-          "#typicalgamer"
-        ],
-        "permalink": "https://www.instagram.com/reel/DgqxPtXOYCd/"
-      },
-      {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 48770,
-        "comments": 315,
-        "eng_per_1k": 14.78,
+        "likes": 48786,
+        "comments": 316,
+        "eng_per_1k": 14.79,
         "lead": "I got Secret GTA 6 Package #gta6",
         "hashtags": [
           "#gta6"
@@ -234,9 +235,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 8877,
-        "comments": 84,
-        "eng_per_1k": 8.79,
+        "likes": 10792,
+        "comments": 97,
+        "eng_per_1k": 10.65,
         "lead": "The best landing spot in Fortnite history #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -272,7 +273,7 @@
         "id": "qSyo5d-dVzA",
         "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
         "uploader": "IShowSpeed",
-        "views": 72445904,
+        "views": 72461753,
         "likes": 0,
         "duration": 85469,
         "like_ratio_pct": 0.0,
@@ -282,7 +283,7 @@
         "id": "miGclAow9KI",
         "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
         "uploader": "IShowSpeed",
-        "views": 4468292,
+        "views": 4468348,
         "likes": 0,
         "duration": 3374,
         "like_ratio_pct": 0.0,
@@ -292,7 +293,7 @@
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 2731921,
+        "views": 2752612,
         "likes": 0,
         "duration": 510,
         "like_ratio_pct": 0.0,
@@ -302,9 +303,9 @@
         "id": "-Ty0HRzrY4k",
         "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
         "uploader": "Live Speedy",
-        "views": 1803006,
+        "views": 1803022,
         "likes": 0,
-        "duration": 1592,
+        "duration": 1729,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k"
       },
@@ -312,7 +313,7 @@
         "id": "u4sqswaGNrY",
         "title": "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
         "uploader": "Speedy Boykins",
-        "views": 1525307,
+        "views": 1527880,
         "likes": 0,
         "duration": 113,
         "like_ratio_pct": 0.0,
@@ -337,14 +338,14 @@
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "boost_NotYourAverageFlight",
+    "last_mutation_reason": "boost_NoahSensei",
     "applied_mutations": {
       "winning_hooks": [
-        "Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you"
+        "When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha"
       ],
       "creator_boosts_delta": {
-        "NotYourAverageFlight": 2,
-        "Ducky Reloaded": -1
+        "NoahSensei": 2,
+        "KreekCraft": -1
       },
       "learned_search_queries": [
         "IShowSpeed GTA 6 gameplay reaction",
@@ -359,9 +360,10 @@
         "#carryminati"
       ],
       "preferred_posting_hours_utc": [
-        6,
-        7,
-        5
+        12,
+        11,
+        13,
+        10
       ]
     },
     "suggested_search_queries": [
@@ -376,8 +378,8 @@
     ]
   },
   "lessons": [
-    "Best Own Reel: 'Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you' (16 views, 1 likes, 0 shares, avg_watch=9.57s).",
-    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 22.17 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "Best Own Reel: 'When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha' (14 views, 0 likes, 0 shares, avg_watch=7.7s).",
+    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 23.66 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
     "YouTube Niche Benchmark (9 GTA 6 videos): top creators=IShowSpeed, Jameson_Gaming, Live Speedy, avg short length=48s."
   ]
 }

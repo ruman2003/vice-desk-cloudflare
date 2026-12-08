@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.91,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-08T12:42:26.293118+00:00",
+  "last_checkpoint_utc": "2026-12-08T13:13:47.795515+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 120,
-    "total_likes": 1,
+    "total_views": 64,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 117,
-    "likes": 1,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17903798163610678",
-    "creator": "Sanflix",
-    "topic": "Just dropped into the new GTA 6 map and I'm blown away by the level of",
-    "timestamp": "2026-12-08T09:45:39+0000",
-    "views": 120,
-    "reach": 107,
-    "likes": 1,
+    "id": "18119218919152996",
+    "creator": "NoahSensei",
+    "topic": "When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha",
+    "timestamp": "2026-12-08T12:17:08+0000",
+    "views": 14,
+    "reach": 7,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 10.08,
-    "score": 23.12
+    "avg_watch_time_sec": 7.7,
+    "score": 12.25
   },
   "worst_reel_pattern": {
-    "id": "18124452892961864",
-    "creator": "Live Speedy",
-    "topic": "Just watched the official GTA 6 trailer and I'm SHOOK! Is this the mos",
-    "timestamp": "2026-12-08T10:17:48+0000",
+    "id": "18435036280150924",
+    "creator": "Lobby Reactions",
+    "topic": "Gamers are going CRAZY over the new GTA 6 reveal! Niko Bellic is back ",
+    "timestamp": "2026-12-08T10:48:48+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,12 +51,12 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-08T07:12:38.650380+00:00",
+  "last_niche_analysis_utc": "2026-12-08T13:13:40.467766+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
-      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
       "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
+      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
       "I got Secret GTA 6 Package #gta6"
     ],
     "ig_niche_hashtags": [
@@ -75,10 +75,11 @@
     ],
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": [
-      6,
-      7,
-      5
+      12,
+      11,
+      13,
+      10
     ]
   },
-  "last_insights_fetch_utc": "2026-12-08T11:13:04.180696+00:00"
+  "last_insights_fetch_utc": "2026-12-08T13:13:40.467766+00:00"
 }

@@ -76,7 +76,7 @@
     "best cliper": 2,
     "Apex Films": 2,
     "Mike The Goon": 2,
-    "KreekCraft": -2,
+    "KreekCraft": -3,
     "TheRadBrad": -1,
     "toaster": 2,
     "Could You Survive History?": 2,
@@ -97,17 +97,18 @@
     "EKW the gamer": 2,
     "The Boys Gaming": 2,
     "NotYourAverageFlight": 2,
-    "Sanflix": 2
+    "Sanflix": 2,
+    "NoahSensei": 2
   },
   "winning_hooks": [
+    "When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha",
     "Just dropped into the new GTA 6 map and I'm blown away by the level of",
     "Just tried the craziest stunt jump in GTA 6 and I'm SHOOK! Did I pull",
     "Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you",
     "Just watched Caylus' epic GTA 6 myth-busting video and I'm SHOOK! What",
     "Just got my hands on GTA 6 and I'm blown away! What do you think about",
     "Yo fam, I just roamed GTA 6 for a full hour and the map is INSANE 🤯. T",
-    "EKW THE GAMER WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "Just found a possible secret car in! What do you guys think it is? DM"
+    "EKW THE GAMER WAS NOT EXPECTING THIS IN GTA 6! 😱"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -131,17 +132,13 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    6,
-    7,
-    5
+    12,
+    11,
+    13,
+    10
   ],
-  "last_mutation_reason": "boost_Sanflix",
+  "last_mutation_reason": "boost_NoahSensei",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-07T13:43:21.215697+00:00",
-      "reason": "boost_Snax Gaming",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-07T15:43:36.400111+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -222,6 +219,11 @@
     {
       "timestamp_utc": "2026-12-08T11:13:09.441331+00:00",
       "reason": "boost_Sanflix",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-08T13:13:49.066674+00:00",
+      "reason": "boost_NoahSensei",
       "changed": {}
     }
   ]
