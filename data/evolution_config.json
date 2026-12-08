@@ -10,7 +10,7 @@
   "caption_tone": "hot_take_debate",
   "creator_boosts": {
     "CarryisLive": 1,
-    "IShowSpeed": 4,
+    "IShowSpeed": 3,
     "Mythpat": 10,
     "Destin": 2,
     "Kreek": -1,
@@ -37,7 +37,7 @@
     "MoreClipsForYou": -1,
     "Jameson_Gaming": 2,
     "N3ON": -1,
-    "Hazardous": 4,
+    "Hazardous": 6,
     "Asmongold TV": 1,
     "AS Gaming": -1,
     "RetroTrack™": 2,
@@ -99,14 +99,14 @@
     "NotYourAverageFlight": 2
   },
   "winning_hooks": [
+    "Just tried the craziest stunt jump in GTA 6 and I'm SHOOK! Did I pull",
     "Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you",
     "Just watched Caylus' epic GTA 6 myth-busting video and I'm SHOOK! What",
     "Just got my hands on GTA 6 and I'm blown away! What do you think about",
     "Yo fam, I just roamed GTA 6 for a full hour and the map is INSANE 🤯. T",
     "EKW THE GAMER WAS NOT EXPECTING THIS IN GTA 6! 😱",
     "Just found a possible secret car in! What do you guys think it is? DM",
-    "DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "DATTRAX PLAYS KA YE REACTION MISS MAT KARO! 😱🔥"
+    "DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -134,13 +134,8 @@
     7,
     5
   ],
-  "last_mutation_reason": "boost_NotYourAverageFlight",
+  "last_mutation_reason": "boost_Hazardous",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-07T11:42:54.250314+00:00",
-      "reason": "boost_Ducky Reloaded",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-07T12:12:45.290542+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -230,6 +225,11 @@
     {
       "timestamp_utc": "2026-12-08T07:12:47.961095+00:00",
       "reason": "boost_NotYourAverageFlight",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-08T09:12:57.348669+00:00",
+      "reason": "boost_Hazardous",
       "changed": {}
     }
   ]
