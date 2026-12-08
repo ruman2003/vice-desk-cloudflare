@@ -128,16 +128,10 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    23,
-    22
+    0
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "steady_state_check",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-07T04:13:08.295281+00:00",
-      "reason": "boost_Lucia Simp",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-07T06:12:29.418901+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -237,6 +231,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-08T00:42:46.772583+00:00",
+      "reason": "steady_state_check",
+      "changed": {}
     }
   ]
 }

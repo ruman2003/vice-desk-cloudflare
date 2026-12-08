@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T18:16:28.794734+00:00",
+  "generated_at_utc": "2026-12-08T00:42:46.773363+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,28 +9,143 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 496.91,
+    "credits": 496.5,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": false,
+    "available": true,
     "account": {
-      "followers_count": 0,
-      "reach_day": 4764,
+      "followers_count": 7,
+      "reach_day": 5411,
       "profile_views_day": 14,
-      "accounts_engaged_day": 61,
-      "total_interactions_day": 60,
-      "peak_active_hours_utc": []
+      "accounts_engaged_day": 68,
+      "total_interactions_day": 67,
+      "peak_active_hours_utc": [
+        0
+      ]
     },
     "avg_share_rate_pct": 0.0,
     "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {},
-    "top_reel": null,
-    "worst_reel": null,
-    "reel_breakdowns": []
+    "creator_scores": {
+      "TGG": 0.0,
+      "TheRadBrad": 0.0,
+      "Mythpat and MythPlays": 0.0,
+      "Mythpat": 0.0,
+      "Jameson_Gaming": 0.0
+    },
+    "top_reel": {
+      "id": "18090210011319968",
+      "creator": "TGG",
+      "topic": "TGG WAS NOT EXPECTING THIS IN GTA 6! 😱",
+      "timestamp": "2026-12-08T00:39:15+0000",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 0.0,
+      "score": 0.0
+    },
+    "worst_reel": {
+      "id": "17914568361670471",
+      "creator": "Jameson_Gaming",
+      "topic": "Just dropped into a Roblox server and I'm SHAKING! Is this the real de",
+      "timestamp": "2026-12-08T00:02:01+0000",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 0.0,
+      "score": 0.0
+    },
+    "reel_breakdowns": [
+      {
+        "id": "18090210011319968",
+        "creator": "TGG",
+        "topic": "TGG WAS NOT EXPECTING THIS IN GTA 6! 😱",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "18345014230274878",
+        "creator": "TheRadBrad",
+        "topic": "THERADBRAD WAS NOT EXPECTING THIS IN GTA 6! 😱",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "17988147510066613",
+        "creator": "Mythpat and MythPlays",
+        "topic": "Just watched the alleged GTA 6 gameplay trailer and I'm SHOOK! What do",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "18112811603243234",
+        "creator": "Mythpat",
+        "topic": "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "17914568361670471",
+        "creator": "Jameson_Gaming",
+        "topic": "Just dropped into a Roblox server and I'm SHAKING! Is this the real de",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      }
+    ]
   },
   "niche_instagram": {
     "available": true,
@@ -43,10 +158,10 @@
     "niche_posts_analyzed": 9,
     "top_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
-      "How to blow up the bridge! #fortnite #typicalgamer",
+      "I’m still out here looking… #fortnite #typicalgamer",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
       "I got Secret GTA 6 Package #gta6",
-      "How to get the secret shark loot #fortnite #typicalgamer"
+      "The best landing spot in Fortnite history #fortnite #typicalgamer"
     ],
     "top_hashtags": [
       "#gta6",
@@ -61,12 +176,12 @@
       "save": 3,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 25.88,
+    "avg_engagement_per_1k_followers": 22.37,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 432090,
+        "likes": 432067,
         "comments": 1421,
         "eng_per_1k": 129.72,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -79,21 +194,21 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 51283,
-        "comments": 268,
-        "eng_per_1k": 50.24,
-        "lead": "How to blow up the bridge! #fortnite #typicalgamer",
+        "likes": 24891,
+        "comments": 269,
+        "eng_per_1k": 24.77,
+        "lead": "I’m still out here looking… #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
           "#typicalgamer"
         ],
-        "permalink": "https://www.instagram.com/reel/DgoNOg4O0Hn/"
+        "permalink": "https://www.instagram.com/reel/DgqCae2OJgm/"
       },
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398444,
-        "comments": 1101,
+        "likes": 398421,
+        "comments": 1105,
         "eng_per_1k": 19.08,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
@@ -105,7 +220,7 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 48759,
+        "likes": 48765,
         "comments": 315,
         "eng_per_1k": 14.78,
         "lead": "I got Secret GTA 6 Package #gta6",
@@ -117,15 +232,15 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 7454,
-        "comments": 56,
-        "eng_per_1k": 7.35,
-        "lead": "How to get the secret shark loot #fortnite #typicalgamer",
+        "likes": 6016,
+        "comments": 71,
+        "eng_per_1k": 6.0,
+        "lead": "The best landing spot in Fortnite history #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
           "#typicalgamer"
         ],
-        "permalink": "https://www.instagram.com/reel/DgoTg8uujoa/"
+        "permalink": "https://www.instagram.com/reel/DgqGIl_OFPw/"
       }
     ]
   },
@@ -141,7 +256,7 @@
       "Jameson_Gaming",
       "Live Speedy",
       "Speedy Boykins",
-      "Santasy"
+      "LabyrinthLaughs"
     ],
     "top_niche_titles": [
       "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
@@ -155,7 +270,7 @@
         "id": "qSyo5d-dVzA",
         "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
         "uploader": "IShowSpeed",
-        "views": 72421277,
+        "views": 72435459,
         "likes": 0,
         "duration": 85469,
         "like_ratio_pct": 0.0,
@@ -165,7 +280,7 @@
         "id": "miGclAow9KI",
         "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
         "uploader": "IShowSpeed",
-        "views": 4468154,
+        "views": 4468246,
         "likes": 0,
         "duration": 3374,
         "like_ratio_pct": 0.0,
@@ -175,7 +290,7 @@
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 2687491,
+        "views": 2714685,
         "likes": 0,
         "duration": 510,
         "like_ratio_pct": 0.0,
@@ -185,7 +300,7 @@
         "id": "-Ty0HRzrY4k",
         "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
         "uploader": "Live Speedy",
-        "views": 1802953,
+        "views": 1802985,
         "likes": 0,
         "duration": 1592,
         "like_ratio_pct": 0.0,
@@ -195,35 +310,33 @@
         "id": "u4sqswaGNrY",
         "title": "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
         "uploader": "Speedy Boykins",
-        "views": 1519152,
+        "views": 1522615,
         "likes": 0,
         "duration": 113,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=u4sqswaGNrY"
       },
       {
-        "id": "0XZyX_MwkQE",
-        "title": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
+        "id": "cKhTalR3Guw",
+        "title": "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂",
         "uploader": "Jameson_Gaming",
-        "views": 674,
+        "views": 21703,
         "likes": 0,
-        "duration": 5379,
+        "duration": 349,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=0XZyX_MwkQE"
+        "url": "https://www.youtube.com/watch?v=cKhTalR3Guw"
       }
     ]
   },
   "evolution": {
     "clip_duration_target_sec": 34,
-    "hook_style_preset": "neon_cyan",
-    "caption_tone": "duo_share_banter",
+    "hook_style_preset": "neon_green",
+    "caption_tone": "hot_take_debate",
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "rotate_hook_preset_and_tone",
+    "last_mutation_reason": "steady_state_check",
     "applied_mutations": {
-      "hook_style_preset": "neon_cyan",
-      "caption_tone": "duo_share_banter",
       "learned_search_queries": [
         "IShowSpeed GTA 6 gameplay reaction",
         "Jameson_Gaming GTA 6 gameplay reaction",
@@ -235,6 +348,9 @@
         "#fortnite",
         "#typicalgamer",
         "#carryminati"
+      ],
+      "preferred_posting_hours_utc": [
+        0
       ]
     },
     "suggested_search_queries": [
@@ -249,7 +365,8 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 25.88 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "Best Own Reel: 'TGG WAS NOT EXPECTING THIS IN GTA 6! 😱' (0 views, 0 likes, 0 shares, avg_watch=0.0s).",
+    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 22.37 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
     "YouTube Niche Benchmark (9 GTA 6 videos): top creators=IShowSpeed, Jameson_Gaming, Live Speedy, avg short length=48s."
   ]
 }
