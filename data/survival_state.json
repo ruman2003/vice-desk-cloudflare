@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 495.61,
+  "credits": 497.51,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-08T04:42:28.036191+00:00",
+  "last_checkpoint_utc": "2026-12-08T05:12:34.413951+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 3,
+    "total_views": 62,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 3,
+    "views": 59,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18173710708467676",
-    "creator": "The Boys Gaming",
-    "topic": "Just got my hands on GTA 6 and I'm blown away! What do you think about",
-    "timestamp": "2026-12-08T01:25:53+0000",
-    "views": 3,
-    "reach": 2,
+    "id": "18177019792458470",
+    "creator": "Caylus",
+    "topic": "Just watched Caylus' epic GTA 6 myth-busting video and I'm SHOOK! What",
+    "timestamp": "2026-12-08T04:16:48+0000",
+    "views": 62,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 4.28,
-    "score": 6.57
+    "avg_watch_time_sec": 11.57,
+    "score": 20.46
   },
   "worst_reel_pattern": {
-    "id": "17985430833131103",
-    "creator": "Ducky Reloaded",
-    "topic": "DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "timestamp": "2026-12-08T00:51:09+0000",
+    "id": "17960237202319417",
+    "creator": "Live Insaan",
+    "topic": "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
+    "timestamp": "2026-12-08T03:53:16+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -78,5 +78,5 @@
       0
     ]
   },
-  "last_insights_fetch_utc": "2026-12-08T02:42:39.487164+00:00"
+  "last_insights_fetch_utc": "2026-12-08T05:12:31.346742+00:00"
 }
