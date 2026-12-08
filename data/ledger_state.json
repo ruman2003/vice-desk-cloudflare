@@ -775,25 +775,6 @@
       }
     },
     {
-      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 KA SUPERCAR HAI KYA?",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Bhaiyon, GTA 6 ka supercar aaj live dekha! Main toh pata nahin, yeh kitna powerful hai? Share karein apne vichar, kya aapko yeh supercar pasand aayega? #GTA6 #GamingReactions #SuperCars",
-        "title": "#GTA6 #Shorts",
-        "source_views": 3895712,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Exploring GTA 6’s Driving Mechanics",
       "creator": "Hazardous",
       "event_category": "VEHICLE_PHYSICS",
@@ -2038,14 +2019,16 @@
       "section_range": "*00:02:41-00:03:46",
       "viral_hook": "LUCIA'S BABY SECRET REVEALED!",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just found out about Lucia's life before prison and I'm SHOOK! Did she know what was coming for her? Share your theories in the comments below!",
         "title": "GTA 6: Lucia's Life #Shorts #GTA6",
         "source_views": 437544,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-08T13:42:33.733554+00:00",
+        "media_id": "18101744105665490"
       }
     },
     {
@@ -2129,25 +2112,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18121245701008972"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "WHAT'S IN STORE FOR LEO?",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I'm still reeling from the latest GTA 6 trailer! What do you guys think about the new gameplay mechanics? Share your thoughts in the comments below and let's get the conversation started!",
-        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4296952,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -2570,25 +2534,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-03T03:42:46.161540+00:00",
         "media_id": "18024459749948378"
-      }
-    },
-    {
-      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
-      "creator": "Champs Network",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
-      "stream_timestamp_offset": "00:07:02",
-      "section_range": "*00:07:02-00:08:07",
-      "viral_hook": "WHAT IF THEY GET CAUGHT LIVE?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just when I thought I'd seen it all... Jason and Lucia just pulled off the CRAZIEST bank heist I've ever seen! What do you guys think? Should they get away with it? DM me your thoughts! #GTA6 #Gaming",
-        "title": "GTA 6 BIG BANK HEIST! #Shorts #GTA6",
-        "source_views": 265458,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -3533,28 +3478,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 TOO REALISTIC?",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "I'm SHOOK after watching the new GTA 6 extended look! What do you guys think about the new graphics and gameplay? Let me know in the comments below! Share your thoughts with me on DM!",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 1803022,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-08T13:14:33.131484+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -5283,27 +5206,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
-        "media_id": "18078541952735749"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "GTA 6 LEAKED? NEW TRAILER REVEALED!",
-      "priority": 84,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "What's going on with GTA 6?! The new trailer is OUT NOW! Share your thoughts in the comments below! Is this the game we've been waiting for?! Let's discuss in the DMs!",
-        "title": "GTA 6 TRAILER REACTION! #Shorts #GTA6",
-        "source_views": 2437007,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-08T13:15:59.713636+00:00",
         "media_id": "17902031790405873"
       }
     },
