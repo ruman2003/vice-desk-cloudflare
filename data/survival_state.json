@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 496.41,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-08T10:42:38.954720+00:00",
+  "last_checkpoint_utc": "2026-12-08T11:13:08.548185+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 3,
-    "total_likes": 0,
+    "total_views": 120,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
-    "likes": 0,
+    "views": 117,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17875922421647524",
-    "creator": "Hazardous",
-    "topic": "Just tried the craziest stunt jump in GTA 6 and I'm SHOOK! Did I pull ",
-    "timestamp": "2026-12-08T08:46:28+0000",
-    "views": 3,
-    "reach": 0,
-    "likes": 0,
+    "id": "17903798163610678",
+    "creator": "Sanflix",
+    "topic": "Just dropped into the new GTA 6 map and I'm blown away by the level of",
+    "timestamp": "2026-12-08T09:45:39+0000",
+    "views": 120,
+    "reach": 107,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 0.0,
-    "score": 0.15
+    "avg_watch_time_sec": 10.08,
+    "score": 23.12
   },
   "worst_reel_pattern": {
-    "id": "17957991366320079",
-    "creator": "Lobby Reactions",
-    "topic": "...",
-    "timestamp": "2026-12-08T08:15:53+0000",
+    "id": "18124452892961864",
+    "creator": "Live Speedy",
+    "topic": "Just watched the official GTA 6 trailer and I'm SHOOK! Is this the mos",
+    "timestamp": "2026-12-08T10:17:48+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -80,5 +80,5 @@
       5
     ]
   },
-  "last_insights_fetch_utc": "2026-12-08T09:12:53.076485+00:00"
+  "last_insights_fetch_utc": "2026-12-08T11:13:04.180696+00:00"
 }
