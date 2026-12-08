@@ -11,7 +11,7 @@
   "creator_boosts": {
     "CarryisLive": 1,
     "IShowSpeed": 3,
-    "Mythpat": 9,
+    "Mythpat": 11,
     "Destin": 2,
     "Kreek": -1,
     "RakaZone Gaming": -1,
@@ -43,7 +43,7 @@
     "RetroTrack™": 2,
     "Kai Cenat Live": 1,
     "GameV": 2,
-    "Speedy Boykins": -3,
+    "Speedy Boykins": -4,
     "The Ladslade": 2,
     "Kallu Driver Vlogs": -1,
     "GAMINGwithTZ": 1,
@@ -102,14 +102,14 @@
     "Rubhen925": 2
   },
   "winning_hooks": [
+    "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just found out about Lucia's life before prison and I'm SHOOK! Did she",
     "When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha",
     "Just dropped into the new GTA 6 map and I'm blown away by the level of",
     "Just tried the craziest stunt jump in GTA 6 and I'm SHOOK! Did I pull",
     "Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you",
     "Just watched Caylus' epic GTA 6 myth-busting video and I'm SHOOK! What",
-    "Just got my hands on GTA 6 and I'm blown away! What do you think about",
-    "Yo fam, I just roamed GTA 6 for a full hour and the map is INSANE 🤯. T"
+    "Just got my hands on GTA 6 and I'm blown away! What do you think about"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -138,22 +138,8 @@
     13,
     10
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Mythpat",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-07T22:27:51.298183+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-08T00:42:46.772583+00:00",
       "reason": "steady_state_check",
@@ -226,6 +212,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-08T23:12:31.288774+00:00",
+      "reason": "boost_Mythpat",
+      "changed": {}
     }
   ]
 }
