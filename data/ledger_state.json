@@ -107,6 +107,25 @@
       }
     },
     {
+      "headline": "10 IShowSpeed GTA VI Moments That Went Sideways",
+      "creator": "Unknown Streamer",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=LQh6mKt95C4",
+      "stream_timestamp_offset": "00:01:29",
+      "section_range": "*00:01:29-00:02:34",
+      "viral_hook": "IS SHOWSPEED'S GTA VI NIGHTMARE?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched IShowSpeed's crazy GTA VI moments that went sideways! What's the craziest thing you've seen in a game? Share your stories in the comments below! #GamingCommunity #GTA6",
+        "title": "GTA VI Gone Wrong! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "100+ Features You Didn't Know Existed In GTA 6!",
       "creator": "MrRoflWaffles",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -772,6 +791,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:26:03.531810+00:00",
         "media_id": "18167485732549810"
+      }
+    },
+    {
+      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "GTA 6 MAP LEAKED? WATCH NOW!",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Kya yeh sach hai? GTA 6 ki supercars aur map ka reveal dekhiye! Share kare apne doston ke saath aur kya aapko laga, comment karein! #GTA6 #Gaming #Mythpat",
+        "title": "GTA 6 Supercars & Map Reveal! #Shorts #GTA6",
+        "source_views": 3896610,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -1656,6 +1694,25 @@
       }
     },
     {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 SECRET UNVEILED NOW?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the extended look of #GTA6 and I'm SHOOK! What do you think about the new features? Let me know in the comments below! Share your thoughts with TimTheTatman!",
+        "title": "#GTA6 #Shorts Extended Look Reaction!",
+        "source_views": 553876,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2121,13 +2178,13 @@
       "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
       "stream_timestamp_offset": "00:05:40",
       "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 LOST FOREVER?",
+      "viral_hook": "GTA 6 TRAILER IS OUT NOW?!",
       "priority": 80,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "OMG, what just happened?! Mythpat and I just watched the GTA 6 gameplay trailer and I'm SHOOK! What do you guys think? Share your thoughts in the comments below! Is this the end of GTA 6 or will it make a comeback? Let's discuss!",
-        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4297181,
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think of the new gameplay? DM me your thoughts and let's get the debate going! #GTA6 #GamingReactions #Mythpat",
+        "title": "GTA6 Gameplay Trailer REACT!",
+        "source_views": 4297438,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65
@@ -3500,28 +3557,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 TOO REALISTIC FOR HIM?",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Live Speedy's reaction to the latest GTA 6 trailer! Is it too realistic? Share your thoughts in the comments below! Let's discuss in DMs! #GamingCommunity #GTA6Trailer",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 1803022,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-08T14:46:51.197219+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3592,25 +3627,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T10:42:27.076564+00:00",
         "media_id": "18199188088397671"
-      }
-    },
-    {
-      "headline": "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=cKhTalR3Guw",
-      "stream_timestamp_offset": "00:01:56",
-      "section_range": "*00:01:56-00:03:01",
-      "viral_hook": "WHAT'S THE WORST GTA 6 BUG EVER?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched IShowSpeed's GTA 6 gameplay and I'm DYING from laughter! 😂 Who else thinks the new GTA 6 glitches are the most epic? Share your funniest moments in the comments below! #GTA6Glitches #GamingComedy #IShowSpeed",
-        "title": "IShowspeed's GTA 6 Moments #Shorts #GTA6",
-        "source_views": 21786,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -5249,6 +5265,27 @@
       }
     },
     {
+      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
+      "creator": "Live Speedy and IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "ISHOWSPEED FINALLY PLAYS GTA 6?",
+      "priority": 88,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "What's the first thing you notice about the new GTA 6? Share your thoughts in the comments below! Also, DM me if you think IShowSpeed is a better gamer than Live Speedy",
+        "title": "GTA 6 Gameplay! #Shorts #GTA6",
+        "source_views": 1631410,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-08T16:06:03.270621+00:00",
+        "media_id": "18160532737525954"
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -5266,27 +5303,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
-        "media_id": "17902031790405873"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "IS GTA 6 TOO MUCH FOR SHOWSPEED?",
-      "priority": 84,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the official GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay mechanics? DM me your thoughts and let's get the conversation started! #GamingCommunity #GTA6Trailer",
-        "title": "GTA 6 REACTION! #Shorts #GTA6",
-        "source_views": 2437621,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-08T15:04:42.686234+00:00",
         "media_id": "18087456650367509"
       }
     },
@@ -5501,6 +5517,25 @@
       }
     },
     {
+      "headline": "psalmvandan Twins, NiCKEH30 & Agent Try NOT To Laugh At GTA 6 Gameplay & LOST! 😭 Ep 7",
+      "creator": "Unknown Streamer",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=Hl8OK2JgByc",
+      "stream_timestamp_offset": "00:04:40",
+      "section_range": "*00:04:40-00:05:45",
+      "viral_hook": "GTA 6 Gameplay: Are They LOST?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "These guys thought they knew GTA 6 but get LOST! 😂 What's the most frustrating part of GTA 6 for you? Share your thoughts in the comments below! #GTA6Gaming #LostInGTA #GamingCommunity",
+        "title": "GTA 6 Ep 7 Gameplay! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "we need to talk about animals in GTA 6",
       "creator": "Maya",
       "event_category": "LIVE_STREAM_REACTION",
@@ -5626,25 +5661,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18485781343113593"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 SECRETLY IN ROBLOX?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just hacked into Roblox and found something CRAZY in GTA 6! What do you guys think? Share your thoughts in the comments below! Is this a hint from Rockstar or just a glitch? Let me know in the DMs!",
-        "title": "GTA 6 INSIDE ROBLOX? #Shorts #GTA6",
-        "source_views": 678,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {

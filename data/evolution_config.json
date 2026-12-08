@@ -11,7 +11,7 @@
   "creator_boosts": {
     "CarryisLive": 1,
     "IShowSpeed": 3,
-    "Mythpat": 10,
+    "Mythpat": 9,
     "Destin": 2,
     "Kreek": -1,
     "RakaZone Gaming": -1,
@@ -98,17 +98,18 @@
     "The Boys Gaming": 2,
     "NotYourAverageFlight": 2,
     "Sanflix": 2,
-    "NoahSensei": 2
+    "NoahSensei": 2,
+    "Rubhen925": 2
   },
   "winning_hooks": [
+    "Just found out about Lucia's life before prison and I'm SHOOK! Did she",
     "When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha",
     "Just dropped into the new GTA 6 map and I'm blown away by the level of",
     "Just tried the craziest stunt jump in GTA 6 and I'm SHOOK! Did I pull",
     "Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you",
     "Just watched Caylus' epic GTA 6 myth-busting video and I'm SHOOK! What",
     "Just got my hands on GTA 6 and I'm blown away! What do you think about",
-    "Yo fam, I just roamed GTA 6 for a full hour and the map is INSANE 🤯. T",
-    "EKW THE GAMER WAS NOT EXPECTING THIS IN GTA 6! 😱"
+    "Yo fam, I just roamed GTA 6 for a full hour and the map is INSANE 🤯. T"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -137,22 +138,8 @@
     13,
     10
   ],
-  "last_mutation_reason": "boost_NoahSensei",
+  "last_mutation_reason": "boost_Rubhen925",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-07T15:43:36.400111+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-07T17:47:18.636988+00:00",
       "reason": "boost_EKW the gamer",
@@ -224,6 +211,11 @@
     {
       "timestamp_utc": "2026-12-08T13:13:49.066674+00:00",
       "reason": "boost_NoahSensei",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-08T16:05:03.646012+00:00",
+      "reason": "boost_Rubhen925",
       "changed": {}
     }
   ]
