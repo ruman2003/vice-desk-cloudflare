@@ -1614,6 +1614,28 @@
       }
     },
     {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 A NEW ERA?",
+      "priority": 75,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "TimTheTatman's reaction to the extended GTA 6 look! What do you think about the new gameplay? Share your thoughts in the comments below! DM me your theories about the storyline!",
+        "title": "GTA 6 EXTENDED LOOK LIVE REACTION #Shorts #GTA6",
+        "source_views": 553871,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-08T02:18:53.255090+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2049,6 +2071,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "17988147510066613"
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "GTA 6 TRAILER JUST DROPPED?",
+      "priority": 72,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm MIND BLOWN! What do you guys think about the new gameplay features? Share your thoughts in the comments below and let's get the conversation started!",
+        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-08T02:20:20.057537+00:00",
+        "media_id": "17991785397092479"
       }
     },
     {
@@ -3334,6 +3377,28 @@
       }
     },
     {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:05:00",
+      "section_range": "*00:05:00-00:06:05",
+      "viral_hook": "IS GTA 6 TOO REALISTIC?",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think about the new graphics? Should they've added more to the story? Let's discuss in the comments below!",
+        "title": "ISHOWSPEED REACTS TO GTA 6 #Shorts #GTA6",
+        "source_views": 1802985,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-08T02:13:43.878026+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -3782,6 +3847,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T14:12:26.138485+00:00",
         "media_id": "18122978723070962"
+      }
+    },
+    {
+      "headline": "Mythpat's Emotional Moment in GTA Live! 😭 I #mythpat #gta6 #gta",
+      "creator": "Unknown Streamer",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=79dhvMij6Pw",
+      "stream_timestamp_offset": "00:02:41",
+      "section_range": "*00:02:41-00:03:46",
+      "viral_hook": "WHAT MADE MYTHPAT CRY? 🤔",
+      "priority": 72,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Kya aapne Mythpat ka emotional moment dekh liya? 😭 Ye live stream kaisa laga? Share karein apne vichaar DM pe ya comment mein!",
+        "title": "Mythpat's Emotional GTA Moment #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -4499,6 +4583,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T23:44:41.410329+00:00",
         "media_id": "18080354672478580",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
+      "stream_timestamp_offset": "00:07:06",
+      "section_range": "*00:07:06-00:08:11",
+      "viral_hook": "IS THIS CRUISE SHIP HACKED?",
+      "priority": 76,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just found the craziest glitch in GTA 6! Can anyone else get on the cruise ship for free? Share your own GTA 6 glitches in the comments below! #GamingGlitches #GTA6",
+        "title": "GTA 6 Cruise Ship TAKEOVER! #Shorts #GTA6",
+        "source_views": 1203547,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-08T02:15:10.784056+00:00",
         "_consecutive_failures": 1
       }
     },
