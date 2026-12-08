@@ -17,7 +17,7 @@
     "RakaZone Gaming": -1,
     "TGG": 13,
     "Dattrax Plays": 2,
-    "Ducky Reloaded": 0,
+    "Ducky Reloaded": -1,
     "Typical Gamer": 2,
     "T5G": 0,
     "LazarBeam": 5,
@@ -95,17 +95,18 @@
     "Lucia Simp": 2,
     "Snax Gaming": 2,
     "EKW the gamer": 2,
-    "The Boys Gaming": 2
+    "The Boys Gaming": 2,
+    "NotYourAverageFlight": 2
   },
   "winning_hooks": [
+    "Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you",
     "Just watched Caylus' epic GTA 6 myth-busting video and I'm SHOOK! What",
     "Just got my hands on GTA 6 and I'm blown away! What do you think about",
     "Yo fam, I just roamed GTA 6 for a full hour and the map is INSANE 🤯. T",
     "EKW THE GAMER WAS NOT EXPECTING THIS IN GTA 6! 😱",
     "Just found a possible secret car in! What do you guys think it is? DM",
     "DUCKY RELOADED WAS NOT EXPECTING THIS IN GTA 6! 😱",
-    "DATTRAX PLAYS KA YE REACTION MISS MAT KARO! 😱🔥",
-    "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥"
+    "DATTRAX PLAYS KA YE REACTION MISS MAT KARO! 😱🔥"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -129,15 +130,12 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    0
+    6,
+    7,
+    5
   ],
-  "last_mutation_reason": "boost_Caylus",
+  "last_mutation_reason": "boost_NotYourAverageFlight",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-07T09:13:14.855149+00:00",
-      "reason": "boost_Dattrax Plays",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-07T11:42:54.250314+00:00",
       "reason": "boost_Ducky Reloaded",
@@ -227,6 +225,11 @@
     {
       "timestamp_utc": "2026-12-08T05:12:35.395579+00:00",
       "reason": "boost_Caylus",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-08T07:12:47.961095+00:00",
+      "reason": "boost_NotYourAverageFlight",
       "changed": {}
     }
   ]

@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 497.51,
+  "credits": 497.46,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-08T06:42:26.898267+00:00",
+  "last_checkpoint_utc": "2026-12-08T07:12:47.051233+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 62,
-    "total_likes": 0,
+    "total_views": 17,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 59,
-    "likes": 0,
+    "views": 0,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18177019792458470",
-    "creator": "Caylus",
-    "topic": "Just watched Caylus' epic GTA 6 myth-busting video and I'm SHOOK! What",
-    "timestamp": "2026-12-08T04:16:48+0000",
-    "views": 62,
-    "reach": 10,
-    "likes": 0,
+    "id": "18124307725999194",
+    "creator": "NotYourAverageFlight",
+    "topic": "Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you",
+    "timestamp": "2026-12-08T06:26:55+0000",
+    "views": 16,
+    "reach": 6,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 11.57,
-    "score": 20.46
+    "avg_watch_time_sec": 9.57,
+    "score": 17.16
   },
   "worst_reel_pattern": {
-    "id": "17960237202319417",
-    "creator": "Live Insaan",
-    "topic": "LIVE INSAAN KA YE REACTION MISS MAT KARO! 😱🔥",
-    "timestamp": "2026-12-08T03:53:16+0000",
+    "id": "18147947671589649",
+    "creator": "Techno Gamerz",
+    "topic": "TECHNO GAMERZ FIRST DAY IN VICE CITY 🚗🔥",
+    "timestamp": "2026-12-08T05:08:01+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,12 +51,12 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-08T00:42:36.186848+00:00",
+  "last_niche_analysis_utc": "2026-12-08T07:12:38.650380+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
-      "I’m still out here looking… #fortnite #typicalgamer",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
+      "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
       "I got Secret GTA 6 Package #gta6"
     ],
     "ig_niche_hashtags": [
@@ -71,12 +71,14 @@
       "Jameson_Gaming",
       "Live Speedy",
       "Speedy Boykins",
-      "LabyrinthLaughs"
+      "Santasy"
     ],
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": [
-      0
+      6,
+      7,
+      5
     ]
   },
-  "last_insights_fetch_utc": "2026-12-08T05:12:31.346742+00:00"
+  "last_insights_fetch_utc": "2026-12-08T07:12:38.650380+00:00"
 }
