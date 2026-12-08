@@ -1,13 +1,13 @@
 {
-  "status": "HEALTHY",
-  "consecutive_pauses": 0,
-  "last_checked_utc": "2026-12-08T01:25:58.194055+00:00",
+  "status": "PAUSED_QUOTA",
+  "consecutive_pauses": 1,
+  "last_checked_utc": "2026-12-08T01:42:33.468791+00:00",
   "last_published_utc": "2026-12-08T01:25:58.194055+00:00",
-  "next_probe_utc": null,
+  "next_probe_utc": "2026-12-08T02:12:33.468791+00:00",
   "token_fingerprint": "3ffb59638525",
   "error_code": null,
   "error_subcode": null,
   "fbtrace_id": null,
-  "last_error": null,
-  "recovery_hint": null
+  "last_error": "Publishing headroom is 2. The queue stops under 3.",
+  "recovery_hint": "Wait for 24h Meta quota window."
 }

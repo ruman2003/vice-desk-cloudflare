@@ -1,8 +1,8 @@
 # ViceDesk Self-Healing & Self-Learning Intelligence Report
 
-- **Generated (UTC):** `2026-12-08T00:42:46.773363+00:00`
+- **Generated (UTC):** `2026-12-08T01:42:33.470660+00:00`
 - **Niche Scope:** GTA 6 / Gaming Creator Reactions & Clips
-- **Platform Health:** `HEALTHY`
+- **Platform Health:** `PAUSED_QUOTA`
 - **Survival Engine:** Gen `#1` | `496.5/500.0` Credits (`THRIVING`) | Strategy: `curiosity_gap_share` | Deaths: `0`
 
 ## Key Cross-Platform Learnings
@@ -15,8 +15,8 @@
 - Hook Preset / Tone: `neon_green` / `hot_take_debate`
 - Split Ratio / Zoom: `30/70` (`top_facecam_pct=0.3`) / `1.22x`
 - Subtitles Gate: `verified_lip_sync_only`
-- Mutation Reason: `steady_state_check`
+- Mutation Reason: `platform_paused_health_report`
 
 ## Health & Recovery Status
-- Last Error: `None`
-- Recovery Hint: `Healthy — autonomous 24/7 loop active.`
+- Last Error: `Publishing headroom is 2. The queue stops under 3.`
+- Recovery Hint: `Wait for 24h Meta quota window.`

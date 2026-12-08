@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-08T00:42:46.773363+00:00",
+  "generated_at_utc": "2026-12-08T01:42:33.470660+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
-    "status": "HEALTHY",
-    "consecutive_pauses": 0,
-    "last_error": "",
-    "recovery_hint": null
+    "status": "PAUSED_QUOTA",
+    "consecutive_pauses": 1,
+    "last_error": "Publishing headroom is 2. The queue stops under 3.",
+    "recovery_hint": "Wait for 24h Meta quota window."
   },
   "survival": {
     "generation": 1,
@@ -335,24 +335,8 @@
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "steady_state_check",
-    "applied_mutations": {
-      "learned_search_queries": [
-        "IShowSpeed GTA 6 gameplay reaction",
-        "Jameson_Gaming GTA 6 gameplay reaction",
-        "Live Speedy GTA 6 gameplay reaction"
-      ],
-      "learned_hashtags": [
-        "#gta6",
-        "#gta5",
-        "#fortnite",
-        "#typicalgamer",
-        "#carryminati"
-      ],
-      "preferred_posting_hours_utc": [
-        0
-      ]
-    },
+    "last_mutation_reason": "platform_paused_health_report",
+    "applied_mutations": {},
     "suggested_search_queries": [
       "IShowSpeed GTA 6 gameplay reaction",
       "Jameson_Gaming GTA 6 gameplay reaction",
