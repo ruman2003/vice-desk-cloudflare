@@ -43,6 +43,25 @@
       }
     },
     {
+      "headline": "(GTA 6) 6 Star Military Base Raid! I KILLED the ENTIRE ARMY [PS5 PRO] 4K 60FPS",
+      "creator": "NextGenPlayz",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=J7CyShoL_a4",
+      "stream_timestamp_offset": "00:06:21",
+      "section_range": "*00:06:21-00:07:26",
+      "viral_hook": "CAN I TAKE DOWN THE BASE?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just took down the entire army at the 6 star military base in GTA 6! What's the hardest raid you've ever done in the game? Share your thoughts in the comments below!",
+        "title": "GTA 6 6 Star Military Base Raid! #Shorts #GTA6",
+        "source_views": 13243,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "(GTA 6) 6 Star Wanted Level! INSANE Police Chase & CHAOS in Vice City [PS5 PRO] 4K 60FPS",
       "creator": "NextGenPlayz",
       "event_category": "5_STAR_POLICE",
@@ -702,6 +721,25 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-09T21:12:42.471359+00:00"
+      }
+    },
+    {
+      "headline": "Caylus Reacts to GTA 6 TRAILER!",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=QEkRE7gLdmo",
+      "stream_timestamp_offset": "00:03:07",
+      "section_range": "*00:03:07-00:04:12",
+      "viral_hook": "IS GTA 6 A NEW ERA FOR VICE CITY?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, you guys! I just watched the new GTA 6 trailer and I'm SHOOK! What do you think about the new setting and characters? Let me know in the comments below! Share your thoughts with me in DMs too!",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 984463,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -1374,14 +1412,17 @@
       "section_range": "*01:00:00-01:01:05",
       "viral_hook": "GTA 6 LEAKED GAMEPLAY REVEALED",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched the full Chapter 1 of GTA 6 and I'm SHOOK! What's your take on the new storyline? Share your thoughts in the comments below!",
         "title": "GTA 6 Chapter 1 #Shorts #GTA6",
         "source_views": 464085,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T23:12:27.167895+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -3439,6 +3480,25 @@
       }
     },
     {
+      "headline": "I Pushed GTA 6's Police System to Its LIMIT… How Good Is It REALLY??",
+      "creator": "L321",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MiWiwrvpEaY",
+      "stream_timestamp_offset": "00:05:28",
+      "section_range": "*00:05:28-00:06:33",
+      "viral_hook": "CAN GTA 6'S POLICE SURPRISE ME?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I'm putting the new GTA 6 police system to the ultimate test! Can it handle my crazy driving skills? Share your thoughts in the comments below and let's get the debate started! #GTA6Police #GamingCommunity",
+        "title": "GTA 6 Police System LIMIT TEST #Shorts #GTA6",
+        "source_views": 228227,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I Raced Kai Cenat To $1,000,000 In GTA 6..",
       "creator": "Live Speedy",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -4204,6 +4264,27 @@
       }
     },
     {
+      "headline": "LET'S FINISH THE GAME!! NO GOING BACK NOW!!! THIS IS THE END! [GTA 6] [#11] [ENDING] [LIVE]",
+      "creator": "DashieGames",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=IJsu88HhGMQ",
+      "stream_timestamp_offset": "LIVE",
+      "section_range": "LIVE:65",
+      "viral_hook": "WHAT'S THE FINAL TWIST?!!",
+      "priority": 88,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched the craziest ending! Did I just see what I think I saw?! Share your theories in the comments below! #GTA6 #GamingCommunity #DashieGames",
+        "title": "GTA 6 Ending #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": true,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T23:14:48.382720+00:00",
+        "media_id": "17996044299094688"
+      }
+    },
+    {
       "headline": "LIVE 🌴 My first GTA game! Chapter 3 | GTA 6 - Pt 13",
       "creator": "TeaWithMandy",
       "event_category": "LIVE_STREAM_REACTION",
@@ -4285,6 +4366,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-05T22:42:29.800323+00:00",
         "media_id": "18137298283823529"
+      }
+    },
+    {
+      "headline": "Maze Reacts To GTA 6 Extended Look",
+      "creator": "Maze Extra",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=lvbnqVLhE5M",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LEAKS ARE REAL, RIGHT?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think about the new setting and characters? DM me your thoughts and let's get a debate going! #GamingCommunity #GTA6Leak",
+        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "source_views": 75,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -5518,6 +5618,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-03T04:44:58.897822+00:00",
         "media_id": "18112747019363536"
+      }
+    },
+    {
+      "headline": "WELCOME TO THE ADVENTURE OF A LIFETIME - GTA 6 - Part 1 [4K]",
+      "creator": "Skyytea",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=oS61KytyKv0",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS LIBERTY CITY READY FOR THIS?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, you guys! I just witnessed the most insane opening cinematic in GTA 6 history! What do you think about the new protagonist? DM me your theories and let's get this debate going! #GTA6 #GamingCommunity #GamerReactions",
+        "title": "GTA 6 Part 1 REACT #Shorts #GTA6",
+        "source_views": 288393,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
