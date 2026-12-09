@@ -86,25 +86,6 @@
       }
     },
     {
-      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
-      "stream_timestamp_offset": "01:00:00",
-      "section_range": "*01:00:00-01:01:05",
-      "viral_hook": "IS GTA 6'S MAP HUGE?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got done playing 1 hour of GTA 6 free roam and I'm still trying to wrap my head around the size of the map. What do you guys think? Is it too big or just right? Share your thoughts in the comments below!",
-        "title": "GTA 6 Free Roam Gameplay! #Shorts #GTA6",
-        "source_views": 3038498,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "10 IShowSpeed GTA VI Moments That Went Sideways",
       "creator": "Vice City Highlights",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -1060,14 +1041,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 5 LAUGHING CHALLENGE! Can I?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched my friend play GTA 5 and I'm DYING! Who else has a funny gaming fail to share? DM me your funniest gaming moments! #GamingFails #GTA5 #GamerLife",
         "title": "GTA 5 Try Not To Laugh! #Shorts #GTA6",
         "source_views": 450515,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T12:12:56.522945+00:00",
+        "media_id": "18693088720020314"
       }
     },
     {
@@ -1943,25 +1926,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T13:42:38.998633+00:00",
         "media_id": "18042967583910179"
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 POLICE SYSTEM REVEALED?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on the new GTA 6 build and I'm SHOOK by the police wanted system! What's your take on this? DM me your thoughts and let's get the debate going! #GTA6Leaks #GamingCommunity",
-        "title": "GTA 6 Police System LEAKED! #Shorts #GTA6",
-        "source_views": 1434515,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -3016,25 +2980,6 @@
         "_processing_started_at": "2026-12-09T09:13:05.730493+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "Gta 6",
-      "creator": "MoistCr1TiKaL Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=13Po4f5D-P0",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "WHAT'S NEW IN LIBERTY CITY?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on GTA 6 and I'm SHOOK! What do you guys think about the new storyline? Share your thoughts in the comments below and let's get the conversation started!",
-        "title": "GTA 6: FIRST IMPRESSIONS #Shorts #GTA6",
-        "source_views": 367379,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -5539,25 +5484,6 @@
       }
     },
     {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "GTA 6 LAUNCH TRAILER LEAKED?!",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay features? Share your thoughts in the comments below and let's discuss! #GTA6 #GamingReactions #iShowSpeed",
-        "title": "GTA 6 REACTS - Official Trailer!",
-        "source_views": 2443957,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "iShowSpeed Reacts To GTA 6 Getting Delayed..",
       "creator": "Speedy Boykins",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -6020,27 +5946,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T10:12:30.074294+00:00",
-        "media_id": "18018696533983741"
-      }
-    },
-    {
-      "headline": "🔴PLAYING GTA 6 RIGHT NOW GET IN HERE!",
-      "creator": "IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=hwSg39yIBGU",
-      "stream_timestamp_offset": "01:00:00",
-      "section_range": "*01:00:00-01:01:05",
-      "viral_hook": "IS GTA 6 LAGGY FOR REAL?",
-      "priority": 92,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just got into a heated debate with @GamerGirl in the DMs about GTA 6's performance. Is it laggy or am I just playing on a potato? Share your thoughts and let's get the discussion going! #GamingDebates #GTA6Problems #GamerReactions",
-        "title": "GTA 6 Gameplay Issues? #Shorts #GTA6",
-        "source_views": 39154828,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-09T11:43:31.567140+00:00",
         "media_id": "17895445725687017"
       }
     }

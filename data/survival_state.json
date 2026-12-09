@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 497.9,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-09T11:42:49.827143+00:00",
+  "last_checkpoint_utc": "2026-12-09T12:12:55.759339+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 20,
+    "total_views": 390,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 370,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18113884346349914",
-    "creator": "IGN",
-    "topic": "Just when I thought I'd seen it all in GTA 6... What do you guys think",
-    "timestamp": "2026-12-09T08:44:51+0000",
-    "views": 19,
-    "reach": 9,
+    "id": "17990453720892073",
+    "creator": "Rubhen925",
+    "topic": "Just watched Jason finally finish the story in GTA 6 and I'm SHOOK! Is",
+    "timestamp": "2026-12-09T10:16:02+0000",
+    "views": 156,
+    "reach": 116,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 13.64,
-    "score": 21.41
+    "avg_watch_time_sec": 12.83,
+    "score": 27.05
   },
   "worst_reel_pattern": {
-    "id": "18087900734357803",
-    "creator": "Mythpat and MythPlays",
-    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you think ab",
-    "timestamp": "2026-12-09T07:18:18+0000",
+    "id": "17895445725687017",
+    "creator": "IShowSpeed",
+    "topic": "Just got into a heated debate with @GamerGirl in the DMs about GTA 6's",
+    "timestamp": "2026-12-09T11:48:05+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-09T09:42:56.165999+00:00"
+  "last_insights_fetch_utc": "2026-12-09T12:12:54.061025+00:00"
 }
