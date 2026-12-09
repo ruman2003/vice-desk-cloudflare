@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T02:12:36.743901+00:00",
+  "generated_at_utc": "2026-12-09T08:12:54.397577+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 500.0,
+    "credits": 498.94,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,10 +18,10 @@
     "available": false,
     "account": {
       "followers_count": 0,
-      "reach_day": 3294,
-      "profile_views_day": 7,
-      "accounts_engaged_day": 31,
-      "total_interactions_day": 32,
+      "reach_day": 1448,
+      "profile_views_day": 1,
+      "accounts_engaged_day": 4,
+      "total_interactions_day": 9,
       "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
@@ -61,14 +61,14 @@
       "save": 3,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 25.55,
+    "avg_engagement_per_1k_followers": 25.72,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 432037,
-        "comments": 1421,
-        "eng_per_1k": 129.74,
+        "likes": 432049,
+        "comments": 1423,
+        "eng_per_1k": 129.75,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -79,9 +79,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 34355,
-        "comments": 166,
-        "eng_per_1k": 33.44,
+        "likes": 35270,
+        "comments": 172,
+        "eng_per_1k": 34.33,
         "lead": "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -92,8 +92,8 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398438,
-        "comments": 1108,
+        "likes": 398432,
+        "comments": 1120,
         "eng_per_1k": 19.08,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
@@ -105,7 +105,7 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 48795,
+        "likes": 48801,
         "comments": 316,
         "eng_per_1k": 14.79,
         "lead": "I got Secret GTA 6 Package #gta6",
@@ -117,9 +117,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 12788,
-        "comments": 114,
-        "eng_per_1k": 12.59,
+        "likes": 12948,
+        "comments": 117,
+        "eng_per_1k": 12.75,
         "lead": "The best landing spot in Fortnite history #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -137,69 +137,37 @@
     "videos_analyzed": 9,
     "recommended_short_duration_sec": 0,
     "top_niche_creators": [
-      "IShowSpeed",
       "Jameson_Gaming",
-      "Live Speedy",
-      "Speedy Boykins",
-      "LabyrinthLaughs"
+      "LabyrinthLaughs",
+      "Unknown"
     ],
     "top_niche_titles": [
-      "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
-      "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)"
+      "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂",
+      "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
+      "psalmvandan Twins, Agent & Speed Break GTA 6 Gameplay With ZERO RULES & This Happened",
+      "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴"
     ],
     "top_videos": [
-      {
-        "id": "qSyo5d-dVzA",
-        "title": "🔴PLAYING GTA 6 EARLY ACCESS GAMEPLAY GET IN HERE!",
-        "uploader": "IShowSpeed",
-        "views": 72489235,
-        "likes": 0,
-        "duration": 85469,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=qSyo5d-dVzA"
-      },
-      {
-        "id": "miGclAow9KI",
-        "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
-        "uploader": "IShowSpeed",
-        "views": 4468540,
-        "likes": 0,
-        "duration": 3374,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=miGclAow9KI"
-      },
       {
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 2796171,
+        "views": 2806821,
         "likes": 0,
         "duration": 510,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
-        "id": "-Ty0HRzrY4k",
-        "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-        "uploader": "Live Speedy",
-        "views": 1803106,
+        "id": "cKhTalR3Guw",
+        "title": "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂",
+        "uploader": "Jameson_Gaming",
+        "views": 21898,
         "likes": 0,
-        "duration": 1729,
+        "duration": 349,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k"
-      },
-      {
-        "id": "u4sqswaGNrY",
-        "title": "iShowSpeed Reacts To The EVIL Side Of Nick Eh 30 😭💀 (GTA 6)",
-        "uploader": "Speedy Boykins",
-        "views": 1533895,
-        "likes": 0,
-        "duration": 113,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=u4sqswaGNrY"
+        "url": "https://www.youtube.com/watch?v=cKhTalR3Guw"
       },
       {
         "id": "0XZyX_MwkQE",
@@ -210,24 +178,54 @@
         "duration": 5379,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=0XZyX_MwkQE"
+      },
+      {
+        "id": "Qz20TTLFSyo",
+        "title": "psalmvandan Twins, Agent & Speed Break GTA 6 Gameplay With ZERO RULES & This Happened! 💀 Ep 4",
+        "uploader": "LabyrinthLaughs",
+        "views": 1,
+        "likes": 0,
+        "duration": 831,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=Qz20TTLFSyo"
+      },
+      {
+        "id": "miGclAow9KI",
+        "title": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
+        "uploader": "Unknown",
+        "views": 0,
+        "likes": 0,
+        "duration": 3374,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=miGclAow9KI"
+      },
+      {
+        "id": "-Ty0HRzrY4k",
+        "title": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+        "uploader": "Unknown",
+        "views": 0,
+        "likes": 0,
+        "duration": 1729,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k"
       }
     ]
   },
   "evolution": {
     "clip_duration_target_sec": 34,
-    "hook_style_preset": "neon_green",
-    "caption_tone": "hot_take_debate",
+    "hook_style_preset": "viral_gold",
+    "caption_tone": "hinglish_story_curiosity",
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
     "last_mutation_reason": "rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "hook_style_preset": "neon_green",
-      "caption_tone": "hot_take_debate",
+      "hook_style_preset": "viral_gold",
+      "caption_tone": "hinglish_story_curiosity",
       "learned_search_queries": [
-        "IShowSpeed GTA 6 gameplay reaction",
         "Jameson_Gaming GTA 6 gameplay reaction",
-        "Live Speedy GTA 6 gameplay reaction"
+        "LabyrinthLaughs GTA 6 gameplay reaction",
+        "Unknown GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
@@ -238,9 +236,9 @@
       ]
     },
     "suggested_search_queries": [
-      "IShowSpeed GTA 6 gameplay reaction",
       "Jameson_Gaming GTA 6 gameplay reaction",
-      "Live Speedy GTA 6 gameplay reaction"
+      "LabyrinthLaughs GTA 6 gameplay reaction",
+      "Unknown GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -249,7 +247,7 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 25.55 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (9 GTA 6 videos): top creators=IShowSpeed, Jameson_Gaming, Live Speedy, avg short length=48s."
+    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 25.72 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (9 GTA 6 videos): top creators=Jameson_Gaming, LabyrinthLaughs, Unknown, avg short length=48s."
   ]
 }
