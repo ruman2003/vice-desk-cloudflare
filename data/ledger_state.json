@@ -317,14 +317,16 @@
       "section_range": "*00:03:09-00:04:14",
       "viral_hook": "IS TALIA'S FAVE GTA MOMENT?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, you guys! Talia's got some insane Sidemen GTA moments that I've never seen before! What's your fave? DM me and let's get the debate going! #SidemenGaming #GTA6",
         "title": "Sidemen GTA Moments #Shorts #GTA6",
         "source_views": 867223,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T10:42:21.508941+00:00",
+        "media_id": "17963578509272799"
       }
     },
     {
