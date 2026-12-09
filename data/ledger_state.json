@@ -518,25 +518,6 @@
       }
     },
     {
-      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "WILL I GET 6 STARS?",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just tried to 6 star this mission in GTA 6... What do you think I could've done differently? Share your tips in the comments below!",
-        "title": "GTA 6 6 Stars Challenge #Shorts #GTA6",
-        "source_views": 1277739,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -670,14 +651,16 @@
       "section_range": "*00:30:00-00:31:05",
       "viral_hook": "GTA 6 TRAILER 2 TEASES SOMETHING BIG!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think is the deal with the new city? DM me your theories and let's get the debate started! #GTA6Theories #GamingReactions #GTA6Debate",
         "title": "GTA 6 TRAILER 2 REACT! #Shorts #GTA6",
         "source_views": 345543,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T17:42:20.015209+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -2763,25 +2746,6 @@
       }
     },
     {
-      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
-      "creator": "Champs Network",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
-      "stream_timestamp_offset": "00:07:02",
-      "section_range": "*00:07:02-00:08:07",
-      "viral_hook": "WILL THEY GET CAUGHT LIVING IT?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, Jason and Lucia just pulled off the biggest bank heist in Liberty City! But will they make it out alive? Share your thoughts in the comments below! DM me if you think they deserve a 5-star rating for this crazy stunt! #GTA6 #GamingCommunity #HeistMode",
-        "title": "GTA6 Robbery Gone Wrong! #Shorts #GTA6",
-        "source_views": 269072,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 – Stealing a Military Humvee & Escaping 5 Star Wanted Level (4K 60FPS) PS5",
       "creator": "H&AHoney Gaming BG",
       "event_category": "5_STAR_POLICE",
@@ -3548,14 +3512,16 @@
       "section_range": "*00:04:59-00:06:04",
       "viral_hook": "IS GTA 6 CHEAT PROOF?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just turned on every cheat in GTA 6 and the results are SHOCKING! Am I the only one who thinks this is a bit suspicious? Share your thoughts in the comments below! #Gaming #GTA6Cheats",
         "title": "GTA 6 Cheats NOT Working? #Shorts #GTA6",
         "source_views": 337501,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T17:44:23.852278+00:00",
+        "media_id": "18506882929109822"
       }
     },
     {
@@ -6145,27 +6111,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T10:12:30.074294+00:00",
-        "media_id": "17895445725687017"
-      }
-    },
-    {
-      "headline": "🔴PLAYING GTA 6 RIGHT NOW GET IN HERE!",
-      "creator": "IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=hwSg39yIBGU",
-      "stream_timestamp_offset": "01:00:00",
-      "section_range": "*01:00:00-01:01:05",
-      "viral_hook": "IS GTA 6 TOO HARD FOR ISHOWSPEED?",
-      "priority": 92,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just got to the 1 hour mark and I'm already dying... Can't believe I'm struggling this much in GTA 6! Who else is having a tough time? Share your worst moments with me in the comments below!",
-        "title": "GTA 6 Gameplay! #Shorts #GTA6",
-        "source_views": 39160839,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-09T17:13:42.550222+00:00",
         "media_id": "17892868047476817"
       }
     }
