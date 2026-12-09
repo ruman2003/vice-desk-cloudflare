@@ -4236,14 +4236,16 @@
       "section_range": "*00:04:48-00:05:53",
       "viral_hook": "GTA 6 LEAKS: WHAT'S REAL?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the latest GTA 6 leaks and I'm SHOOK! What do you guys think is real and what's just a rumor? Share your thoughts in the comments below and let's get the debate started! #GamingCommunity #GTA6Leak",
         "title": "GTA 6 LEAKS #Shorts #GTA6",
         "source_views": 203231,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T18:12:45.793005+00:00",
+        "media_id": "17914623873568874"
       }
     },
     {
