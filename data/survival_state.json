@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.96,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-09T21:12:41.600343+00:00",
+  "last_checkpoint_utc": "2026-12-09T21:42:35.773475+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 394,
+    "total_views": 41,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 148,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17892868047476817",
-    "creator": "IShowSpeed",
-    "topic": "Just got to the 1 hour mark and I'm already dying... Can't believe I'm",
-    "timestamp": "2026-12-09T17:20:05+0000",
-    "views": 151,
-    "reach": 107,
+    "id": "17982229662167237",
+    "creator": "Caylus",
+    "topic": "Bhai, trailer dekh ke dimaag ka dahi ho gaya! New city ka vibe aur sec",
+    "timestamp": "2026-12-09T20:14:43+0000",
+    "views": 10,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 14.9,
-    "score": 29.9
+    "avg_watch_time_sec": 7.86,
+    "score": 12.29
   },
   "worst_reel_pattern": {
-    "id": "18132957434618138",
-    "creator": "Camodo Gaming",
-    "topic": "OMG, just watched the new GTA 6 gameplay and I'm SHOOK! How realistic ",
-    "timestamp": "2026-12-09T18:50:19+0000",
+    "id": "18149688868519745",
+    "creator": "Lobby 6",
+    "topic": "Just watched Miniminter and Zerkaa play the same GTA 6 level... but th",
+    "timestamp": "2026-12-09T19:45:54+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-09T19:13:23.427333+00:00"
+  "last_insights_fetch_utc": "2026-12-09T21:42:30.379225+00:00"
 }
