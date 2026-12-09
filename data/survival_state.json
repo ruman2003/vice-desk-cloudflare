@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.94,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-09T07:12:29.681756+00:00",
+  "last_checkpoint_utc": "2026-12-09T07:43:05.907946+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 116,
+    "total_views": 34,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 116,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18106082690541150",
-    "creator": "NextGenPlayz",
-    "topic": "Just got 6 stars in Vice City and I'm FREAKING OUT! Who else has ever ",
-    "timestamp": "2026-12-09T02:49:40+0000",
-    "views": 116,
-    "reach": 96,
+    "id": "18103404743541508",
+    "creator": "xQc Clips",
+    "topic": "xQc is OBSESSED with the new GTA 6! Who else is hyped?! Share your tho",
+    "timestamp": "2026-12-09T06:46:44+0000",
+    "views": 34,
+    "reach": 17,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 16.05,
-    "score": 29.88
+    "avg_watch_time_sec": 9.77,
+    "score": 16.36
   },
   "worst_reel_pattern": {
-    "id": "18096671480202110",
-    "creator": "Mythpat and MythPlays",
-    "topic": "Mythpat and MythPlays just watched the new GTA 6 trailer and we're SHO",
-    "timestamp": "2026-12-09T03:19:27+0000",
+    "id": "18381868363242980",
+    "creator": "Unknown Streamer",
+    "topic": "OMG you guys, I just watched IShowSpeed's latest GTA 6 gameplay and I'",
+    "timestamp": "2026-12-09T05:20:06+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-09T05:12:33.481034+00:00"
+  "last_insights_fetch_utc": "2026-12-09T07:42:56.102423+00:00"
 }

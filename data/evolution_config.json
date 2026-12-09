@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": 1,
+    "Mythpat and MythPlays": 0,
     "Zynxize": 6,
     "Live Speedy": -8,
     "SpeedUniverse": -2,
@@ -101,17 +101,18 @@
     "NoahSensei": 2,
     "Rubhen925": 2,
     "Maoui Gaming": 2,
-    "DashieGames": -1
+    "DashieGames": -1,
+    "xQc Clips": 2
   },
   "winning_hooks": [
+    "xQc is OBSESSED with the new GTA 6! Who else is hyped?! Share your tho",
     "Just got 6 stars in Vice City and I'm FREAKING OUT! Who else has ever",
     "OMG, you guys! I just saw the craziest ragdoll physics in GTA 6! Share",
     "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just found out about Lucia's life before prison and I'm SHOOK! Did she",
     "When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha",
     "Just dropped into the new GTA 6 map and I'm blown away by the level of",
-    "Just tried the craziest stunt jump in GTA 6 and I'm SHOOK! Did I pull",
-    "Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you"
+    "Just tried the craziest stunt jump in GTA 6 and I'm SHOOK! Did I pull"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -140,13 +141,8 @@
     13,
     10
   ],
-  "last_mutation_reason": "boost_NextGenPlayz",
+  "last_mutation_reason": "boost_xQc Clips",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-08T07:12:47.961095+00:00",
-      "reason": "boost_NotYourAverageFlight",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-08T09:12:57.348669+00:00",
       "reason": "boost_Hazardous",
@@ -227,6 +223,11 @@
     {
       "timestamp_utc": "2026-12-09T05:12:39.016414+00:00",
       "reason": "boost_NextGenPlayz",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-09T07:43:06.730555+00:00",
+      "reason": "boost_xQc Clips",
       "changed": {}
     }
   ]
