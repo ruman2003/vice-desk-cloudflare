@@ -3506,7 +3506,7 @@
       "section_range": "LIVE:65",
       "viral_hook": "WHAT'S THE REAL GTA 6 SCHEDULE?",
       "priority": 90,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just got word about a potential GTA 6 leak... Is it true? Share your thoughts in the comments below! What do you think the release date will be? Let's discuss! #GTA6Leaks #GamingCommunity",
         "title": "GTA 6 Leaks & Rumors #Shorts #GTA6",
@@ -3514,8 +3514,8 @@
         "is_live": true,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-09T09:43:41.072494+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-09T11:12:45.181087+00:00",
+        "media_id": "18126011879074014"
       }
     },
     {

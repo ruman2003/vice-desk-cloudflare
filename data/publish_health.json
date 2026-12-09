@@ -1,8 +1,8 @@
 {
   "status": "HEALTHY",
   "consecutive_pauses": 0,
-  "last_checked_utc": "2026-12-09T10:45:47.419541+00:00",
-  "last_published_utc": "2026-12-09T10:45:47.419541+00:00",
+  "last_checked_utc": "2026-12-09T11:16:04.785023+00:00",
+  "last_published_utc": "2026-12-09T11:16:04.785023+00:00",
   "next_probe_utc": null,
   "token_fingerprint": "3ffb59638525",
   "error_code": null,
