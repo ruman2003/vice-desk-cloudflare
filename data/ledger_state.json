@@ -4602,14 +4602,16 @@
       "section_range": "*00:01:29-00:02:34",
       "viral_hook": "GTA 6 LEAKED - What's Next?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the GTA 6 trailer and I'm SHOOK! What do you guys think? DM me your theories! Is this the end of the Grand Theft Auto series? Share your thoughts in the comments below! #GamingCommunity #GTA6Reactions",
         "title": "GTA 6 Trailer REACT! #Shorts #GTA6",
         "source_views": 886094,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T15:42:42.893886+00:00",
+        "media_id": "18162574090515015"
       }
     },
     {
