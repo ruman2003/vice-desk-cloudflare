@@ -99,17 +99,19 @@
     "NotYourAverageFlight": 2,
     "Sanflix": 2,
     "NoahSensei": 2,
-    "Rubhen925": 2
+    "Rubhen925": 2,
+    "Maoui Gaming": 2,
+    "DashieGames": -1
   },
   "winning_hooks": [
+    "OMG, you guys! I just saw the craziest ragdoll physics in GTA 6! Share",
     "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just found out about Lucia's life before prison and I'm SHOOK! Did she",
     "When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha",
     "Just dropped into the new GTA 6 map and I'm blown away by the level of",
     "Just tried the craziest stunt jump in GTA 6 and I'm SHOOK! Did I pull",
     "Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you",
-    "Just watched Caylus' epic GTA 6 myth-busting video and I'm SHOOK! What",
-    "Just got my hands on GTA 6 and I'm blown away! What do you think about"
+    "Just watched Caylus' epic GTA 6 myth-busting video and I'm SHOOK! What"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -138,13 +140,8 @@
     13,
     10
   ],
-  "last_mutation_reason": "boost_Mythpat",
+  "last_mutation_reason": "boost_Maoui Gaming",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-08T00:42:46.772583+00:00",
-      "reason": "steady_state_check",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-08T02:42:45.793811+00:00",
       "reason": "boost_The Boys Gaming",
@@ -216,6 +213,11 @@
     {
       "timestamp_utc": "2026-12-08T23:12:31.288774+00:00",
       "reason": "boost_Mythpat",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-09T01:12:35.719694+00:00",
+      "reason": "boost_Maoui Gaming",
       "changed": {}
     }
   ]
