@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.77,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-09T16:37:21.196836+00:00",
+  "last_checkpoint_utc": "2026-12-09T17:12:45.754184+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 911,
+    "total_views": 246,
     "total_likes": 2,
     "total_comments": 0,
     "total_shares": 0,
-    "total_saves": 2
+    "total_saves": 1
   },
   "last_deltas": {
     "followers": 0,
-    "views": 521,
-    "likes": 2,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
-    "saves": 2
+    "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18117831974235069",
-    "creator": "onyxsnake",
-    "topic": "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I",
-    "timestamp": "2026-12-09T13:15:52+0000",
-    "views": 780,
-    "reach": 305,
-    "likes": 2,
+    "id": "18120024311376724",
+    "creator": "Caylus",
+    "topic": "Just watched Caylus take down the competition with a 6-star finish! Wh",
+    "timestamp": "2026-12-09T14:47:47+0000",
+    "views": 153,
+    "reach": 122,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
-    "saves": 2,
-    "avg_watch_time_sec": 21.6,
-    "score": 87.4
+    "saves": 1,
+    "avg_watch_time_sec": 13.07,
+    "score": 35.26
   },
   "worst_reel_pattern": {
-    "id": "18085358471733164",
-    "creator": "Live Speedy",
-    "topic": "Watch till the end to see the full reaction... 🤯",
-    "timestamp": "2026-12-09T12:47:07+0000",
+    "id": "18115308497621262",
+    "creator": "Caylus",
+    "topic": "Bhai, 6 stars ka pressure aur main survive kar liya! 🤯 Kya tum bhi itn",
+    "timestamp": "2026-12-09T16:48:42+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -80,5 +80,5 @@
       14
     ]
   },
-  "last_insights_fetch_utc": "2026-12-09T14:42:32.061368+00:00"
+  "last_insights_fetch_utc": "2026-12-09T17:12:43.846423+00:00"
 }

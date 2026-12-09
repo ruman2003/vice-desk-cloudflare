@@ -104,17 +104,18 @@
     "DashieGames": -1,
     "xQc Clips": 2,
     "IGN": 2,
-    "onyxsnake": 2
+    "onyxsnake": 2,
+    "Side+": 2
   },
   "winning_hooks": [
+    "Just watched Caylus take down the competition with a 6-star finish! Wh",
     "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I",
     "Just watched Jason finally finish the story in GTA 6 and I'm SHOOK! Is",
     "Just when I thought I'd seen it all in GTA 6... What do you guys think",
     "xQc is OBSESSED with the new GTA 6! Who else is hyped?! Share your tho",
     "Just got 6 stars in Vice City and I'm FREAKING OUT! Who else has ever",
     "OMG, you guys! I just saw the craziest ragdoll physics in GTA 6! Share",
-    "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
-    "Just found out about Lucia's life before prison and I'm SHOOK! Did she"
+    "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -142,22 +143,8 @@
     12,
     14
   ],
-  "last_mutation_reason": "boost_onyxsnake",
+  "last_mutation_reason": "boost_Side+",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-08T18:12:43.122466+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-08T19:43:34.184773+00:00",
       "reason": "steady_state_check",
@@ -238,6 +225,11 @@
     {
       "timestamp_utc": "2026-12-09T14:42:43.716576+00:00",
       "reason": "boost_onyxsnake",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-09T17:12:46.539263+00:00",
+      "reason": "boost_Side+",
       "changed": {}
     }
   ]
