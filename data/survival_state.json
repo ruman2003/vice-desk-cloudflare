@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-09T20:42:25.542456+00:00",
+  "last_checkpoint_utc": "2026-12-09T21:12:41.600343+00:00",
   "last_metrics": {
     "followers": 7,
     "total_views": 394,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-09T14:42:32.061368+00:00",
+  "last_niche_analysis_utc": "2026-12-09T21:12:36.741576+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -69,16 +69,10 @@
     "yt_top_creators": [
       "Jameson_Gaming",
       "Caylus  ",
-      "Talia Mar+",
-      "Rubhen925",
-      "Maze Extra"
+      "LabyrinthLaughs"
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": [
-      13,
-      12,
-      14
-    ]
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-09T19:13:23.427333+00:00"
 }

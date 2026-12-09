@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T14:42:43.718274+00:00",
+  "generated_at_utc": "2026-12-09T21:12:42.464968+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -15,139 +15,22 @@
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": true,
+    "available": false,
     "account": {
-      "followers_count": 7,
-      "reach_day": 2161,
-      "profile_views_day": 3,
-      "accounts_engaged_day": 9,
-      "total_interactions_day": 14,
-      "peak_active_hours_utc": [
-        13,
-        12,
-        14
-      ]
+      "followers_count": 0,
+      "reach_day": 3795,
+      "profile_views_day": 5,
+      "accounts_engaged_day": 25,
+      "total_interactions_day": 28,
+      "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
-    "avg_like_rate_pct": 0.05,
-    "avg_save_rate_pct": 0.05,
-    "creator_scores": {
-      "Live Speedy and IShowSpeed": 0.0,
-      "HJDoogan": 9.83,
-      "onyxsnake": 87.4,
-      "Live Speedy": 0.0,
-      "Caylus GTA Top Videos": 14.63
-    },
-    "top_reel": {
-      "id": "18117831974235069",
-      "creator": "onyxsnake",
-      "topic": "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I",
-      "timestamp": "2026-12-09T13:15:52+0000",
-      "views": 780,
-      "reach": 305,
-      "likes": 2,
-      "comments": 0,
-      "shares": 0,
-      "saves": 2,
-      "avg_watch_time_sec": 21.6,
-      "score": 87.4
-    },
-    "worst_reel": {
-      "id": "18085358471733164",
-      "creator": "Live Speedy",
-      "topic": "Watch till the end to see the full reaction... 🤯",
-      "timestamp": "2026-12-09T12:47:07+0000",
-      "views": 0,
-      "reach": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 0.0,
-      "score": 0.0
-    },
-    "reel_breakdowns": [
-      {
-        "id": "18117831974235069",
-        "creator": "onyxsnake",
-        "topic": "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I",
-        "views": 780,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0,
-        "saves": 2,
-        "avg_watch_time_sec": 21.6,
-        "score": 87.4,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.26,
-        "like_rate_pct": 0.26,
-        "views_per_follower": 111.43
-      },
-      {
-        "id": "18693088720020314",
-        "creator": "Caylus GTA Top Videos",
-        "topic": "Just watched my friend play GTA 5 and I'm DYING! Who else has a funny ",
-        "views": 76,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 7.22,
-        "score": 14.63,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 10.86
-      },
-      {
-        "id": "18137630506747806",
-        "creator": "HJDoogan",
-        "topic": "Just when I thought I'd seen it all... The deep sea in GTA 6 is giving",
-        "views": 55,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 4.72,
-        "score": 9.83,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 7.86
-      },
-      {
-        "id": "18475359493141678",
-        "creator": "Live Speedy and IShowSpeed",
-        "topic": "iShowSpeed's reaction is EVERYTHING! What's your take on GTA 6? Share ",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.0,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
-      },
-      {
-        "id": "18085358471733164",
-        "creator": "Live Speedy",
-        "topic": "Watch till the end to see the full reaction... 🤯",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.0,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
-      }
-    ]
+    "avg_like_rate_pct": 0.0,
+    "avg_save_rate_pct": 0.0,
+    "creator_scores": {},
+    "top_reel": null,
+    "worst_reel": null,
+    "reel_breakdowns": []
   },
   "niche_instagram": {
     "available": true,
@@ -163,7 +46,7 @@
       "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
       "I got Secret GTA 6 Package #gta6",
-      "The best landing spot in Fortnite history #fortnite #typicalgamer"
+      "Level up your Battle Pass FAST! #fortnite #typicalgamer"
     ],
     "top_hashtags": [
       "#gta6",
@@ -178,14 +61,14 @@
       "save": 3,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 25.8,
+    "avg_engagement_per_1k_followers": 24.86,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431947,
+        "likes": 431848,
         "comments": 1423,
-        "eng_per_1k": 129.74,
+        "eng_per_1k": 129.72,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -196,9 +79,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 35611,
+        "likes": 35859,
         "comments": 172,
-        "eng_per_1k": 34.65,
+        "eng_per_1k": 34.88,
         "lead": "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -209,7 +92,7 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398410,
+        "likes": 398391,
         "comments": 1124,
         "eng_per_1k": 19.09,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -222,7 +105,7 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 48810,
+        "likes": 48802,
         "comments": 316,
         "eng_per_1k": 14.8,
         "lead": "I got Secret GTA 6 Package #gta6",
@@ -234,15 +117,15 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 13062,
-        "comments": 117,
-        "eng_per_1k": 12.87,
-        "lead": "The best landing spot in Fortnite history #fortnite #typicalgamer",
+        "likes": 11409,
+        "comments": 193,
+        "eng_per_1k": 11.5,
+        "lead": "Level up your Battle Pass FAST! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
           "#typicalgamer"
         ],
-        "permalink": "https://www.instagram.com/reel/DgqGIl_OFPw/"
+        "permalink": "https://www.instagram.com/reel/Dgqsn7gO5ns/"
       }
     ]
   },
@@ -256,100 +139,93 @@
     "top_niche_creators": [
       "Jameson_Gaming",
       "Caylus  ",
-      "Talia Mar+",
-      "Rubhen925",
-      "Maze Extra"
+      "LabyrinthLaughs"
     ],
     "top_niche_titles": [
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "This Game is MORE REALISTIC Than GTA 6..",
-      "BEST SIDEMEN GTA MOMENTS THAT I HAVE NOT SEEN",
-      "GTA 6 Jason visits Mandy after finishing Story - Grand Theft Auto 6",
-      "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂"
+      "I Became a POLICE OFFICER in GTA 6!",
+      "GTA 6 - FULL GAME (Chapter 1)",
+      "Caylus Reacts to GTA 6 Trailer 2!",
+      "I Turned On Every GTA 6 Cheat"
     ],
     "top_videos": [
       {
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 2824134,
+        "views": 2842508,
         "likes": 0,
         "duration": 510,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
-        "id": "7bhx_bMgtQk",
-        "title": "This Game is MORE REALISTIC Than GTA 6..",
+        "id": "An1Y6cTcdiU",
+        "title": "I Became a POLICE OFFICER in GTA 6!",
         "uploader": "Caylus  ",
-        "views": 2632387,
+        "views": 719140,
         "likes": 0,
-        "duration": 1027,
+        "duration": 865,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=7bhx_bMgtQk"
+        "url": "https://www.youtube.com/watch?v=An1Y6cTcdiU"
       },
       {
-        "id": "_JA2xdP11OE",
-        "title": "BEST SIDEMEN GTA MOMENTS THAT I HAVE NOT SEEN",
-        "uploader": "Talia Mar+",
-        "views": 867326,
+        "id": "xLim3yPW5XM",
+        "title": "GTA 6 - FULL GAME (Chapter 1)",
+        "uploader": "Caylus  ",
+        "views": 463952,
         "likes": 0,
-        "duration": 568,
+        "duration": 27913,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=_JA2xdP11OE"
+        "url": "https://www.youtube.com/watch?v=xLim3yPW5XM"
       },
       {
-        "id": "TDjFSCO9Vng",
-        "title": "GTA 6 Jason visits Mandy after finishing Story - Grand Theft Auto 6",
-        "uploader": "Rubhen925",
-        "views": 378983,
+        "id": "wh6YNj2Uoug",
+        "title": "Caylus Reacts to GTA 6 Trailer 2!",
+        "uploader": "Caylus  ",
+        "views": 345548,
         "likes": 0,
-        "duration": 109,
+        "duration": 2288,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=TDjFSCO9Vng"
+        "url": "https://www.youtube.com/watch?v=wh6YNj2Uoug"
       },
       {
-        "id": "cKhTalR3Guw",
-        "title": "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂",
-        "uploader": "Jameson_Gaming",
-        "views": 21921,
+        "id": "XySK2f_qhpM",
+        "title": "I Turned On Every GTA 6 Cheat",
+        "uploader": "Caylus  ",
+        "views": 339446,
         "likes": 0,
-        "duration": 349,
+        "duration": 899,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=cKhTalR3Guw"
+        "url": "https://www.youtube.com/watch?v=XySK2f_qhpM"
       },
       {
-        "id": "0XZyX_MwkQE",
-        "title": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-        "uploader": "Jameson_Gaming",
-        "views": 678,
+        "id": "5c5BeCTyxs4",
+        "title": "This New GTA 6 TRAILER is INCREDIBLE..",
+        "uploader": "Caylus  ",
+        "views": 171930,
         "likes": 0,
-        "duration": 5379,
+        "duration": 1755,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=0XZyX_MwkQE"
+        "url": "https://www.youtube.com/watch?v=5c5BeCTyxs4"
       }
     ]
   },
   "evolution": {
     "clip_duration_target_sec": 34,
-    "hook_style_preset": "viral_gold",
-    "caption_tone": "hinglish_story_curiosity",
+    "hook_style_preset": "neon_cyan",
+    "caption_tone": "duo_share_banter",
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "boost_onyxsnake",
+    "last_mutation_reason": "rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "winning_hooks": [
-        "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I"
-      ],
-      "creator_boosts_delta": {
-        "onyxsnake": 2,
-        "Live Speedy and IShowSpeed": -1
-      },
+      "hook_style_preset": "neon_cyan",
+      "caption_tone": "duo_share_banter",
       "learned_search_queries": [
         "Jameson_Gaming GTA 6 gameplay reaction",
         "Caylus   GTA 6 gameplay reaction",
-        "Talia Mar+ GTA 6 gameplay reaction"
+        "LabyrinthLaughs GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
@@ -357,17 +233,12 @@
         "#fortnite",
         "#typicalgamer",
         "#carryminati"
-      ],
-      "preferred_posting_hours_utc": [
-        13,
-        12,
-        14
       ]
     },
     "suggested_search_queries": [
       "Jameson_Gaming GTA 6 gameplay reaction",
       "Caylus   GTA 6 gameplay reaction",
-      "Talia Mar+ GTA 6 gameplay reaction"
+      "LabyrinthLaughs GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -376,8 +247,7 @@
     ]
   },
   "lessons": [
-    "Best Own Reel: 'Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I' (780 views, 2 likes, 0 shares, avg_watch=21.6s).",
-    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 25.8 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Jameson_Gaming, Caylus  , Talia Mar+, avg short length=48s."
+    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 24.86 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Jameson_Gaming, Caylus  , LabyrinthLaughs, avg short length=48s."
   ]
 }
