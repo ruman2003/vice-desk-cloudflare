@@ -10,7 +10,7 @@
   "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 1,
-    "IShowSpeed": 2,
+    "IShowSpeed": 4,
     "Mythpat": 10,
     "Destin": 2,
     "Kreek": -1,
@@ -57,7 +57,7 @@
     "SayMePsyche": 2,
     "Asmongold Clips and Asmongold TV": 6,
     "MrJayPlays": 2,
-    "Camodo Gaming": -2,
+    "Camodo Gaming": -3,
     "Dan Allen Gaming": 4,
     "Ben-Gun": 2,
     "Braderz": 2,
@@ -108,14 +108,14 @@
     "Side+": 2
   },
   "winning_hooks": [
+    "Just got to the 1 hour mark and I'm already dying... Can't believe I'm",
     "Just watched Caylus take down the competition with a 6-star finish! Wh",
     "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I",
     "Just watched Jason finally finish the story in GTA 6 and I'm SHOOK! Is",
     "Just when I thought I'd seen it all in GTA 6... What do you guys think",
     "xQc is OBSESSED with the new GTA 6! Who else is hyped?! Share your tho",
     "Just got 6 stars in Vice City and I'm FREAKING OUT! Who else has ever",
-    "OMG, you guys! I just saw the craziest ragdoll physics in GTA 6! Share",
-    "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥"
+    "OMG, you guys! I just saw the craziest ragdoll physics in GTA 6! Share"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -143,13 +143,8 @@
     12,
     14
   ],
-  "last_mutation_reason": "boost_Side+",
+  "last_mutation_reason": "boost_IShowSpeed",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-08T19:43:34.184773+00:00",
-      "reason": "steady_state_check",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-08T20:42:35.748809+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -230,6 +225,11 @@
     {
       "timestamp_utc": "2026-12-09T17:12:46.539263+00:00",
       "reason": "boost_Side+",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-09T19:13:26.567831+00:00",
+      "reason": "boost_IShowSpeed",
       "changed": {}
     }
   ]
