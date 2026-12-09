@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-09T14:12:30.630814+00:00",
+  "last_checkpoint_utc": "2026-12-09T14:42:42.431354+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 390,
-    "total_likes": 0,
+    "total_views": 911,
+    "total_likes": 2,
     "total_comments": 0,
     "total_shares": 0,
-    "total_saves": 0
+    "total_saves": 2
   },
   "last_deltas": {
     "followers": 0,
-    "views": 370,
-    "likes": 0,
+    "views": 521,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
-    "saves": 0
+    "saves": 2
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17990453720892073",
-    "creator": "Rubhen925",
-    "topic": "Just watched Jason finally finish the story in GTA 6 and I'm SHOOK! Is",
-    "timestamp": "2026-12-09T10:16:02+0000",
-    "views": 156,
-    "reach": 116,
-    "likes": 0,
+    "id": "18117831974235069",
+    "creator": "onyxsnake",
+    "topic": "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I",
+    "timestamp": "2026-12-09T13:15:52+0000",
+    "views": 780,
+    "reach": 305,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
-    "saves": 0,
-    "avg_watch_time_sec": 12.83,
-    "score": 27.05
+    "saves": 2,
+    "avg_watch_time_sec": 21.6,
+    "score": 87.4
   },
   "worst_reel_pattern": {
-    "id": "17895445725687017",
-    "creator": "IShowSpeed",
-    "topic": "Just got into a heated debate with @GamerGirl in the DMs about GTA 6's",
-    "timestamp": "2026-12-09T11:48:05+0000",
+    "id": "18085358471733164",
+    "creator": "Live Speedy",
+    "topic": "Watch till the end to see the full reaction... 🤯",
+    "timestamp": "2026-12-09T12:47:07+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-09T08:12:49.381567+00:00",
+  "last_niche_analysis_utc": "2026-12-09T14:42:32.061368+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -68,11 +68,17 @@
     ],
     "yt_top_creators": [
       "Jameson_Gaming",
-      "LabyrinthLaughs",
-      "Unknown"
+      "Caylus  ",
+      "Talia Mar+",
+      "Rubhen925",
+      "Maze Extra"
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": []
+    "own_peak_hours_utc": [
+      13,
+      12,
+      14
+    ]
   },
-  "last_insights_fetch_utc": "2026-12-09T12:12:54.061025+00:00"
+  "last_insights_fetch_utc": "2026-12-09T14:42:32.061368+00:00"
 }

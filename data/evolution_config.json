@@ -28,7 +28,7 @@
     "Zynxize": 6,
     "Live Speedy": -8,
     "SpeedUniverse": -2,
-    "Live Speedy and IShowSpeed": 0,
+    "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
     "Shirrako": 2,
     "Caylus": 1,
@@ -103,17 +103,18 @@
     "Maoui Gaming": 2,
     "DashieGames": -1,
     "xQc Clips": 2,
-    "IGN": 2
+    "IGN": 2,
+    "onyxsnake": 2
   },
   "winning_hooks": [
+    "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I",
     "Just watched Jason finally finish the story in GTA 6 and I'm SHOOK! Is",
     "Just when I thought I'd seen it all in GTA 6... What do you guys think",
     "xQc is OBSESSED with the new GTA 6! Who else is hyped?! Share your tho",
     "Just got 6 stars in Vice City and I'm FREAKING OUT! Who else has ever",
     "OMG, you guys! I just saw the craziest ragdoll physics in GTA 6! Share",
     "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
-    "Just found out about Lucia's life before prison and I'm SHOOK! Did she",
-    "When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha"
+    "Just found out about Lucia's life before prison and I'm SHOOK! Did she"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -126,8 +127,8 @@
   ],
   "learned_search_queries": [
     "Jameson_Gaming GTA 6 gameplay reaction",
-    "LabyrinthLaughs GTA 6 gameplay reaction",
-    "Unknown GTA 6 gameplay reaction"
+    "Caylus   GTA 6 gameplay reaction",
+    "Talia Mar+ GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -137,18 +138,12 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    12,
-    11,
     13,
-    10
+    12,
+    14
   ],
-  "last_mutation_reason": "boost_Rubhen925",
+  "last_mutation_reason": "boost_onyxsnake",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-08T16:05:03.646012+00:00",
-      "reason": "boost_Rubhen925",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-08T18:12:43.122466+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -238,6 +233,11 @@
     {
       "timestamp_utc": "2026-12-09T12:12:56.517593+00:00",
       "reason": "boost_Rubhen925",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-09T14:42:43.716576+00:00",
+      "reason": "boost_onyxsnake",
       "changed": {}
     }
   ]
