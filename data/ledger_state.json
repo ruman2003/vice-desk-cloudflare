@@ -494,27 +494,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T22:42:27.652911+00:00",
-        "media_id": "18081002522568057"
-      }
-    },
-    {
-      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
-      "stream_timestamp_offset": "00:05:53",
-      "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "6 STARS WAITING TO HAPPEN?",
-      "priority": 88,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched Caylus take down the competition with a 6-star finish! What's your strategy for pulling off the perfect stunt? Share your thoughts in the comments below!",
-        "title": "Can I Survive 6 Stars in GTA 6? #Shorts #GTA6",
-        "source_views": 1277393,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-09T14:43:26.890498+00:00",
         "media_id": "18120024311376724"
       }
     },
@@ -2283,25 +2262,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 FINALLY REVEALED? 🤯",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, you guys! I just watched the GTA 6 gameplay trailer and I'm SHOOK! What do you think about the new gameplay features? Share your thoughts in the comments below! Let's discuss in the DMs! #Gaming #GTA6Reveal",
-        "title": "GTA 6 Gameplay Trailer LEAKED! #Shorts #GTA6",
-        "source_views": 4299555,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Ragdolls/Parkour/Physics Compilation ep.2",
       "creator": "Maoui Gaming",
       "event_category": "VEHICLE_PHYSICS",
@@ -3135,14 +3095,16 @@
       "section_range": "*00:04:48-00:05:53",
       "viral_hook": "IS GTA 6 POLICE DEPT REAL?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just became a cop in GTA 6 and I'm already getting a ton of heat from my squad! Who else is ready to join the force? Share your thoughts in the comments below!",
         "title": "GTA 6 Police Officer! #Shorts #GTA6",
         "source_views": 716281,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T15:16:25.958441+00:00",
+        "media_id": "18474992527136814"
       }
     },
     {
@@ -5023,25 +4985,6 @@
       }
     },
     {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "WHAT'S INSIDE THE SHIP?!",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on the new GTA 6 cruise ship and I'm SHOOK! What's the craziest thing you'd do on this thing? Share your wildest ideas in the comments below!",
-        "title": "GTA 6 Cruise Ship Takeover! #Shorts #GTA6",
-        "source_views": 1238106,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -5409,25 +5352,6 @@
         "media_id": "17960221623280473",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 KA NAYA SECRET KYA HAI?",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "GTA 6 LIVE dekha to aap bhi bataen, kya aapka character Vice City mein survive karega ya nahin? Share apne reaction aur comment mein batayen, kya aapka character GTA 6 mein hoga! #GTA6 #Gaming #ViceCity",
-        "title": "#GTA6 #Shorts Vice City Mein Kaun Hai?",
-        "source_views": 19217897,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
