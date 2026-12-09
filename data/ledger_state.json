@@ -378,15 +378,17 @@
       "stream_timestamp_offset": "01:00:00",
       "section_range": "*01:00:00-01:01:05",
       "viral_hook": "WHAT JUST HAPPENED IN GTA VI?",
-      "priority": 74,
-      "status": "SCHEDULED",
+      "priority": 75,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the most insane twist in GTA VI history! I'm still reeling from the betrayal... What do you think, guys? Was it a genius move or a total betrayal? Share your thoughts in the comments below! #GTA6 #GamingLeaks #Betrayal",
         "title": "GTA VI LEAK: Betrayal Uncovered! #Shorts #GTA6",
         "source_views": 632684,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T22:42:40.571507+00:00",
+        "media_id": "18122650544109118"
       }
     },
     {
@@ -2403,25 +2405,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 FINALLY REVEALED? 🤔",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay mechanics? DM me your thoughts and let's get a debate going! #GTA6Trailer #GamingCommunity #Mythpat",
-        "title": "GTA 6 Gameplay Trailer LEAKED! #Shorts #GTA6",
-        "source_views": 4300559,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Ragdolls/Parkour/Physics Compilation ep.2",
       "creator": "Maoui Gaming",
       "event_category": "VEHICLE_PHYSICS",
@@ -3097,25 +3080,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:42:17.506634+00:00",
         "media_id": "17996011629075287"
-      }
-    },
-    {
-      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
-      "stream_timestamp_offset": "00:05:52",
-      "section_range": "*00:05:52-00:06:57",
-      "viral_hook": "IS NIKO BELLIC RETURNING TO GTA?",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "We're rewatching the epic Niko Bellic reveal in GTA 6 and the reactions are EVERYTHING! Who else is hyped for this? Share your thoughts in the comments below! #GTA6Reveal #GamingCommunity",
-        "title": "GTA 6 Niko Bellic Reveal REACTION! #Shorts #GTA6",
-        "source_views": 1612655,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -3800,25 +3764,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T16:42:35.925630+00:00",
         "media_id": "18105629051392423"
-      }
-    },
-    {
-      "headline": "IShowSpeed BREAKS DOWN During GTA 6's Ending 💔",
-      "creator": "NoahSensei",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=4gLSdUl6I0k",
-      "stream_timestamp_offset": "00:07:28",
-      "section_range": "*00:07:28-00:08:33",
-      "viral_hook": "IS IShowSpeed FAKING GTA 6 EMOTION?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Gamer reactions are real, but what's behind them? Share your thoughts in the comments below! #GTA6Reactions #GamingCommunity #IsheFakingIt",
-        "title": "IS IShowSpeed FAKING GTA 6 ENDING? #Shorts #GTA6",
-        "source_views": 326093,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -5475,27 +5420,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-09T09:47:09.635008+00:00",
-        "media_id": "18437108353148702"
-      }
-    },
-    {
-      "headline": "This Game is MORE REALISTIC Than GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=7bhx_bMgtQk",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "WHAT'S MISSING IN GTA 6?",
-      "priority": 88,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just played Caylus and I'm blown away by how realistic it is! Is it really better than GTA 6? Share your thoughts in the comments below! #Gaming #GTA6vsOtherGames #RealismInGames",
-        "title": "GTA 6 vs Caylus Game #Shorts #GTA6",
-        "source_views": 2632885,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-09T22:15:00.923035+00:00",
         "media_id": "17970845907210296"
       }
     },
