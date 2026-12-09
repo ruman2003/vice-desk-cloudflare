@@ -1997,15 +1997,17 @@
       "stream_timestamp_offset": "00:00:36",
       "section_range": "*00:00:36-00:01:41",
       "viral_hook": "IS MANDY WAITING FOR JASON?",
-      "priority": 75,
-      "status": "SCHEDULED",
+      "priority": 77,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched Jason finally finish the story in GTA 6 and I'm SHOOK! Is Mandy waiting for him? Share your thoughts in the comments below! What do you think will happen next?",
         "title": "GTA 6 Jason Visits Mandy! #Shorts #GTA6",
         "source_views": 377787,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T10:12:47.043434+00:00",
+        "media_id": "17990453720892073"
       }
     },
     {
@@ -4899,25 +4901,6 @@
       }
     },
     {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "WHAT'S INSIDE THE CRUISE SHIP?!",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got on the GTA 6 cruise ship and I'm already finding some crazy stuff! What's the craziest thing you've found in a GTA game? Share your thoughts in the comments below!",
-        "title": "GTA 6 Cruise Ship TAKEOVER! #Shorts #GTA6",
-        "source_views": 1234792,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -5475,25 +5458,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18122271356519363"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "IS GTA 6 TOO BIG TO HANDLE?",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the official GTA 6 trailer and I'm SHOOK! What do you guys think? Is it worth the hype? Let me know in the comments below! DM me your thoughts and I'll share some of them in my next video!",
-        "title": "GTA 6 REACTION! #Shorts #GTA6",
-        "source_views": 2443371,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
