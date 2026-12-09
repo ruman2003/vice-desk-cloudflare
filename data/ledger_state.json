@@ -4257,14 +4257,16 @@
       "section_range": "*00:03:39-00:04:44",
       "viral_hook": "WHICH GTA 6 PLAYER IS BEST?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched Miniminter and Zerkaa play the same GTA 6 level... but their games are SO different! Who do you think is the better player? Share your thoughts in the comments below and let's get a debate going! #GamingCommunity #GTA6",
         "title": "Miniminter vs Zerkaa: GTA 6 Showdown #Shorts #GTA6",
         "source_views": 31751,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T19:42:53.720342+00:00",
+        "media_id": "18149688868519745"
       }
     },
     {
