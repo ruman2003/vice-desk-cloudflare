@@ -5017,14 +5017,16 @@
       "section_range": "*00:02:31-00:03:36",
       "viral_hook": "WHAT LURKS IN THE DEPTHS?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just when I thought I'd seen it all... The deep sea in GTA 6 is giving me CHILLS! What do you guys think? Should Rockstar add more sea creatures? DM me your theories!",
         "title": "GTA 6's DEEP SEA NIGHTMARE #Shorts #GTA6",
         "source_views": 525926,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T13:42:30.530904+00:00",
+        "media_id": "18137630506747806"
       }
     },
     {
