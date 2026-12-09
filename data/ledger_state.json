@@ -1395,15 +1395,17 @@
       "stream_timestamp_offset": "00:01:19",
       "section_range": "*00:01:19-00:02:24",
       "viral_hook": "GTA 6's SHOCKING LOVE TRIANGLE!",
-      "priority": 62,
-      "status": "SCHEDULED",
+      "priority": 60,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, did Lucia just betray Tommy?! I'm SHOOK! Share your thoughts in the comments below! What do you think about this Liberty City twist? #GTA6Theories #GamingReactions",
         "title": "GTA 6 - Lucia Abandons Tommy #Shorts #GTA6",
         "source_views": 49486,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T09:14:32.488372+00:00",
+        "media_id": "18147933820566557"
       }
     },
     {
@@ -2904,14 +2906,17 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "GTA 6 LEAKS ARE REAL!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just got my hands on the latest GTA 6 leak and I'm SHAKING!!! What do you think is real and what's just a rumor? Share your theories in the comments below!",
         "title": "GTA 6 LEAKS #Shorts #GTA6",
         "source_views": 367239,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T09:13:05.730493+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
