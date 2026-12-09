@@ -783,7 +783,7 @@
       "section_range": "*00:30:00-00:31:05",
       "viral_hook": "MYTHPAT GTA 6 MAP LEAKED KAB HOGA 🔥🤯",
       "priority": 100,
-      "status": "SKIPPED_DEDUP",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Mythpat ka GTA 6 me supercars dekhega, full map explore karega! Kab tak wait karte hain? #GTA6 #Gaming #Mythpat #GTA6Leaks #GTA6News #GTA6Gameplay #GTA6Supercars #GTA6Map #GTA6Live #GTA6Reveal",
         "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
@@ -792,27 +792,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:26:03.531810+00:00",
-        "media_id": "18167485732549810"
-      }
-    },
-    {
-      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 MAP REVEAL KAB HOGA?",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Arre yeh hai toofani news! GTA 6 ka map aaj live dekha! Kya aapka favorite location hai? Share karo apne reaction aur comment karo kya aapke expectations se match karta hai! #Gaming #GTA6",
-        "title": "GTA 6 LIVE with Mythpat #Shorts #GTA6",
-        "source_views": 3899021,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-09T08:13:38.689853+00:00",
         "media_id": "18010562591795555"
       }
     },
@@ -1416,7 +1395,7 @@
       "stream_timestamp_offset": "00:01:19",
       "section_range": "*00:01:19-00:02:24",
       "viral_hook": "GTA 6's SHOCKING LOVE TRIANGLE!",
-      "priority": 64,
+      "priority": 62,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "OMG, did Lucia just betray Tommy?! I'm SHOOK! Share your thoughts in the comments below! What do you think about this Liberty City twist? #GTA6Theories #GamingReactions",
@@ -1872,14 +1851,16 @@
       "section_range": "*00:00:40-00:01:45",
       "viral_hook": "GTA 6's Darkest Secret Exposed!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just when I thought I'd seen it all in GTA 6... What do you guys think about this haunted car easter egg? Share your theories in the comments below! Is Rockstar Games trying to scare us or is this just a clever marketing stunt? #GTA6 #Gaming",
         "title": "GTA 6 Haunted Car Easter Egg! #Shorts #GTA6",
         "source_views": 188748,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T08:42:34.570423+00:00",
+        "media_id": "18113884346349914"
       }
     },
     {
@@ -1901,25 +1882,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T13:42:38.998633+00:00",
         "media_id": "18042967583910179"
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:07:56",
-      "section_range": "*00:07:56-00:09:01",
-      "viral_hook": "GTA 6 Police Chase SECRET REVEALED",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, you guys! I just got my hands on GTA 6 and the police wanted system is CRAZY! I'm talking level 5 wanted, swat teams, and more! What's the most insane thing you've seen in the game so far? Share your thoughts in the comments below! #GTA6Police #Gaming",
-        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
-        "source_views": 1434113,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -1973,7 +1935,7 @@
       "section_range": "*00:05:29-00:06:34",
       "viral_hook": "WHAT'S IN THE NEW GTA 6 UPDATE?",
       "priority": 86,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "OMG, you guys! I just got out of the beta and I'm SHAKEN! What do you think about the new storyline? DM me your thoughts and let's get a debate going! #GamingCommunity #GTA6Leaks #MythPlays",
         "title": "GTA 6 LEAKS & RUMORS #Shorts #GTA6",
@@ -1983,26 +1945,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-06T10:12:36.046215+00:00",
         "media_id": "18460163866124512"
-      }
-    },
-    {
-      "headline": "GTA 6 IS CRAZY 😍😍😍",
-      "creator": "MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=i2kpDya7_zo",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S NEW IN GTA 6?",
-      "priority": 84,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new storyline? Should Rockstar Games add more multiplayer features? Let me know in the comments below! #GamingCommunity #GTA6Leak",
-        "title": "GTA 6 LEAKS & UPDATES! #Shorts #GTA6",
-        "source_views": 5753646,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-09T08:13:38.460239+00:00"
       }
     },
     {
