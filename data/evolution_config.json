@@ -29,13 +29,13 @@
     "Live Speedy": -8,
     "SpeedUniverse": -2,
     "Live Speedy and IShowSpeed": 0,
-    "NextGenPlayz": -2,
+    "NextGenPlayz": 0,
     "Shirrako": 2,
     "Caylus": 1,
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
-    "Jameson_Gaming": 2,
+    "Jameson_Gaming": 1,
     "N3ON": -1,
     "Hazardous": 6,
     "Asmongold TV": 1,
@@ -104,14 +104,14 @@
     "DashieGames": -1
   },
   "winning_hooks": [
+    "Just got 6 stars in Vice City and I'm FREAKING OUT! Who else has ever",
     "OMG, you guys! I just saw the craziest ragdoll physics in GTA 6! Share",
     "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just found out about Lucia's life before prison and I'm SHOOK! Did she",
     "When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha",
     "Just dropped into the new GTA 6 map and I'm blown away by the level of",
     "Just tried the craziest stunt jump in GTA 6 and I'm SHOOK! Did I pull",
-    "Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you",
-    "Just watched Caylus' epic GTA 6 myth-busting video and I'm SHOOK! What"
+    "Just watched NotYourAverageFlight's GTA 6 1st playthrough! What do you"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -140,13 +140,8 @@
     13,
     10
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_NextGenPlayz",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-08T05:12:35.395579+00:00",
-      "reason": "boost_Caylus",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-08T07:12:47.961095+00:00",
       "reason": "boost_NotYourAverageFlight",
@@ -228,6 +223,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-09T05:12:39.016414+00:00",
+      "reason": "boost_NextGenPlayz",
+      "changed": {}
     }
   ]
 }
