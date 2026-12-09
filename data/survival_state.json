@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.95,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-09T02:42:30.779793+00:00",
+  "last_checkpoint_utc": "2026-12-09T03:12:39.297028+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 123,
+    "total_views": 0,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 103,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18107078153401868",
-    "creator": "Maoui Gaming",
-    "topic": "OMG, you guys! I just saw the craziest ragdoll physics in GTA 6! Share",
-    "timestamp": "2026-12-08T23:16:44+0000",
-    "views": 123,
-    "reach": 93,
+    "id": "18106082690541150",
+    "creator": "NextGenPlayz",
+    "topic": "Just got 6 stars in Vice City and I'm FREAKING OUT! Who else has ever ",
+    "timestamp": "2026-12-09T02:49:40+0000",
+    "views": 0,
+    "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 16.32,
-    "score": 30.63
+    "avg_watch_time_sec": 0.0,
+    "score": 0.0
   },
   "worst_reel_pattern": {
-    "id": "18103650443388062",
-    "creator": "Speedy Boykins",
-    "topic": "I just watched the new GTA 6 extended look and I'm SHOOK! What do you ",
-    "timestamp": "2026-12-08T22:50:07+0000",
+    "id": "17996230899073833",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
+    "timestamp": "2026-12-09T02:19:14+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-09T01:12:32.585188+00:00"
+  "last_insights_fetch_utc": "2026-12-09T03:12:33.055184+00:00"
 }
