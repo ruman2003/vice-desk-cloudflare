@@ -11,7 +11,7 @@
   "creator_boosts": {
     "CarryisLive": 1,
     "IShowSpeed": 3,
-    "Mythpat": 11,
+    "Mythpat": 10,
     "Destin": 2,
     "Kreek": -1,
     "RakaZone Gaming": -1,
@@ -102,17 +102,18 @@
     "Rubhen925": 2,
     "Maoui Gaming": 2,
     "DashieGames": -1,
-    "xQc Clips": 2
+    "xQc Clips": 2,
+    "IGN": 2
   },
   "winning_hooks": [
+    "Just when I thought I'd seen it all in GTA 6... What do you guys think",
     "xQc is OBSESSED with the new GTA 6! Who else is hyped?! Share your tho",
     "Just got 6 stars in Vice City and I'm FREAKING OUT! Who else has ever",
     "OMG, you guys! I just saw the craziest ragdoll physics in GTA 6! Share",
     "MYTHPAT KA YE REACTION MISS MAT KARO! 😱🔥",
     "Just found out about Lucia's life before prison and I'm SHOOK! Did she",
     "When IShowSpeed meets Raul Bautista for the FIRST TIME in GTA 6... Wha",
-    "Just dropped into the new GTA 6 map and I'm blown away by the level of",
-    "Just tried the craziest stunt jump in GTA 6 and I'm SHOOK! Did I pull"
+    "Just dropped into the new GTA 6 map and I'm blown away by the level of"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -141,13 +142,8 @@
     13,
     10
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_IGN",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-08T11:13:09.441331+00:00",
-      "reason": "boost_Sanflix",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-08T13:13:49.066674+00:00",
       "reason": "boost_NoahSensei",
@@ -238,6 +234,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-09T09:42:59.897965+00:00",
+      "reason": "boost_IGN",
+      "changed": {}
     }
   ]
 }

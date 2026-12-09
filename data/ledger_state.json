@@ -309,6 +309,25 @@
       }
     },
     {
+      "headline": "BEST SIDEMEN GTA MOMENTS THAT I HAVE NOT SEEN",
+      "creator": "Talia Mar+",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=_JA2xdP11OE",
+      "stream_timestamp_offset": "00:03:09",
+      "section_range": "*00:03:09-00:04:14",
+      "viral_hook": "IS TALIA'S FAVE GTA MOMENT?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, you guys! Talia's got some insane Sidemen GTA moments that I've never seen before! What's your fave? DM me and let's get the debate going! #SidemenGaming #GTA6",
+        "title": "Sidemen GTA Moments #Shorts #GTA6",
+        "source_views": 867223,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "BIG CHANGES GTA 6 vs GTA 5",
       "creator": "COMEDY STYLE GAMES",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -1971,6 +1990,25 @@
       }
     },
     {
+      "headline": "GTA 6 Jason visits Mandy after finishing Story - Grand Theft Auto 6",
+      "creator": "Rubhen925",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=TDjFSCO9Vng",
+      "stream_timestamp_offset": "00:00:36",
+      "section_range": "*00:00:36-00:01:41",
+      "viral_hook": "IS MANDY WAITING FOR JASON?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched Jason finally finish the story in GTA 6 and I'm SHOOK! Is Mandy waiting for him? Share your thoughts in the comments below! What do you think will happen next?",
+        "title": "GTA 6 Jason Visits Mandy! #Shorts #GTA6",
+        "source_views": 377787,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 LIVE - FINDING EASTER EGGS + NEW CAR COLLECTION",
       "creator": "Snax Gaming",
       "event_category": "LIVE_STREAM_REACTION",
@@ -3456,6 +3494,27 @@
       }
     },
     {
+      "headline": "IShowSpeed Asian Tour Stream Tracker | Live View Count",
+      "creator": "ViperStats",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=XKc4AX-LoIM",
+      "stream_timestamp_offset": "LIVE",
+      "section_range": "LIVE:65",
+      "viral_hook": "WHAT'S THE REAL GTA 6 SCHEDULE?",
+      "priority": 90,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just got word about a potential GTA 6 leak... Is it true? Share your thoughts in the comments below! What do you think the release date will be? Let's discuss! #GTA6Leaks #GamingCommunity",
+        "title": "GTA 6 Leaks & Rumors #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": true,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T09:43:41.072494+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "IShowSpeed BREAKS DOWN During GTA 6's Ending 💔",
       "creator": "NoahSensei",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -4840,6 +4899,25 @@
       }
     },
     {
+      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "WHAT'S INSIDE THE CRUISE SHIP?!",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got on the GTA 6 cruise ship and I'm already finding some crazy stuff! What's the craziest thing you've found in a GTA game? Share your thoughts in the comments below!",
+        "title": "GTA 6 Cruise Ship TAKEOVER! #Shorts #GTA6",
+        "source_views": 1234792,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -5026,6 +5104,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T16:42:40.158209+00:00",
         "media_id": "18052462919819665"
+      }
+    },
+    {
+      "headline": "This Game is MORE REALISTIC Than GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=7bhx_bMgtQk",
+      "stream_timestamp_offset": "00:05:42",
+      "section_range": "*00:05:42-00:06:47",
+      "viral_hook": "WHAT GTA6 CAN LEARN FROM THIS?",
+      "priority": 88,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just played the new game and I'm blown away! It's so realistic, it's like I'm actually there! What do you think GTA6 can learn from this? Share your thoughts in the comments below and let's get the conversation started! #GamingDebates #GTA6vsNewGame",
+        "title": "GTA6 vs New Game #Shorts #GTA6",
+        "source_views": 2632115,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-09T09:47:09.635008+00:00",
+        "media_id": "18437108353148702"
       }
     },
     {
@@ -5376,6 +5475,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18122271356519363"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "IS GTA 6 TOO BIG TO HANDLE?",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the official GTA 6 trailer and I'm SHOOK! What do you guys think? Is it worth the hype? Let me know in the comments below! DM me your thoughts and I'll share some of them in my next video!",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 2443371,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {

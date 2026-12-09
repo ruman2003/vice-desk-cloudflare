@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 498.94,
+  "credits": 497.9,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-09T09:13:05.724964+00:00",
+  "last_checkpoint_utc": "2026-12-09T09:42:59.034833+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 34,
+    "total_views": 20,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18103404743541508",
-    "creator": "xQc Clips",
-    "topic": "xQc is OBSESSED with the new GTA 6! Who else is hyped?! Share your tho",
-    "timestamp": "2026-12-09T06:46:44+0000",
-    "views": 34,
-    "reach": 17,
+    "id": "18113884346349914",
+    "creator": "IGN",
+    "topic": "Just when I thought I'd seen it all in GTA 6... What do you guys think",
+    "timestamp": "2026-12-09T08:44:51+0000",
+    "views": 19,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 9.77,
-    "score": 16.36
+    "avg_watch_time_sec": 13.64,
+    "score": 21.41
   },
   "worst_reel_pattern": {
-    "id": "18381868363242980",
-    "creator": "Unknown Streamer",
-    "topic": "OMG you guys, I just watched IShowSpeed's latest GTA 6 gameplay and I'",
-    "timestamp": "2026-12-09T05:20:06+0000",
+    "id": "18087900734357803",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you think ab",
+    "timestamp": "2026-12-09T07:18:18+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-09T07:42:56.102423+00:00"
+  "last_insights_fetch_utc": "2026-12-09T09:42:56.165999+00:00"
 }
