@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 498.95,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-10T06:42:44.897209+00:00",
+  "last_checkpoint_utc": "2026-12-10T07:12:56.998430+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 177,
-    "total_likes": 1,
+    "total_views": 623,
+    "total_likes": 3,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
-    "likes": 0,
+    "views": 446,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18118778000141358",
-    "creator": "Jameson_Gaming",
-    "topic": "OMG, I just watched the funniest Nick Eh 30 GTA 6 moments and I'm DYIN",
-    "timestamp": "2026-12-10T03:44:50+0000",
-    "views": 82,
-    "reach": 49,
-    "likes": 0,
+    "id": "18390159049234038",
+    "creator": "Champs Network",
+    "topic": "Just watched Jason and Lucia rob the biggest bank in Liberty City... a",
+    "timestamp": "2026-12-10T05:18:17+0000",
+    "views": 405,
+    "reach": 184,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 19.1,
-    "score": 32.75
+    "avg_watch_time_sec": 18.92,
+    "score": 54.63
   },
   "worst_reel_pattern": {
-    "id": "18037138892879565",
-    "creator": "Mythpat",
-    "topic": "Ye to kya hai? GTA 6 ki supercars aur full map dekhkar kya lagta hai a",
-    "timestamp": "2026-12-10T02:49:23+0000",
+    "id": "18217590973362604",
+    "creator": "Jameson_Gaming",
+    "topic": "What's the most EPIC fail you've seen in GTA 6? Share your own hilario",
+    "timestamp": "2026-12-10T06:18:03+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-10T05:12:32.132230+00:00"
+  "last_insights_fetch_utc": "2026-12-10T07:12:54.412424+00:00"
 }

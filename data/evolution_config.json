@@ -18,7 +18,7 @@
     "TGG": 13,
     "Dattrax Plays": 2,
     "Ducky Reloaded": -1,
-    "Typical Gamer": 2,
+    "Typical Gamer": 1,
     "T5G": 0,
     "LazarBeam": 5,
     "Unknown Streamer": 4,
@@ -67,7 +67,7 @@
     "MythPlays": 4,
     "Trojan": 2,
     "MoreSwagg": -3,
-    "Champs Network": 2,
+    "Champs Network": 4,
     "Techno Gamerz": -3,
     "ARUUU": 2,
     "AFGuidesHD": -2,
@@ -110,14 +110,14 @@
     "ScereBro PSNU": -1
   },
   "winning_hooks": [
+    "Just watched Jason and Lucia rob the biggest bank in Liberty City... a",
     "OMG, I just watched the funniest Nick Eh 30 GTA 6 moments and I'm DYIN",
     "Just watched the latest GTA 6 leak and I'm FUMING! Share your thoughts",
     "Just watched the most insane twist in GTA VI history! I'm still reelin",
     "Bhai, trailer dekh ke dimaag ka dahi ho gaya! New city ka vibe aur sec",
     "Just got to the 1 hour mark and I'm already dying... Can't believe I'm",
     "Just watched Caylus take down the competition with a 6-star finish! Wh",
-    "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I",
-    "Just watched Jason finally finish the story in GTA 6 and I'm SHOOK! Is"
+    "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -145,22 +145,8 @@
     12,
     14
   ],
-  "last_mutation_reason": "boost_Jameson_Gaming",
+  "last_mutation_reason": "boost_Champs Network",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-09T08:12:54.396780+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-09T09:42:59.897965+00:00",
       "reason": "boost_IGN",
@@ -232,6 +218,11 @@
     {
       "timestamp_utc": "2026-12-10T05:12:36.226745+00:00",
       "reason": "boost_Jameson_Gaming",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-10T07:12:57.838417+00:00",
+      "reason": "boost_Champs Network",
       "changed": {}
     }
   ]
