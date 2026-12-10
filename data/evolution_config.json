@@ -11,7 +11,7 @@
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
-    "Mythpat": 8,
+    "Mythpat": 10,
     "Destin": 2,
     "Kreek": -1,
     "RakaZone Gaming": -1,
@@ -20,7 +20,7 @@
     "Ducky Reloaded": -1,
     "Typical Gamer": 3,
     "T5G": 0,
-    "LazarBeam": 5,
+    "LazarBeam": 4,
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
@@ -110,14 +110,14 @@
     "ScereBro PSNU": -1
   },
   "winning_hooks": [
+    "Just watched episode 5 of Mythpat's GTA 6 series and I'm SHOOK! What d",
     "Maine GTA 6 ka pehla gameplay dekha hai! Kya aapko laga? Share karo ap",
     "Just got my hands on the new GTA 6 beta and I'm SHOOK! Who else is hyp",
     "Just when I thought I'd seen it all in GTA 6... What's your take on th",
     "Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi",
     "Just watched Jason and Lucia rob the biggest bank in Liberty City... a",
     "OMG, I just watched the funniest Nick Eh 30 GTA 6 moments and I'm DYIN",
-    "Just watched the latest GTA 6 leak and I'm FUMING! Share your thoughts",
-    "Just watched the most insane twist in GTA VI history! I'm still reelin"
+    "Just watched the latest GTA 6 leak and I'm FUMING! Share your thoughts"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -145,22 +145,8 @@
     7,
     9
   ],
-  "last_mutation_reason": "strong_watch_19.04s->allow_payoff, boost_CarryisLive",
+  "last_mutation_reason": "boost_Mythpat",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-09T21:12:42.463803+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-09T21:42:36.753038+00:00",
       "reason": "boost_Caylus",
@@ -238,6 +224,11 @@
           "to": 38
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-10T20:12:57.098123+00:00",
+      "reason": "boost_Mythpat",
+      "changed": {}
     }
   ]
 }
