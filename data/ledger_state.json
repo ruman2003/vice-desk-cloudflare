@@ -5595,7 +5595,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS LIBERTY CITY READY FOR THIS?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, you guys! I just witnessed the most insane opening cinematic in GTA 6 history! What do you think about the new protagonist? DM me your theories and let's get this debate going! #GTA6 #GamingCommunity #GamerReactions",
         "title": "GTA 6 Part 1 REACT #Shorts #GTA6",
@@ -5603,8 +5603,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-10T00:12:34.295749+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-10T00:42:47.920689+00:00",
+        "media_id": "18106903787047340"
       }
     },
     {
