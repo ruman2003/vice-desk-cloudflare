@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T21:12:42.464968+00:00",
+  "generated_at_utc": "2026-12-10T03:12:50.231040+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -18,10 +18,10 @@
     "available": false,
     "account": {
       "followers_count": 0,
-      "reach_day": 3795,
+      "reach_day": 4541,
       "profile_views_day": 5,
-      "accounts_engaged_day": 25,
-      "total_interactions_day": 28,
+      "accounts_engaged_day": 31,
+      "total_interactions_day": 35,
       "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
@@ -61,14 +61,14 @@
       "save": 3,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 24.86,
+    "avg_engagement_per_1k_followers": 25.31,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431848,
+        "likes": 431808,
         "comments": 1423,
-        "eng_per_1k": 129.72,
+        "eng_per_1k": 129.71,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -79,9 +79,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 35859,
-        "comments": 172,
-        "eng_per_1k": 34.88,
+        "likes": 36086,
+        "comments": 173,
+        "eng_per_1k": 35.1,
         "lead": "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -92,7 +92,7 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398391,
+        "likes": 398371,
         "comments": 1124,
         "eng_per_1k": 19.09,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -105,7 +105,7 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 48802,
+        "likes": 48803,
         "comments": 316,
         "eng_per_1k": 14.8,
         "lead": "I got Secret GTA 6 Package #gta6",
@@ -117,9 +117,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 11409,
+        "likes": 11499,
         "comments": 193,
-        "eng_per_1k": 11.5,
+        "eng_per_1k": 11.58,
         "lead": "Level up your Battle Pass FAST! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -139,11 +139,12 @@
     "top_niche_creators": [
       "Jameson_Gaming",
       "Caylus  ",
+      "ItsAFtv",
       "LabyrinthLaughs"
     ],
     "top_niche_titles": [
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "I Became a POLICE OFFICER in GTA 6!",
+      "GTA 6 vs GTA 5 Ultimate Comparison",
       "GTA 6 - FULL GAME (Chapter 1)",
       "Caylus Reacts to GTA 6 Trailer 2!",
       "I Turned On Every GTA 6 Cheat"
@@ -153,27 +154,27 @@
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 2842508,
+        "views": 2849111,
         "likes": 0,
-        "duration": 510,
+        "duration": 478,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
-        "id": "An1Y6cTcdiU",
-        "title": "I Became a POLICE OFFICER in GTA 6!",
+        "id": "24RGKyK2PZM",
+        "title": "GTA 6 vs GTA 5 Ultimate Comparison",
         "uploader": "Caylus  ",
-        "views": 719140,
+        "views": 908385,
         "likes": 0,
-        "duration": 865,
+        "duration": 1600,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=An1Y6cTcdiU"
+        "url": "https://www.youtube.com/watch?v=24RGKyK2PZM"
       },
       {
         "id": "xLim3yPW5XM",
         "title": "GTA 6 - FULL GAME (Chapter 1)",
         "uploader": "Caylus  ",
-        "views": 463952,
+        "views": 464361,
         "likes": 0,
         "duration": 27913,
         "like_ratio_pct": 0.0,
@@ -183,7 +184,7 @@
         "id": "wh6YNj2Uoug",
         "title": "Caylus Reacts to GTA 6 Trailer 2!",
         "uploader": "Caylus  ",
-        "views": 345548,
+        "views": 345553,
         "likes": 0,
         "duration": 2288,
         "like_ratio_pct": 0.0,
@@ -193,7 +194,7 @@
         "id": "XySK2f_qhpM",
         "title": "I Turned On Every GTA 6 Cheat",
         "uploader": "Caylus  ",
-        "views": 339446,
+        "views": 342292,
         "likes": 0,
         "duration": 899,
         "like_ratio_pct": 0.0,
@@ -203,7 +204,7 @@
         "id": "5c5BeCTyxs4",
         "title": "This New GTA 6 TRAILER is INCREDIBLE..",
         "uploader": "Caylus  ",
-        "views": 171930,
+        "views": 171944,
         "likes": 0,
         "duration": 1755,
         "like_ratio_pct": 0.0,
@@ -213,19 +214,19 @@
   },
   "evolution": {
     "clip_duration_target_sec": 34,
-    "hook_style_preset": "neon_cyan",
-    "caption_tone": "duo_share_banter",
+    "hook_style_preset": "neon_green",
+    "caption_tone": "hot_take_debate",
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
     "last_mutation_reason": "rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "hook_style_preset": "neon_cyan",
-      "caption_tone": "duo_share_banter",
+      "hook_style_preset": "neon_green",
+      "caption_tone": "hot_take_debate",
       "learned_search_queries": [
         "Jameson_Gaming GTA 6 gameplay reaction",
         "Caylus   GTA 6 gameplay reaction",
-        "LabyrinthLaughs GTA 6 gameplay reaction"
+        "ItsAFtv GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
@@ -238,7 +239,7 @@
     "suggested_search_queries": [
       "Jameson_Gaming GTA 6 gameplay reaction",
       "Caylus   GTA 6 gameplay reaction",
-      "LabyrinthLaughs GTA 6 gameplay reaction"
+      "ItsAFtv GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -247,7 +248,7 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 24.86 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Jameson_Gaming, Caylus  , LabyrinthLaughs, avg short length=48s."
+    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 25.31 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Jameson_Gaming, Caylus  , ItsAFtv, avg short length=48s."
   ]
 }

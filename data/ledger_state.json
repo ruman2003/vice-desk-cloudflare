@@ -476,6 +476,44 @@
       }
     },
     {
+      "headline": "BrycexD Beats GTA 6 in 40 HOURS Straight ZERO SLEEP | GTA 6 |  Streamer Highlights | All Missions P1",
+      "creator": "ItsAFtv",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=k9D40UYKe-0",
+      "stream_timestamp_offset": "00:04:57",
+      "section_range": "*00:04:57-00:06:02",
+      "viral_hook": "CAN HE SURVIVE 40 HOURS STRAIGHT?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "BrycexD just completed ALL missions in GTA 6 in 40 hours straight with ZERO sleep! What's the craziest gaming feat you've ever accomplished? Share your story in the comments below! #GamingCommunity #GTA6",
+        "title": "GTA 6: 40 HOURS STRAIGHT?! #Shorts #GTA6",
+        "source_views": 13,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
+      "headline": "BrycexD Beats GTA 6 in 40 HOURS Straight ZERO SLEEP | GTA 6 |  Streamer Highlights | All Missions P9",
+      "creator": "ItsAFtv",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=8verJ6MqQck",
+      "stream_timestamp_offset": "00:05:00",
+      "section_range": "*00:05:00-00:06:05",
+      "viral_hook": "CAN HE SURVIVE 40 HOURS STRAIGHT?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I just watched BrycexD play GTA 6 for 40 hours straight and I'm SHOOK! Can you imagine playing a game for that long without sleep? I'd love to know in the comments below... can you do it?",
+        "title": "GTA 6 40 HOURS STRAIGHT CHALLENGE! #Shorts #GTA6",
+        "source_views": 36,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Busting 33 MYTHS In GTA 6!",
       "creator": "Caylus  ",
       "event_category": "VEHICLE_PHYSICS",
@@ -937,27 +975,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:26:03.531810+00:00",
-        "media_id": "18010562591795555"
-      }
-    },
-    {
-      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "KABHI KABHI GTA 6 KI KAHANI",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Ye to kya hai? GTA 6 ki supercars aur full map dekhkar kya lagta hai aapko? Share apne reaction aur comment karein kya aap isse try karenge? #GamingInHindi #GTA6Reveal",
-        "title": "GTA 6 Live with Mythpat! #Shorts #GTA6",
-        "source_views": 3902691,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-10T02:45:00.451823+00:00",
         "media_id": "18037138892879565"
       }
     },
@@ -2475,19 +2492,18 @@
       "creator": "Mythpat and MythPlays",
       "event_category": "INDIAN_GAMER_GTA6",
       "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 Gameplay TRAILER LEAKED?",
+      "stream_timestamp_offset": "00:05:00",
+      "section_range": "*00:05:00-00:06:05",
+      "viral_hook": "IS GTA 6 TRAILER OUT NOW?",
       "priority": 80,
-      "status": "SKIPPED_DEDUP",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay mechanics? Let's discuss in the comments below! #GTA6 #GamingReactions #Mythpat",
-        "title": "#GTA6 #Shorts",
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you think about the new game? Share your thoughts in the comments below and let's get the conversation started! #GamingCommunity #GTA6Reveal",
+        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
         "source_views": 4300616,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-10T02:45:00.449643+00:00"
+        "duration_sec": 65
       }
     },
     {
@@ -3605,6 +3621,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T12:49:41.714201+00:00",
         "media_id": "18100517294234266"
+      }
+    },
+    {
+      "headline": "I Survived 100 Hours In GTA 6",
+      "creator": "MrBeast Gaming",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=ymCHX_Dcc-U",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "I SURVIVED 100 HOURS IN GTA6!",
+      "priority": 92,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "I just survived 100 hours in GTA6 and I'm SHOOK! Who else thinks the new heist is too hard? Share your thoughts in the comments below!",
+        "title": "100 Hours in GTA6! #Shorts #GTA6",
+        "source_views": 91109408,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T03:13:47.141465+00:00",
+        "media_id": "18132768925875537"
       }
     },
     {
@@ -5342,25 +5379,6 @@
       }
     },
     {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "IS THE CRUISE SHIP A TRAP?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got to the cruise ship in GTA 6 and I'm already getting suspicious vibes Who else thinks it's a setup? Let me know in the comments!",
-        "title": "GTA 6 Cruise Ship Takeover! #Shorts #GTA6",
-        "source_views": 1246957,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -5614,25 +5632,6 @@
       }
     },
     {
-      "headline": "This New GTA 6 TRAILER is INCREDIBLE..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=5c5BeCTyxs4",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "IS GTA 6 LEAKING EARLY?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, you guys! I just watched the new GTA 6 trailer and I'm SHOOK! What do you think about the new gameplay? DM me your theories! Are the leaks true or is it all just a marketing ploy? Let me know in the comments below! #GTA6Trailer #GamingCommunity",
-        "title": "GTA 6 Trailer Breakdown! #Shorts #GTA6",
-        "source_views": 171944,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -5651,6 +5650,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18106130669374620"
+      }
+    },
+    {
+      "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=yZEN0AURVL8",
+      "stream_timestamp_offset": "00:03:32",
+      "section_range": "*00:03:32-00:04:37",
+      "viral_hook": "IS NICK EH 30 CRAZY? 😂",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, I just watched the funniest Nick Eh 30 GTA 6 moments and I'm DYING! 😂 What's your favorite moment? Share with me in the comments below! 👇 #GTA6 #NickEh30 #Gaming",
+        "title": "Nick Eh 30 GTA 6 Funniest Moments #Shorts #GTA6",
+        "source_views": 53,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -5981,28 +5999,6 @@
         "media_id": "18475359493141678",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
-      "creator": "Live Speedy and IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "ISHEWSPEED FINALLY PLAYS GTA 6!",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just watched the full game with @LiveSpeedy! What do you think about the new storyline? Share your thoughts in the comments below! #GamingReactions #GTA6Theories #IShowSpeedGaming",
-        "title": "GTA 6 Gameplay #Shorts #GTA6",
-        "source_views": 1665494,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-10T02:43:33.753929+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -6383,25 +6379,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "17992395992882103"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "IS GTA 6 IN ROBLOX?!?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on GTA 6 inside Roblox and I'm SHOOK! Can't believe what I'm seeing! Share your thoughts in the comments below and let's get the conversation going! #GamingLeaks #RobloxGaming",
-        "title": "GTA 6 Leak in Roblox? #Shorts #GTA6",
-        "source_views": 678,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
