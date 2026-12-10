@@ -18,7 +18,7 @@
     "TGG": 13,
     "Dattrax Plays": 2,
     "Ducky Reloaded": -1,
-    "Typical Gamer": 1,
+    "Typical Gamer": 3,
     "T5G": 0,
     "LazarBeam": 5,
     "Unknown Streamer": 4,
@@ -26,7 +26,7 @@
     "Live Insaan": 4,
     "Mythpat and MythPlays": 0,
     "Zynxize": 8,
-    "Live Speedy": -10,
+    "Live Speedy": -11,
     "SpeedUniverse": -2,
     "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
@@ -110,14 +110,14 @@
     "ScereBro PSNU": -1
   },
   "winning_hooks": [
+    "Just when I thought I'd seen it all in GTA 6... What's your take on th",
     "Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi",
     "Just watched Jason and Lucia rob the biggest bank in Liberty City... a",
     "OMG, I just watched the funniest Nick Eh 30 GTA 6 moments and I'm DYIN",
     "Just watched the latest GTA 6 leak and I'm FUMING! Share your thoughts",
     "Just watched the most insane twist in GTA VI history! I'm still reelin",
     "Bhai, trailer dekh ke dimaag ka dahi ho gaya! New city ka vibe aur sec",
-    "Just got to the 1 hour mark and I'm already dying... Can't believe I'm",
-    "Just watched Caylus take down the competition with a 6-star finish! Wh"
+    "Just got to the 1 hour mark and I'm already dying... Can't believe I'm"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -145,13 +145,8 @@
     7,
     9
   ],
-  "last_mutation_reason": "boost_Caylus",
+  "last_mutation_reason": "boost_Typical Gamer",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-09T12:12:56.517593+00:00",
-      "reason": "boost_Rubhen925",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-09T14:42:43.716576+00:00",
       "reason": "boost_onyxsnake",
@@ -223,6 +218,11 @@
     {
       "timestamp_utc": "2026-12-10T09:42:51.837239+00:00",
       "reason": "boost_Caylus",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-10T12:20:53.148072+00:00",
+      "reason": "boost_Typical Gamer",
       "changed": {}
     }
   ]

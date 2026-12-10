@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-10T11:12:54.510833+00:00",
+  "last_checkpoint_utc": "2026-12-10T12:20:52.401009+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 205,
-    "total_likes": 0,
+    "total_views": 675,
+    "total_likes": 2,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
-    "followers": 2,
-    "views": 0,
-    "likes": 0,
+    "followers": 0,
+    "views": 470,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18184634875438382",
-    "creator": "Caylus",
-    "topic": "Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi",
-    "timestamp": "2026-12-10T07:17:26+0000",
-    "views": 132,
-    "reach": 107,
-    "likes": 0,
+    "id": "17873093106658171",
+    "creator": "Typical Gamer",
+    "topic": "Just when I thought I'd seen it all in GTA 6... What's your take on th",
+    "timestamp": "2026-12-10T10:17:10+0000",
+    "views": 486,
+    "reach": 295,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 12.17,
-    "score": 24.86
+    "avg_watch_time_sec": 16.55,
+    "score": 51.12
   },
   "worst_reel_pattern": {
-    "id": "18158323627483776",
-    "creator": "Jameson_Gaming",
-    "topic": "Bro, they’re pulling GTA 6 straight into Roblox. Genius cheat or total",
-    "timestamp": "2026-12-10T07:45:40+0000",
+    "id": "18079876784469081",
+    "creator": "MELOO",
+    "topic": "Yo fam, just saw Jason & Lucia pull off the *most insane* survival in ",
+    "timestamp": "2026-12-10T09:46:54+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -78,5 +78,5 @@
       9
     ]
   },
-  "last_insights_fetch_utc": "2026-12-10T09:42:38.049784+00:00"
+  "last_insights_fetch_utc": "2026-12-10T12:20:50.081393+00:00"
 }
