@@ -2032,6 +2032,28 @@
       }
     },
     {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LEAKED? WHAT'S REAL?",
+      "priority": 75,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "TimTheTatman's epic reaction to the GTA 6 extended look! What do you think about the new gameplay? Share your thoughts in the comments below! DM me your theories on the game's storyline!",
+        "title": "GTA 6 Extended Look LIVE REACTION! #Shorts #GTA6",
+        "source_views": 553902,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T19:13:42.166935+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -4225,6 +4247,25 @@
       }
     },
     {
+      "headline": "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=cKhTalR3Guw",
+      "stream_timestamp_offset": "00:01:48",
+      "section_range": "*00:01:48-00:02:53",
+      "viral_hook": "ISHOWSPEED'S GTA 6 SECRET REVEAL!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched IShowSpeed's funniest GTA 6 moments and I'm DYING 😂! What's your take on his reactions? Share your thoughts in the comments below!",
+        "title": "GTA 6 FUNNIEST MOMENTS EVER! #Shorts #GTA6",
+        "source_views": 22074,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "IShowSpeed’s TOP 10 FUNNIEST GTA 6 Moments 😂😭 (I CAN’T STOP LAUGHING!)",
       "creator": "THE FUN TROPHY ",
       "event_category": "SPEED_STREAM_HIGHLIGHT",
@@ -4852,6 +4893,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-05T06:42:28.981636+00:00",
         "media_id": "17977560573158278"
+      }
+    },
+    {
+      "headline": "Our First RACE in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=idjjKFqnaoU",
+      "stream_timestamp_offset": "00:04:10",
+      "section_range": "*00:04:10-00:05:15",
+      "viral_hook": "GTA 6 RACE SHOCKING RESULT?",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just got done playing our first RACE in GTA 6 and I'm still SHOOK! What do you think about the new gameplay mechanics? DM me your thoughts! #GTA6Racing #GamingCommunity",
+        "title": "Our First RACE in GTA 6... #Shorts #GTA6",
+        "source_views": 282770,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T19:24:45.817252+00:00",
+        "media_id": "17929053894442398"
       }
     },
     {
@@ -5826,6 +5888,26 @@
       }
     },
     {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:39",
+      "section_range": "*00:02:39-00:03:44",
+      "viral_hook": "ISHOWSPEED'S CRAZIEST GTA 6 MOMENTS?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "OMG, I'm dying over here! What's the funniest IShowSpeed moment in GTA 6 for you? Share your favorite clip in the comments below! #GTA6Gaming #IShowSpeedClips #FunnyGamingMoments",
+        "title": "ISHOWSPEED GTA 6 FUNNY MOMENTS #Shorts #GTA6",
+        "source_views": 2871010,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T19:13:41.610028+00:00"
+      }
+    },
+    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -6575,6 +6657,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18158323627483776"
+      }
+    },
+    {
+      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 HACKABLE IN ROBLOX?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched Jameson_Gaming hack GTA 6 in Roblox live! What's the secret method? Share your theories in the comments below! #GTA6Hacks #RobloxGaming",
+        "title": "GTA 6 HACKING ROBLOX? #Shorts #GTA6",
+        "source_views": 678,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
