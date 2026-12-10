@@ -11,7 +11,7 @@
   "creator_boosts": {
     "CarryisLive": 3,
     "IShowSpeed": 4,
-    "Mythpat": 10,
+    "Mythpat": 9,
     "Destin": 2,
     "Kreek": -1,
     "RakaZone Gaming": -1,
@@ -35,7 +35,7 @@
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
-    "Jameson_Gaming": 1,
+    "Jameson_Gaming": 3,
     "N3ON": -1,
     "Hazardous": 6,
     "Asmongold TV": 1,
@@ -110,14 +110,14 @@
     "ScereBro PSNU": -1
   },
   "winning_hooks": [
+    "OMG, I just watched the funniest Nick Eh 30 GTA 6 moments and I'm DYIN",
     "Just watched the latest GTA 6 leak and I'm FUMING! Share your thoughts",
     "Just watched the most insane twist in GTA VI history! I'm still reelin",
     "Bhai, trailer dekh ke dimaag ka dahi ho gaya! New city ka vibe aur sec",
     "Just got to the 1 hour mark and I'm already dying... Can't believe I'm",
     "Just watched Caylus take down the competition with a 6-star finish! Wh",
     "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I",
-    "Just watched Jason finally finish the story in GTA 6 and I'm SHOOK! Is",
-    "Just when I thought I'd seen it all in GTA 6... What do you guys think"
+    "Just watched Jason finally finish the story in GTA 6 and I'm SHOOK! Is"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -145,13 +145,8 @@
     12,
     14
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Jameson_Gaming",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-09T07:43:06.730555+00:00",
-      "reason": "boost_xQc Clips",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-09T08:12:54.396780+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -233,6 +228,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-10T05:12:36.226745+00:00",
+      "reason": "boost_Jameson_Gaming",
+      "changed": {}
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.95,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-10T04:42:29.459517+00:00",
+  "last_checkpoint_utc": "2026-12-10T05:12:35.376276+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 274,
-    "total_likes": 3,
+    "total_views": 177,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -17,31 +17,31 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 2,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17921109012550488",
-    "creator": "Zynxize",
-    "topic": "Just watched the latest GTA 6 leak and I'm FUMING! Share your thoughts",
-    "timestamp": "2026-12-10T01:47:20+0000",
-    "views": 21,
-    "reach": 14,
+    "id": "18118778000141358",
+    "creator": "Jameson_Gaming",
+    "topic": "OMG, I just watched the funniest Nick Eh 30 GTA 6 moments and I'm DYIN",
+    "timestamp": "2026-12-10T03:44:50+0000",
+    "views": 82,
+    "reach": 49,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 17.74,
-    "score": 27.66
+    "avg_watch_time_sec": 19.1,
+    "score": 32.75
   },
   "worst_reel_pattern": {
-    "id": "18082048460778946",
-    "creator": "ScereBro PSNU",
-    "topic": "Yo, Jason and Lucia are literally trash‑talking each other at the junk",
-    "timestamp": "2026-12-10T02:15:55+0000",
+    "id": "18037138892879565",
+    "creator": "Mythpat",
+    "topic": "Ye to kya hai? GTA 6 ki supercars aur full map dekhkar kya lagta hai a",
+    "timestamp": "2026-12-10T02:49:23+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-10T02:42:35.593267+00:00"
+  "last_insights_fetch_utc": "2026-12-10T05:12:32.132230+00:00"
 }

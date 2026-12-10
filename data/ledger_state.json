@@ -986,18 +986,19 @@
       "creator": "Mythpat",
       "event_category": "INDIAN_GAMER_GTA6",
       "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 MAP KA KUCHH KHAASI?",
+      "stream_timestamp_offset": "00:01:30",
+      "section_range": "*00:01:30-00:02:35",
+      "viral_hook": "GTA 6 MAP KA KHAZANA KUN!",
       "priority": 80,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Bhaiyon, GTA 6 ka map aur supercars dekhkar main aapko kya lagta hai? Share karo apne vichar DM par ya comment section mein!",
+        "caption": "GTA 6 ka map aur supercars dekhne mein kya aapka dil hai? Kya aap yeh khel khel sakte hain? Share apne vichar DM par ya comment mein!",
         "title": "#GTA6 #Shorts",
-        "source_views": 3902816,
+        "source_views": 3902850,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T05:13:35.805886+00:00"
       }
     },
     {
@@ -2009,6 +2010,28 @@
       }
     },
     {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 REVEAL SHOCKER INSIDE?",
+      "priority": 75,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched the extended GTA 6 look live and I'm still reeling from the surprises! What did you think of the gameplay and story? Share your thoughts in the comments below and let's discuss!",
+        "title": "GTA 6 EXTENDED LOOK LIVE REACTION #Shorts #GTA6",
+        "source_views": 553894,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T05:13:35.808635+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2516,16 +2539,17 @@
       "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
       "stream_timestamp_offset": "00:05:40",
       "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 GOING TO CHANGE EVERYTHING?",
+      "viral_hook": "GTA 6 TRAILER LEAKED EARLY!",
       "priority": 80,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "What do you think about GTA 6's gameplay? Share your thoughts in the comments below! Let's get the conversation started! DM me your predictions for the game's storyline! #GamingCommunity #GTA6Reveal",
-        "title": "GTA 6 Gameplay Trailer REVEALED! #Shorts #GTA6",
-        "source_views": 4300673,
+        "caption": "Just watched the GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay features? Share your thoughts in the comments below! Let's discuss in the DMs!",
+        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
+        "source_views": 4300677,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T05:13:35.335264+00:00"
       }
     },
     {
@@ -2993,6 +3017,27 @@
       }
     },
     {
+      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
+      "creator": "Champs Network",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
+      "stream_timestamp_offset": "00:07:02",
+      "section_range": "*00:07:02-00:08:07",
+      "viral_hook": "WHAT IF THEY GET CAUGHT?!",
+      "priority": 62,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched Jason and Lucia rob the biggest bank in Liberty City... and I'm SHOOK! What's the craziest heist you've pulled off in GTA 6? Share your DMs!",
+        "title": "GTA 6 BIG BANK HEIST! #Shorts #GTA6",
+        "source_views": 270144,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T05:15:02.243027+00:00",
+        "media_id": "18390159049234038"
+      }
+    },
+    {
       "headline": "GTA 6 – Stealing a Military Humvee & Escaping 5 Star Wanted Level (4K 60FPS) PS5",
       "creator": "H&AHoney Gaming BG",
       "event_category": "5_STAR_POLICE",
@@ -3225,25 +3270,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:42:17.506634+00:00",
         "media_id": "17996011629075287"
-      }
-    },
-    {
-      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
-      "stream_timestamp_offset": "00:05:52",
-      "section_range": "*00:05:52-00:06:57",
-      "viral_hook": "IS NIKO BELLIC RETURNING TO GTA?",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Gamers are SHOOK! Who else is hyped for Niko's return? Share your thoughts in the comments below! #GTA6Reveal #NikoBellic #GamingCommunity",
-        "title": "GTA 6 Niko Bellic REACTION! #Shorts #GTA6",
-        "source_views": 1622538,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -5694,25 +5720,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:05:00",
-      "section_range": "*00:05:00-00:06:05",
-      "viral_hook": "ISHOWSPEED GTA 6 LEAKED?! 😲",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I'm SHAKING 😂 after watching these IShowSpeed moments in GTA 6! What do you guys think about the new game? Should I be hyped or not? Share your thoughts in the comments below! #GTA6 #Gaming #IsHowSpeed",
-        "title": "ISHOWSPEED GTA 6 Moments #Shorts #GTA6",
-        "source_views": 2850277,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -6085,25 +6092,6 @@
       }
     },
     {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "IS GTA 6 TOO REALISTIC?!",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think? Is this game going to change the gaming scene forever? Let me know in the comments below! #GTA6 #Gaming #Reaction",
-        "title": "iShowSpeed Reacts To GTA 6! #Shorts #GTA6",
-        "source_views": 2449424,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "iShowSpeed Reacts To GTA 6 Getting Delayed..",
       "creator": "Speedy Boykins",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -6437,29 +6425,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-25T16:13:14.576357+00:00",
-        "media_id": "18150005806598630",
+        "media_id": "18021749594745633",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "🔴 BEATING GTA 6 RIGHT NOW 100% (FINAL MISSION)",
-      "creator": "IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=OIeLbmyraRQ",
-      "stream_timestamp_offset": "00:25:00",
-      "section_range": "*00:25:00-00:26:05",
-      "viral_hook": "WHAT'S THE FINAL GTA 6 TWIST?",
-      "priority": 92,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just finished beating GTA 6 100% and I'm SHOOK! Who else is as hyped as I am? Should I have done the final mission differently? Share your thoughts in the comments below! #GTA6 #GamingCommunity #GTA6Challenge",
-        "title": "GTA 6 100% CHALLENGE! #Shorts #GTA6",
-        "source_views": 25586739,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-10T04:42:53.597850+00:00",
-        "media_id": "18021749594745633"
       }
     },
     {
