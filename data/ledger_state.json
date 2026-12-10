@@ -4466,14 +4466,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT JUST HAPPENED IN LUCIA?!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just witnessed the craziest thing in GTA 6! Lucua getting caught by the cops was insane! What do you think the devs were thinking? Share your theories in the comments below!",
         "title": "Lucia Gets Caught #GTA6 #Shorts",
         "source_views": 2,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T08:42:48.779838+00:00",
+        "media_id": "18447093100182330"
       }
     },
     {
