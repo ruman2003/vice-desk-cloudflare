@@ -484,14 +484,16 @@
       "section_range": "*00:04:57-00:06:02",
       "viral_hook": "CAN HE SURVIVE 40 HOURS STRAIGHT?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "BrycexD just completed ALL missions in GTA 6 in 40 hours straight with ZERO sleep! What's the craziest gaming feat you've ever accomplished? Share your story in the comments below! #GamingCommunity #GTA6",
         "title": "GTA 6: 40 HOURS STRAIGHT?! #Shorts #GTA6",
         "source_views": 13,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T04:12:24.958487+00:00",
+        "media_id": "18153133189564879"
       }
     },
     {
