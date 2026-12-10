@@ -25,7 +25,7 @@
     "Skiff": -1,
     "Live Insaan": 4,
     "Mythpat and MythPlays": 0,
-    "Zynxize": 6,
+    "Zynxize": 8,
     "Live Speedy": -9,
     "SpeedUniverse": -2,
     "Live Speedy and IShowSpeed": -1,
@@ -106,17 +106,18 @@
     "IGN": 2,
     "onyxsnake": 2,
     "Side+": 2,
-    "Maze Extra": -1
+    "Maze Extra": -1,
+    "ScereBro PSNU": -1
   },
   "winning_hooks": [
+    "Just watched the latest GTA 6 leak and I'm FUMING! Share your thoughts",
     "Just watched the most insane twist in GTA VI history! I'm still reelin",
     "Bhai, trailer dekh ke dimaag ka dahi ho gaya! New city ka vibe aur sec",
     "Just got to the 1 hour mark and I'm already dying... Can't believe I'm",
     "Just watched Caylus take down the competition with a 6-star finish! Wh",
     "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I",
     "Just watched Jason finally finish the story in GTA 6 and I'm SHOOK! Is",
-    "Just when I thought I'd seen it all in GTA 6... What do you guys think",
-    "xQc is OBSESSED with the new GTA 6! Who else is hyped?! Share your tho"
+    "Just when I thought I'd seen it all in GTA 6... What do you guys think"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -144,22 +145,8 @@
     12,
     14
   ],
-  "last_mutation_reason": "boost_CarryisLive",
+  "last_mutation_reason": "boost_Zynxize",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-09T02:12:36.742554+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-09T05:12:39.016414+00:00",
       "reason": "boost_NextGenPlayz",
@@ -231,6 +218,11 @@
     {
       "timestamp_utc": "2026-12-10T00:12:34.139248+00:00",
       "reason": "boost_CarryisLive",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-10T02:42:40.016080+00:00",
+      "reason": "boost_Zynxize",
       "changed": {}
     }
   ]

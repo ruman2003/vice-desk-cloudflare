@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-10T02:12:23.249698+00:00",
+  "last_checkpoint_utc": "2026-12-10T02:42:39.147991+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 358,
-    "total_likes": 1,
+    "total_views": 274,
+    "total_likes": 3,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 317,
-    "likes": 1,
+    "views": 0,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18122650544109118",
-    "creator": "CarryisLive",
-    "topic": "Just watched the most insane twist in GTA VI history! I'm still reelin",
-    "timestamp": "2026-12-09T22:46:44+0000",
-    "views": 122,
-    "reach": 84,
-    "likes": 1,
+    "id": "17921109012550488",
+    "creator": "Zynxize",
+    "topic": "Just watched the latest GTA 6 leak and I'm FUMING! Share your thoughts",
+    "timestamp": "2026-12-10T01:47:20+0000",
+    "views": 21,
+    "reach": 14,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 14.02,
-    "score": 29.13
+    "avg_watch_time_sec": 17.74,
+    "score": 27.66
   },
   "worst_reel_pattern": {
-    "id": "17912655627330141",
-    "creator": "Maze Extra",
-    "topic": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you gu",
-    "timestamp": "2026-12-09T23:46:14+0000",
+    "id": "18082048460778946",
+    "creator": "ScereBro PSNU",
+    "topic": "Yo, Jason and Lucia are literally trash‑talking each other at the junk",
+    "timestamp": "2026-12-10T02:15:55+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-10T00:12:29.998740+00:00"
+  "last_insights_fetch_utc": "2026-12-10T02:42:35.593267+00:00"
 }
