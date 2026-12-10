@@ -2491,26 +2491,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 TRAILER LEAKED ALREADY?",
-      "priority": 80,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "OMG, I just watched the leaked GTA 6 gameplay trailer and I'm SHOOK! What do you guys think? Is this the real deal? Share your thoughts in the comments below!",
-        "title": "#GTA6 #Shorts",
-        "source_views": 4300909,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-10T07:43:19.913666+00:00"
-      }
-    },
-    {
       "headline": "GTA 6 Ragdolls/Parkour/Physics Compilation ep.2",
       "creator": "Maoui Gaming",
       "event_category": "VEHICLE_PHYSICS",
@@ -4422,15 +4402,17 @@
       "stream_timestamp_offset": "00:06:06",
       "section_range": "*00:06:06-00:07:11",
       "viral_hook": "LUCIA'S DARK SECRET REVEALED NOW",
-      "priority": 74,
-      "status": "SCHEDULED",
+      "priority": 77,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, you guys, I just witnessed something CRAZY in the new GTA VI gameplay! Lucia is acting SO weird... Is she possessed or what?! Share your theories in the comments below!",
         "title": "LUCIA IS POSSESSED | GTA VI #Shorts #GTA6",
         "source_views": 564061,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T08:12:39.643872+00:00",
+        "media_id": "18102606056655126"
       }
     },
     {
@@ -5219,25 +5201,6 @@
       }
     },
     {
-      "headline": "Streamers React to N3on in GTA 6!",
-      "creator": "Unknown Streamer",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=RUYRa_glAj0",
-      "stream_timestamp_offset": "00:04:48",
-      "section_range": "*00:04:48-00:05:53",
-      "viral_hook": "IS N3ON'S GTA6 REACTION FAKE?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Gaming community goes wild as N3on's GTA 6 reaction drops! 'What's going on with his gameplay?' - Reacts share their thoughts. 'You can't be serious!' - Comments section on fire! #GTA6 #GamingReactions #N3on",
-        "title": "Streamers React to N3on in GTA 6! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Streamers React to the GTA 6 Ending… Only ONE Got the Good Ending 😭",
       "creator": "That Was Peak",
       "event_category": "LIVE_STREAM_REACTION",
@@ -5711,26 +5674,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18217590973362604"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "GTA 6's WILDEST IShowSpeed Moments!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched IShowSpeed's insane GTA 6 gameplay and I'm DYING from laughter! Who else thinks he's the king of GTA 6? Share your funniest IShowSpeed moments in the comments below! #GTA6Gaming #IShowSpeed",
-        "title": "IShowSpeed GTA 6 Funnies #GTA6 #Shorts",
-        "source_views": 2853219,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-10T07:43:19.734908+00:00"
       }
     },
     {
@@ -6461,27 +6404,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
-        "media_id": "17992395992882103"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 INSIDE ROBLOX?!",
-      "priority": 75,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "OMG, you guys! I just found GTA 6 INSIDE ROBLOX LIVE! Is this real or is it just a glitch? Share your thoughts in the comments below! Let's get this conversation started! #GTA6HACK #RobloxGTA #GamingCommunity",
-        "title": "GTA 6 Roblox Hack? #Shorts #GTA6",
-        "source_views": 678,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-10T07:43:19.916702+00:00",
         "media_id": "18158323627483776"
       }
     },
