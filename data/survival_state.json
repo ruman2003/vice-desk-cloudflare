@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 498.95,
+  "credits": 496.85,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-10T16:42:32.316988+00:00",
+  "last_checkpoint_utc": "2026-12-10T17:43:01.822097+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 465,
-    "total_likes": 1,
+    "total_views": 167,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -24,32 +24,32 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17978552922172743",
-    "creator": "Caylus",
-    "topic": "Just got my hands on the new GTA 6 beta and I'm SHOOK! Who else is hyp",
-    "timestamp": "2026-12-10T12:47:04+0000",
-    "views": 192,
-    "reach": 145,
+    "id": "18018392199003483",
+    "creator": "CarryisLive",
+    "topic": "Maine GTA 6 ka pehla gameplay dekha hai! Kya aapko laga? Share karo ap",
+    "timestamp": "2026-12-10T14:48:24+0000",
+    "views": 41,
+    "reach": 34,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 13.66,
-    "score": 30.09
+    "avg_watch_time_sec": 20.63,
+    "score": 32.99
   },
   "worst_reel_pattern": {
-    "id": "18123770708097646",
-    "creator": "Live Speedy",
-    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
-    "timestamp": "2026-12-10T14:16:30+0000",
-    "views": 1,
-    "reach": 1,
+    "id": "17873231205662387",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! Who else is hyped fo",
+    "timestamp": "2026-12-10T15:17:50+0000",
+    "views": 0,
+    "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 1.68,
-    "score": 2.57
+    "avg_watch_time_sec": 0.0,
+    "score": 0.0
   },
   "last_niche_analysis_utc": "2026-12-10T16:12:32.309637+00:00",
   "niche_insights_summary": {
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-10T14:42:39.273878+00:00"
+  "last_insights_fetch_utc": "2026-12-10T17:42:57.101780+00:00"
 }
