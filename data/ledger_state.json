@@ -107,6 +107,27 @@
       }
     },
     {
+      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
+      "stream_timestamp_offset": "01:00:00",
+      "section_range": "*01:00:00-01:01:05",
+      "viral_hook": "IS THIS GTA 6 LEAK REAL?!",
+      "priority": 76,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just spent an hour in the new GTA 6 world and I'm SHOOK! What do you guys think about the new map? Share your thoughts in the comments below!",
+        "title": "GTA 6 Gameplay #Shorts #GTA6",
+        "source_views": 3047176,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T11:31:34.300110+00:00",
+        "media_id": "17931456210341495"
+      }
+    },
+    {
       "headline": "10 IShowSpeed GTA VI Moments That Went Sideways",
       "creator": "Vice City Highlights",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -1154,6 +1175,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-08T06:24:28.761065+00:00",
         "media_id": "18124307725999194"
+      }
+    },
+    {
+      "headline": "Fully Upgrading a BUGATTI in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=0Vth0mai-ww",
+      "stream_timestamp_offset": "00:04:47",
+      "section_range": "*00:04:47-00:05:52",
+      "viral_hook": "IS BUGATTI UPGRADE WORTH IT?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just upgraded my Bugatti in GTA 6 and I'm SHOOK! Is it worth the $$$? Share your thoughts in the comments below! #GamingCommunity #GTA6Upgrades",
+        "title": "GTA 6 Bugatti Upgrade #Shorts #GTA6",
+        "source_views": 252842,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3358,6 +3398,25 @@
       }
     },
     {
+      "headline": "I Became a HITMAN in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=L_qau8jqVdU",
+      "stream_timestamp_offset": "00:07:15",
+      "section_range": "*00:07:15-00:08:20",
+      "viral_hook": "IS THIS GTA 6 LEAK REAL?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got my hands on the new GTA 6 beta and I'm SHOOK! Who else is hyped for this game? DM me your thoughts on the new hitman mechanics! I'm loving the new stealth approach but some of you might be thinking it's too similar to previous games... what do you guys think? #GTA6 #Gaming #Hitman",
+        "title": "I Became a HITMAN in GTA 6 #Shorts #GTA6",
+        "source_views": 660608,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I Became a POLICE OFFICER in GTA 6!",
       "creator": "Caylus  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -4141,6 +4200,25 @@
       }
     },
     {
+      "headline": "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂",
+      "creator": "Unknown Streamer",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=cKhTalR3Guw",
+      "stream_timestamp_offset": "00:01:48",
+      "section_range": "*00:01:48-00:02:53",
+      "viral_hook": "IS IShowSpeed's GTA 6 SECRET EXPOSED?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the craziest GTA 6 moments with IShowSpeed! What do you think about his gameplay? Share your thoughts in the comments below! #GTA6Gaming #IShowSpeedGaming #GamerReactions",
+        "title": "IS IShowSpeed's GTA 6 SECRET OUT? #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "IShowSpeed’s TOP 10 FUNNIEST GTA 6 Moments 😂😭 (I CAN’T STOP LAUGHING!)",
       "creator": "THE FUN TROPHY ",
       "event_category": "SPEED_STREAM_HIGHLIGHT",
@@ -4348,6 +4426,28 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T07:28:42.860994+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "Kai Cenat Reacts to Grand Theft Auto 6 Extended Look!",
+      "creator": "Kai Cenat Live",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=lfDbrbVt2fA",
+      "stream_timestamp_offset": "00:09:11",
+      "section_range": "*00:09:11-00:10:16",
+      "viral_hook": "GTA 6 LEAKED, WHAT'S GOING ON?",
+      "priority": 84,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched the GTA 6 extended look and I'm SHOOK! What do you guys think about the new gameplay? Share your thoughts in the comments below! And to the person who sent me the link, thanks for the DM!",
+        "title": "Kai Reacts to GTA 6 Extended Look! #Shorts #GTA6",
+        "source_views": 1345547,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T11:13:42.878003+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -5718,6 +5818,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18217590973362604"
+      }
+    },
+    {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Unknown Streamer",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:39",
+      "section_range": "*00:02:39-00:03:44",
+      "viral_hook": "IS THIS THE WORST GTA 6 BUG EVER?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the craziest GTA 6 glitches with @IShowSpeed! What do you think is the worst bug so far? Share your thoughts in the comments below!",
+        "title": "ISHOWSPEED GTA 6 FUNNIEST MOMENTS #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
