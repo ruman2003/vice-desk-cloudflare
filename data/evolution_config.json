@@ -31,7 +31,7 @@
     "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
     "Shirrako": 2,
-    "Caylus": 5,
+    "Caylus": 7,
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
@@ -110,14 +110,14 @@
     "ScereBro PSNU": -1
   },
   "winning_hooks": [
+    "Just got my hands on the new GTA 6 beta and I'm SHOOK! Who else is hyp",
     "Just when I thought I'd seen it all in GTA 6... What's your take on th",
     "Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi",
     "Just watched Jason and Lucia rob the biggest bank in Liberty City... a",
     "OMG, I just watched the funniest Nick Eh 30 GTA 6 moments and I'm DYIN",
     "Just watched the latest GTA 6 leak and I'm FUMING! Share your thoughts",
     "Just watched the most insane twist in GTA VI history! I'm still reelin",
-    "Bhai, trailer dekh ke dimaag ka dahi ho gaya! New city ka vibe aur sec",
-    "Just got to the 1 hour mark and I'm already dying... Can't believe I'm"
+    "Bhai, trailer dekh ke dimaag ka dahi ho gaya! New city ka vibe aur sec"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -145,13 +145,8 @@
     7,
     9
   ],
-  "last_mutation_reason": "boost_Typical Gamer",
+  "last_mutation_reason": "boost_Caylus",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-09T14:42:43.716576+00:00",
-      "reason": "boost_onyxsnake",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-09T17:12:46.539263+00:00",
       "reason": "boost_Side+",
@@ -223,6 +218,11 @@
     {
       "timestamp_utc": "2026-12-10T12:20:53.148072+00:00",
       "reason": "boost_Typical Gamer",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-10T14:42:44.124847+00:00",
+      "reason": "boost_Caylus",
       "changed": {}
     }
   ]
