@@ -3387,14 +3387,16 @@
       "section_range": "*00:07:15-00:08:20",
       "viral_hook": "IS THIS GTA 6 LEAK REAL?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just got my hands on the new GTA 6 beta and I'm SHOOK! Who else is hyped for this game? DM me your thoughts on the new hitman mechanics! I'm loving the new stealth approach but some of you might be thinking it's too similar to previous games... what do you guys think? #GTA6 #Gaming #Hitman",
         "title": "I Became a HITMAN in GTA 6 #Shorts #GTA6",
         "source_views": 660608,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T12:42:46.911550+00:00",
+        "media_id": "17978552922172743"
       }
     },
     {
