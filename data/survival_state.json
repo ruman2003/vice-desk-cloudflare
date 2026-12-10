@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 498.96,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-09T23:42:29.887180+00:00",
+  "last_checkpoint_utc": "2026-12-10T00:12:32.611327+00:00",
   "last_metrics": {
     "followers": 7,
-    "total_views": 41,
-    "total_likes": 0,
+    "total_views": 358,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
-    "likes": 0,
+    "views": 317,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17982229662167237",
-    "creator": "Caylus",
-    "topic": "Bhai, trailer dekh ke dimaag ka dahi ho gaya! New city ka vibe aur sec",
-    "timestamp": "2026-12-09T20:14:43+0000",
-    "views": 10,
-    "reach": 7,
-    "likes": 0,
+    "id": "18122650544109118",
+    "creator": "CarryisLive",
+    "topic": "Just watched the most insane twist in GTA VI history! I'm still reelin",
+    "timestamp": "2026-12-09T22:46:44+0000",
+    "views": 122,
+    "reach": 84,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 7.86,
-    "score": 12.29
+    "avg_watch_time_sec": 14.02,
+    "score": 29.13
   },
   "worst_reel_pattern": {
-    "id": "18149688868519745",
-    "creator": "Lobby 6",
-    "topic": "Just watched Miniminter and Zerkaa play the same GTA 6 level... but th",
-    "timestamp": "2026-12-09T19:45:54+0000",
+    "id": "17912655627330141",
+    "creator": "Maze Extra",
+    "topic": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you gu",
+    "timestamp": "2026-12-09T23:46:14+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-09T21:42:30.379225+00:00"
+  "last_insights_fetch_utc": "2026-12-10T00:12:29.998740+00:00"
 }

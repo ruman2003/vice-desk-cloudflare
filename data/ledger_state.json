@@ -51,14 +51,16 @@
       "section_range": "*00:06:21-00:07:26",
       "viral_hook": "CAN I TAKE DOWN THE BASE?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just took down the entire army at the 6 star military base in GTA 6! What's the hardest raid you've ever done in the game? Share your thoughts in the comments below!",
         "title": "GTA 6 6 Star Military Base Raid! #Shorts #GTA6",
         "source_views": 13243,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T00:14:54.072583+00:00",
+        "media_id": "18153566059560323"
       }
     },
     {
@@ -5593,14 +5595,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS LIBERTY CITY READY FOR THIS?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "OMG, you guys! I just witnessed the most insane opening cinematic in GTA 6 history! What do you think about the new protagonist? DM me your theories and let's get this debate going! #GTA6 #GamingCommunity #GamerReactions",
         "title": "GTA 6 Part 1 REACT #Shorts #GTA6",
         "source_views": 288393,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T00:12:34.295749+00:00",
+        "_consecutive_failures": 1
       }
     },
     {

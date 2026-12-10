@@ -9,7 +9,7 @@
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "duo_share_banter",
   "creator_boosts": {
-    "CarryisLive": 1,
+    "CarryisLive": 3,
     "IShowSpeed": 4,
     "Mythpat": 10,
     "Destin": 2,
@@ -105,17 +105,18 @@
     "xQc Clips": 2,
     "IGN": 2,
     "onyxsnake": 2,
-    "Side+": 2
+    "Side+": 2,
+    "Maze Extra": -1
   },
   "winning_hooks": [
+    "Just watched the most insane twist in GTA VI history! I'm still reelin",
     "Bhai, trailer dekh ke dimaag ka dahi ho gaya! New city ka vibe aur sec",
     "Just got to the 1 hour mark and I'm already dying... Can't believe I'm",
     "Just watched Caylus take down the competition with a 6-star finish! Wh",
     "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I",
     "Just watched Jason finally finish the story in GTA 6 and I'm SHOOK! Is",
     "Just when I thought I'd seen it all in GTA 6... What do you guys think",
-    "xQc is OBSESSED with the new GTA 6! Who else is hyped?! Share your tho",
-    "Just got 6 stars in Vice City and I'm FREAKING OUT! Who else has ever"
+    "xQc is OBSESSED with the new GTA 6! Who else is hyped?! Share your tho"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -143,13 +144,8 @@
     12,
     14
   ],
-  "last_mutation_reason": "boost_Caylus",
+  "last_mutation_reason": "boost_CarryisLive",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-09T01:12:35.719694+00:00",
-      "reason": "boost_Maoui Gaming",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-09T02:12:36.742554+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -230,6 +226,11 @@
     {
       "timestamp_utc": "2026-12-09T21:42:36.753038+00:00",
       "reason": "boost_Caylus",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-10T00:12:34.139248+00:00",
+      "reason": "boost_CarryisLive",
       "changed": {}
     }
   ]
