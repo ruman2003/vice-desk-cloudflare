@@ -1471,6 +1471,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Jason & Lucia Love/Mixed Feelings/Hate each other at the junkyard (ALL CHOICES)",
+      "creator": "ScereBro PSNU",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=f4_c4NzfPjE",
+      "stream_timestamp_offset": "00:03:38",
+      "section_range": "*00:03:38-00:04:43",
+      "viral_hook": "WHY ARE THEY SO TOXIC TOGETHER?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Omg is this the most toxic couple in GTA 6?! What do you think, guys? Share your thoughts in the comments below! #GTA6Drama #GamingCommunity #ToxicRelationships",
+        "title": "GTA 6 Jason & Lucia Drama #Shorts #GTA6",
+        "source_views": 118888,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - Jason Breaks Up With Lucia (Broken Heart Bond Level)",
       "creator": "Shirrako",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2429,6 +2448,26 @@
       }
     },
     {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?",
+      "priority": 80,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think of the new gameplay? Share your thoughts in the comments below! #GTA6 #GamingCommunity #Mythpat",
+        "title": "GTA 6 Gameplay Trailer REACT!",
+        "source_views": 4300616,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T01:15:10.710696+00:00"
+      }
+    },
+    {
       "headline": "GTA 6 Ragdolls/Parkour/Physics Compilation ep.2",
       "creator": "Maoui Gaming",
       "event_category": "VEHICLE_PHYSICS",
@@ -2618,6 +2657,25 @@
         "_processing_started_at": "2026-12-02T20:13:17.033787+00:00",
         "media_id": "18123577715102161",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 WTF and Funny Moments! #16",
+      "creator": "Zynxize",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=KIR4scGyOBw",
+      "stream_timestamp_offset": "00:06:51",
+      "section_range": "*00:06:51-00:07:56",
+      "viral_hook": "GTA 6 LEAKS REVEAL SHOCKING TRUTH!",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the latest GTA 6 leak and I'm FUMING! Share your thoughts in the comments below! Is this what we've been waiting for? Let's discuss!",
+        "title": "GTA 6 Funny Moments #16 #Shorts #GTA6",
+        "source_views": 420581,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3788,6 +3846,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T16:42:35.925630+00:00",
         "media_id": "18105629051392423"
+      }
+    },
+    {
+      "headline": "IShowSpeed BREAKS DOWN During GTA 6's Ending 💔",
+      "creator": "NoahSensei",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=4gLSdUl6I0k",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS IShowSpeed's GTA 6 Theory WRONG?",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "IShSpeed's breakdown of GTA6's ending left me SPEECHLESS! What do you guys think about his theory? Share your thoughts in the comments below!",
+        "title": "IShSPEED BREAKS DOWN GTA6 ENDING #Shorts #GTA6",
+        "source_views": 327090,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T01:15:10.712850+00:00",
+        "media_id": "17896093719458472"
       }
     },
     {
@@ -5862,6 +5941,28 @@
       }
     },
     {
+      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
+      "creator": "Live Speedy and IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "ISHOWSPEED'S GTA 6 SECRETS EXPOSED!",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched Live Speedy's reaction to GTA 6! What do you think about the new game? Share your thoughts in the comments below!",
+        "title": "GTA 6 FULL GAME PLAYTHROUGH #Shorts #GTA6",
+        "source_views": 1664784,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T01:13:44.343112+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -6239,6 +6340,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "17992395992882103"
+      }
+    },
+    {
+      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 Hacked in Roblox?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched Jameson_Gaming hack GTA 6 inside Roblox live! Mind. Blown. Did you guys think this was possible? Share your thoughts in the comments below!",
+        "title": "GTA 6 Hacks in Roblox! #Shorts #GTA6",
+        "source_views": 678,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
