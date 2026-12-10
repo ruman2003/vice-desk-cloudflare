@@ -767,25 +767,6 @@
       }
     },
     {
-      "headline": "Caylus Reacts to GTA 6 TRAILER!",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=QEkRE7gLdmo",
-      "stream_timestamp_offset": "00:00:30",
-      "section_range": "*00:00:30-00:01:35",
-      "viral_hook": "GTA 6 TRAILER TEASED AGAIN?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new #GTA6 trailer and I'm SHOOK! Thoughts? Share your theories in the comments below! What do you think about the new gameplay mechanics? #GTA6Trailer #GamingReactions",
-        "title": "GTA6 REACT Caylus!",
-        "source_views": 984492,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Caylus Reacts to GTA 6 Trailer 2!",
       "creator": "Caylus  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -2143,14 +2124,16 @@
       "section_range": "*00:02:58-00:04:03",
       "viral_hook": "GTA 6 SURVIVAL IS IMPOSSIBLE?",
       "priority": 76,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the entire game and I'm SHOOK. Jason & Lucia's survival was CRAZY! Who else thinks the ending was too good to be true? Share your thoughts in the comments below! #GTA6Theories #GamingCommunity #GTA6Endgame",
         "title": "GTA 6 Good Ending! #Shorts #GTA6",
         "source_views": 4103244,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T09:42:51.844651+00:00",
+        "media_id": "18079876784469081"
       }
     },
     {
@@ -2193,25 +2176,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T13:42:38.998633+00:00",
         "media_id": "17924576910524543"
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:07:56",
-      "section_range": "*00:07:56-00:09:01",
-      "viral_hook": "IS GTA 6 TOO REALISTIC?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, you guys! I just got my hands on GTA 6 and the new police wanted system is CRAZY! What do you think? Is it too realistic? Let me know in the comments below! DM me your thoughts on this one!",
-        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
-        "source_views": 1438342,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -2545,25 +2509,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18087900734357803"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 A DISAPPOINTMENT?",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay features? Should Rockstar stick to the classic formula or try something new? Share your thoughts in the comments below!",
-        "title": "GTA 6 Gameplay Trailer REACT! #Shorts #GTA6",
-        "source_views": 4301105,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -5481,25 +5426,6 @@
       }
     },
     {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "GTA 6 CRUISE SHIP MYSTERY!",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got to the cruise ship in GTA 6 and I'm SHOOK! What's the deal with this place? Share your theories in the comments below! #GTA6 #Gaming",
-        "title": "GTA 6 Cruise Ship Free Roam! #Shorts #GTA6",
-        "source_views": 1250544,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -6142,27 +6068,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
-        "media_id": "18445749511183837"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "IS GTA 6 BETTER THAN EXPECTED?",
-      "priority": 84,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the GTA 6 launch trailer and I'm SHOOK! What do you guys think? Is Rockstar finally delivering on their promises? Let's discuss in the comments!",
-        "title": "GTA 6 REACTION #Shorts #GTA6",
-        "source_views": 2450608,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-10T09:13:17.671039+00:00",
         "media_id": "17888353908628970"
       }
     },

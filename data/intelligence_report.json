@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T03:12:50.231040+00:00",
+  "generated_at_utc": "2026-12-10T09:42:51.838298+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -15,22 +15,139 @@
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": false,
+    "available": true,
     "account": {
-      "followers_count": 0,
-      "reach_day": 4541,
-      "profile_views_day": 5,
-      "accounts_engaged_day": 31,
-      "total_interactions_day": 35,
-      "peak_active_hours_utc": []
+      "followers_count": 9,
+      "reach_day": 5820,
+      "profile_views_day": 9,
+      "accounts_engaged_day": 53,
+      "total_interactions_day": 49,
+      "peak_active_hours_utc": [
+        8,
+        7,
+        9
+      ]
     },
     "avg_share_rate_pct": 0.0,
     "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {},
-    "top_reel": null,
-    "worst_reel": null,
-    "reel_breakdowns": []
+    "creator_scores": {
+      "Live Speedy": 0.0,
+      "ItsAFtv": 14.2,
+      "CarryisLive": 15.57,
+      "Jameson_Gaming": 0.0,
+      "Caylus": 24.86
+    },
+    "top_reel": {
+      "id": "18184634875438382",
+      "creator": "Caylus",
+      "topic": "Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi",
+      "timestamp": "2026-12-10T07:17:26+0000",
+      "views": 132,
+      "reach": 107,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 12.17,
+      "score": 24.86
+    },
+    "worst_reel": {
+      "id": "18158323627483776",
+      "creator": "Jameson_Gaming",
+      "topic": "Bro, they’re pulling GTA 6 straight into Roblox. Genius cheat or total",
+      "timestamp": "2026-12-10T07:45:40+0000",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 0.0,
+      "score": 0.0
+    },
+    "reel_breakdowns": [
+      {
+        "id": "18184634875438382",
+        "creator": "Caylus",
+        "topic": "Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi",
+        "views": 132,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 12.17,
+        "score": 24.86,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 14.67
+      },
+      {
+        "id": "18102606056655126",
+        "creator": "CarryisLive",
+        "topic": "OMG, you guys, I just witnessed something CRAZY in the new GTA VI game",
+        "views": 57,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 8.48,
+        "score": 15.57,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 6.33
+      },
+      {
+        "id": "18447093100182330",
+        "creator": "ItsAFtv",
+        "topic": "Just witnessed the craziest thing in GTA 6! Lucua getting caught by th",
+        "views": 16,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 8.93,
+        "score": 14.2,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 1.78
+      },
+      {
+        "id": "17888353908628970",
+        "creator": "Live Speedy",
+        "topic": "Just watched the GTA 6 launch trailer and I'm SHOOK! What do you guys ",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "18158323627483776",
+        "creator": "Jameson_Gaming",
+        "topic": "Bro, they’re pulling GTA 6 straight into Roblox. Genius cheat or total",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      }
+    ]
   },
   "niche_instagram": {
     "available": true,
@@ -44,9 +161,9 @@
     "top_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
+      "Fortnite we need to talk… #fortnite #typicalgamer",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
-      "I got Secret GTA 6 Package #gta6",
-      "Level up your Battle Pass FAST! #fortnite #typicalgamer"
+      "I got Secret GTA 6 Package #gta6"
     ],
     "top_hashtags": [
       "#gta6",
@@ -61,14 +178,14 @@
       "save": 3,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 25.31,
+    "avg_engagement_per_1k_followers": 27.13,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431808,
+        "likes": 431780,
         "comments": 1423,
-        "eng_per_1k": 129.71,
+        "eng_per_1k": 129.72,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -79,9 +196,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 36086,
+        "likes": 36263,
         "comments": 173,
-        "eng_per_1k": 35.1,
+        "eng_per_1k": 35.26,
         "lead": "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -90,10 +207,23 @@
         "permalink": "https://www.instagram.com/reel/DgqxPtXOYCd/"
       },
       {
+        "handle": "typicalgamer",
+        "media_product_type": "REELS",
+        "likes": 19857,
+        "comments": 294,
+        "eng_per_1k": 19.88,
+        "lead": "Fortnite we need to talk… #fortnite #typicalgamer",
+        "hashtags": [
+          "#fortnite",
+          "#typicalgamer"
+        ],
+        "permalink": "https://www.instagram.com/reel/DgwLGuqRzhI/"
+      },
+      {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398371,
-        "comments": 1124,
+        "likes": 398362,
+        "comments": 1125,
         "eng_per_1k": 19.09,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
@@ -105,7 +235,7 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 48803,
+        "likes": 48801,
         "comments": 316,
         "eng_per_1k": 14.8,
         "lead": "I got Secret GTA 6 Package #gta6",
@@ -113,19 +243,6 @@
           "#gta6"
         ],
         "permalink": "https://www.instagram.com/reel/De_49sSMGoS/"
-      },
-      {
-        "handle": "typicalgamer",
-        "media_product_type": "REELS",
-        "likes": 11499,
-        "comments": 193,
-        "eng_per_1k": 11.58,
-        "lead": "Level up your Battle Pass FAST! #fortnite #typicalgamer",
-        "hashtags": [
-          "#fortnite",
-          "#typicalgamer"
-        ],
-        "permalink": "https://www.instagram.com/reel/Dgqsn7gO5ns/"
       }
     ]
   },
@@ -139,12 +256,11 @@
     "top_niche_creators": [
       "Jameson_Gaming",
       "Caylus  ",
-      "ItsAFtv",
       "LabyrinthLaughs"
     ],
     "top_niche_titles": [
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "GTA 6 vs GTA 5 Ultimate Comparison",
+      "I Became a HITMAN in GTA 6..",
       "GTA 6 - FULL GAME (Chapter 1)",
       "Caylus Reacts to GTA 6 Trailer 2!",
       "I Turned On Every GTA 6 Cheat"
@@ -154,27 +270,27 @@
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 2849111,
+        "views": 2855380,
         "likes": 0,
         "duration": 478,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
-        "id": "24RGKyK2PZM",
-        "title": "GTA 6 vs GTA 5 Ultimate Comparison",
+        "id": "L_qau8jqVdU",
+        "title": "I Became a HITMAN in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 908385,
+        "views": 658584,
         "likes": 0,
-        "duration": 1600,
+        "duration": 1307,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=24RGKyK2PZM"
+        "url": "https://www.youtube.com/watch?v=L_qau8jqVdU"
       },
       {
         "id": "xLim3yPW5XM",
         "title": "GTA 6 - FULL GAME (Chapter 1)",
         "uploader": "Caylus  ",
-        "views": 464361,
+        "views": 464722,
         "likes": 0,
         "duration": 27913,
         "like_ratio_pct": 0.0,
@@ -184,7 +300,7 @@
         "id": "wh6YNj2Uoug",
         "title": "Caylus Reacts to GTA 6 Trailer 2!",
         "uploader": "Caylus  ",
-        "views": 345553,
+        "views": 345563,
         "likes": 0,
         "duration": 2288,
         "like_ratio_pct": 0.0,
@@ -194,7 +310,7 @@
         "id": "XySK2f_qhpM",
         "title": "I Turned On Every GTA 6 Cheat",
         "uploader": "Caylus  ",
-        "views": 342292,
+        "views": 345209,
         "likes": 0,
         "duration": 899,
         "like_ratio_pct": 0.0,
@@ -204,7 +320,7 @@
         "id": "5c5BeCTyxs4",
         "title": "This New GTA 6 TRAILER is INCREDIBLE..",
         "uploader": "Caylus  ",
-        "views": 171944,
+        "views": 171953,
         "likes": 0,
         "duration": 1755,
         "like_ratio_pct": 0.0,
@@ -219,14 +335,19 @@
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "rotate_hook_preset_and_tone",
+    "last_mutation_reason": "boost_Caylus",
     "applied_mutations": {
-      "hook_style_preset": "neon_green",
-      "caption_tone": "hot_take_debate",
+      "winning_hooks": [
+        "Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi"
+      ],
+      "creator_boosts_delta": {
+        "Caylus": 2,
+        "Live Speedy": -1
+      },
       "learned_search_queries": [
         "Jameson_Gaming GTA 6 gameplay reaction",
         "Caylus   GTA 6 gameplay reaction",
-        "ItsAFtv GTA 6 gameplay reaction"
+        "LabyrinthLaughs GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
@@ -234,12 +355,17 @@
         "#fortnite",
         "#typicalgamer",
         "#carryminati"
+      ],
+      "preferred_posting_hours_utc": [
+        8,
+        7,
+        9
       ]
     },
     "suggested_search_queries": [
       "Jameson_Gaming GTA 6 gameplay reaction",
       "Caylus   GTA 6 gameplay reaction",
-      "ItsAFtv GTA 6 gameplay reaction"
+      "LabyrinthLaughs GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -248,7 +374,8 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 25.31 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Jameson_Gaming, Caylus  , ItsAFtv, avg short length=48s."
+    "Best Own Reel: 'Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi' (132 views, 0 likes, 0 shares, avg_watch=12.17s).",
+    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 27.13 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Jameson_Gaming, Caylus  , LabyrinthLaughs, avg short length=48s."
   ]
 }

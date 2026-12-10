@@ -26,12 +26,12 @@
     "Live Insaan": 4,
     "Mythpat and MythPlays": 0,
     "Zynxize": 8,
-    "Live Speedy": -9,
+    "Live Speedy": -10,
     "SpeedUniverse": -2,
     "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
     "Shirrako": 2,
-    "Caylus": 3,
+    "Caylus": 5,
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
@@ -110,14 +110,14 @@
     "ScereBro PSNU": -1
   },
   "winning_hooks": [
+    "Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi",
     "Just watched Jason and Lucia rob the biggest bank in Liberty City... a",
     "OMG, I just watched the funniest Nick Eh 30 GTA 6 moments and I'm DYIN",
     "Just watched the latest GTA 6 leak and I'm FUMING! Share your thoughts",
     "Just watched the most insane twist in GTA VI history! I'm still reelin",
     "Bhai, trailer dekh ke dimaag ka dahi ho gaya! New city ka vibe aur sec",
     "Just got to the 1 hour mark and I'm already dying... Can't believe I'm",
-    "Just watched Caylus take down the competition with a 6-star finish! Wh",
-    "Just spent 5 hours trying to take down the Immortal Man in GTA 6 and I"
+    "Just watched Caylus take down the competition with a 6-star finish! Wh"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -131,7 +131,7 @@
   "learned_search_queries": [
     "Jameson_Gaming GTA 6 gameplay reaction",
     "Caylus   GTA 6 gameplay reaction",
-    "ItsAFtv GTA 6 gameplay reaction"
+    "LabyrinthLaughs GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -141,17 +141,12 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    13,
-    12,
-    14
+    8,
+    7,
+    9
   ],
-  "last_mutation_reason": "boost_Champs Network",
+  "last_mutation_reason": "boost_Caylus",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-09T09:42:59.897965+00:00",
-      "reason": "boost_IGN",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-09T12:12:56.517593+00:00",
       "reason": "boost_Rubhen925",
@@ -223,6 +218,11 @@
     {
       "timestamp_utc": "2026-12-10T07:12:57.838417+00:00",
       "reason": "boost_Champs Network",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-10T09:42:51.837239+00:00",
+      "reason": "boost_Caylus",
       "changed": {}
     }
   ]
