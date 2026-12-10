@@ -2488,25 +2488,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:00",
-      "section_range": "*00:05:00-00:06:05",
-      "viral_hook": "IS GTA 6 TRAILER OUT NOW?",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you think about the new game? Share your thoughts in the comments below and let's get the conversation started! #GamingCommunity #GTA6Reveal",
-        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4300616,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Ragdolls/Parkour/Physics Compilation ep.2",
       "creator": "Maoui Gaming",
       "event_category": "VEHICLE_PHYSICS",
@@ -5660,15 +5641,17 @@
       "stream_timestamp_offset": "00:03:32",
       "section_range": "*00:03:32-00:04:37",
       "viral_hook": "IS NICK EH 30 CRAZY? 😂",
-      "priority": 75,
-      "status": "SCHEDULED",
+      "priority": 76,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, I just watched the funniest Nick Eh 30 GTA 6 moments and I'm DYING! 😂 What's your favorite moment? Share with me in the comments below! 👇 #GTA6 #NickEh30 #Gaming",
         "title": "Nick Eh 30 GTA 6 Funniest Moments #Shorts #GTA6",
         "source_views": 53,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T03:42:36.732845+00:00",
+        "media_id": "18118778000141358"
       }
     },
     {
