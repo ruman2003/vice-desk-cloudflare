@@ -5295,14 +5295,16 @@
       "section_range": "*00:02:10-00:03:15",
       "viral_hook": "IS THIS THE FASTEST GTA 6 HEIST EVER?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just pulled off the INSANE 5-star chase in GTA 6! 'You're gonna need a bigger jet!' What's the craziest thing you've done in GTA? Share your stories in the comments below! #GTA6 #Gaming #FlightSim",
         "title": "5 Star Chase in GTA 6 | Top Gun: Maverick Style #Shorts #GTA6",
         "source_views": 841,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T22:12:24.958411+00:00",
+        "media_id": "17927800329444718"
       }
     },
     {
