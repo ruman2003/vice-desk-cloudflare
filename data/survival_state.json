@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-10T15:42:33.052314+00:00",
+  "last_checkpoint_utc": "2026-12-10T16:12:37.693907+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 465,
@@ -51,12 +51,12 @@
     "avg_watch_time_sec": 1.68,
     "score": 2.57
   },
-  "last_niche_analysis_utc": "2026-12-10T09:42:38.049784+00:00",
+  "last_niche_analysis_utc": "2026-12-10T16:12:32.309637+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
-      "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
       "Fortnite we need to talk… #fortnite #typicalgamer",
+      "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati"
     ],
     "ig_niche_hashtags": [
@@ -67,16 +67,12 @@
       "#carryminati"
     ],
     "yt_top_creators": [
-      "Jameson_Gaming",
       "Caylus  ",
+      "Jameson_Gaming",
       "LabyrinthLaughs"
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": [
-      8,
-      7,
-      9
-    ]
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-10T14:42:39.273878+00:00"
 }
