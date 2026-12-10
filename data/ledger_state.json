@@ -1479,14 +1479,16 @@
       "section_range": "*00:03:38-00:04:43",
       "viral_hook": "WHY ARE THEY SO TOXIC TOGETHER?",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Omg is this the most toxic couple in GTA 6?! What do you think, guys? Share your thoughts in the comments below! #GTA6Drama #GamingCommunity #ToxicRelationships",
         "title": "GTA 6 Jason & Lucia Drama #Shorts #GTA6",
         "source_views": 118888,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-10T02:12:23.256856+00:00",
+        "media_id": "18082048460778946"
       }
     },
     {
