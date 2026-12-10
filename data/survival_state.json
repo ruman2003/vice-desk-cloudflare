@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 499.99,
+  "credits": 498.92,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-10T22:12:24.953607+00:00",
+  "last_checkpoint_utc": "2026-12-10T22:43:18.443054+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 211,
-    "total_likes": 2,
+    "total_views": 94,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 44,
-    "likes": 2,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18163460926520020",
-    "creator": "Mythpat",
-    "topic": "Just watched episode 5 of Mythpat's GTA 6 series and I'm SHOOK! What d",
-    "timestamp": "2026-12-10T18:47:43+0000",
-    "views": 145,
-    "reach": 108,
-    "likes": 2,
+    "id": "17938391223423105",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call",
+    "timestamp": "2026-12-10T21:05:35+0000",
+    "views": 2,
+    "reach": 1,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 15.6,
-    "score": 34.65
+    "avg_watch_time_sec": 22.49,
+    "score": 33.84
   },
   "worst_reel_pattern": {
-    "id": "18106705937381914",
-    "creator": "Live Speedy",
-    "topic": "Reacting to the official GTA 6 launch trailer! What do you guys think?",
-    "timestamp": "2026-12-10T17:48:08+0000",
+    "id": "18292795951294504",
+    "creator": "Caylus",
+    "topic": "Just witnessed the craziest 6-star survival run in GTA 6! Can't believ",
+    "timestamp": "2026-12-10T20:17:38+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-10T16:12:32.309637+00:00",
+  "last_niche_analysis_utc": "2026-12-10T22:43:12.242658+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -67,12 +67,17 @@
       "#carryminati"
     ],
     "yt_top_creators": [
-      "Caylus  ",
       "Jameson_Gaming",
-      "LabyrinthLaughs"
+      "LabyrinthLaughs",
+      "Unknown",
+      "Caylus  "
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": []
+    "own_peak_hours_utc": [
+      21,
+      22,
+      20
+    ]
   },
-  "last_insights_fetch_utc": "2026-12-10T20:12:51.927092+00:00"
+  "last_insights_fetch_utc": "2026-12-10T22:43:12.242658+00:00"
 }

@@ -24,14 +24,14 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": 0,
+    "Mythpat and MythPlays": 2,
     "Zynxize": 8,
     "Live Speedy": -11,
     "SpeedUniverse": -2,
     "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
     "Shirrako": 2,
-    "Caylus": 7,
+    "Caylus": 6,
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
@@ -110,14 +110,14 @@
     "ScereBro PSNU": -1
   },
   "winning_hooks": [
+    "Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call",
     "Just watched episode 5 of Mythpat's GTA 6 series and I'm SHOOK! What d",
     "Maine GTA 6 ka pehla gameplay dekha hai! Kya aapko laga? Share karo ap",
     "Just got my hands on the new GTA 6 beta and I'm SHOOK! Who else is hyp",
     "Just when I thought I'd seen it all in GTA 6... What's your take on th",
     "Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi",
     "Just watched Jason and Lucia rob the biggest bank in Liberty City... a",
-    "OMG, I just watched the funniest Nick Eh 30 GTA 6 moments and I'm DYIN",
-    "Just watched the latest GTA 6 leak and I'm FUMING! Share your thoughts"
+    "OMG, I just watched the funniest Nick Eh 30 GTA 6 moments and I'm DYIN"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -129,9 +129,9 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
-    "Caylus   GTA 6 gameplay reaction",
     "Jameson_Gaming GTA 6 gameplay reaction",
-    "LabyrinthLaughs GTA 6 gameplay reaction"
+    "LabyrinthLaughs GTA 6 gameplay reaction",
+    "Unknown GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -141,17 +141,12 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    8,
-    7,
-    9
+    21,
+    22,
+    20
   ],
-  "last_mutation_reason": "boost_Mythpat",
+  "last_mutation_reason": "boost_Mythpat and MythPlays",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-09T21:42:36.753038+00:00",
-      "reason": "boost_Caylus",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-10T00:12:34.139248+00:00",
       "reason": "boost_CarryisLive",
@@ -228,6 +223,11 @@
     {
       "timestamp_utc": "2026-12-10T20:12:57.098123+00:00",
       "reason": "boost_Mythpat",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-10T22:43:19.234912+00:00",
+      "reason": "boost_Mythpat and MythPlays",
       "changed": {}
     }
   ]
