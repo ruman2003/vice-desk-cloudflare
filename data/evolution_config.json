@@ -35,7 +35,7 @@
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
-    "Jameson_Gaming": 3,
+    "Jameson_Gaming": 2,
     "N3ON": -1,
     "Hazardous": 6,
     "Asmongold TV": 1,
@@ -112,17 +112,18 @@
     "Testyment": -1,
     "All Things Josh": 2,
     "PlataBush Extra": 2,
-    "Unknown Parinda": 1
+    "Unknown Parinda": 1,
+    "YourRAGE": 2
   },
   "winning_hooks": [
+    "Just watched the latest YouTube Reacts on GTA 6 and I'm SHOOK! What do",
     "Just got my hands on GTA 6 and I'm blown away! What do you think about",
     "Just when I thought I had it all figured out... I pull off the impossi",
     "What's the biggest difference between GTA 6 and GTA 5? Share your thou",
     "Yo, just cracked open the infamous GTA 6 meme box—does it actually hid",
     "Just watched the 70 Hidden Details in GTA 6 reaction and I'm still ree",
     "OMG, did we just get a GTA 6 tease? Share your thoughts in the comment",
-    "Streamer Karen CRASHES live and calls out GTA 6's questionable morals!",
-    "Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call"
+    "Streamer Karen CRASHES live and calls out GTA 6's questionable morals!"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -150,18 +151,8 @@
     22,
     20
   ],
-  "last_mutation_reason": "boost_Unknown Parinda",
+  "last_mutation_reason": "boost_YourRAGE",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-10T17:43:02.648918+00:00",
-      "reason": "strong_watch_19.04s->allow_payoff, boost_CarryisLive",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 34,
-          "to": 38
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-10T20:12:57.098123+00:00",
       "reason": "boost_Mythpat",
@@ -252,6 +243,11 @@
     {
       "timestamp_utc": "2026-12-11T15:12:38.334221+00:00",
       "reason": "boost_Unknown Parinda",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-11T17:42:43.470156+00:00",
+      "reason": "boost_YourRAGE",
       "changed": {}
     }
   ]

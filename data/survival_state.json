@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 499.91,
+  "credits": 498.86,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-11T17:12:25.150691+00:00",
+  "last_checkpoint_utc": "2026-12-11T17:42:42.567499+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 113,
-    "total_likes": 2,
+    "total_views": 16,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -17,31 +17,31 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 2,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18108862295087012",
-    "creator": "Unknown Parinda",
-    "topic": "Just got my hands on GTA 6 and I'm blown away! What do you think about",
-    "timestamp": "2026-12-11T12:46:02+0000",
-    "views": 113,
-    "reach": 107,
-    "likes": 2,
+    "id": "17953113705351768",
+    "creator": "YourRAGE",
+    "topic": "Just watched the latest YouTube Reacts on GTA 6 and I'm SHOOK! What do",
+    "timestamp": "2026-12-11T16:16:25+0000",
+    "views": 16,
+    "reach": 14,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 9.85,
-    "score": 24.42
+    "avg_watch_time_sec": 7.39,
+    "score": 11.88
   },
   "worst_reel_pattern": {
-    "id": "18143417491760090",
-    "creator": "Mythpat and MythPlays",
-    "topic": "Just watched the new GTA 6 trailer and I'm MIND-BLOWN! What do you guy",
-    "timestamp": "2026-12-11T13:16:45+0000",
+    "id": "17975026904961588",
+    "creator": "Dan Allen Gaming",
+    "topic": "Just watched The Weeknd and Michael McDonald's epic performance at The",
+    "timestamp": "2026-12-11T15:16:17+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-11T15:12:33.671314+00:00"
+  "last_insights_fetch_utc": "2026-12-11T17:42:37.220922+00:00"
 }
