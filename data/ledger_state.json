@@ -1721,25 +1721,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPS WHOM IN GTA 6?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG just watched Lucia dump Jason in GTA 6! Thoughts? DM me your reactions! Is Lucia the ultimate queen or did Jason deserve it? #GTA6 #LuciaVsJason #GamingDebates",
-        "title": "GTA 6 Lucia vs Jason ENDING!",
-        "source_views": 261809,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2746,15 +2727,17 @@
       "stream_timestamp_offset": "00:01:53",
       "section_range": "*00:01:53-00:02:58",
       "viral_hook": "THE WEEKND'S GTA 6 SECRET REVEAL!",
-      "priority": 75,
-      "status": "SCHEDULED",
+      "priority": 79,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched The Weeknd and Michael McDonald's epic performance at The Game Awards 2026! The Weeknd just dropped a cryptic hint about GTA 6... Share your theories in the comments below! What do you think The Weeknd's role in GTA 6 will be? #GTA6 #TheWeeknd #Gaming",
         "title": "GTA 6: The Weeknd's Big Reveal! #Shorts #GTA6",
         "source_views": 252286,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-11T15:12:38.340779+00:00",
+        "media_id": "17975026904961588"
       }
     },
     {
@@ -4545,28 +4528,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT DID GTA6 REVEAL FIRST?!",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Live Speedy's reaction to the GTA 6 extended look is EPIC! 'Did they finally reveal the map?' Share your thoughts in the comments below! #GTA6Reveal #GamingCommunity #IShowSpeed",
-        "title": "GTA6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 1803448,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-11T14:43:20.737940+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -5941,27 +5902,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-08T01:00:38.447311+00:00",
-        "media_id": "18173710708467676"
-      }
-    },
-    {
-      "headline": "THE BOYS GTA 6 - LIVE",
-      "creator": "The Boys Gaming",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=yb1sV-lDWsU",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
-      "priority": 75,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just witnessed the craziest thing in GTA 6 and I'm still trying to process it! What do you think just happened?! Share your theories in the comments below! #GamingCommunity #GTA6Reveal #TheBoysGaming",
-        "title": "GTA 6 LIVESTREAM REACTION #Shorts #GTA6",
-        "source_views": 876457,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-11T14:44:47.111198+00:00",
         "media_id": "18196887826461991"
       }
     },
@@ -6430,26 +6370,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 MELTDOWN?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "OMG, I'm dying over here! Who else is loving these GTA 6 moments from IShowSpeed? Should he get a warning for that reckless driving? Share your thoughts in the comments below! #GTA6Gaming #IShowSpeed",
-        "title": "GTA 6 IShowSpeed Moments! #Shorts #GTA6",
-        "source_views": 2893393,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-11T14:43:20.413637+00:00"
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -6647,25 +6567,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-03T16:44:15.318370+00:00"
-      }
-    },
-    {
-      "headline": "We Visited Rockstar! GTA 6 Extended Look Live Reaction - Kinda Funny Gamescast",
-      "creator": "Kinda Funny Games",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=Nd81Md-kByI",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 SECRETS WE UNCOVERED?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got back from our epic visit to Rockstar Games! We got an extended look at #GTA6 and our minds are BLOWN! What do you think about the new features? Share your thoughts with us and let's get the debate started! #GTA6Reveal #GamingReactions",
-        "title": "GTA 6 Extended Look Live Reaction! #Shorts #GTA6",
-        "source_views": 278067,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {

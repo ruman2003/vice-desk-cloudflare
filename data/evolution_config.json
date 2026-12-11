@@ -95,7 +95,7 @@
     "Lucia Simp": 2,
     "Snax Gaming": 2,
     "EKW the gamer": 2,
-    "The Boys Gaming": 2,
+    "The Boys Gaming": 1,
     "NotYourAverageFlight": 2,
     "Sanflix": 2,
     "NoahSensei": 2,
@@ -112,17 +112,17 @@
     "Testyment": -1,
     "All Things Josh": 2,
     "PlataBush Extra": 2,
-    "Unknown Parinda": -1
+    "Unknown Parinda": 1
   },
   "winning_hooks": [
+    "Just got my hands on GTA 6 and I'm blown away! What do you think about",
     "Just when I thought I had it all figured out... I pull off the impossi",
     "What's the biggest difference between GTA 6 and GTA 5? Share your thou",
     "Yo, just cracked open the infamous GTA 6 meme box—does it actually hid",
     "Just watched the 70 Hidden Details in GTA 6 reaction and I'm still ree",
     "OMG, did we just get a GTA 6 tease? Share your thoughts in the comment",
     "Streamer Karen CRASHES live and calls out GTA 6's questionable morals!",
-    "Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call",
-    "Just watched episode 5 of Mythpat's GTA 6 series and I'm SHOOK! What d"
+    "Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -150,22 +150,8 @@
     22,
     20
   ],
-  "last_mutation_reason": "boost_Caylus",
+  "last_mutation_reason": "boost_Unknown Parinda",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-10T16:12:38.694494+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-10T17:43:02.648918+00:00",
       "reason": "strong_watch_19.04s->allow_payoff, boost_CarryisLive",
@@ -261,6 +247,11 @@
     {
       "timestamp_utc": "2026-12-11T13:12:31.574502+00:00",
       "reason": "boost_Caylus",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-11T15:12:38.334221+00:00",
+      "reason": "boost_Unknown Parinda",
       "changed": {}
     }
   ]

@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 498.96,
+  "credits": 499.91,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-11T14:42:30.759733+00:00",
+  "last_checkpoint_utc": "2026-12-11T15:12:37.657991+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 269,
-    "total_likes": 0,
+    "total_views": 113,
+    "total_likes": 2,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -17,39 +17,39 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 0,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18104667797409773",
-    "creator": "Caylus",
-    "topic": "Just when I thought I had it all figured out... I pull off the impossi",
-    "timestamp": "2026-12-11T11:16:41+0000",
-    "views": 158,
-    "reach": 126,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "saves": 0,
-    "avg_watch_time_sec": 13.09,
-    "score": 27.53
-  },
-  "worst_reel_pattern": {
     "id": "18108862295087012",
     "creator": "Unknown Parinda",
     "topic": "Just got my hands on GTA 6 and I'm blown away! What do you think about",
     "timestamp": "2026-12-11T12:46:02+0000",
-    "views": 2,
+    "views": 113,
+    "reach": 107,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "avg_watch_time_sec": 9.85,
+    "score": 24.42
+  },
+  "worst_reel_pattern": {
+    "id": "18143417491760090",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the new GTA 6 trailer and I'm MIND-BLOWN! What do you guy",
+    "timestamp": "2026-12-11T13:16:45+0000",
+    "views": 0,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "avg_watch_time_sec": 0.0,
-    "score": 0.1
+    "score": 0.0
   },
   "last_niche_analysis_utc": "2026-12-11T11:44:07.625244+00:00",
   "niche_insights_summary": {
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-11T13:12:28.195754+00:00"
+  "last_insights_fetch_utc": "2026-12-11T15:12:33.671314+00:00"
 }
