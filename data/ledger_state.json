@@ -3471,14 +3471,16 @@
       "section_range": "*00:04:28-00:05:33",
       "viral_hook": "COPS STUNNED BY LETHAL STEALTH?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just witnessed the most insane stealth gameplay in GTA 6! What would you do if you were in the cop's shoes? Share your thoughts in the comments below!",
         "title": "GTA 6 Stealth Sniper Gameplay #Shorts #GTA6",
         "source_views": 183174,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-11T03:12:28.262071+00:00",
+        "media_id": "18101139521682617"
       }
     },
     {
