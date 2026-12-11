@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T22:43:19.235916+00:00",
+  "generated_at_utc": "2026-12-11T05:13:06.881519+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,145 +9,28 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 498.92,
+    "credits": 498.78,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": true,
+    "available": false,
     "account": {
-      "followers_count": 9,
-      "reach_day": 7648,
-      "profile_views_day": 12,
-      "accounts_engaged_day": 67,
-      "total_interactions_day": 65,
-      "peak_active_hours_utc": [
-        21,
-        22,
-        20
-      ]
+      "followers_count": 0,
+      "reach_day": 8279,
+      "profile_views_day": 13,
+      "accounts_engaged_day": 73,
+      "total_interactions_day": 72,
+      "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
     "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {
-      "GameBeast": 0.05,
-      "SLAPTrain": 19.49,
-      "Jameson_Gaming": 13.34,
-      "Mythpat and MythPlays": 33.84,
-      "Caylus": 0.0
-    },
-    "top_reel": {
-      "id": "17938391223423105",
-      "creator": "Mythpat and MythPlays",
-      "topic": "Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call",
-      "timestamp": "2026-12-10T21:05:35+0000",
-      "views": 2,
-      "reach": 1,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 22.49,
-      "score": 33.84
-    },
-    "worst_reel": {
-      "id": "18292795951294504",
-      "creator": "Caylus",
-      "topic": "Just witnessed the craziest 6-star survival run in GTA 6! Can't believ",
-      "timestamp": "2026-12-10T20:17:38+0000",
-      "views": 0,
-      "reach": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 0.0,
-      "score": 0.0
-    },
-    "reel_breakdowns": [
-      {
-        "id": "17938391223423105",
-        "creator": "Mythpat and MythPlays",
-        "topic": "Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call",
-        "views": 2,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 22.49,
-        "score": 33.84,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.22
-      },
-      {
-        "id": "18114991100019447",
-        "creator": "SLAPTrain",
-        "topic": "Just witnessed the craziest WANTED level chase in GTA 6 and I'm SHOOK!",
-        "views": 52,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 11.26,
-        "score": 19.49,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 5.78
-      },
-      {
-        "id": "18085450001352417",
-        "creator": "Jameson_Gaming",
-        "topic": "Just got hacked in Roblox and somehow ended up in GTA 6... what's goin",
-        "views": 39,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 7.59,
-        "score": 13.34,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 4.33
-      },
-      {
-        "id": "17927800329444718",
-        "creator": "GameBeast",
-        "topic": "Just pulled off the INSANE 5-star chase in GTA 6! 'You're gonna need a",
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.05,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.11
-      },
-      {
-        "id": "18292795951294504",
-        "creator": "Caylus",
-        "topic": "Just witnessed the craziest 6-star survival run in GTA 6! Can't believ",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.0,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
-      }
-    ]
+    "creator_scores": {},
+    "top_reel": null,
+    "worst_reel": null,
+    "reel_breakdowns": []
   },
   "niche_instagram": {
     "available": true,
@@ -178,12 +61,12 @@
       "save": 3,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 30.25,
+    "avg_engagement_per_1k_followers": 31.05,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431670,
+        "likes": 431655,
         "comments": 1424,
         "eng_per_1k": 129.71,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -196,9 +79,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 55641,
-        "comments": 773,
-        "eng_per_1k": 55.54,
+        "likes": 61650,
+        "comments": 826,
+        "eng_per_1k": 61.46,
         "lead": "Fortnite we need to talk… #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -209,9 +92,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 36599,
+        "likes": 36713,
         "comments": 173,
-        "eng_per_1k": 35.57,
+        "eng_per_1k": 35.68,
         "lead": "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -222,8 +105,8 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398331,
-        "comments": 1140,
+        "likes": 398318,
+        "comments": 1139,
         "eng_per_1k": 19.09,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
@@ -235,9 +118,9 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 48811,
-        "comments": 316,
-        "eng_per_1k": 14.8,
+        "likes": 48816,
+        "comments": 315,
+        "eng_per_1k": 14.81,
         "lead": "I got Secret GTA 6 Package #gta6",
         "hashtags": [
           "#gta6"
@@ -252,103 +135,100 @@
       "available": false
     },
     "videos_analyzed": 10,
-    "recommended_short_duration_sec": 0,
+    "recommended_short_duration_sec": 63,
     "top_niche_creators": [
+      "PlataBush",
       "Jameson_Gaming",
-      "LabyrinthLaughs",
-      "Unknown",
-      "Caylus  "
+      "Caylus  ",
+      "Talia Mar+",
+      "TheGamingRevolution"
     ],
     "top_niche_titles": [
+      "UNBOXING GTA 6 CHRISTMAS PRESENT 2024 | Platabush Animation",
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂",
-      "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "psalmvandan Twins, Agent & Speed Break GTA 6 Gameplay With ZERO RULES & This Happened",
-      "psalmvandan Twins, Agent & Speed Play GTA 6 Gameplay & The FUNNIEST Moments Happened!"
+      "This Game is MORE REALISTIC Than GTA 6..",
+      "BEST SIDEMEN GTA MOMENTS THAT I HAVE NOT SEEN",
+      "GTA 6 Creepy Ghost Demon Road Attack Easter Egg Encounter"
     ],
     "top_videos": [
+      {
+        "id": "GHduC0iXfus",
+        "title": "UNBOXING GTA 6 CHRISTMAS PRESENT 2024 | Platabush Animation",
+        "uploader": "PlataBush",
+        "views": 27173009,
+        "likes": 0,
+        "duration": 923,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=GHduC0iXfus"
+      },
       {
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 2875612,
+        "views": 2880798,
         "likes": 0,
         "duration": 478,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
-        "id": "cKhTalR3Guw",
-        "title": "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂",
-        "uploader": "Jameson_Gaming",
-        "views": 22088,
+        "id": "7bhx_bMgtQk",
+        "title": "This Game is MORE REALISTIC Than GTA 6..",
+        "uploader": "Caylus  ",
+        "views": 2634770,
         "likes": 0,
-        "duration": 326,
+        "duration": 1027,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=cKhTalR3Guw"
+        "url": "https://www.youtube.com/watch?v=7bhx_bMgtQk"
+      },
+      {
+        "id": "_JA2xdP11OE",
+        "title": "BEST SIDEMEN GTA MOMENTS THAT I HAVE NOT SEEN",
+        "uploader": "Talia Mar+",
+        "views": 869281,
+        "likes": 0,
+        "duration": 568,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=_JA2xdP11OE"
+      },
+      {
+        "id": "KcNySFI1c60",
+        "title": "GTA 6 Creepy Ghost Demon Road Attack Easter Egg Encounter",
+        "uploader": "TheGamingRevolution",
+        "views": 79607,
+        "likes": 0,
+        "duration": 63,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=KcNySFI1c60"
       },
       {
         "id": "0XZyX_MwkQE",
         "title": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
         "uploader": "Jameson_Gaming",
-        "views": 678,
+        "views": 679,
         "likes": 0,
         "duration": 5379,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=0XZyX_MwkQE"
-      },
-      {
-        "id": "Qz20TTLFSyo",
-        "title": "psalmvandan Twins, Agent & Speed Break GTA 6 Gameplay With ZERO RULES & This Happened! 💀 Ep 4",
-        "uploader": "LabyrinthLaughs",
-        "views": 2,
-        "likes": 0,
-        "duration": 831,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=Qz20TTLFSyo"
-      },
-      {
-        "id": "3Oui8f4SrJw",
-        "title": "psalmvandan Twins, Agent & Speed Play GTA 6 Gameplay & The FUNNIEST Moments Happened! 😂 Ep 1",
-        "uploader": "LabyrinthLaughs",
-        "views": 1,
-        "likes": 0,
-        "duration": 875,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=3Oui8f4SrJw"
-      },
-      {
-        "id": "XySK2f_qhpM",
-        "title": "I Turned On Every GTA 6 Cheat",
-        "uploader": "Unknown",
-        "views": 0,
-        "likes": 0,
-        "duration": 899,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=XySK2f_qhpM"
       }
     ]
   },
   "evolution": {
-    "clip_duration_target_sec": 38,
-    "hook_style_preset": "viral_gold",
-    "caption_tone": "hinglish_story_curiosity",
+    "clip_duration_target_sec": 48,
+    "hook_style_preset": "neon_cyan",
+    "caption_tone": "duo_share_banter",
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "boost_Mythpat and MythPlays",
+    "last_mutation_reason": "yt_niche_pacing->48s, rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "winning_hooks": [
-        "Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call"
-      ],
-      "creator_boosts_delta": {
-        "Mythpat and MythPlays": 2,
-        "Caylus": -1
-      },
+      "clip_duration_target_sec": 48,
+      "hook_style_preset": "neon_cyan",
+      "caption_tone": "duo_share_banter",
       "learned_search_queries": [
+        "PlataBush GTA 6 gameplay reaction",
         "Jameson_Gaming GTA 6 gameplay reaction",
-        "LabyrinthLaughs GTA 6 gameplay reaction",
-        "Unknown GTA 6 gameplay reaction"
+        "Caylus   GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
@@ -356,17 +236,12 @@
         "#fortnite",
         "#typicalgamer",
         "#carryminati"
-      ],
-      "preferred_posting_hours_utc": [
-        21,
-        22,
-        20
       ]
     },
     "suggested_search_queries": [
+      "PlataBush GTA 6 gameplay reaction",
       "Jameson_Gaming GTA 6 gameplay reaction",
-      "LabyrinthLaughs GTA 6 gameplay reaction",
-      "Unknown GTA 6 gameplay reaction"
+      "Caylus   GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -375,8 +250,7 @@
     ]
   },
   "lessons": [
-    "Best Own Reel: 'Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call' (2 views, 0 likes, 0 shares, avg_watch=22.49s).",
-    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 30.25 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Jameson_Gaming, LabyrinthLaughs, Unknown, avg short length=48s."
+    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 31.05 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=PlataBush, Jameson_Gaming, Caylus  , avg short length=63s."
   ]
 }

@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 34,
-  "hook_style_preset": "viral_gold",
+  "clip_duration_target_sec": 48,
+  "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.22,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hinglish_story_curiosity",
+  "caption_tone": "duo_share_banter",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -131,9 +131,9 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
+    "PlataBush GTA 6 gameplay reaction",
     "Jameson_Gaming GTA 6 gameplay reaction",
-    "LabyrinthLaughs GTA 6 gameplay reaction",
-    "Unknown GTA 6 gameplay reaction"
+    "Caylus   GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -147,22 +147,8 @@
     22,
     20
   ],
-  "last_mutation_reason": "boost_Destin",
+  "last_mutation_reason": "yt_niche_pacing->48s, rotate_hook_preset_and_tone",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-10T03:12:50.229948+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-10T05:12:36.226745+00:00",
       "reason": "boost_Jameson_Gaming",
@@ -236,6 +222,24 @@
       "timestamp_utc": "2026-12-11T03:42:55.554040+00:00",
       "reason": "boost_Destin",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-11T05:13:06.880445+00:00",
+      "reason": "yt_niche_pacing->48s, rotate_hook_preset_and_tone",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 34,
+          "to": 48
+        },
+        "hook_style_preset": {
+          "from": "viral_gold",
+          "to": "neon_cyan"
+        },
+        "caption_tone": {
+          "from": "hinglish_story_curiosity",
+          "to": "duo_share_banter"
+        }
+      }
     }
   ]
 }

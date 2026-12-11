@@ -107,25 +107,6 @@
       }
     },
     {
-      "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=cyAPzaLcEsM",
-      "stream_timestamp_offset": "01:00:00",
-      "section_range": "*01:00:00-01:01:05",
-      "viral_hook": "WHAT'S NEW IN GTA 6?!",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just spent an hour exploring the new GTA 6 world and I'm still trying to wrap my head around the new mechanics! What do you think about the changes? Share your thoughts in the comments!",
-        "title": "GTA 6 Gameplay! #Shorts #GTA6",
-        "source_views": 3053679,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "10 IShowSpeed GTA VI Moments That Went Sideways",
       "creator": "Vice City Highlights",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -3440,25 +3421,6 @@
       }
     },
     {
-      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
-      "stream_timestamp_offset": "00:05:52",
-      "section_range": "*00:05:52-00:06:57",
-      "viral_hook": "IS NIKO BELLIC IN GTA 6?!",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Gamers went CRAZY when they first saw Niko Bellic in GTA 6! What do you think about this epic reveal? Share your thoughts in the comments below! #GTA6Reveal #GamingCommunity",
-        "title": "#GTA6 #Shorts",
-        "source_views": 1651626,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Gamers WON... GTA 6 Boycott & PlayStation Refunds‼️😭 - Asmongold, xQC on GTA 6 Gameplay PS5 & Xbox",
       "creator": "SKizzle",
       "event_category": "LIVE_STREAM_REACTION",
@@ -5024,15 +4986,17 @@
       "stream_timestamp_offset": "00:20:00",
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 REALLY THAT BAD?",
-      "priority": 75,
-      "status": "SCHEDULED",
+      "priority": 77,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Nogla & Terroriser React to the new GTA 6 controversy and the latest Twitch CEO drama. What do you guys think? Share your thoughts in the comments below! 'GTA 6 is trash' or 'it's just not for me'? Let's get the debate going! #GamingDrama #GTA6Controversy",
         "title": "GTA 6 Drama & Morals? #Shorts #GTA6",
         "source_views": 184935,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-11T05:13:06.889601+00:00",
+        "media_id": "18001586046020743"
       }
     },
     {
@@ -5732,25 +5696,6 @@
       }
     },
     {
-      "headline": "THE BOYS GTA 6 - LIVE",
-      "creator": "The Boys Gaming",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=yb1sV-lDWsU",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "GTA 6 REVEAL SHOCKER COMING?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "We just got the biggest GTA 6 news and I'm completely blown away! What do you think about the new map? Share your thoughts in the comments below! Let's discuss in the DMs if you have any theories about the storyline! #GamingCommunity #GTA6Reveal",
-        "title": "GTA 6 REVEAL REACTIONS #Shorts #GTA6",
-        "source_views": 875915,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "THE CRAZIEST GTA 6 FAILS",
       "creator": "Clooless Reacts",
       "event_category": "LIVE_STREAM_REACTION",
@@ -6190,27 +6135,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
-        "media_id": "18130455622807348"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 LEAKED?! 😱",
-      "priority": 88,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "OMG you guys I just saw the craziest IShowSpeed GTA 6 leak! I'm shook! Share your theories in the comments below! Is this for real?! #GTA6 #IShowSpeed #GamingLeaks",
-        "title": "ISHOWSPEED GTA 6 LEAKS! #Shorts #GTA6",
-        "source_views": 2880465,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-11T04:43:01.833726+00:00",
         "media_id": "18200942035349704"
       }
     },
