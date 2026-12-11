@@ -220,14 +220,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 REVEALS SHOCKING SECRET?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the 70 Hidden Details in GTA 6 reaction and I'm still reeling! What do you think about the new details? DM me your thoughts and let's get the debate started! #GamingCommunity #GTA6Reveal",
         "title": "GTA 6 REACTION #Shorts #GTA6",
         "source_views": 5648,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-11T04:12:44.300999+00:00",
+        "media_id": "18183909838384515"
       }
     },
     {
@@ -388,25 +390,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-09T10:42:21.508941+00:00",
         "media_id": "17963578509272799"
-      }
-    },
-    {
-      "headline": "BEST SIDEMEN GTA MOMENTS THAT I HAVE NOT SEEN",
-      "creator": "Talia Mar+",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=_JA2xdP11OE",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "GTA 6's BIGGEST UNSEEN SECRET?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I'm SHOOK after watching these insane moments from the Sidemen's GTA 6 gameplay! What do you think about these clips? Share your thoughts in the comments below!",
-        "title": "Sidenmen GTA6 UNSEEN MOMENTS #Shorts #GTA6",
-        "source_views": 869288,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -2133,25 +2116,6 @@
       }
     },
     {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 SECRET REVEALED TODAY?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the GTA 6 extended look and I'm SHOOK! What do you guys think? Share your theories in the comments below! #GamingCommunity #GTA6Reveal #TimTheTatman",
-        "title": "GTA 6 Extended Look Reaction! #Shorts #GTA6",
-        "source_views": 553907,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2736,25 +2700,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6'S TRAILER TOO SHOCKING?",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you think about the new gameplay mechanics? Share your thoughts in the comments below! I want to see your reactions! #GTA6Trailer #GamingReactions",
-        "title": "GTA 6 Gameplay Trailer REACT! #Shorts #GTA6",
-        "source_views": 4303124,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Ragdolls/Parkour/Physics Compilation ep.2",
       "creator": "Maoui Gaming",
       "event_category": "VEHICLE_PHYSICS",
@@ -3154,25 +3099,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-11T03:42:55.561199+00:00",
         "_consecutive_failures": 5
-      }
-    },
-    {
-      "headline": "GTA 6 | Important Unknown Characters! | REACTION & REVIEW",
-      "creator": "Joseph Witty",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=U6BxWQZHz4c",
-      "stream_timestamp_offset": "00:06:16",
-      "section_range": "*00:06:16-00:07:21",
-      "viral_hook": "GTA 6 Mystery Characters REVEALED?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the latest GTA 6 leak! I'm SHOOK by the unknown characters! Who do you think they are? Share your theories in the comments below! #GTA6Leaks #GamingCommunity",
-        "title": "GTA 6 Unknown Characters! | Reaction & Review #Shorts #GTA6",
-        "source_views": 1706,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -6159,7 +6085,7 @@
       "section_range": "*00:02:50-00:03:55",
       "viral_hook": "IS IShowSpeed's GTA 6 Moment CRAZY?",
       "priority": 75,
-      "status": "SKIPPED_DEDUP",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched IShowSpeed's latest GTA 6 gameplay and I'm SHAKING! He's getting so good! Who else is hyped for GTA 6? Share your thoughts in the comments below! #GTA6Gaming #IShowSpeed",
         "title": "IS IShowSpeed CRAZY?! 😂 #GTA6 #Shorts",
@@ -6168,27 +6094,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
-        "media_id": "18217590973362604"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 EPIC FAILS REVEALED",
-      "priority": 88,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "OMG, you won't believe what IShowSpeed did in GTA 6! Share your reactions in the comments below! Which fail was the most epic? #Gaming #GTA6Fails",
-        "title": "Top 10 IShowSpeed GTA 6 Fails! #Shorts #GTA6",
-        "source_views": 2880087,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-11T03:47:39.263610+00:00",
         "media_id": "18130455622807348"
       }
     },
