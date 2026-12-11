@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 48,
+  "clip_duration_target_sec": 42,
   "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
@@ -109,17 +109,18 @@
     "Maze Extra": -1,
     "ScereBro PSNU": -1,
     "Nogla & Terroriser React": 2,
-    "Testyment": -1
+    "Testyment": -1,
+    "All Things Josh": 2
   },
   "winning_hooks": [
+    "Just watched the 70 Hidden Details in GTA 6 reaction and I'm still ree",
     "OMG, did we just get a GTA 6 tease? Share your thoughts in the comment",
     "Streamer Karen CRASHES live and calls out GTA 6's questionable morals!",
     "Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call",
     "Just watched episode 5 of Mythpat's GTA 6 series and I'm SHOOK! What d",
     "Maine GTA 6 ka pehla gameplay dekha hai! Kya aapko laga? Share karo ap",
     "Just got my hands on the new GTA 6 beta and I'm SHOOK! Who else is hyp",
-    "Just when I thought I'd seen it all in GTA 6... What's your take on th",
-    "Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi"
+    "Just when I thought I'd seen it all in GTA 6... What's your take on th"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -147,13 +148,8 @@
     22,
     20
   ],
-  "last_mutation_reason": "yt_niche_pacing->48s, rotate_hook_preset_and_tone",
+  "last_mutation_reason": "low_watch_5.52s->tighter_pacing, boost_All Things Josh",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-10T05:12:36.226745+00:00",
-      "reason": "boost_Jameson_Gaming",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-10T07:12:57.838417+00:00",
       "reason": "boost_Champs Network",
@@ -238,6 +234,16 @@
         "caption_tone": {
           "from": "hinglish_story_curiosity",
           "to": "duo_share_banter"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T06:12:41.998306+00:00",
+      "reason": "low_watch_5.52s->tighter_pacing, boost_All Things Josh",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 48,
+          "to": 42
         }
       }
     }

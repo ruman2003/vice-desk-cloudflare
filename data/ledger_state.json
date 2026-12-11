@@ -685,25 +685,6 @@
       }
     },
     {
-      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
-      "stream_timestamp_offset": "00:05:53",
-      "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "IS 6 STARS TOO MUCH?",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just when I thought I was a pro... 6 stars in GTA 6 is a whole different beast! Who else can take on the challenge? DM me your best 6-star run and let's see if you can outdo me! #GTA6Challenge #GamingCommunity",
-        "title": "Can You Survive 6 Stars in GTA 6? #Shorts #GTA6",
-        "source_views": 1280965,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -2719,25 +2700,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6'S NEW TRAILER A DECEIT?",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I'm still trying to wrap my head around the new GTA 6 trailer! Share your thoughts in the comments below - are you as hyped as I am?! Let's discuss in the DMs!",
-        "title": "#GTA6 Gameplay Trailer LEAKED #Shorts",
-        "source_views": 4303138,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Ragdolls/Parkour/Physics Compilation ep.2",
       "creator": "Maoui Gaming",
       "event_category": "VEHICLE_PHYSICS",
@@ -3360,14 +3322,15 @@
       "section_range": "*00:05:19-00:06:24",
       "viral_hook": "WHAT IF CJ TEACHES MATH?",
       "priority": 94,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just when I thought CJ was done with the streets... he's got a new job as a math teacher! What do you think? Should CJ stick to his old ways or is he ready for a change? Share your thoughts in the comments!",
         "title": "GTA 6: CJ Becomes Teacher #Shorts #GTA6",
         "source_views": 5321689,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-11T06:12:42.004495+00:00"
       }
     },
     {
@@ -6218,25 +6181,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 LEAKED?! 😱",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched IShowSpeed's insane GTA 6 gameplay and I'm still trying to wrap my head around it! Share your thoughts in the comments below! Who else is hyped for GTA 6? #GTA6 #IShowSpeed #Gaming",
-        "title": "ISHOWSPEED GTA 6 Moments #Shorts #GTA6",
-        "source_views": 2881020,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -6299,14 +6243,16 @@
       "section_range": "*00:05:07-00:06:12",
       "viral_hook": "IS GTA 6 IN THIS PRESENT?",
       "priority": 94,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just opened my Christmas present and I think I found something BIG! What do you guys think I got? Share your theories in the comments below! #GamingCommunity #GTA6Theories",
         "title": "GTA 6 Christmas Present 2024 #Shorts #GTA6",
         "source_views": 27175994,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-11T06:12:42.194464+00:00",
+        "media_id": "18132781360850996"
       }
     },
     {
