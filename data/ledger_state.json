@@ -3795,25 +3795,6 @@
       }
     },
     {
-      "headline": "I Pushed GTA 6's Police System to Its LIMIT… How Good Is It REALLY??",
-      "creator": "L321",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MiWiwrvpEaY",
-      "stream_timestamp_offset": "00:05:28",
-      "section_range": "*00:05:28-00:06:33",
-      "viral_hook": "CAN GTA 6 POLICE KEEP UP?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just tried pushing the limits of GTA 6's police system and I'm SHOOK! What's your take on it? DM me your thoughts! #GTA6Police #GamingReactions",
-        "title": "GTA 6 Police System Test #Shorts #GTA6",
-        "source_views": 229954,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "I Raced Kai Cenat To $1,000,000 In GTA 6..",
       "creator": "Live Speedy",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -5722,14 +5703,16 @@
       "section_range": "LIVE:65",
       "viral_hook": "IS GTA 6 FINALLY REVEALED?",
       "priority": 88,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "MAXIMILIAN DOOD IS LIVE AT THE GAME AWARDS 2026! Share your predictions for GTA 6 in the comments below! Will it finally be revealed? Let's discuss! #GTA6 #TheGameAwards2026 #GamingCommunity",
         "title": "GTA 6 RUMORS & THE GAME AWARDS 2026",
         "source_views": 0,
         "is_live": true,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-11T02:42:19.599553+00:00",
+        "media_id": "18381335350300130"
       }
     },
     {
@@ -5773,25 +5756,6 @@
         "_processing_started_at": "2026-11-30T23:44:41.410329+00:00",
         "media_id": "17873093106658171",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "WHAT'S INSIDE THE MYSTERY SHIP?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on the new GTA 6 cruise ship and I'm SHOOK! Is it just a normal ship or is there something more to it? Let me know in the comments below! Share your theories with me on DM and I'll respond!",
-        "title": "GTA 6 Cruise Ship EXPLOSION! #Shorts #GTA6",
-        "source_views": 1259516,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -6108,25 +6072,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18217590973362604"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 EPIC FAILS EXPOSED?",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the funniest IShowSpeed GTA 6 moments and I'm DYING! Who else is with me? Share your favorite moments in the comments below!",
-        "title": "ISHOWSPEED's CRAZIEST GTA 6 Moments! #Shorts #GTA6",
-        "source_views": 2879279,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
