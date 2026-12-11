@@ -5,51 +5,51 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-11T08:12:30.375257+00:00",
+  "last_checkpoint_utc": "2026-12-11T08:42:27.058019+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 222,
-    "total_likes": 0,
+    "total_views": 152,
+    "total_likes": 2,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 100,
-    "likes": 0,
+    "views": 0,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18183909838384515",
-    "creator": "All Things Josh",
-    "topic": "Just watched the 70 Hidden Details in GTA 6 reaction and I'm still ree",
-    "timestamp": "2026-12-11T04:16:22+0000",
-    "views": 143,
-    "reach": 119,
-    "likes": 0,
+    "id": "18183823978452439",
+    "creator": "PlataBush Extra",
+    "topic": "Yo, just cracked open the infamous GTA 6 meme box—does it actually hid",
+    "timestamp": "2026-12-11T07:45:58+0000",
+    "views": 77,
+    "reach": 61,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 12.96,
-    "score": 26.59
+    "avg_watch_time_sec": 3.82,
+    "score": 13.58
   },
   "worst_reel_pattern": {
-    "id": "18134856280694052",
-    "creator": "PlataBush",
-    "topic": "Just watched the full movie of GTA San Andreas and I'm SHOOK! What do ",
-    "timestamp": "2026-12-11T05:46:19+0000",
-    "views": 1,
-    "reach": 1,
+    "id": "18096527021211002",
+    "creator": "Caylus",
+    "topic": "What's the biggest difference between GTA 6 and GTA 5? Share your thou",
+    "timestamp": "2026-12-11T08:18:30+0000",
+    "views": 0,
+    "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 0.32,
-    "score": 0.53
+    "avg_watch_time_sec": 0.0,
+    "score": 0.0
   },
   "last_niche_analysis_utc": "2026-12-11T05:13:01.200759+00:00",
   "niche_insights_summary": {
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 63,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-11T06:12:39.362990+00:00"
+  "last_insights_fetch_utc": "2026-12-11T08:42:24.608213+00:00"
 }

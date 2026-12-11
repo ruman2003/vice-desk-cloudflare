@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 42,
+  "clip_duration_target_sec": 36,
   "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
@@ -31,7 +31,7 @@
     "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
     "Shirrako": 2,
-    "Caylus": 6,
+    "Caylus": 5,
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
@@ -110,17 +110,18 @@
     "ScereBro PSNU": -1,
     "Nogla & Terroriser React": 2,
     "Testyment": -1,
-    "All Things Josh": 2
+    "All Things Josh": 2,
+    "PlataBush Extra": 2
   },
   "winning_hooks": [
+    "Yo, just cracked open the infamous GTA 6 meme box—does it actually hid",
     "Just watched the 70 Hidden Details in GTA 6 reaction and I'm still ree",
     "OMG, did we just get a GTA 6 tease? Share your thoughts in the comment",
     "Streamer Karen CRASHES live and calls out GTA 6's questionable morals!",
     "Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call",
     "Just watched episode 5 of Mythpat's GTA 6 series and I'm SHOOK! What d",
     "Maine GTA 6 ka pehla gameplay dekha hai! Kya aapko laga? Share karo ap",
-    "Just got my hands on the new GTA 6 beta and I'm SHOOK! Who else is hyp",
-    "Just when I thought I'd seen it all in GTA 6... What's your take on th"
+    "Just got my hands on the new GTA 6 beta and I'm SHOOK! Who else is hyp"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -148,13 +149,8 @@
     22,
     20
   ],
-  "last_mutation_reason": "low_watch_5.52s->tighter_pacing, boost_All Things Josh",
+  "last_mutation_reason": "low_watch_3.29s->tighter_pacing, boost_PlataBush Extra",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-10T07:12:57.838417+00:00",
-      "reason": "boost_Champs Network",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-10T09:42:51.837239+00:00",
       "reason": "boost_Caylus",
@@ -244,6 +240,16 @@
         "clip_duration_target_sec": {
           "from": 48,
           "to": 42
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T08:42:28.141104+00:00",
+      "reason": "low_watch_3.29s->tighter_pacing, boost_PlataBush Extra",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 42,
+          "to": 36
         }
       }
     }
