@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 44,
+  "clip_duration_target_sec": 38,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": 1,
+    "Mythpat and MythPlays": 0,
     "Zynxize": 8,
     "Live Speedy": -11,
     "SpeedUniverse": -2,
@@ -99,7 +99,7 @@
     "NotYourAverageFlight": 2,
     "Sanflix": 2,
     "NoahSensei": 2,
-    "Rubhen925": 4,
+    "Rubhen925": 6,
     "Maoui Gaming": 2,
     "DashieGames": -1,
     "xQc Clips": 2,
@@ -116,14 +116,14 @@
     "YourRAGE": 2
   },
   "winning_hooks": [
+    "Just witnessed the most EPIC rescue mission in GTA 6! Is Jason going r",
     "Just played Caylus' new game and I'm blown away! Is it more realistic",
     "Just watched the latest YouTube Reacts on GTA 6 and I'm SHOOK! What do",
     "Just got my hands on GTA 6 and I'm blown away! What do you think about",
     "Just when I thought I had it all figured out... I pull off the impossi",
     "What's the biggest difference between GTA 6 and GTA 5? Share your thou",
     "Yo, just cracked open the infamous GTA 6 meme box—does it actually hid",
-    "Just watched the 70 Hidden Details in GTA 6 reaction and I'm still ree",
-    "OMG, did we just get a GTA 6 tease? Share your thoughts in the comment"
+    "Just watched the 70 Hidden Details in GTA 6 reaction and I'm still ree"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -151,18 +151,8 @@
     22,
     20
   ],
-  "last_mutation_reason": "low_watch_7.27s->tighter_pacing, boost_Caylus",
+  "last_mutation_reason": "low_watch_6.1s->tighter_pacing, boost_Rubhen925",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-11T01:12:52.505231+00:00",
-      "reason": "low_watch_8.57s->tighter_pacing, boost_Nogla & Terroriser React",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 38,
-          "to": 34
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-11T03:42:55.554040+00:00",
       "reason": "boost_Destin",
@@ -265,6 +255,16 @@
         "clip_duration_target_sec": {
           "from": 50,
           "to": 44
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T21:47:33.292255+00:00",
+      "reason": "low_watch_6.1s->tighter_pacing, boost_Rubhen925",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 44,
+          "to": 38
         }
       }
     }

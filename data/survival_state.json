@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 497.74,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-11T20:42:25.111793+00:00",
+  "last_checkpoint_utc": "2026-12-11T21:47:32.411659+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 219,
-    "total_likes": 1,
+    "total_views": 89,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 203,
-    "likes": 1,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17888079249527864",
-    "creator": "Caylus",
-    "topic": "Just played Caylus' new game and I'm blown away! Is it more realistic ",
-    "timestamp": "2026-12-11T17:51:11+0000",
-    "views": 120,
-    "reach": 94,
+    "id": "18105172271421830",
+    "creator": "Rubhen925",
+    "topic": "Just witnessed the most EPIC rescue mission in GTA 6! Is Jason going r",
+    "timestamp": "2026-12-11T19:15:46+0000",
+    "views": 49,
+    "reach": 36,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 11.62,
-    "score": 23.43
+    "avg_watch_time_sec": 9.2,
+    "score": 16.25
   },
   "worst_reel_pattern": {
-    "id": "18146243356624158",
-    "creator": "Jameson_Gaming",
-    "topic": "Just witnessed the craziest hack in GTA 6 inside Roblox live! Is this ",
-    "timestamp": "2026-12-11T17:19:06+0000",
+    "id": "18137938306800344",
+    "creator": "Caylus",
+    "topic": "Just watched @Caylus survive 6 stars in GTA 6 and I'm SHOOK. Can he do",
+    "timestamp": "2026-12-11T20:21:00+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 63,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-11T19:42:59.630887+00:00"
+  "last_insights_fetch_utc": "2026-12-11T21:47:29.618075+00:00"
 }
