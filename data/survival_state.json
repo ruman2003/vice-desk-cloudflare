@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 497.89,
+  "credits": 498.78,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-11T03:12:28.257461+00:00",
+  "last_checkpoint_utc": "2026-12-11T03:42:54.527530+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 83,
+    "total_views": 122,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 39,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,32 +24,32 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18011846102811859",
-    "creator": "Nogla & Terroriser React",
-    "topic": "Streamer Karen CRASHES live and calls out GTA 6's questionable morals!",
-    "timestamp": "2026-12-10T23:16:47+0000",
-    "views": 48,
-    "reach": 39,
+    "id": "18134767492882798",
+    "creator": "Destin",
+    "topic": "OMG, did we just get a GTA 6 tease? Share your thoughts in the comment",
+    "timestamp": "2026-12-11T02:21:20+0000",
+    "views": 50,
+    "reach": 18,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 13.69,
-    "score": 22.94
+    "avg_watch_time_sec": 10.83,
+    "score": 18.75
   },
   "worst_reel_pattern": {
-    "id": "18166955290501039",
-    "creator": "Mythpat and MythPlays",
-    "topic": "Just watched the leaked GTA 6 trailer and I'm SHOOK! What do you guys ",
-    "timestamp": "2026-12-10T22:50:06+0000",
-    "views": 0,
+    "id": "18101139521682617",
+    "creator": "Testyment",
+    "topic": "Just witnessed the most insane stealth gameplay in GTA 6! What would y",
+    "timestamp": "2026-12-11T03:15:43+0000",
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "avg_watch_time_sec": 0.0,
-    "score": 0.0
+    "score": 0.05
   },
   "last_niche_analysis_utc": "2026-12-10T22:43:12.242658+00:00",
   "niche_insights_summary": {
@@ -79,5 +79,5 @@
       20
     ]
   },
-  "last_insights_fetch_utc": "2026-12-11T01:12:49.656247+00:00"
+  "last_insights_fetch_utc": "2026-12-11T03:42:52.901328+00:00"
 }

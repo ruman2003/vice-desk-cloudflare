@@ -12,7 +12,7 @@
     "CarryisLive": 5,
     "IShowSpeed": 4,
     "Mythpat": 10,
-    "Destin": 2,
+    "Destin": 4,
     "Kreek": -1,
     "RakaZone Gaming": -1,
     "TGG": 13,
@@ -108,17 +108,18 @@
     "Side+": 2,
     "Maze Extra": -1,
     "ScereBro PSNU": -1,
-    "Nogla & Terroriser React": 2
+    "Nogla & Terroriser React": 2,
+    "Testyment": -1
   },
   "winning_hooks": [
+    "OMG, did we just get a GTA 6 tease? Share your thoughts in the comment",
     "Streamer Karen CRASHES live and calls out GTA 6's questionable morals!",
     "Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call",
     "Just watched episode 5 of Mythpat's GTA 6 series and I'm SHOOK! What d",
     "Maine GTA 6 ka pehla gameplay dekha hai! Kya aapko laga? Share karo ap",
     "Just got my hands on the new GTA 6 beta and I'm SHOOK! Who else is hyp",
     "Just when I thought I'd seen it all in GTA 6... What's your take on th",
-    "Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi",
-    "Just watched Jason and Lucia rob the biggest bank in Liberty City... a"
+    "Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -146,13 +147,8 @@
     22,
     20
   ],
-  "last_mutation_reason": "low_watch_8.57s->tighter_pacing, boost_Nogla & Terroriser React",
+  "last_mutation_reason": "boost_Destin",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-10T02:42:40.016080+00:00",
-      "reason": "boost_Zynxize",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-10T03:12:50.229948+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -235,6 +231,11 @@
           "to": 34
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-11T03:42:55.554040+00:00",
+      "reason": "boost_Destin",
+      "changed": {}
     }
   ]
 }
