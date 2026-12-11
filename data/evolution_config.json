@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 36,
-  "hook_style_preset": "neon_green",
+  "clip_duration_target_sec": 50,
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.22,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hot_take_debate",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -136,8 +136,8 @@
   ],
   "learned_search_queries": [
     "Jameson_Gaming GTA 6 gameplay reaction",
-    "LabyrinthLaughs GTA 6 gameplay reaction",
-    "Unknown GTA 6 gameplay reaction"
+    "Caylus   GTA 6 gameplay reaction",
+    "Rubhen925 GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -151,13 +151,8 @@
     22,
     20
   ],
-  "last_mutation_reason": "boost_YourRAGE",
+  "last_mutation_reason": "yt_niche_pacing->50s, rotate_hook_preset_and_tone",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-10T20:12:57.098123+00:00",
-      "reason": "boost_Mythpat",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-10T22:43:19.234912+00:00",
       "reason": "boost_Mythpat and MythPlays",
@@ -249,6 +244,24 @@
       "timestamp_utc": "2026-12-11T17:42:43.470156+00:00",
       "reason": "boost_YourRAGE",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-11T18:12:31.470413+00:00",
+      "reason": "yt_niche_pacing->50s, rotate_hook_preset_and_tone",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 36,
+          "to": 50
+        },
+        "hook_style_preset": {
+          "from": "neon_green",
+          "to": "viral_gold"
+        },
+        "caption_tone": {
+          "from": "hot_take_debate",
+          "to": "hinglish_story_curiosity"
+        }
+      }
     }
   ]
 }

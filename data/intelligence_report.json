@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T11:44:13.671531+00:00",
+  "generated_at_utc": "2026-12-11T18:12:31.637596+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 500.0,
+    "credits": 498.86,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,10 +18,10 @@
     "available": false,
     "account": {
       "followers_count": 0,
-      "reach_day": 6184,
+      "reach_day": 6657,
       "profile_views_day": 9,
-      "accounts_engaged_day": 57,
-      "total_interactions_day": 51,
+      "accounts_engaged_day": 60,
+      "total_interactions_day": 54,
       "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
@@ -61,14 +61,14 @@
       "save": 3,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 31.22,
+    "avg_engagement_per_1k_followers": 31.36,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431608,
+        "likes": 431562,
         "comments": 1425,
-        "eng_per_1k": 129.71,
+        "eng_per_1k": 129.7,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -79,9 +79,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 62749,
-        "comments": 833,
-        "eng_per_1k": 62.53,
+        "likes": 63447,
+        "comments": 840,
+        "eng_per_1k": 63.22,
         "lead": "Fortnite we need to talk… #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -92,9 +92,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 36802,
+        "likes": 36941,
         "comments": 175,
-        "eng_per_1k": 35.77,
+        "eng_per_1k": 35.9,
         "lead": "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -105,8 +105,8 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398302,
-        "comments": 1140,
+        "likes": 398299,
+        "comments": 1143,
         "eng_per_1k": 19.09,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
@@ -118,7 +118,7 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 48826,
+        "likes": 48830,
         "comments": 315,
         "eng_per_1k": 14.81,
         "lead": "I got Secret GTA 6 Package #gta6",
@@ -134,36 +134,68 @@
     "own_channel": {
       "available": false
     },
-    "videos_analyzed": 9,
-    "recommended_short_duration_sec": 0,
+    "videos_analyzed": 10,
+    "recommended_short_duration_sec": 63,
     "top_niche_creators": [
       "Jameson_Gaming",
-      "LabyrinthLaughs",
-      "Unknown"
+      "Caylus  ",
+      "Rubhen925",
+      "TheGamingRevolution",
+      "Maze Extra"
     ],
     "top_niche_titles": [
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂",
-      "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "psalmvandan Twins, Agent & Speed Break GTA 6 Gameplay With ZERO RULES & This Happened",
-      "psalmvandan Twins, Agent & Speed Play GTA 6 Gameplay & The FUNNIEST Moments Happened!"
+      "This Game is MORE REALISTIC Than GTA 6..",
+      "GTA 6 Jason visits Mandy after finishing Story - Grand Theft Auto 6",
+      "GTA 6 Creepy Ghost Demon Road Attack Easter Egg Encounter",
+      "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂"
     ],
     "top_videos": [
       {
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 2887933,
+        "views": 2900573,
         "likes": 0,
         "duration": 478,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
+        "id": "7bhx_bMgtQk",
+        "title": "This Game is MORE REALISTIC Than GTA 6..",
+        "uploader": "Caylus  ",
+        "views": 2635561,
+        "likes": 0,
+        "duration": 1027,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=7bhx_bMgtQk"
+      },
+      {
+        "id": "TDjFSCO9Vng",
+        "title": "GTA 6 Jason visits Mandy after finishing Story - Grand Theft Auto 6",
+        "uploader": "Rubhen925",
+        "views": 391752,
+        "likes": 0,
+        "duration": 109,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=TDjFSCO9Vng"
+      },
+      {
+        "id": "KcNySFI1c60",
+        "title": "GTA 6 Creepy Ghost Demon Road Attack Easter Egg Encounter",
+        "uploader": "TheGamingRevolution",
+        "views": 79759,
+        "likes": 0,
+        "duration": 63,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=KcNySFI1c60"
+      },
+      {
         "id": "cKhTalR3Guw",
         "title": "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂",
         "uploader": "Jameson_Gaming",
-        "views": 22157,
+        "views": 22189,
         "likes": 0,
         "duration": 326,
         "like_ratio_pct": 0.0,
@@ -173,59 +205,30 @@
         "id": "0XZyX_MwkQE",
         "title": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
         "uploader": "Jameson_Gaming",
-        "views": 679,
+        "views": 681,
         "likes": 0,
         "duration": 5379,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=0XZyX_MwkQE"
-      },
-      {
-        "id": "Qz20TTLFSyo",
-        "title": "psalmvandan Twins, Agent & Speed Break GTA 6 Gameplay With ZERO RULES & This Happened! 💀 Ep 4",
-        "uploader": "LabyrinthLaughs",
-        "views": 2,
-        "likes": 0,
-        "duration": 831,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=Qz20TTLFSyo"
-      },
-      {
-        "id": "3Oui8f4SrJw",
-        "title": "psalmvandan Twins, Agent & Speed Play GTA 6 Gameplay & The FUNNIEST Moments Happened! 😂 Ep 1",
-        "uploader": "LabyrinthLaughs",
-        "views": 1,
-        "likes": 0,
-        "duration": 875,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=3Oui8f4SrJw"
-      },
-      {
-        "id": "GHduC0iXfus",
-        "title": "UNBOXING GTA 6 CHRISTMAS PRESENT 2024 | Platabush Animation",
-        "uploader": "Unknown",
-        "views": 0,
-        "likes": 0,
-        "duration": 923,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=GHduC0iXfus"
       }
     ]
   },
   "evolution": {
-    "clip_duration_target_sec": 36,
-    "hook_style_preset": "neon_green",
-    "caption_tone": "hot_take_debate",
+    "clip_duration_target_sec": 50,
+    "hook_style_preset": "viral_gold",
+    "caption_tone": "hinglish_story_curiosity",
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "rotate_hook_preset_and_tone",
+    "last_mutation_reason": "yt_niche_pacing->50s, rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "hook_style_preset": "neon_green",
-      "caption_tone": "hot_take_debate",
+      "clip_duration_target_sec": 50,
+      "hook_style_preset": "viral_gold",
+      "caption_tone": "hinglish_story_curiosity",
       "learned_search_queries": [
         "Jameson_Gaming GTA 6 gameplay reaction",
-        "LabyrinthLaughs GTA 6 gameplay reaction",
-        "Unknown GTA 6 gameplay reaction"
+        "Caylus   GTA 6 gameplay reaction",
+        "Rubhen925 GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
@@ -237,8 +240,8 @@
     },
     "suggested_search_queries": [
       "Jameson_Gaming GTA 6 gameplay reaction",
-      "LabyrinthLaughs GTA 6 gameplay reaction",
-      "Unknown GTA 6 gameplay reaction"
+      "Caylus   GTA 6 gameplay reaction",
+      "Rubhen925 GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -247,7 +250,7 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 31.22 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (9 GTA 6 videos): top creators=Jameson_Gaming, LabyrinthLaughs, Unknown, avg short length=48s."
+    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 31.36 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Jameson_Gaming, Caylus  , Rubhen925, avg short length=63s."
   ]
 }
