@@ -3068,14 +3068,16 @@
       "section_range": "*00:08:53-00:09:58",
       "viral_hook": "GTA 6 LEAKS: IS IT WORTH IT?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "What's the biggest difference between GTA 6 and GTA 5? Share your thoughts in the comments below! Let's get the debate started in the DMs! #GamingDebates #GTA6VsGTA5",
         "title": "GTA 6 vs GTA 5 #Shorts #GTA6",
         "source_views": 916591,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-11T08:12:30.381352+00:00",
+        "media_id": "18096527021211002"
       }
     },
     {
