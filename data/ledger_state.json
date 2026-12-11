@@ -722,27 +722,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T22:42:27.652911+00:00",
-        "media_id": "18104667797409773"
-      }
-    },
-    {
-      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
-      "stream_timestamp_offset": "00:05:53",
-      "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "GTA 6 SURVIVAL MODE EXPOSED?",
-      "priority": 88,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched @Caylus survive 6 stars in GTA 6 and I'm SHOOK. Can he do it again? Share your thoughts in the comments below and let's get the debate started! #GamingCommunity #GTA6Survival",
-        "title": "GTA6 6 Star Survival! #Shorts #GTA6",
-        "source_views": 1282070,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-11T20:16:51.377312+00:00",
         "media_id": "18137938306800344"
       }
     },
@@ -910,25 +889,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-09T20:12:40.182594+00:00",
         "media_id": "17982229662167237"
-      }
-    },
-    {
-      "headline": "Caylus Reacts to GTA 6 Trailer 2!",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=wh6YNj2Uoug",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "WHAT'S NEXT FOR LEO & CLAIRE?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new characters? Share your thoughts in the comments below! #GTA6Reactions #GamingCommunity",
-        "title": "GTA 6 TRAILER 2 REACTION! #Shorts #GTA6",
-        "source_views": 345604,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -2844,25 +2804,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 A GAMING DISASTER? ",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay mechanics? Share your thoughts in the comments below!",
-        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4305576,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Ragdolls/Parkour/Physics Compilation ep.2",
       "creator": "Maoui Gaming",
       "event_category": "VEHICLE_PHYSICS",
@@ -3738,14 +3679,17 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS THIS GTA 6'S BIGGEST SECRET?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "OMG, what's going on in this new GTA 6 gameplay? Think the devs are hiding something? Share your thoughts in the comments below! #GTA6 #GamingReactions #GTA6Theories",
         "title": "GTA 6 Gameplay 4K | Extended Look #Shorts #GTA6",
         "source_views": 576381,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-11T20:42:25.117613+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -6532,26 +6476,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 SHOCKING MOMENTS?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the funniest moments in GTA 6 with IShowSpeed! What's the funniest part for you? Share in the comments below! #GTA6 #IShowSpeed #GamingMoments",
-        "title": "Top 10 IShowSpeed GTA 6 Funny Moments #Shorts #GTA6",
-        "source_views": 2904881,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-11T20:16:51.200928+00:00"
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -6610,8 +6534,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-11T20:12:46.545383+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-11T21:09:54.025140+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -7258,25 +7182,6 @@
         "_processing_started_at": "2026-11-27T03:42:26.618479+00:00",
         "media_id": "18202761232345566",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "we need to talk about animals in GTA 6",
-      "creator": "Maya",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=Is0geNyXdRc",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 Animals: What's Going On?",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the latest GTA 6 leaks and I'm SHOOK by the animal rumors! Are they real or just a wild goose chase? Share your thoughts in the comments below or DM me with your theories! #GTA6Theories #GamingCommunity #AnimalGTA",
-        "title": "GTA 6 Animal Rumors #Shorts #GTA6",
-        "source_views": 2599005,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
