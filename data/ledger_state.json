@@ -6304,14 +6304,16 @@
       "section_range": "*00:04:10-00:05:15",
       "viral_hook": "IS GTA 6 REALLY COMING?",
       "priority": 88,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "I just got my hands on the infamous GTA 6 meme box! Is this the real deal? Share your thoughts in the comments below! Let's get the debate started! #GamingMemes #GTA6Meme",
         "title": "GTA 6 UNBOXING MEME 2026! #Shorts #GTA6",
         "source_views": 1767090,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-11T07:42:34.171724+00:00",
+        "media_id": "18183823978452439"
       }
     },
     {
