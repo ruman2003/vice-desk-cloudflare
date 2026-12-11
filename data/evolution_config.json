@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 38,
+  "clip_duration_target_sec": 34,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": 2,
+    "Mythpat and MythPlays": 1,
     "Zynxize": 8,
     "Live Speedy": -11,
     "SpeedUniverse": -2,
@@ -107,17 +107,18 @@
     "onyxsnake": 2,
     "Side+": 2,
     "Maze Extra": -1,
-    "ScereBro PSNU": -1
+    "ScereBro PSNU": -1,
+    "Nogla & Terroriser React": 2
   },
   "winning_hooks": [
+    "Streamer Karen CRASHES live and calls out GTA 6's questionable morals!",
     "Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call",
     "Just watched episode 5 of Mythpat's GTA 6 series and I'm SHOOK! What d",
     "Maine GTA 6 ka pehla gameplay dekha hai! Kya aapko laga? Share karo ap",
     "Just got my hands on the new GTA 6 beta and I'm SHOOK! Who else is hyp",
     "Just when I thought I'd seen it all in GTA 6... What's your take on th",
     "Just survived 6 stars in GTA 6 and I'm SHOOK. Can anyone else beat thi",
-    "Just watched Jason and Lucia rob the biggest bank in Liberty City... a",
-    "OMG, I just watched the funniest Nick Eh 30 GTA 6 moments and I'm DYIN"
+    "Just watched Jason and Lucia rob the biggest bank in Liberty City... a"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -145,13 +146,8 @@
     22,
     20
   ],
-  "last_mutation_reason": "boost_Mythpat and MythPlays",
+  "last_mutation_reason": "low_watch_8.57s->tighter_pacing, boost_Nogla & Terroriser React",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-10T00:12:34.139248+00:00",
-      "reason": "boost_CarryisLive",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-10T02:42:40.016080+00:00",
       "reason": "boost_Zynxize",
@@ -229,6 +225,16 @@
       "timestamp_utc": "2026-12-10T22:43:19.234912+00:00",
       "reason": "boost_Mythpat and MythPlays",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-11T01:12:52.505231+00:00",
+      "reason": "low_watch_8.57s->tighter_pacing, boost_Nogla & Terroriser React",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 38,
+          "to": 34
+        }
+      }
     }
   ]
 }
