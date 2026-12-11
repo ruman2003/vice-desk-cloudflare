@@ -2053,28 +2053,6 @@
       }
     },
     {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 A DISAPPOINTMENT?",
-      "priority": 75,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "TimTheTatman's unfiltered reaction to the new GTA 6 extended look. What do you think, guys? Share your thoughts in the comments below! #GamingCommunity #GTA6Reveal",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 553904,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-10T23:43:28.172987+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2356,14 +2334,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 DOWNLOAD IS LIVE NOW!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just downloaded GTA 6 and I'm SHAKING! Is this the best GTA game yet? Share your thoughts in the comments below! Let's get this conversation started! #GamingCommunity #GTA6Release",
         "title": "GTA 6 Download LIVE! #Shorts #GTA6",
         "source_views": 24,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-11T00:12:40.537616+00:00",
+        "media_id": "18058641176608656"
       }
     },
     {
@@ -4705,27 +4685,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-09T23:42:29.893206+00:00",
-        "media_id": "17912655627330141"
-      }
-    },
-    {
-      "headline": "Maze Reacts To GTA 6 Extended Look",
-      "creator": "Maze Extra",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=lvbnqVLhE5M",
-      "stream_timestamp_offset": "00:08:32",
-      "section_range": "*00:08:32-00:09:37",
-      "viral_hook": "GTA 6 SECRET REVEAL TIME",
-      "priority": 75,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "GTA 6 Extended Look and I'm SHOOK! What's your take on the new features? DM me your thoughts and let's get the debate going! #GamingCommunity #GTA6Reveal",
-        "title": "GTA6 Extended Look REACTION #Shorts #GTA6",
-        "source_views": 75,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-10T23:49:46.919377+00:00",
         "media_id": "18156444073554024"
       }
     },
@@ -5990,26 +5949,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18217590973362604"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED'S CRAZIEST GTA6 MOMENT?!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just when you think IShowSpeed can't get any crazier... He takes it to a whole new level in GTA6! Who else thinks this is the funniest moment? Share your thoughts in the comments below!",
-        "title": "GTA6 Funniest Moments! #Shorts #GTA6",
-        "source_views": 2877019,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-10T23:43:27.527413+00:00"
       }
     },
     {
