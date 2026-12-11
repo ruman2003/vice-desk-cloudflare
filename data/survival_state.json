@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 498.86,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-11T19:12:26.878096+00:00",
+  "last_checkpoint_utc": "2026-12-11T19:43:02.985206+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 16,
-    "total_likes": 0,
+    "total_views": 219,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
-    "likes": 0,
+    "views": 203,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17953113705351768",
-    "creator": "YourRAGE",
-    "topic": "Just watched the latest YouTube Reacts on GTA 6 and I'm SHOOK! What do",
-    "timestamp": "2026-12-11T16:16:25+0000",
-    "views": 16,
-    "reach": 14,
+    "id": "17888079249527864",
+    "creator": "Caylus",
+    "topic": "Just played Caylus' new game and I'm blown away! Is it more realistic ",
+    "timestamp": "2026-12-11T17:51:11+0000",
+    "views": 120,
+    "reach": 94,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 7.39,
-    "score": 11.88
+    "avg_watch_time_sec": 11.62,
+    "score": 23.43
   },
   "worst_reel_pattern": {
-    "id": "17975026904961588",
-    "creator": "Dan Allen Gaming",
-    "topic": "Just watched The Weeknd and Michael McDonald's epic performance at The",
-    "timestamp": "2026-12-11T15:16:17+0000",
+    "id": "18146243356624158",
+    "creator": "Jameson_Gaming",
+    "topic": "Just witnessed the craziest hack in GTA 6 inside Roblox live! Is this ",
+    "timestamp": "2026-12-11T17:19:06+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 63,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-11T17:42:37.220922+00:00"
+  "last_insights_fetch_utc": "2026-12-11T19:42:59.630887+00:00"
 }

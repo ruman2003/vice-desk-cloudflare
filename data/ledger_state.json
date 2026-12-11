@@ -3045,15 +3045,17 @@
       "stream_timestamp_offset": "00:04:02",
       "section_range": "*00:04:02-00:05:07",
       "viral_hook": "YAGO'S SECRET LOVE REVEALED NOW?",
-      "priority": 79,
-      "status": "SCHEDULED",
+      "priority": 83,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just when I thought I knew Yago's story... He confesses his love for Jason before meeting his demise! What do you guys think? Was it a bold move or a desperate attempt to get some closure? Share your thoughts in the comments below!",
         "title": "GTA 6 Yago's Shocking Confession #Shorts #GTA6",
         "source_views": 304155,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-11T19:43:03.882175+00:00",
+        "media_id": "17983512144140562"
       }
     },
     {

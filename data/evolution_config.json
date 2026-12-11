@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 50,
+  "clip_duration_target_sec": 44,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
@@ -31,11 +31,11 @@
     "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
     "Shirrako": 2,
-    "Caylus": 9,
+    "Caylus": 11,
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
-    "Jameson_Gaming": 2,
+    "Jameson_Gaming": 1,
     "N3ON": -1,
     "Hazardous": 6,
     "Asmongold TV": 1,
@@ -116,14 +116,14 @@
     "YourRAGE": 2
   },
   "winning_hooks": [
+    "Just played Caylus' new game and I'm blown away! Is it more realistic",
     "Just watched the latest YouTube Reacts on GTA 6 and I'm SHOOK! What do",
     "Just got my hands on GTA 6 and I'm blown away! What do you think about",
     "Just when I thought I had it all figured out... I pull off the impossi",
     "What's the biggest difference between GTA 6 and GTA 5? Share your thou",
     "Yo, just cracked open the infamous GTA 6 meme box—does it actually hid",
     "Just watched the 70 Hidden Details in GTA 6 reaction and I'm still ree",
-    "OMG, did we just get a GTA 6 tease? Share your thoughts in the comment",
-    "Streamer Karen CRASHES live and calls out GTA 6's questionable morals!"
+    "OMG, did we just get a GTA 6 tease? Share your thoughts in the comment"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -151,13 +151,8 @@
     22,
     20
   ],
-  "last_mutation_reason": "yt_niche_pacing->50s, rotate_hook_preset_and_tone",
+  "last_mutation_reason": "low_watch_7.27s->tighter_pacing, boost_Caylus",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-10T22:43:19.234912+00:00",
-      "reason": "boost_Mythpat and MythPlays",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-11T01:12:52.505231+00:00",
       "reason": "low_watch_8.57s->tighter_pacing, boost_Nogla & Terroriser React",
@@ -260,6 +255,16 @@
         "caption_tone": {
           "from": "hot_take_debate",
           "to": "hinglish_story_curiosity"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T19:43:03.865567+00:00",
+      "reason": "low_watch_7.27s->tighter_pacing, boost_Caylus",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 50,
+          "to": 44
         }
       }
     }
