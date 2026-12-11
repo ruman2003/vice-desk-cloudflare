@@ -31,7 +31,7 @@
     "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
     "Shirrako": 2,
-    "Caylus": 7,
+    "Caylus": 9,
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
@@ -111,17 +111,18 @@
     "Nogla & Terroriser React": 2,
     "Testyment": -1,
     "All Things Josh": 2,
-    "PlataBush Extra": 2
+    "PlataBush Extra": 2,
+    "Unknown Parinda": -1
   },
   "winning_hooks": [
+    "Just when I thought I had it all figured out... I pull off the impossi",
     "What's the biggest difference between GTA 6 and GTA 5? Share your thou",
     "Yo, just cracked open the infamous GTA 6 meme box—does it actually hid",
     "Just watched the 70 Hidden Details in GTA 6 reaction and I'm still ree",
     "OMG, did we just get a GTA 6 tease? Share your thoughts in the comment",
     "Streamer Karen CRASHES live and calls out GTA 6's questionable morals!",
     "Just watched the GTA 6 trailer and I'm SHOOK! Is Rockstar copying Call",
-    "Just watched episode 5 of Mythpat's GTA 6 series and I'm SHOOK! What d",
-    "Maine GTA 6 ka pehla gameplay dekha hai! Kya aapko laga? Share karo ap"
+    "Just watched episode 5 of Mythpat's GTA 6 series and I'm SHOOK! What d"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -149,13 +150,8 @@
     22,
     20
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Caylus",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-10T14:42:44.124847+00:00",
-      "reason": "boost_Caylus",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-10T16:12:38.694494+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -261,6 +257,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-11T13:12:31.574502+00:00",
+      "reason": "boost_Caylus",
+      "changed": {}
     }
   ]
 }
