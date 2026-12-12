@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 38,
+  "clip_duration_target_sec": 34,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -1,
+    "Mythpat and MythPlays": -2,
     "Zynxize": 8,
     "Live Speedy": -11,
     "SpeedUniverse": -2,
@@ -99,7 +99,7 @@
     "NotYourAverageFlight": 2,
     "Sanflix": 2,
     "NoahSensei": 2,
-    "Rubhen925": 8,
+    "Rubhen925": 10,
     "Maoui Gaming": 2,
     "DashieGames": -1,
     "xQc Clips": 2,
@@ -116,14 +116,14 @@
     "YourRAGE": 2
   },
   "winning_hooks": [
+    "Bhai, story khatam hone ke baad Jason aur Lucia ghar wapas aate hi kya",
     "Jason's world is turned upside down when Lucia reveals she's pregnant",
     "Just witnessed the most EPIC rescue mission in GTA 6! Is Jason going r",
     "Just played Caylus' new game and I'm blown away! Is it more realistic",
     "Just watched the latest YouTube Reacts on GTA 6 and I'm SHOOK! What do",
     "Just got my hands on GTA 6 and I'm blown away! What do you think about",
     "Just when I thought I had it all figured out... I pull off the impossi",
-    "What's the biggest difference between GTA 6 and GTA 5? Share your thou",
-    "Yo, just cracked open the infamous GTA 6 meme box—does it actually hid"
+    "What's the biggest difference between GTA 6 and GTA 5? Share your thou"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -151,26 +151,8 @@
     23,
     21
   ],
-  "last_mutation_reason": "boost_Rubhen925",
+  "last_mutation_reason": "low_watch_8.08s->tighter_pacing, boost_Rubhen925",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-11T05:13:06.880445+00:00",
-      "reason": "yt_niche_pacing->48s, rotate_hook_preset_and_tone",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 34,
-          "to": 48
-        },
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-11T06:12:41.998306+00:00",
       "reason": "low_watch_5.52s->tighter_pacing, boost_All Things Josh",
@@ -267,6 +249,16 @@
       "timestamp_utc": "2026-12-12T00:12:41.615834+00:00",
       "reason": "boost_Rubhen925",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-12T02:12:44.580698+00:00",
+      "reason": "low_watch_8.08s->tighter_pacing, boost_Rubhen925",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 38,
+          "to": 34
+        }
+      }
     }
   ]
 }
