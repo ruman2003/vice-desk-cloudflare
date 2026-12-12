@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -2,
+    "Mythpat and MythPlays": -3,
     "Zynxize": 8,
     "Live Speedy": -11,
     "SpeedUniverse": -2,
@@ -113,17 +113,18 @@
     "All Things Josh": 2,
     "PlataBush Extra": 2,
     "Unknown Parinda": 1,
-    "YourRAGE": 2
+    "YourRAGE": 2,
+    "Shub": 2
   },
   "winning_hooks": [
+    "Just watched the most epic GTA 6 Awards 2026 and I'm SHOOK! Who do you",
     "Bhai, ye naya game dekh ke mind blown ho gaya! Graphics, vibe—sab GTA6",
     "Bhai, story khatam hone ke baad Jason aur Lucia ghar wapas aate hi kya",
     "Jason's world is turned upside down when Lucia reveals she's pregnant",
     "Just witnessed the most EPIC rescue mission in GTA 6! Is Jason going r",
     "Just played Caylus' new game and I'm blown away! Is it more realistic",
     "Just watched the latest YouTube Reacts on GTA 6 and I'm SHOOK! What do",
-    "Just got my hands on GTA 6 and I'm blown away! What do you think about",
-    "Just when I thought I had it all figured out... I pull off the impossi"
+    "Just got my hands on GTA 6 and I'm blown away! What do you think about"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -151,13 +152,8 @@
     23,
     21
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Shub",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-11T10:43:07.641074+00:00",
-      "reason": "boost_Caylus",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-11T11:44:13.669735+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -258,6 +254,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-12T06:42:36.227979+00:00",
+      "reason": "boost_Shub",
+      "changed": {}
     }
   ]
 }

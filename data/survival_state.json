@@ -1,55 +1,55 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.96,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-12T06:12:40.564804+00:00",
+  "last_checkpoint_utc": "2026-12-12T06:42:35.273973+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 277,
-    "total_likes": 2,
+    "total_views": 124,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
-    "total_saves": 2
+    "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 208,
-    "likes": 1,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
-    "saves": 2
+    "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18009622137033817",
-    "creator": "Caylus",
-    "topic": "Bhai, ye naya game dekh ke mind blown ho gaya! Graphics, vibe—sab GTA6",
-    "timestamp": "2026-12-12T02:16:34+0000",
-    "views": 138,
-    "reach": 111,
+    "id": "18021786041969195",
+    "creator": "Shub",
+    "topic": "Just watched the most epic GTA 6 Awards 2026 and I'm SHOOK! Who do you",
+    "timestamp": "2026-12-12T05:16:25+0000",
+    "views": 115,
+    "reach": 84,
     "likes": 1,
     "comments": 0,
     "shares": 0,
-    "saves": 2,
-    "avg_watch_time_sec": 12.43,
-    "score": 39.55
+    "saves": 0,
+    "avg_watch_time_sec": 8.52,
+    "score": 20.53
   },
   "worst_reel_pattern": {
-    "id": "18114186890296041",
-    "creator": "Live Speedy",
-    "topic": "Just watched the GTA 6 trailer and I'm SHOOK! What do you guys think? ",
-    "timestamp": "2026-12-12T02:48:30+0000",
-    "views": 0,
+    "id": "18109536875148855",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the gameplay trailer and I'm SHOOK! What do you guys thin",
+    "timestamp": "2026-12-12T05:47:48+0000",
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "avg_watch_time_sec": 0.0,
-    "score": 0.0
+    "score": 0.05
   },
   "last_niche_analysis_utc": "2026-12-12T06:12:37.318337+00:00",
   "niche_insights_summary": {
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-12T04:12:42.825668+00:00"
+  "last_insights_fetch_utc": "2026-12-12T06:42:30.191213+00:00"
 }
