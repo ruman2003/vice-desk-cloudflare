@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T06:12:41.221135+00:00",
+  "generated_at_utc": "2026-12-12T12:43:00.436097+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,28 +9,145 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 500.0,
+    "credits": 499.84,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": false,
+    "available": true,
     "account": {
-      "followers_count": 0,
-      "reach_day": 7314,
-      "profile_views_day": 10,
-      "accounts_engaged_day": 72,
-      "total_interactions_day": 80,
-      "peak_active_hours_utc": []
+      "followers_count": 9,
+      "reach_day": 3696,
+      "profile_views_day": 4,
+      "accounts_engaged_day": 34,
+      "total_interactions_day": 37,
+      "peak_active_hours_utc": [
+        9,
+        10,
+        12,
+        11
+      ]
     },
     "avg_share_rate_pct": 0.0,
     "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {},
-    "top_reel": null,
-    "worst_reel": null,
-    "reel_breakdowns": []
+    "creator_scores": {
+      "Mythpat and MythPlays": 0.0,
+      "Lobby Reactions": 0.0,
+      "gameranx": 25.76,
+      "Typical Gamer": 31.63
+    },
+    "top_reel": {
+      "id": "17926762053462069",
+      "creator": "Typical Gamer",
+      "topic": "Just got on the cruise ship in GTA 6 and I'm already finding some craz",
+      "timestamp": "2026-12-12T09:49:27+0000",
+      "views": 151,
+      "reach": 124,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 16.05,
+      "score": 31.63
+    },
+    "worst_reel": {
+      "id": "18103469933662096",
+      "creator": "Mythpat and MythPlays",
+      "topic": "Yo, MythPat and I just binged the GTA 6 trailer and my brain's still g",
+      "timestamp": "2026-12-12T10:47:50+0000",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 0.0,
+      "score": 0.0
+    },
+    "reel_breakdowns": [
+      {
+        "id": "17926762053462069",
+        "creator": "Typical Gamer",
+        "topic": "Just got on the cruise ship in GTA 6 and I'm already finding some craz",
+        "views": 151,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 16.05,
+        "score": 31.63,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 16.78
+      },
+      {
+        "id": "18157674202533787",
+        "creator": "gameranx",
+        "topic": "Just watched the latest GTA 6 stream and I'm SHOOK! What do you guys t",
+        "views": 133,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 12.74,
+        "score": 25.76,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 14.78
+      },
+      {
+        "id": "17951503221360659",
+        "creator": "Mythpat and MythPlays",
+        "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "18161009770520884",
+        "creator": "Lobby Reactions",
+        "topic": "Gamers went WILD when they saw Niko Bellic in GTA 6! Share your though",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "18103469933662096",
+        "creator": "Mythpat and MythPlays",
+        "topic": "Yo, MythPat and I just binged the GTA 6 trailer and my brain's still g",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      }
+    ]
   },
   "niche_instagram": {
     "available": true,
@@ -61,13 +178,13 @@
       "save": 3,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 31.54,
+    "avg_engagement_per_1k_followers": 31.62,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431529,
-        "comments": 1425,
+        "likes": 431514,
+        "comments": 1426,
         "eng_per_1k": 129.71,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
@@ -79,9 +196,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 64370,
-        "comments": 849,
-        "eng_per_1k": 64.11,
+        "likes": 64697,
+        "comments": 857,
+        "eng_per_1k": 64.45,
         "lead": "Fortnite we need to talk… #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -92,9 +209,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 37217,
-        "comments": 175,
-        "eng_per_1k": 36.17,
+        "likes": 37363,
+        "comments": 176,
+        "eng_per_1k": 36.31,
         "lead": "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -105,8 +222,8 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398280,
-        "comments": 1143,
+        "likes": 398273,
+        "comments": 1144,
         "eng_per_1k": 19.1,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
@@ -118,9 +235,9 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 48837,
+        "likes": 48847,
         "comments": 315,
-        "eng_per_1k": 14.81,
+        "eng_per_1k": 14.82,
         "lead": "I got Secret GTA 6 Package #gta6",
         "hashtags": [
           "#gta6"
@@ -144,8 +261,8 @@
     "top_niche_titles": [
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
       "The Beginning of GTA 6.. (Ep. 1)",
-      "I followed an NPC in GTA 6 for 24 Hours..",
       "Can You SURVIVE 6 Stars in GTA 6..",
+      "I Became a HITMAN in GTA 6..",
       "GTA 6 - FULL GAME (Chapter 1)"
     ],
     "top_videos": [
@@ -153,7 +270,7 @@
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 2915073,
+        "views": 2924519,
         "likes": 0,
         "duration": 478,
         "like_ratio_pct": 0.0,
@@ -163,37 +280,37 @@
         "id": "eEERhKQZWmY",
         "title": "The Beginning of GTA 6.. (Ep. 1)",
         "uploader": "Caylus  ",
-        "views": 2330930,
+        "views": 2331494,
         "likes": 0,
         "duration": 13661,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=eEERhKQZWmY"
       },
       {
-        "id": "vpv4xpjEsrI",
-        "title": "I followed an NPC in GTA 6 for 24 Hours..",
-        "uploader": "Caylus  ",
-        "views": 1861211,
-        "likes": 0,
-        "duration": 1110,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=vpv4xpjEsrI"
-      },
-      {
         "id": "mVogLxIVGfw",
         "title": "Can You SURVIVE 6 Stars in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1282729,
+        "views": 1283430,
         "likes": 0,
         "duration": 1060,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=mVogLxIVGfw"
       },
       {
+        "id": "L_qau8jqVdU",
+        "title": "I Became a HITMAN in GTA 6..",
+        "uploader": "Caylus  ",
+        "views": 733591,
+        "likes": 0,
+        "duration": 1307,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=L_qau8jqVdU"
+      },
+      {
         "id": "xLim3yPW5XM",
         "title": "GTA 6 - FULL GAME (Chapter 1)",
         "uploader": "Caylus  ",
-        "views": 467542,
+        "views": 467989,
         "likes": 0,
         "duration": 27913,
         "like_ratio_pct": 0.0,
@@ -203,7 +320,7 @@
         "id": "5c5BeCTyxs4",
         "title": "This New GTA 6 TRAILER is INCREDIBLE..",
         "uploader": "Caylus  ",
-        "views": 171988,
+        "views": 171995,
         "likes": 0,
         "duration": 1755,
         "like_ratio_pct": 0.0,
@@ -218,10 +335,15 @@
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "rotate_hook_preset_and_tone",
+    "last_mutation_reason": "boost_Typical Gamer",
     "applied_mutations": {
-      "hook_style_preset": "neon_cyan",
-      "caption_tone": "duo_share_banter",
+      "winning_hooks": [
+        "Just got on the cruise ship in GTA 6 and I'm already finding some craz"
+      ],
+      "creator_boosts_delta": {
+        "Typical Gamer": 2,
+        "Mythpat and MythPlays": -1
+      },
       "learned_search_queries": [
         "Caylus   GTA 6 gameplay reaction",
         "Jameson_Gaming GTA 6 gameplay reaction",
@@ -233,6 +355,12 @@
         "#fortnite",
         "#typicalgamer",
         "#carryminati"
+      ],
+      "preferred_posting_hours_utc": [
+        9,
+        10,
+        12,
+        11
       ]
     },
     "suggested_search_queries": [
@@ -247,7 +375,8 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 31.54 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "Best Own Reel: 'Just got on the cruise ship in GTA 6 and I'm already finding some craz' (151 views, 0 likes, 0 shares, avg_watch=16.05s).",
+    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 31.62 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
     "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , Jameson_Gaming, LabyrinthLaughs, avg short length=48s."
   ]
 }

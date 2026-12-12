@@ -18,13 +18,13 @@
     "TGG": 13,
     "Dattrax Plays": 2,
     "Ducky Reloaded": -1,
-    "Typical Gamer": 5,
+    "Typical Gamer": 7,
     "T5G": 0,
     "LazarBeam": 4,
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -3,
+    "Mythpat and MythPlays": -4,
     "Zynxize": 8,
     "Live Speedy": -12,
     "SpeedUniverse": -2,
@@ -149,17 +149,13 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    22,
-    23,
-    21
+    9,
+    10,
+    12,
+    11
   ],
   "last_mutation_reason": "boost_Typical Gamer",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-11T15:12:38.334221+00:00",
-      "reason": "boost_Unknown Parinda",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-11T17:42:43.470156+00:00",
       "reason": "boost_YourRAGE",
@@ -249,6 +245,11 @@
     },
     {
       "timestamp_utc": "2026-12-12T10:42:44.859198+00:00",
+      "reason": "boost_Typical Gamer",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-12T12:43:00.435238+00:00",
       "reason": "boost_Typical Gamer",
       "changed": {}
     }

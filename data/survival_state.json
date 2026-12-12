@@ -1,23 +1,23 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 499.84,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-12T12:12:30.313470+00:00",
+  "last_checkpoint_utc": "2026-12-12T12:42:59.352484+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 266,
-    "total_likes": 1,
+    "total_views": 284,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 26,
-    "likes": 1,
+    "views": 18,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
@@ -28,20 +28,20 @@
     "creator": "Typical Gamer",
     "topic": "Just got on the cruise ship in GTA 6 and I'm already finding some craz",
     "timestamp": "2026-12-12T09:49:27+0000",
-    "views": 143,
-    "reach": 104,
+    "views": 151,
+    "reach": 124,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 15.94,
-    "score": 31.06
+    "avg_watch_time_sec": 16.05,
+    "score": 31.63
   },
   "worst_reel_pattern": {
-    "id": "18085754120370123",
-    "creator": "Live Speedy",
-    "topic": "iShowSpeed's reaction to the official GTA 6 launch trailer is EVERYTHI",
-    "timestamp": "2026-12-12T09:17:41+0000",
+    "id": "18103469933662096",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Yo, MythPat and I just binged the GTA 6 trailer and my brain's still g",
+    "timestamp": "2026-12-12T10:47:50+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-12T06:12:37.318337+00:00",
+  "last_niche_analysis_utc": "2026-12-12T12:42:53.150488+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -72,7 +72,12 @@
       "LabyrinthLaughs"
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": []
+    "own_peak_hours_utc": [
+      9,
+      10,
+      12,
+      11
+    ]
   },
-  "last_insights_fetch_utc": "2026-12-12T10:42:41.000794+00:00"
+  "last_insights_fetch_utc": "2026-12-12T12:42:53.150488+00:00"
 }
