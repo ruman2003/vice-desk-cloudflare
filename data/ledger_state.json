@@ -2541,15 +2541,17 @@
       "stream_timestamp_offset": "00:01:41",
       "section_range": "*00:01:41-00:02:46",
       "viral_hook": "WHAT HAPPENS NEXT IN LIBERTY CITY?",
-      "priority": 83,
-      "status": "SCHEDULED",
+      "priority": 91,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just when you thought it was over... Jason & Lucia return home after finishing the story in GTA 6! What did they do to earn their freedom? Share your theories in the comments below! #GTA6Story #GamingReactions",
         "title": "GTA 6: Jason & Lucia Return Home #Shorts #GTA6",
         "source_views": 21483,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-12T00:42:26.821781+00:00",
+        "media_id": "18002203350019161"
       }
     },
     {
