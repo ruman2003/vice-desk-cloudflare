@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-12T10:12:42.489364+00:00",
+  "last_checkpoint_utc": "2026-12-12T10:42:43.948858+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 240,
-    "total_likes": 0,
+    "total_views": 266,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 116,
-    "likes": 0,
+    "views": 26,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18112969115210945",
-    "creator": "Mythpat and MythPlays",
-    "topic": "Just watched the most epic GTA 6 leak! What do you guys think about th",
-    "timestamp": "2026-12-12T07:27:26+0000",
-    "views": 123,
-    "reach": 59,
+    "id": "17926762053462069",
+    "creator": "Typical Gamer",
+    "topic": "Just got on the cruise ship in GTA 6 and I'm already finding some craz",
+    "timestamp": "2026-12-12T09:49:27+0000",
+    "views": 143,
+    "reach": 104,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 10.89,
-    "score": 22.48
+    "avg_watch_time_sec": 15.94,
+    "score": 31.06
   },
   "worst_reel_pattern": {
-    "id": "18138738205775486",
+    "id": "18085754120370123",
     "creator": "Live Speedy",
-    "topic": "Just watched the new GTA 6 launch trailer and I'm SHOOK! What do you g",
-    "timestamp": "2026-12-12T08:17:39+0000",
+    "topic": "iShowSpeed's reaction to the official GTA 6 launch trailer is EVERYTHI",
+    "timestamp": "2026-12-12T09:17:41+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-12T08:42:36.194864+00:00"
+  "last_insights_fetch_utc": "2026-12-12T10:42:41.000794+00:00"
 }
