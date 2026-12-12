@@ -4122,14 +4122,16 @@
       "section_range": "*00:04:00-00:05:05",
       "viral_hook": "WHAT'S AT THE TOP OF GTA 6?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just reached the summit in GTA 6 and I'm SHOOK! Who else thinks the view is breathtaking? DM me your thoughts on the new map! #GTA6 #GamingReactions #GrandTheftAuto",
         "title": "I Climbed to the Highest Point in GTA 6 #Shorts #GTA6",
         "source_views": 330628,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-12T20:42:56.741152+00:00",
+        "media_id": "18162343489516640"
       }
     },
     {
