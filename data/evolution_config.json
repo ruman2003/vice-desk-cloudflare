@@ -20,7 +20,7 @@
     "Ducky Reloaded": -1,
     "Typical Gamer": 7,
     "T5G": 0,
-    "LazarBeam": 4,
+    "LazarBeam": 6,
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
@@ -115,17 +115,18 @@
     "Unknown Parinda": 1,
     "YourRAGE": 2,
     "Shub": 2,
-    "gameranx": -1
+    "gameranx": -1,
+    "Maya": -1
   },
   "winning_hooks": [
+    "Just watched the new GTA 6 gameplay and I'm SHOOK! What do you guys th",
     "Just got on the cruise ship in GTA 6 and I'm already finding some craz",
     "Just watched the most epic GTA 6 leak! What do you guys think about th",
     "Just watched the most epic GTA 6 Awards 2026 and I'm SHOOK! Who do you",
     "Bhai, ye naya game dekh ke mind blown ho gaya! Graphics, vibe—sab GTA6",
     "Bhai, story khatam hone ke baad Jason aur Lucia ghar wapas aate hi kya",
     "Jason's world is turned upside down when Lucia reveals she's pregnant",
-    "Just witnessed the most EPIC rescue mission in GTA 6! Is Jason going r",
-    "Just played Caylus' new game and I'm blown away! Is it more realistic"
+    "Just witnessed the most EPIC rescue mission in GTA 6! Is Jason going r"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -154,13 +155,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "boost_Typical Gamer",
+  "last_mutation_reason": "boost_LazarBeam",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-11T17:42:43.470156+00:00",
-      "reason": "boost_YourRAGE",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-11T18:12:31.470413+00:00",
       "reason": "yt_niche_pacing->50s, rotate_hook_preset_and_tone",
@@ -251,6 +247,11 @@
     {
       "timestamp_utc": "2026-12-12T12:43:00.435238+00:00",
       "reason": "boost_Typical Gamer",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-12T14:43:01.307423+00:00",
+      "reason": "boost_LazarBeam",
       "changed": {}
     }
   ]
