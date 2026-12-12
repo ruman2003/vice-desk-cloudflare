@@ -31,11 +31,11 @@
     "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
     "Shirrako": 2,
-    "Caylus": 11,
+    "Caylus": 13,
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
-    "Jameson_Gaming": 1,
+    "Jameson_Gaming": 0,
     "N3ON": -1,
     "Hazardous": 6,
     "Asmongold TV": 1,
@@ -116,14 +116,14 @@
     "YourRAGE": 2
   },
   "winning_hooks": [
+    "Bhai, ye naya game dekh ke mind blown ho gaya! Graphics, vibe—sab GTA6",
     "Bhai, story khatam hone ke baad Jason aur Lucia ghar wapas aate hi kya",
     "Jason's world is turned upside down when Lucia reveals she's pregnant",
     "Just witnessed the most EPIC rescue mission in GTA 6! Is Jason going r",
     "Just played Caylus' new game and I'm blown away! Is it more realistic",
     "Just watched the latest YouTube Reacts on GTA 6 and I'm SHOOK! What do",
     "Just got my hands on GTA 6 and I'm blown away! What do you think about",
-    "Just when I thought I had it all figured out... I pull off the impossi",
-    "What's the biggest difference between GTA 6 and GTA 5? Share your thou"
+    "Just when I thought I had it all figured out... I pull off the impossi"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -151,18 +151,8 @@
     23,
     21
   ],
-  "last_mutation_reason": "low_watch_8.08s->tighter_pacing, boost_Rubhen925",
+  "last_mutation_reason": "boost_Caylus",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-11T06:12:41.998306+00:00",
-      "reason": "low_watch_5.52s->tighter_pacing, boost_All Things Josh",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 48,
-          "to": 42
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-11T08:42:28.141104+00:00",
       "reason": "low_watch_3.29s->tighter_pacing, boost_PlataBush Extra",
@@ -259,6 +249,11 @@
           "to": 34
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-12T04:12:47.093974+00:00",
+      "reason": "boost_Caylus",
+      "changed": {}
     }
   ]
 }
