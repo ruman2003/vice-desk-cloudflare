@@ -2157,6 +2157,25 @@
       }
     },
     {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LEAKS: WHAT'S REAL?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed the craziest GTA 6 leak! Tim reacts to the extended gameplay footage. What do you think about the new features? Share your thoughts in the comments below or DM me with your theories! #GTA6Gaming #GamingLeaks",
+        "title": "#GTA6 #Shorts Extended Look Reaction",
+        "source_views": 553919,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2426,6 +2445,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T13:42:38.998633+00:00",
         "media_id": "17924576910524543"
+      }
+    },
+    {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA 6'S WANTED SYSTEM TOO TOUGH?",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got my first 5-star wanted level in GTA 6 and I'm SHOOK! What's the most insane wanted level you've ever gotten? Share your stories in the comments below!",
+        "title": "GTA 6 Police Wanted System REACT!",
+        "source_views": 1444580,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -2843,6 +2881,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18161067253457701"
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "GTA 6 LEAKED?!?! IS IT TRUE?!",
+      "priority": 80,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "MY. GOD. Mythpat here, just watched the GTA 6 gameplay trailer leak! Mind. Blown. Share your thoughts in the comments below! Is this the real deal or just a hoax? Let's discuss!",
+        "title": "GTA 6 Gameplay Trailer LEAKED? #Shorts #GTA6",
+        "source_views": 4305746,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-12T01:13:23.088900+00:00",
+        "media_id": "18147164929614911"
       }
     },
     {
@@ -3393,6 +3452,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-03T03:42:46.161540+00:00",
         "media_id": "18390159049234038"
+      }
+    },
+    {
+      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
+      "creator": "Champs Network",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
+      "stream_timestamp_offset": "00:07:02",
+      "section_range": "*00:07:02-00:08:07",
+      "viral_hook": "WHAT'S THE BIGGEST BANK HEIST?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched Jason and Lucia rob the biggest banks in GTA 6 and I'm SHOOK! Who else is trying to escape the cops? Share your biggest heist fails in the comments below!",
+        "title": "GTA 6 Bank Heist Challenge! #Shorts #GTA6",
+        "source_views": 274603,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -4089,6 +4167,26 @@
         "_processing_started_at": "2026-12-08T00:42:46.778049+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "I Found GTA 6 In Real Life!",
+      "creator": "Caylus   and YouTube",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=euRS0iLbmks",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS THIS GTA 6 LEAK REAL?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "OMG, you guys! I just found what looks like a REAL GTA 6 game in a thrift store! I'm literally shaking right now! Share your thoughts in the comments below! Is this a legit leak or just a crazy coincidence? #GTA6Leak #GamingCommunity #GTA6Reveal",
+        "title": "GTA 6 LEAKED IN REAL LIFE! #Shorts #GTA6",
+        "source_views": 1934434,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-12T01:13:23.086879+00:00"
       }
     },
     {
@@ -6536,6 +6634,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18055117265820492"
+      }
+    },
+    {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:39",
+      "section_range": "*00:02:39-00:03:44",
+      "viral_hook": "ISHOWSPEED GTA 6 MELTDOWN REVEALED",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "OMG you won't believe what IShowSpeed did in GTA 6! Share your favorite moments in the comments below! What do you think about IShowSpeed's gameplay? Let's discuss!",
+        "title": "IShowSpeed GTA 6 Funny Moments #Shorts #GTA6",
+        "source_views": 2911460,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-12T01:13:22.602504+00:00"
       }
     },
     {
