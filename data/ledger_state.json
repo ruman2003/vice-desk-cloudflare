@@ -2331,15 +2331,17 @@
       "stream_timestamp_offset": "00:20:00",
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "GTA 6 Gameplay Leaked?!?!",
-      "priority": 75,
-      "status": "SCHEDULED",
+      "priority": 83,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, you guys, I just witnessed the most insane GTA 6 gameplay demo EVER! I'm still trying to process everything I saw. What do you think about the new features? Let me know in the comments below! And if you're as hyped as I am, share this video with your friends and family!",
         "title": "GTA6 Gameplay Demo #Shorts #GTA6",
         "source_views": 100300,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-12T00:12:41.624586+00:00",
+        "media_id": "18085009667754886"
       }
     },
     {
@@ -2539,7 +2541,7 @@
       "stream_timestamp_offset": "00:01:41",
       "section_range": "*00:01:41-00:02:46",
       "viral_hook": "WHAT HAPPENS NEXT IN LIBERTY CITY?",
-      "priority": 75,
+      "priority": 83,
       "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Just when you thought it was over... Jason & Lucia return home after finishing the story in GTA 6! What did they do to earn their freedom? Share your theories in the comments below! #GTA6Story #GamingReactions",
@@ -2838,27 +2840,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
-        "media_id": "18124092983323029"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:00:15",
-      "section_range": "*00:00:15-00:01:20",
-      "viral_hook": "GTA 6 Gameplay TRAILER LEAKED? 🤯",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "OMG, is this real?! I just watched the most insane GTA 6 gameplay trailer leak and I'm SHOOK! What do you guys think?! Share your thoughts in the comments below and let's get the debate started! #GTA6 #GamingLeaks #Mythpat",
-        "title": "GTA6 Gameplay Trailer LEAKED #Shorts #GTA6",
-        "source_views": 4305634,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-11T23:45:04.484665+00:00",
         "media_id": "18161067253457701"
       }
     },
@@ -3515,28 +3496,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T20:12:26.794553+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "GTA 6: EXTENDED LOOK - LIVE REACTION & BREAKDOWN!",
-      "creator": "TGG",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=BTfzszKgRKc",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "IS GTA 6'S NEW STORYLINE BETTER?",
-      "priority": 84,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 extended look and I'm still trying to process the new storyline! What do you guys think? Is it an improvement over the previous games? Share your thoughts in the comments below!",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 2413200,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-11T23:43:38.135353+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -6578,26 +6537,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 EXPLOSION REASON?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "OMG I just saw the craziest thing in GTA 6! IShowSpeed's car EXPLODES and I'm DEAD! What do you think caused it? Share your theories in the comments below! #GTA6 #IShowSpeed #Gaming",
-        "title": "GTA 6 IShowSpeed Funniest Moments! #Shorts #GTA6",
-        "source_views": 2909811,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-11T23:43:37.740565+00:00"
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7453,25 +7392,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18146243356624158"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 INSIDE ROBLOX? IS IT REAL?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on a GTA 6 hack inside Roblox and I'm SHOOK! What do you guys think? DM me if you're as confused as I am! Is this a leak or a clever marketing stunt? Let's discuss in the comments below! #GTA6Hacking #RobloxGaming",
-        "title": "GTA6 Hacking In Roblox! #Shorts #GTA6",
-        "source_views": 681,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {

@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 497.74,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-11T23:42:39.551750+00:00",
+  "last_checkpoint_utc": "2026-12-12T00:12:40.628348+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 89,
+    "total_views": 249,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 160,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18105172271421830",
+    "id": "17925231561530418",
     "creator": "Rubhen925",
-    "topic": "Just witnessed the most EPIC rescue mission in GTA 6! Is Jason going r",
-    "timestamp": "2026-12-11T19:15:46+0000",
-    "views": 49,
-    "reach": 36,
+    "topic": "Jason's world is turned upside down when Lucia reveals she's pregnant ",
+    "timestamp": "2026-12-11T22:16:32+0000",
+    "views": 132,
+    "reach": 106,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 9.2,
-    "score": 16.25
+    "avg_watch_time_sec": 11.56,
+    "score": 23.94
   },
   "worst_reel_pattern": {
-    "id": "18137938306800344",
-    "creator": "Caylus",
-    "topic": "Just watched @Caylus survive 6 stars in GTA 6 and I'm SHOOK. Can he do",
-    "timestamp": "2026-12-11T20:21:00+0000",
+    "id": "17933671494428535",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! Who else is hyped? D",
+    "timestamp": "2026-12-11T21:53:33+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-11T18:12:25.949812+00:00",
+  "last_niche_analysis_utc": "2026-12-12T00:12:33.927882+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -67,14 +67,16 @@
       "#carryminati"
     ],
     "yt_top_creators": [
-      "Jameson_Gaming",
       "Caylus  ",
-      "Rubhen925",
-      "TheGamingRevolution",
-      "Maze Extra"
+      "Jameson_Gaming",
+      "LabyrinthLaughs"
     ],
-    "yt_recommended_short_sec": 63,
-    "own_peak_hours_utc": []
+    "yt_recommended_short_sec": 0,
+    "own_peak_hours_utc": [
+      22,
+      23,
+      21
+    ]
   },
-  "last_insights_fetch_utc": "2026-12-11T21:47:29.618075+00:00"
+  "last_insights_fetch_utc": "2026-12-12T00:12:33.927882+00:00"
 }

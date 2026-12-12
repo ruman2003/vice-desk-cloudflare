@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": 0,
+    "Mythpat and MythPlays": -1,
     "Zynxize": 8,
     "Live Speedy": -11,
     "SpeedUniverse": -2,
@@ -99,7 +99,7 @@
     "NotYourAverageFlight": 2,
     "Sanflix": 2,
     "NoahSensei": 2,
-    "Rubhen925": 6,
+    "Rubhen925": 8,
     "Maoui Gaming": 2,
     "DashieGames": -1,
     "xQc Clips": 2,
@@ -116,14 +116,14 @@
     "YourRAGE": 2
   },
   "winning_hooks": [
+    "Jason's world is turned upside down when Lucia reveals she's pregnant",
     "Just witnessed the most EPIC rescue mission in GTA 6! Is Jason going r",
     "Just played Caylus' new game and I'm blown away! Is it more realistic",
     "Just watched the latest YouTube Reacts on GTA 6 and I'm SHOOK! What do",
     "Just got my hands on GTA 6 and I'm blown away! What do you think about",
     "Just when I thought I had it all figured out... I pull off the impossi",
     "What's the biggest difference between GTA 6 and GTA 5? Share your thou",
-    "Yo, just cracked open the infamous GTA 6 meme box—does it actually hid",
-    "Just watched the 70 Hidden Details in GTA 6 reaction and I'm still ree"
+    "Yo, just cracked open the infamous GTA 6 meme box—does it actually hid"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -135,9 +135,9 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
-    "Jameson_Gaming GTA 6 gameplay reaction",
     "Caylus   GTA 6 gameplay reaction",
-    "Rubhen925 GTA 6 gameplay reaction"
+    "Jameson_Gaming GTA 6 gameplay reaction",
+    "LabyrinthLaughs GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -147,17 +147,12 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    21,
     22,
-    20
+    23,
+    21
   ],
-  "last_mutation_reason": "low_watch_6.1s->tighter_pacing, boost_Rubhen925",
+  "last_mutation_reason": "boost_Rubhen925",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-11T03:42:55.554040+00:00",
-      "reason": "boost_Destin",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-11T05:13:06.880445+00:00",
       "reason": "yt_niche_pacing->48s, rotate_hook_preset_and_tone",
@@ -267,6 +262,11 @@
           "to": 38
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-12T00:12:41.615834+00:00",
+      "reason": "boost_Rubhen925",
+      "changed": {}
     }
   ]
 }

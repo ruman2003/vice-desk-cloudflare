@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T18:12:31.637596+00:00",
+  "generated_at_utc": "2026-12-12T00:12:41.617600+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,28 +9,143 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 498.86,
+    "credits": 500.0,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": false,
+    "available": true,
     "account": {
-      "followers_count": 0,
-      "reach_day": 6657,
+      "followers_count": 9,
+      "reach_day": 6970,
       "profile_views_day": 9,
-      "accounts_engaged_day": 60,
-      "total_interactions_day": 54,
-      "peak_active_hours_utc": []
+      "accounts_engaged_day": 62,
+      "total_interactions_day": 69,
+      "peak_active_hours_utc": [
+        22,
+        23,
+        21
+      ]
     },
     "avg_share_rate_pct": 0.0,
     "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {},
-    "top_reel": null,
-    "worst_reel": null,
-    "reel_breakdowns": []
+    "creator_scores": {
+      "Mythpat and MythPlays": 0.0,
+      "BeatEmUps": 20.88,
+      "Rubhen925": 23.94
+    },
+    "top_reel": {
+      "id": "17925231561530418",
+      "creator": "Rubhen925",
+      "topic": "Jason's world is turned upside down when Lucia reveals she's pregnant ",
+      "timestamp": "2026-12-11T22:16:32+0000",
+      "views": 132,
+      "reach": 106,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 11.56,
+      "score": 23.94
+    },
+    "worst_reel": {
+      "id": "17933671494428535",
+      "creator": "Mythpat and MythPlays",
+      "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! Who else is hyped? D",
+      "timestamp": "2026-12-11T21:53:33+0000",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 0.0,
+      "score": 0.0
+    },
+    "reel_breakdowns": [
+      {
+        "id": "17925231561530418",
+        "creator": "Rubhen925",
+        "topic": "Jason's world is turned upside down when Lucia reveals she's pregnant ",
+        "views": 132,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 11.56,
+        "score": 23.94,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 14.67
+      },
+      {
+        "id": "18096178037230634",
+        "creator": "BeatEmUps",
+        "topic": "Just watched the Game Awards 2026 and I'm SHOOK! Who do you think won?",
+        "views": 117,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 10.02,
+        "score": 20.88,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 13.0
+      },
+      {
+        "id": "18161067253457701",
+        "creator": "Mythpat and MythPlays",
+        "topic": "OMG, is this real?! I just watched the most insane GTA 6 gameplay trai",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "18124092983323029",
+        "creator": "Mythpat and MythPlays",
+        "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "17933671494428535",
+        "creator": "Mythpat and MythPlays",
+        "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! Who else is hyped? D",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      }
+    ]
   },
   "niche_instagram": {
     "available": true,
@@ -61,12 +176,12 @@
       "save": 3,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 31.36,
+    "avg_engagement_per_1k_followers": 31.47,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431562,
+        "likes": 431541,
         "comments": 1425,
         "eng_per_1k": 129.7,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -79,9 +194,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 63447,
-        "comments": 840,
-        "eng_per_1k": 63.22,
+        "likes": 63987,
+        "comments": 848,
+        "eng_per_1k": 63.74,
         "lead": "Fortnite we need to talk… #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -92,9 +207,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 36941,
+        "likes": 37101,
         "comments": 175,
-        "eng_per_1k": 35.9,
+        "eng_per_1k": 36.05,
         "lead": "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -105,7 +220,7 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398299,
+        "likes": 398293,
         "comments": 1143,
         "eng_per_1k": 19.09,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -118,7 +233,7 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 48830,
+        "likes": 48834,
         "comments": 315,
         "eng_per_1k": 14.81,
         "lead": "I got Secret GTA 6 Package #gta6",
@@ -135,100 +250,102 @@
       "available": false
     },
     "videos_analyzed": 10,
-    "recommended_short_duration_sec": 63,
+    "recommended_short_duration_sec": 0,
     "top_niche_creators": [
-      "Jameson_Gaming",
       "Caylus  ",
-      "Rubhen925",
-      "TheGamingRevolution",
-      "Maze Extra"
+      "Jameson_Gaming",
+      "LabyrinthLaughs"
     ],
     "top_niche_titles": [
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "This Game is MORE REALISTIC Than GTA 6..",
-      "GTA 6 Jason visits Mandy after finishing Story - Grand Theft Auto 6",
-      "GTA 6 Creepy Ghost Demon Road Attack Easter Egg Encounter",
-      "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂"
+      "Can You SURVIVE 6 Stars in GTA 6..",
+      "Caylus Reacts to GTA 6 TRAILER!",
+      "GTA 6 - FULL GAME (Chapter 1)",
+      "Caylus Reacts to GTA 6 Trailer 2!"
     ],
     "top_videos": [
       {
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 2900573,
+        "views": 2910366,
         "likes": 0,
         "duration": 478,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
-        "id": "7bhx_bMgtQk",
-        "title": "This Game is MORE REALISTIC Than GTA 6..",
+        "id": "mVogLxIVGfw",
+        "title": "Can You SURVIVE 6 Stars in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 2635561,
+        "views": 1282248,
         "likes": 0,
-        "duration": 1027,
+        "duration": 1060,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=7bhx_bMgtQk"
+        "url": "https://www.youtube.com/watch?v=mVogLxIVGfw"
       },
       {
-        "id": "TDjFSCO9Vng",
-        "title": "GTA 6 Jason visits Mandy after finishing Story - Grand Theft Auto 6",
-        "uploader": "Rubhen925",
-        "views": 391752,
+        "id": "QEkRE7gLdmo",
+        "title": "Caylus Reacts to GTA 6 TRAILER!",
+        "uploader": "Caylus  ",
+        "views": 984591,
         "likes": 0,
-        "duration": 109,
+        "duration": 562,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=TDjFSCO9Vng"
+        "url": "https://www.youtube.com/watch?v=QEkRE7gLdmo"
       },
       {
-        "id": "KcNySFI1c60",
-        "title": "GTA 6 Creepy Ghost Demon Road Attack Easter Egg Encounter",
-        "uploader": "TheGamingRevolution",
-        "views": 79759,
+        "id": "xLim3yPW5XM",
+        "title": "GTA 6 - FULL GAME (Chapter 1)",
+        "uploader": "Caylus  ",
+        "views": 467117,
         "likes": 0,
-        "duration": 63,
+        "duration": 27913,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=KcNySFI1c60"
+        "url": "https://www.youtube.com/watch?v=xLim3yPW5XM"
       },
       {
-        "id": "cKhTalR3Guw",
-        "title": "IShowSpeed's FUNNIEST GTA 6 Moments EVER! 😂",
-        "uploader": "Jameson_Gaming",
-        "views": 22189,
+        "id": "wh6YNj2Uoug",
+        "title": "Caylus Reacts to GTA 6 Trailer 2!",
+        "uploader": "Caylus  ",
+        "views": 345607,
         "likes": 0,
-        "duration": 326,
+        "duration": 2288,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=cKhTalR3Guw"
+        "url": "https://www.youtube.com/watch?v=wh6YNj2Uoug"
       },
       {
-        "id": "0XZyX_MwkQE",
-        "title": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-        "uploader": "Jameson_Gaming",
-        "views": 681,
+        "id": "5c5BeCTyxs4",
+        "title": "This New GTA 6 TRAILER is INCREDIBLE..",
+        "uploader": "Caylus  ",
+        "views": 171986,
         "likes": 0,
-        "duration": 5379,
+        "duration": 1755,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=0XZyX_MwkQE"
+        "url": "https://www.youtube.com/watch?v=5c5BeCTyxs4"
       }
     ]
   },
   "evolution": {
-    "clip_duration_target_sec": 50,
+    "clip_duration_target_sec": 38,
     "hook_style_preset": "viral_gold",
     "caption_tone": "hinglish_story_curiosity",
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "yt_niche_pacing->50s, rotate_hook_preset_and_tone",
+    "last_mutation_reason": "boost_Rubhen925",
     "applied_mutations": {
-      "clip_duration_target_sec": 50,
-      "hook_style_preset": "viral_gold",
-      "caption_tone": "hinglish_story_curiosity",
+      "winning_hooks": [
+        "Jason's world is turned upside down when Lucia reveals she's pregnant "
+      ],
+      "creator_boosts_delta": {
+        "Rubhen925": 2,
+        "Mythpat and MythPlays": -1
+      },
       "learned_search_queries": [
-        "Jameson_Gaming GTA 6 gameplay reaction",
         "Caylus   GTA 6 gameplay reaction",
-        "Rubhen925 GTA 6 gameplay reaction"
+        "Jameson_Gaming GTA 6 gameplay reaction",
+        "LabyrinthLaughs GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
@@ -236,12 +353,17 @@
         "#fortnite",
         "#typicalgamer",
         "#carryminati"
+      ],
+      "preferred_posting_hours_utc": [
+        22,
+        23,
+        21
       ]
     },
     "suggested_search_queries": [
-      "Jameson_Gaming GTA 6 gameplay reaction",
       "Caylus   GTA 6 gameplay reaction",
-      "Rubhen925 GTA 6 gameplay reaction"
+      "Jameson_Gaming GTA 6 gameplay reaction",
+      "LabyrinthLaughs GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -250,7 +372,8 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 31.36 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Jameson_Gaming, Caylus  , Rubhen925, avg short length=63s."
+    "Best Own Reel: 'Jason's world is turned upside down when Lucia reveals she's pregnant ' (132 views, 0 likes, 0 shares, avg_watch=11.56s).",
+    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 31.47 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , Jameson_Gaming, LabyrinthLaughs, avg short length=48s."
   ]
 }
