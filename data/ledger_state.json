@@ -726,26 +726,6 @@
       }
     },
     {
-      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
-      "stream_timestamp_offset": "00:05:53",
-      "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "I'M ABOUT TO GET DESTROYED?!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched Caylus get absolutely wrecked in GTA 6's 6-star challenge! What's the hardest part for you guys? Share your toughest moments in the comments below!",
-        "title": "GTA 6 6 Star Challenge #Shorts #GTA6",
-        "source_views": 1282644,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-12T04:43:47.414761+00:00"
-      }
-    },
-    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -2614,25 +2594,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-09T10:12:47.043434+00:00",
         "media_id": "17990453720892073"
-      }
-    },
-    {
-      "headline": "GTA 6 Jason visits Mandy after finishing Story - Grand Theft Auto 6",
-      "creator": "Unknown Streamer",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=TDjFSCO9Vng",
-      "stream_timestamp_offset": "00:00:36",
-      "section_range": "*00:00:36-00:01:41",
-      "viral_hook": "WHAT DID MANDY SAY TO JASON?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched Jason visit Mandy after finishing the story and I'm SHOOK! What do you guys think Mandy said to Jason? Share your theories in the comments below!",
-        "title": "GTA 6 Jason visits Mandy #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -6248,14 +6209,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 REVEALS SHOCKING WINNER!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the most epic GTA 6 Awards 2026 and I'm SHOOK! Who do you think deserved the Requiem DLC? Let's discuss in the comments below!",
         "title": "GTA 6 Awards 2026 Reaction! #Shorts #GTA6",
         "source_views": 261448,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-12T05:12:43.986577+00:00",
+        "media_id": "18021786041969195"
       }
     },
     {
@@ -6647,7 +6610,7 @@
       "section_range": "*00:02:50-00:03:55",
       "viral_hook": "IS IShowSpeed's GTA 6 Moment CRAZY?",
       "priority": 75,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just watched IShowSpeed's latest GTA 6 gameplay and I'm SHAKING! He's getting so good! Who else is hyped for GTA 6? Share your thoughts in the comments below! #GTA6Gaming #IShowSpeed",
         "title": "IS IShowSpeed CRAZY?! 😂 #GTA6 #Shorts",
@@ -6657,26 +6620,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18132134650915173"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "IS SHOWSPEED'S NEW GTA6 SECRET?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched this and I'm DYING 😂 What's your favorite IShowSpeed GTA 6 moment? Share in the comments below! #GamingCommunity #GTA6",
-        "title": "GTA 6 IShowSpeed Funny Moments #Shorts #GTA6",
-        "source_views": 2914021,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-12T04:43:46.914331+00:00"
       }
     },
     {
@@ -7175,27 +7118,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
-        "media_id": "18345839353260198"
-      }
-    },
-    {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:01:15",
-      "section_range": "*00:01:15-00:02:20",
-      "viral_hook": "GTA 6 TRAILER LEAKS EARLY?",
-      "priority": 84,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "iShowSpeed's reaction to the GTA 6 trailer is EVERYTHING! What do you think about the new gameplay? Share your thoughts in the comments below and let's get a debate going! #GamingCommunity #GTA6",
-        "title": "iShowSpeed Reacts To GTA 6! #Shorts #GTA6",
-        "source_views": 2463775,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-12T04:43:47.417502+00:00",
         "media_id": "17915175252667136"
       }
     },
@@ -7556,25 +7478,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18146243356624158"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "IS GTA 6 IN ROBLOX?!?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on a crazy GTA 6 hack inside Roblox! What's the developer's plan behind this? Share your thoughts in the comments! I'll be responding to some of your DMs!",
-        "title": "GTA 6 Hack in Roblox? #Shorts #GTA6",
-        "source_views": 681,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
