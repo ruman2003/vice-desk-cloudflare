@@ -753,17 +753,17 @@
       "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
       "stream_timestamp_offset": "00:05:53",
       "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "WHAT'S THE REAL GTA 6 LIMIT?",
+      "viral_hook": "WHAT'S THE 6-STAR DEATH THRESHOLD?",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Just witnessed the craziest 6-star wipeout in GTA 6! Was it a glitch or pure skill? DM me your thoughts and let's get a debate going! #GTA6Survival #GamingReactions #GTA6Limit",
-        "title": "Can You SURVIVE 6 Stars? #Shorts #GTA6",
-        "source_views": 1283884,
+        "caption": "Just tried to survive 6 stars in the new GTA 6 and I'm still shaking... Can I beat it? DM me your best 6-star survival tips! #GTA6 #GamingCommunity #SurvivalMode",
+        "title": "6 Stars in GTA 6 CHALLENGE! #Shorts #GTA6",
+        "source_views": 1283957,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-12T16:43:23.831605+00:00"
+        "_processing_started_at": "2026-12-12T17:13:39.035571+00:00"
       }
     },
     {
@@ -1805,6 +1805,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "WHO DUMPED WHO IN GTA 6?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 ending scene and I'm SHOOK! Who do you think made the right choice? DM me your thoughts and let's get the debate started! #GTA6Community #GamingReactions",
+        "title": "GTA 6 Ending Scene REACTION! #Shorts #GTA6",
+        "source_views": 263709,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2247,16 +2266,19 @@
       "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 AS GOOD AS EXPECTED?",
+      "viral_hook": "GTA 6 SECRETS REVEALED LIVE?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "TimTheTatman's reaction to the extended GTA 6 look is EPIC! Share your thoughts in the comments below! What do you think about the new features? Let's get the debate started! #Gaming #GTA6",
-        "title": "GTA 6 Extended Look Reaction! #Shorts #GTA6",
+        "caption": "TimTheTatman's reaction to the extended look of GTA 6! What do you think? Share your thoughts in the comments below! #GTA6Reveal #GamingCommunity",
+        "title": "#GTA6 Extended Look Live Reaction #Shorts",
         "source_views": 553924,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-12T17:13:39.038038+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -2988,25 +3010,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18474714985140053"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "IS GTA 6 LEAKING TODAY?",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I just watched the new GTA 6 gameplay trailer and I'm MIND BLOWN! What do you guys think about the new gameplay mechanics? DM me your thoughts and let's get the debate going!",
-        "title": "GTA 6 Gameplay Trailer REACTS! #Shorts #GTA6",
-        "source_views": 4308339,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -4707,6 +4710,27 @@
       }
     },
     {
+      "headline": "IShowSpeed BREAKS DOWN During GTA 6's Ending 💔",
+      "creator": "NoahSensei",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=4gLSdUl6I0k",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA 6'S ENDING TOO MUCH FOR ISHOWSPEED?",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "I just watched IShowSpeed's breakdown after the new GTA 6 ending. What do you guys think? Is this the most emotional reaction from him yet? Let's discuss in the comments below!",
+        "title": "ISHEverythingOK? #Shorts #GTA6",
+        "source_views": 353452,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-12T17:15:21.829959+00:00",
+        "media_id": "18217347868322631"
+      }
+    },
+    {
       "headline": "IShowSpeed Discovers Creepy Vice City Easter Egg In 10M View Stream",
       "creator": "IShowSpeed",
       "event_category": "SPEED_EASTER_EGGS_10M",
@@ -4950,6 +4974,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-12T13:12:42.390156+00:00",
         "media_id": "17917354107475109"
+      }
+    },
+    {
+      "headline": "IShowSpeed's TOP 30 Moments Playing GTA 6 (Full Game)",
+      "creator": "RankWasted",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=u2TnuLJZb20",
+      "stream_timestamp_offset": "00:06:00",
+      "section_range": "*00:06:00-00:07:05",
+      "viral_hook": "WHAT'S THE REAL GTA 6 STORY?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched IShowSpeed's insane GTA 6 gameplay and I'm still reeling from the top 30 moments! What do you think about his most memorable fails? Share your thoughts in the comments below!",
+        "title": "IShowspeed's GTA 6 EPIC FAILS #Shorts #GTA6",
+        "source_views": 809,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -6875,17 +6918,17 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 MELTDOWN EXPOSED!",
+      "viral_hook": "ISHOWSPEED GTA 6 MIND-BLOWN MOMENTS!",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Just watched the craziest IShowSpeed GTA 6 moments and I'm still reeling! What's the funniest part to you? Share your thoughts in the comments below! 🤣 #GTA6Gaming #IShowSpeedGTA6 #GamingReactions",
-        "title": "GTA 6 IShowSpeed Moments 😂 #Shorts #GTA6",
-        "source_views": 2933700,
+        "caption": "Just watched IShowSpeed's craziest GTA 6 moments and I'm DYING!!! What's the funniest moment for you guys? Share with me in the comments below!",
+        "title": "ISHOWSPEED GTA 6 FUNNIEST MOMENTS! #Shorts #GTA6",
+        "source_views": 2935051,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-12T16:43:23.251045+00:00"
+        "_processing_started_at": "2026-12-12T17:13:38.689152+00:00"
       }
     },
     {
@@ -7388,26 +7431,6 @@
       }
     },
     {
-      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
-      "creator": "Live Speedy",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
-      "stream_timestamp_offset": "00:00:30",
-      "section_range": "*00:00:30-00:01:35",
-      "viral_hook": "GTA 6 REVEAL SHOCKER REVEALED",
-      "priority": 86,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the official GTA 6 launch trailer and I'm MIND BLOWN! What do you guys think? Is this the best GTA game yet? Share your thoughts in the comments below and let's get the debate going! #GTA6 #GamingCommunity #Reaction",
-        "title": "GTA 6 Official Launch Trailer REACTION!",
-        "source_views": 2467089,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-12T16:43:23.834040+00:00"
-      }
-    },
-    {
       "headline": "iShowSpeed Reacts To GTA 6 Getting Delayed..",
       "creator": "Speedy Boykins",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7635,29 +7658,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T03:42:26.618479+00:00",
-        "media_id": "18115577807185247",
+        "media_id": "18119051132187767",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "we need to talk about animals in GTA 6",
-      "creator": "Maya",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=Is0geNyXdRc",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "GTA 6 ANIMALS LEAKED YET?",
-      "priority": 84,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "OMG, just heard the craziest rumor about GTA 6 animals! What do you guys think? Should they add real animal behaviors or keep it classic? Share your thoughts in the comments below!",
-        "title": "GTA 6 Animals REACTION! #Shorts #GTA6",
-        "source_views": 2603465,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-12T16:43:23.836056+00:00",
-        "media_id": "18119051132187767"
       }
     },
     {

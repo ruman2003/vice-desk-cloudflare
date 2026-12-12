@@ -116,17 +116,18 @@
     "YourRAGE": 2,
     "Shub": 2,
     "gameranx": -1,
-    "Maya": -1
+    "Maya": -2,
+    "GTA HIGHLIGHTS": 2
   },
   "winning_hooks": [
+    "Kya carryminati ne is kaam kar paya? Share apne reaction aur comment k",
     "Just watched the new GTA 6 gameplay and I'm SHOOK! What do you guys th",
     "Just got on the cruise ship in GTA 6 and I'm already finding some craz",
     "Just watched the most epic GTA 6 leak! What do you guys think about th",
     "Just watched the most epic GTA 6 Awards 2026 and I'm SHOOK! Who do you",
     "Bhai, ye naya game dekh ke mind blown ho gaya! Graphics, vibe—sab GTA6",
     "Bhai, story khatam hone ke baad Jason aur Lucia ghar wapas aate hi kya",
-    "Jason's world is turned upside down when Lucia reveals she's pregnant",
-    "Just witnessed the most EPIC rescue mission in GTA 6! Is Jason going r"
+    "Jason's world is turned upside down when Lucia reveals she's pregnant"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -155,26 +156,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "boost_LazarBeam",
+  "last_mutation_reason": "boost_GTA HIGHLIGHTS",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-11T18:12:31.470413+00:00",
-      "reason": "yt_niche_pacing->50s, rotate_hook_preset_and_tone",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 36,
-          "to": 50
-        },
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-11T19:43:03.865567+00:00",
       "reason": "low_watch_7.27s->tighter_pacing, boost_Caylus",
@@ -252,6 +235,11 @@
     {
       "timestamp_utc": "2026-12-12T14:43:01.307423+00:00",
       "reason": "boost_LazarBeam",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-12T17:12:49.355035+00:00",
+      "reason": "boost_GTA HIGHLIGHTS",
       "changed": {}
     }
   ]

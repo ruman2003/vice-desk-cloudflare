@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 498.79,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-12T16:42:40.592175+00:00",
+  "last_checkpoint_utc": "2026-12-12T17:12:48.525752+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 6,
+    "total_views": 199,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 193,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18121731700999907",
-    "creator": "LazarBeam",
-    "topic": "Just watched the new GTA 6 gameplay and I'm SHOOK! What do you guys th",
-    "timestamp": "2026-12-12T14:16:30+0000",
-    "views": 6,
-    "reach": 0,
+    "id": "18079841621784983",
+    "creator": "GTA HIGHLIGHTS",
+    "topic": "Kya carryminati ne is kaam kar paya? Share apne reaction aur comment k",
+    "timestamp": "2026-12-12T16:17:03+0000",
+    "views": 105,
+    "reach": 33,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 0.0,
-    "score": 0.3
+    "avg_watch_time_sec": 9.96,
+    "score": 20.19
   },
   "worst_reel_pattern": {
-    "id": "17951503221360659",
-    "creator": "Mythpat and MythPlays",
-    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
-    "timestamp": "2026-12-12T12:17:37+0000",
+    "id": "18119051132187767",
+    "creator": "Maya",
+    "topic": "Yo fam, just caught a wild rumor that GTA 6 might actually let you *ki",
+    "timestamp": "2026-12-12T16:46:52+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -79,5 +79,5 @@
       11
     ]
   },
-  "last_insights_fetch_utc": "2026-12-12T14:42:56.044708+00:00"
+  "last_insights_fetch_utc": "2026-12-12T17:12:46.050997+00:00"
 }
