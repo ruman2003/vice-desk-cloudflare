@@ -1742,25 +1742,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHO IN GTA 6?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "What's your take on this intense GTA 6 scene? DM me if you think Lucia was right to dump Jason or if he got a raw deal! #GTA6 #GamingDebates #LuciaVsJason",
-        "title": "GTA 6 - Lucia Dumps Jason?",
-        "source_views": 262956,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2168,14 +2149,16 @@
       "section_range": "*00:03:28-00:04:33",
       "viral_hook": "GTA 6 ENDING TEASED YET?",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Jason and Lucia's final showdown on the bridge! What's your take on the ending? Share your thoughts in the comments below! #GTA6Theories #GamingDebates",
         "title": "GTA 6 ENDING Comparison #Shorts #GTA6",
         "source_views": 670,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-12T06:12:41.226028+00:00",
+        "media_id": "18152776006574065"
       }
     },
     {
@@ -2880,27 +2863,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
-        "media_id": "18106622573054698"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 FINALLY REVEALED TODAY?",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the #GTA6 gameplay trailer and I'm SHOOK! What do you guys think about the new graphics? DM me your thoughts and let's discuss! #Gaming #GTA6Trailer",
-        "title": "#GTA6 #Shorts",
-        "source_views": 4305963,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-12T05:43:50.053873+00:00",
         "media_id": "18109536875148855"
       }
     },
@@ -6682,26 +6644,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 MELTDOWN REVEALED",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "OMG, you guys won't believe what Ishowspeed did in GTA 6! Share your own funniest moments in the comments below! #Gaming #GTA6Fun",
-        "title": "IShowSpeed's FUNNIEST GTA 6 Moments! #Shorts #GTA6",
-        "source_views": 2914730,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-12T05:43:49.771386+00:00"
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7557,25 +7499,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18146243356624158"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 INSIDE ROBLOX?!?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on this insane GTA 6 hack inside Roblox! I'm still trying to wrap my head around it. What do you guys think? Is this a game-changer or a glitch? Share your thoughts in the comments below! #GTA6Hacks #RobloxGaming #GamingCommunity",
-        "title": "GTA 6 Roblox Hack?! #Shorts #GTA6",
-        "source_views": 681,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
