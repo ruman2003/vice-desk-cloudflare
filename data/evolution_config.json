@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -4,
+    "Mythpat and MythPlays": -5,
     "Zynxize": 8,
     "Live Speedy": -12,
     "SpeedUniverse": -2,
@@ -119,17 +119,18 @@
     "Maya": -2,
     "GTA HIGHLIGHTS": 2,
     "IsuckAtDriving": 2,
-    "Truffle": -1
+    "Truffle": -1,
+    "Caylus GTA Movies": 2
   },
   "winning_hooks": [
+    "OMG, you guys! I just watched the latest Caylus GTA Movies and I'm SHO",
     "Bro, that fastest ride just turned into a death trap! 😂 Who else gets",
     "Kya carryminati ne is kaam kar paya? Share apne reaction aur comment k",
     "Just watched the new GTA 6 gameplay and I'm SHOOK! What do you guys th",
     "Just got on the cruise ship in GTA 6 and I'm already finding some craz",
     "Just watched the most epic GTA 6 leak! What do you guys think about th",
     "Just watched the most epic GTA 6 Awards 2026 and I'm SHOOK! Who do you",
-    "Bhai, ye naya game dekh ke mind blown ho gaya! Graphics, vibe—sab GTA6",
-    "Bhai, story khatam hone ke baad Jason aur Lucia ghar wapas aate hi kya"
+    "Bhai, ye naya game dekh ke mind blown ho gaya! Graphics, vibe—sab GTA6"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -158,13 +159,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "boost_IsuckAtDriving",
+  "last_mutation_reason": "boost_Caylus GTA Movies",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-12T00:12:41.615834+00:00",
-      "reason": "boost_Rubhen925",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-12T02:12:44.580698+00:00",
       "reason": "low_watch_8.08s->tighter_pacing, boost_Rubhen925",
@@ -241,6 +237,11 @@
     {
       "timestamp_utc": "2026-12-12T19:42:33.617286+00:00",
       "reason": "boost_IsuckAtDriving",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-12T22:12:38.131967+00:00",
+      "reason": "boost_Caylus GTA Movies",
       "changed": {}
     }
   ]
