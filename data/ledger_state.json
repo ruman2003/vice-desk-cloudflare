@@ -893,25 +893,6 @@
       }
     },
     {
-      "headline": "Caylus Reacts to GTA 6 TRAILER!",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=QEkRE7gLdmo",
-      "stream_timestamp_offset": "00:03:07",
-      "section_range": "*00:03:07-00:04:12",
-      "viral_hook": "GTA 6 TRAILER LEAKED NOW WHAT?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Reacting to the GTA 6 trailer... what do you think of the new setting? Share your thoughts in the comments below! DM me if you think I'm wrong about the storyline!",
-        "title": "GTA 6 REACTION! #Shorts #GTA6",
-        "source_views": 984680,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Caylus Reacts to GTA 6 Trailer 2!",
       "creator": "Caylus  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -1221,14 +1202,16 @@
       "section_range": "*00:04:10-00:05:15",
       "viral_hook": "IS GTA VI'S NEW BIKE TOO POWERFUL?",
       "priority": 68,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just when I thought I had mastered GTA 6 stunts... Jungle Assassins drops a game-changing bike exploit! What do you think? Should Rockstar balance the bike's power? Share your thoughts in the comments!",
         "title": "GTA 6 BIKES EXPLOITS #Shorts #GTA6",
         "source_views": 593334,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-12T23:12:18.861841+00:00",
+        "media_id": "17936142009164478"
       }
     },
     {
@@ -2280,25 +2263,6 @@
       }
     },
     {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "IS GTA 6 A NEW ERA?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the GTA 6 extended look and I'm SHOOK! What do you guys think about the new gameplay features? DM me your thoughts and let's get the conversation started! #Gaming #GTA6",
-        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 553927,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2589,25 +2553,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T13:42:38.998633+00:00",
         "media_id": "17924576910524543"
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "WILL GTA 6 SHATTER RECORDS?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I just witnessed the most insane police wanted system in GTA 6! What do you guys think? Share your thoughts in the comments below! And if you want to see more GTA 6 content, let's get the conversation started in the DMs! #Gaming #GTA6",
-        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
-        "source_views": 1448405,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -3045,27 +2990,6 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
-        "media_id": "18373836781247708"
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 LEAKED? WATCH UNTIL END!",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "I've seen some wild GTA 6 rumors, but this gameplay trailer takes the cake! What do you guys think is real and what's just a myth? Share your theories in the comments below!",
-        "title": "#GTA6 #Shorts",
-        "source_views": 4308966,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-12T22:43:49.187037+00:00",
         "media_id": "18017749877969627"
       }
     },
@@ -7010,26 +6934,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18132134650915173"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 LEAKED MOMENT?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just when I thought I knew GTA 6... IShowSpeed's latest clip has me SHOOK! What do you think is going on here? Share your theories in the comments below! #GTA6Leaks #IShowSpeed #Gaming",
-        "title": "GTA 6 LEAKED MOMENT? 😂",
-        "source_views": 2944928,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-12T22:43:48.763467+00:00"
       }
     },
     {
