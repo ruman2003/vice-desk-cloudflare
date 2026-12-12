@@ -26,7 +26,7 @@
     "Live Insaan": 4,
     "Mythpat and MythPlays": -3,
     "Zynxize": 8,
-    "Live Speedy": -11,
+    "Live Speedy": -12,
     "SpeedUniverse": -2,
     "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
@@ -37,7 +37,7 @@
     "MoreClipsForYou": -1,
     "Jameson_Gaming": 0,
     "N3ON": -1,
-    "Hazardous": 6,
+    "Hazardous": 8,
     "Asmongold TV": 1,
     "AS Gaming": -1,
     "RetroTrack™": 2,
@@ -117,14 +117,14 @@
     "Shub": 2
   },
   "winning_hooks": [
+    "Just watched the most epic GTA 6 leak! What do you guys think about th",
     "Just watched the most epic GTA 6 Awards 2026 and I'm SHOOK! Who do you",
     "Bhai, ye naya game dekh ke mind blown ho gaya! Graphics, vibe—sab GTA6",
     "Bhai, story khatam hone ke baad Jason aur Lucia ghar wapas aate hi kya",
     "Jason's world is turned upside down when Lucia reveals she's pregnant",
     "Just witnessed the most EPIC rescue mission in GTA 6! Is Jason going r",
     "Just played Caylus' new game and I'm blown away! Is it more realistic",
-    "Just watched the latest YouTube Reacts on GTA 6 and I'm SHOOK! What do",
-    "Just got my hands on GTA 6 and I'm blown away! What do you think about"
+    "Just watched the latest YouTube Reacts on GTA 6 and I'm SHOOK! What do"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -152,22 +152,8 @@
     23,
     21
   ],
-  "last_mutation_reason": "boost_Shub",
+  "last_mutation_reason": "boost_Hazardous",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-11T11:44:13.669735+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-11T13:12:31.574502+00:00",
       "reason": "boost_Caylus",
@@ -258,6 +244,11 @@
     {
       "timestamp_utc": "2026-12-12T06:42:36.227979+00:00",
       "reason": "boost_Shub",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-12T08:42:38.792653+00:00",
+      "reason": "boost_Hazardous",
       "changed": {}
     }
   ]

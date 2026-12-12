@@ -1,22 +1,22 @@
 {
   "generation": 1,
-  "credits": 498.96,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-12T08:12:25.859420+00:00",
+  "last_checkpoint_utc": "2026-12-12T08:42:37.887312+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 124,
-    "total_likes": 1,
+    "total_views": 240,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 116,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,32 +24,32 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18021786041969195",
-    "creator": "Shub",
-    "topic": "Just watched the most epic GTA 6 Awards 2026 and I'm SHOOK! Who do you",
-    "timestamp": "2026-12-12T05:16:25+0000",
-    "views": 115,
-    "reach": 84,
-    "likes": 1,
+    "id": "18112969115210945",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the most epic GTA 6 leak! What do you guys think about th",
+    "timestamp": "2026-12-12T07:27:26+0000",
+    "views": 123,
+    "reach": 59,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 8.52,
-    "score": 20.53
+    "avg_watch_time_sec": 10.89,
+    "score": 22.48
   },
   "worst_reel_pattern": {
-    "id": "18109536875148855",
-    "creator": "Mythpat and MythPlays",
-    "topic": "Just watched the gameplay trailer and I'm SHOOK! What do you guys thin",
-    "timestamp": "2026-12-12T05:47:48+0000",
-    "views": 1,
+    "id": "18138738205775486",
+    "creator": "Live Speedy",
+    "topic": "Just watched the new GTA 6 launch trailer and I'm SHOOK! What do you g",
+    "timestamp": "2026-12-12T08:17:39+0000",
+    "views": 0,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "avg_watch_time_sec": 0.0,
-    "score": 0.05
+    "score": 0.0
   },
   "last_niche_analysis_utc": "2026-12-12T06:12:37.318337+00:00",
   "niche_insights_summary": {
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-12T06:42:30.191213+00:00"
+  "last_insights_fetch_utc": "2026-12-12T08:42:36.194864+00:00"
 }
