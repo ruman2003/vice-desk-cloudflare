@@ -931,27 +931,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-09T20:12:40.182594+00:00",
-        "media_id": "17982229662167237"
-      }
-    },
-    {
-      "headline": "Caylus Reacts to GTA 6 Trailer 2!",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=wh6YNj2Uoug",
-      "stream_timestamp_offset": "00:00:30",
-      "section_range": "*00:00:30-00:01:35",
-      "viral_hook": "GTA 6 TRAILER 2 IS OUT NOW!",
-      "priority": 75,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched GTA 6 trailer 2 and I'm SHOOK! What do you think about the new gameplay? Share your thoughts in the comments below! Let's get a debate going! #GamingCommunity #GTA6Reactions",
-        "title": "GTA 6 REACTION! #Shorts #GTA6",
-        "source_views": 345691,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-13T20:43:35.467856+00:00",
         "media_id": "18083553437413829"
       }
     },
@@ -1848,6 +1827,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "GTA 6 Jason vs Lucia DRAMA!",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the most epic ending scene in GTA 6! Who do you think won? Share your thoughts in the comments below! DM me your reactions too!",
+        "title": "GTA 6 Ending Scene #Shorts #GTA6",
+        "source_views": 265972,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2323,6 +2321,28 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "age_gated"
+      }
+    },
+    {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WHAT'S MISSING FROM GTA 6?",
+      "priority": 75,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just got done watching the extended look at GTA 6 and I'm still trying to process everything. What do you guys think is missing from the game? Share your thoughts in the comments below! Let's get the conversation started!",
+        "title": "GTA 6 EXTENDED LOOK REACTION! #Shorts #GTA6",
+        "source_views": 553936,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-13T21:13:37.804535+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -5234,6 +5254,27 @@
       }
     },
     {
+      "headline": "IShowSpeed's GTA 6 Launch Stream Hit 65 Million Views, Almost Four Times Anyone Else",
+      "creator": "No Scope Daily",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=Gk6V_bAAHcQ",
+      "stream_timestamp_offset": "00:02:49",
+      "section_range": "*00:02:49-00:03:54",
+      "viral_hook": "GTA 6 Views SHATTERED BY WHO?",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched IShowSpeed's GTA 6 launch stream hit 65 MILLION views! Mind blown. Is it the most epic stream ever? Share your thoughts in the comments below! I'm also tagging @IShowspeed - what's the secret to his massive success?",
+        "title": "IShowspeed's GTA 6 Stream SMASHES Records! #Shorts #GTA6",
+        "source_views": 1,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-13T21:15:04.381119+00:00",
+        "media_id": "18103597862409521"
+      }
+    },
+    {
       "headline": "IShowSpeed's TOP 30 Moments Playing GTA 6 (Full Game)",
       "creator": "RankWasted",
       "event_category": "SPEED_STREAM_HIGHLIGHT",
@@ -7262,17 +7303,17 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "IS IShowSpeed's GTA 6 WORST?",
+      "viral_hook": "ISHOWSPEED'S CRAZIEST GTA6 MOMENTS!",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Just watched IShowSpeed's latest GTA 6 gameplay and I'm SHOOK! His reactions are SO real! What's your take on this? DM me your thoughts and let's get a debate going! #GTA6 #IShowSpeed #Gaming",
-        "title": "IS IShowSpeed's GTA 6 WORST?! #Shorts #GTA6",
-        "source_views": 2974258,
+        "caption": "I'm DYING over these IShowSpeed GTA 6 moments! Who else thinks he's the king of crazy gaming? Share your favorite IShowSpeed moments in the comments below! #GTA6 #GamingMoments #IShowSpeed",
+        "title": "ISHOWSPEED GTA6 FUNNY MOMENTS! #Shorts #GTA6",
+        "source_views": 2975092,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-13T20:43:35.070435+00:00"
+        "_processing_started_at": "2026-12-13T21:13:37.487783+00:00"
       }
     },
     {
@@ -8203,16 +8244,17 @@
       "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 IN ROBLOX?!?!",
+      "viral_hook": "GTA 6 HACKED INSIDE ROBLOX?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "I just hacked into GTA 6 inside Roblox and I'm SHOOK! Who else thinks this is a game-changer?! Share your thoughts in the comments below! Is this the future of gaming?! #Gaming #GTA6Hacks #RobloxGaming",
-        "title": "GTA 6 HACKING INSIDE ROBLOX! #Shorts #GTA6",
+        "caption": "Just witnessed the CRAZIEST thing in Roblox! I think I just hacked GTA 6! Is this real or a glitch? Share your thoughts in the comments below! #GTA6Hacking #RobloxGlitch #GamingCommunity",
+        "title": "GTA 6 INSIDE ROBLOX? #Shorts #GTA6",
         "source_views": 681,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-13T21:15:04.378235+00:00"
       }
     },
     {
