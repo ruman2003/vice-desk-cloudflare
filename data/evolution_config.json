@@ -26,7 +26,7 @@
     "Live Insaan": 4,
     "Mythpat and MythPlays": -7,
     "Zynxize": 8,
-    "Live Speedy": -12,
+    "Live Speedy": -13,
     "SpeedUniverse": -2,
     "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
@@ -122,17 +122,18 @@
     "Truffle": -1,
     "Caylus GTA Movies": 2,
     "MoreBeckBros": 2,
-    "Nomad Naman": 2
+    "Nomad Naman": 2,
+    "Joe Bartolozzi": 2
   },
   "winning_hooks": [
+    "Just watched Joe's insane GTA 6 gaming session! He lost it all... What",
     "Live with @liveinsaan as we see how 2 complete noobs handle GTA 5! Sha",
     "Just when I thought I'd seen it all... Nomad Naman takes the military",
     "Just watched some of the first GTA 6 user reviews and I'm SHOOK! What",
     "Just played the first part of GTA 6 and I'm SHOOK! What do you guys th",
     "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system",
     "Just watched Caylus's 57 GTA 6 myths debunked and I'm SHOOK! What do y",
-    "Just played the new GTA 6 and I'm SHOOK! Who else thinks the 'Meme Oly",
-    "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi"
+    "Just played the new GTA 6 and I'm SHOOK! Who else thinks the 'Meme Oly"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -161,13 +162,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "boost_Mythpat",
+  "last_mutation_reason": "boost_Joe Bartolozzi",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-12T22:12:38.131967+00:00",
-      "reason": "boost_Caylus GTA Movies",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-13T00:42:24.898673+00:00",
       "reason": "boost_MoreBeckBros",
@@ -248,6 +244,11 @@
     {
       "timestamp_utc": "2026-12-13T15:42:43.179347+00:00",
       "reason": "boost_Mythpat",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-13T18:13:04.429002+00:00",
+      "reason": "boost_Joe Bartolozzi",
       "changed": {}
     }
   ]
