@@ -126,14 +126,14 @@
     "Joe Bartolozzi": 2
   },
   "winning_hooks": [
+    "Just watched IShowSpeed's GTA 6 launch stream hit 65 MILLION views! Mi",
     "Just got my hands on GTA 6 and it's absolute madness! Can't believe th",
     "Just watched Joe's insane GTA 6 gaming session! He lost it all... What",
     "Live with @liveinsaan as we see how 2 complete noobs handle GTA 5! Sha",
     "Just when I thought I'd seen it all... Nomad Naman takes the military",
     "Just watched some of the first GTA 6 user reviews and I'm SHOOK! What",
     "Just played the first part of GTA 6 and I'm SHOOK! What do you guys th",
-    "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system",
-    "Just watched Caylus's 57 GTA 6 myths debunked and I'm SHOOK! What do y"
+    "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -162,13 +162,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "ai_adapted_gen_1",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-13T02:42:28.389080+00:00",
-      "reason": "boost_LazarBeam",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-13T04:42:33.347581+00:00",
       "reason": "boost_Caylus",
@@ -250,6 +245,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-13T23:12:38.487573+00:00",
+      "reason": "ai_adapted_gen_1",
+      "changed": {}
     }
   ]
 }
