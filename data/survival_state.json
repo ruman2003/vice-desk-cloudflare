@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.96,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-13T08:42:39.396540+00:00",
+  "last_checkpoint_utc": "2026-12-13T09:12:41.575182+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 1810,
-    "total_likes": 12,
+    "total_views": 229,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
-    "total_saves": 1
+    "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 1499,
-    "likes": 12,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
-    "saves": 1
+    "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17981728160930999",
-    "creator": "Camodo Gaming",
-    "topic": "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system",
-    "timestamp": "2026-12-13T04:46:46+0000",
-    "views": 1547,
-    "reach": 1056,
-    "likes": 10,
+    "id": "18122233720812794",
+    "creator": "CaseOh",
+    "topic": "Just played the first part of GTA 6 and I'm SHOOK! What do you guys th",
+    "timestamp": "2026-12-13T08:16:29+0000",
+    "views": 106,
+    "reach": 40,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
-    "saves": 1,
-    "avg_watch_time_sec": 20.96,
-    "score": 134.79
+    "saves": 0,
+    "avg_watch_time_sec": 7.21,
+    "score": 18.12
   },
   "worst_reel_pattern": {
-    "id": "17919711897591308",
-    "creator": "Jameson_Gaming",
-    "topic": "OMG, I just witnessed a GTA 6 hack inside Roblox! Mind blown! What do ",
-    "timestamp": "2026-12-13T06:19:15+0000",
+    "id": "18116484725227065",
+    "creator": "Caylus",
+    "topic": "OMG, you won't believe the truth behind these GTA 6 myths! Share your ",
+    "timestamp": "2026-12-13T08:52:57+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-13T07:12:28.031573+00:00"
+  "last_insights_fetch_utc": "2026-12-13T09:12:39.439927+00:00"
 }

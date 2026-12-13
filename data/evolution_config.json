@@ -124,14 +124,14 @@
     "MoreBeckBros": 2
   },
   "winning_hooks": [
+    "Just played the first part of GTA 6 and I'm SHOOK! What do you guys th",
     "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system",
     "Just watched Caylus's 57 GTA 6 myths debunked and I'm SHOOK! What do y",
     "Just played the new GTA 6 and I'm SHOOK! Who else thinks the 'Meme Oly",
     "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
     "OMG, you guys! I just watched the latest Caylus GTA Movies and I'm SHO",
     "Bro, that fastest ride just turned into a death trap! 😂 Who else gets",
-    "Kya carryminati ne is kaam kar paya? Share apne reaction aur comment k",
-    "Just watched the new GTA 6 gameplay and I'm SHOOK! What do you guys th"
+    "Kya carryminati ne is kaam kar paya? Share apne reaction aur comment k"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -160,13 +160,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "ai_adapted_gen_1",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-12T12:43:00.435238+00:00",
-      "reason": "boost_Typical Gamer",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-12T14:43:01.307423+00:00",
       "reason": "boost_LazarBeam",
@@ -248,6 +243,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-13T09:12:42.413124+00:00",
+      "reason": "ai_adapted_gen_1",
+      "changed": {}
     }
   ]
 }
