@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-13T06:42:23.067014+00:00",
+  "last_checkpoint_utc": "2026-12-13T07:12:31.248395+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 311,
-    "total_likes": 0,
+    "total_views": 1810,
+    "total_likes": 12,
     "total_comments": 0,
     "total_shares": 0,
-    "total_saves": 0
+    "total_saves": 1
   },
   "last_deltas": {
     "followers": 0,
-    "views": 165,
-    "likes": 0,
+    "views": 1499,
+    "likes": 12,
     "comments": 0,
     "shares": 0,
-    "saves": 0
+    "saves": 1
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18079667045772709",
-    "creator": "Caylus",
-    "topic": "Just watched Caylus's 57 GTA 6 myths debunked and I'm SHOOK! What do y",
-    "timestamp": "2026-12-13T02:46:18+0000",
-    "views": 172,
-    "reach": 89,
-    "likes": 0,
+    "id": "17981728160930999",
+    "creator": "Camodo Gaming",
+    "topic": "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system",
+    "timestamp": "2026-12-13T04:46:46+0000",
+    "views": 1547,
+    "reach": 1056,
+    "likes": 10,
     "comments": 0,
     "shares": 0,
-    "saves": 0,
-    "avg_watch_time_sec": 18.19,
-    "score": 35.89
+    "saves": 1,
+    "avg_watch_time_sec": 20.96,
+    "score": 134.79
   },
   "worst_reel_pattern": {
-    "id": "18353383912282820",
+    "id": "17919711897591308",
     "creator": "Jameson_Gaming",
-    "topic": "I just watched the funniest IShowSpeed GTA 6 moments and I'm DYING! Wh",
-    "timestamp": "2026-12-13T04:17:26+0000",
+    "topic": "OMG, I just witnessed a GTA 6 hack inside Roblox! Mind blown! What do ",
+    "timestamp": "2026-12-13T06:19:15+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-13T04:42:27.440883+00:00"
+  "last_insights_fetch_utc": "2026-12-13T07:12:28.031573+00:00"
 }

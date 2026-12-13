@@ -35,7 +35,7 @@
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
-    "Jameson_Gaming": -1,
+    "Jameson_Gaming": -2,
     "N3ON": -1,
     "Hazardous": 8,
     "Asmongold TV": 1,
@@ -57,7 +57,7 @@
     "SayMePsyche": 2,
     "Asmongold Clips and Asmongold TV": 6,
     "MrJayPlays": 2,
-    "Camodo Gaming": -3,
+    "Camodo Gaming": -1,
     "Dan Allen Gaming": 4,
     "Ben-Gun": 2,
     "Braderz": 2,
@@ -124,14 +124,14 @@
     "MoreBeckBros": 2
   },
   "winning_hooks": [
+    "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system",
     "Just watched Caylus's 57 GTA 6 myths debunked and I'm SHOOK! What do y",
     "Just played the new GTA 6 and I'm SHOOK! Who else thinks the 'Meme Oly",
     "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
     "OMG, you guys! I just watched the latest Caylus GTA Movies and I'm SHO",
     "Bro, that fastest ride just turned into a death trap! 😂 Who else gets",
     "Kya carryminati ne is kaam kar paya? Share apne reaction aur comment k",
-    "Just watched the new GTA 6 gameplay and I'm SHOOK! What do you guys th",
-    "Just got on the cruise ship in GTA 6 and I'm already finding some craz"
+    "Just watched the new GTA 6 gameplay and I'm SHOOK! What do you guys th"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -160,13 +160,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "boost_Caylus",
+  "last_mutation_reason": "boost_Camodo Gaming",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-12T08:42:38.792653+00:00",
-      "reason": "boost_Hazardous",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-12T10:42:44.859198+00:00",
       "reason": "boost_Typical Gamer",
@@ -238,6 +233,11 @@
     {
       "timestamp_utc": "2026-12-13T04:42:33.347581+00:00",
       "reason": "boost_Caylus",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-13T07:12:32.203787+00:00",
+      "reason": "boost_Camodo Gaming",
       "changed": {}
     }
   ]
