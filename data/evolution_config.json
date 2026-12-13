@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 34,
-  "hook_style_preset": "neon_cyan",
+  "hook_style_preset": "neon_green",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.22,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hot_take_debate",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -161,22 +161,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "boost_Nomad Naman",
+  "last_mutation_reason": "rotate_hook_preset_and_tone",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-12T19:12:34.522600+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-12T19:42:33.617286+00:00",
       "reason": "boost_IsuckAtDriving",
@@ -249,6 +235,20 @@
       "timestamp_utc": "2026-12-13T13:42:35.587910+00:00",
       "reason": "boost_Nomad Naman",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-13T14:42:37.004852+00:00",
+      "reason": "rotate_hook_preset_and_tone",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "neon_green"
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hot_take_debate"
+        }
+      }
     }
   ]
 }
