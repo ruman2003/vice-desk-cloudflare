@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 498.96,
+  "credits": 497.93,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-13T02:12:46.784938+00:00",
+  "last_checkpoint_utc": "2026-12-13T02:42:27.545446+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 259,
-    "total_likes": 1,
+    "total_views": 146,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18113828702225567",
-    "creator": "MoreBeckBros",
-    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
-    "timestamp": "2026-12-12T22:15:34+0000",
-    "views": 118,
-    "reach": 117,
-    "likes": 1,
+    "id": "17939099433147580",
+    "creator": "LazarBeam",
+    "topic": "Just played the new GTA 6 and I'm SHOOK! Who else thinks the 'Meme Oly",
+    "timestamp": "2026-12-13T00:17:31+0000",
+    "views": 129,
+    "reach": 105,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 8.61,
-    "score": 20.81
+    "avg_watch_time_sec": 15.2,
+    "score": 29.25
   },
   "worst_reel_pattern": {
-    "id": "18017749877969627",
-    "creator": "Mythpat and MythPlays",
-    "topic": "I've seen some wild GTA 6 rumors, but this gameplay trailer takes the ",
-    "timestamp": "2026-12-12T22:47:51+0000",
+    "id": "17994207417106802",
+    "creator": "IShowSpeed",
+    "topic": "...",
+    "timestamp": "2026-12-13T00:48:20+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-13T00:42:22.460615+00:00"
+  "last_insights_fetch_utc": "2026-12-13T02:42:24.797070+00:00"
 }

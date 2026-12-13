@@ -4143,14 +4143,16 @@
       "section_range": "*00:05:25-00:06:30",
       "viral_hook": "IS GTA 6 A DECEIT?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched Caylus's 57 GTA 6 myths debunked and I'm SHOOK! What do you think about the new GTA? Share your thoughts in the comments below!",
         "title": "GTA 6 MYTH BUSTING EPIC FAILS #Shorts #GTA6",
         "source_views": 486483,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-13T02:42:28.394220+00:00",
+        "media_id": "18079667045772709"
       }
     },
     {
@@ -4749,25 +4751,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T16:42:35.925630+00:00",
         "media_id": "18217347868322631"
-      }
-    },
-    {
-      "headline": "IShowSpeed BREAKS DOWN During GTA 6's Ending 💔",
-      "creator": "NoahSensei",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=4gLSdUl6I0k",
-      "stream_timestamp_offset": "00:07:28",
-      "section_range": "*00:07:28-00:08:33",
-      "viral_hook": "GTA 6'S SHOCKING TWIST REVEALED!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I just watched IShowSpeed's reaction to GTA 6's ending and I'm still reeling! What do you think about the game's final twist? Share your thoughts in the comments below!",
-        "title": "IShowSpeed GTA 6 Breakdown #Shorts #GTA6",
-        "source_views": 358477,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -5481,25 +5464,6 @@
       }
     },
     {
-      "headline": "Maze Reacts To GTA 6 Extended Look",
-      "creator": "Maze Extra",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=lvbnqVLhE5M",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 LEAKS? IS IT TRUE?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Reacting to the new GTA 6 extended look! What do you guys think about the new gameplay features? Share your thoughts in the comments below! DM me your favorite GTA game and why you love it!",
-        "title": "GTA 6 Extended Look REACTION #Shorts #GTA6",
-        "source_views": 75,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Meet GTA 6’s BEST Player! (6 STAR ESCAPE)",
       "creator": "Swagg",
       "event_category": "5_STAR_POLICE",
@@ -6029,27 +5993,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-12T21:44:32.200291+00:00",
-        "media_id": "18029020271933377"
-      }
-    },
-    {
-      "headline": "Reacting to the TOP 50 GTA Online Clips of ALL-TIME!",
-      "creator": "TGG",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=n4O0Xrg1ZcU",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "IS THIS THE BEST GTA EVER?!",
-      "priority": 75,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "What's your top 3 GTA Online clips? DM me and let's get the debate going! I'm loving this throwback to some of the most insane moments in GTA history. #GTAOnline #GamingReactions #GTA6",
-        "title": "GTA Online Top 50 Clips REACT!",
-        "source_views": 985200,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-13T02:13:33.583393+00:00",
         "media_id": "18171754987472821"
       }
     },
@@ -7037,25 +6980,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Unknown Streamer",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "IS SHOWSPEED'S GTA 6 SECRET?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched IShowSpeed's latest GTA 6 stream and I'm DYING!!! 'Did he just do that?!' - Share your thoughts in the comments below! What's the craziest thing you've seen in GTA 6 so far? #GamingCommunity #GTA6",
-        "title": "Top 10 FUNNIEST GTA 6 Moments! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7762,25 +7686,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T01:12:29.565776+00:00",
         "media_id": "18490224679115085"
-      }
-    },
-    {
-      "headline": "psalmvandan Twins, Agent & Speed Play GTA 6 Gameplay & The FUNNIEST Moments Happened! 😂 Ep 1",
-      "creator": "Unknown Streamer",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=3Oui8f4SrJw",
-      "stream_timestamp_offset": "00:04:51",
-      "section_range": "*00:04:51-00:05:56",
-      "viral_hook": "GTA 6 LEAKED? TWINS REACT!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the most EPIC fail in GTA 6 with my bro! Did I just get robbed or what? Share your funniest GTA moments in the comments below! #GTA6 #GamingReactions #GTA6Leak",
-        "title": "GTA6 Funniest Moments Ep 1 #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
