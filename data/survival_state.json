@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 498.96,
+  "credits": 497.92,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-13T15:12:52.940216+00:00",
+  "last_checkpoint_utc": "2026-12-13T15:42:42.289420+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 159,
+    "total_views": 113,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18207680887344953",
-    "creator": "Nomad Naman",
-    "topic": "Just when I thought I'd seen it all... Nomad Naman takes the military ",
-    "timestamp": "2026-12-13T11:16:08+0000",
-    "views": 156,
-    "reach": 116,
+    "id": "17912492466331756",
+    "creator": "Mythpat",
+    "topic": "Live with @liveinsaan as we see how 2 complete noobs handle GTA 5! Sha",
+    "timestamp": "2026-12-13T14:48:03+0000",
+    "views": 113,
+    "reach": 55,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 15.02,
-    "score": 30.33
+    "avg_watch_time_sec": 9.95,
+    "score": 20.57
   },
   "worst_reel_pattern": {
-    "id": "18107585192172674",
-    "creator": "Mythpat and MythPlays",
-    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
-    "timestamp": "2026-12-13T12:47:31+0000",
+    "id": "18124212358754801",
+    "creator": "Lobby Reactions",
+    "topic": "Gamers are going CRAZY over the new GTA 6 reveal! Niko Bellic is back,",
+    "timestamp": "2026-12-13T13:15:37+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-13T13:42:31.182072+00:00"
+  "last_insights_fetch_utc": "2026-12-13T15:42:38.096456+00:00"
 }

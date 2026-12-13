@@ -11,7 +11,7 @@
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
-    "Mythpat": 10,
+    "Mythpat": 12,
     "Destin": 4,
     "Kreek": -1,
     "RakaZone Gaming": -1,
@@ -46,7 +46,7 @@
     "Speedy Boykins": -4,
     "The Ladslade": 2,
     "Kallu Driver Vlogs": -1,
-    "GAMINGwithTZ": 1,
+    "GAMINGwithTZ": 0,
     "Zanar": -1,
     "Jynxzi Live": 2,
     "Phunix": 3,
@@ -125,14 +125,14 @@
     "Nomad Naman": 2
   },
   "winning_hooks": [
+    "Live with @liveinsaan as we see how 2 complete noobs handle GTA 5! Sha",
     "Just when I thought I'd seen it all... Nomad Naman takes the military",
     "Just watched some of the first GTA 6 user reviews and I'm SHOOK! What",
     "Just played the first part of GTA 6 and I'm SHOOK! What do you guys th",
     "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system",
     "Just watched Caylus's 57 GTA 6 myths debunked and I'm SHOOK! What do y",
     "Just played the new GTA 6 and I'm SHOOK! Who else thinks the 'Meme Oly",
-    "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
-    "OMG, you guys! I just watched the latest Caylus GTA Movies and I'm SHO"
+    "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -161,13 +161,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Mythpat",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-12T19:42:33.617286+00:00",
-      "reason": "boost_IsuckAtDriving",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-12T22:12:38.131967+00:00",
       "reason": "boost_Caylus GTA Movies",
@@ -249,6 +244,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-13T15:42:43.179347+00:00",
+      "reason": "boost_Mythpat",
+      "changed": {}
     }
   ]
 }

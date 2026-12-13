@@ -914,25 +914,6 @@
       }
     },
     {
-      "headline": "Caylus Reacts to GTA 6 Trailer 2!",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=wh6YNj2Uoug",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "IS GTA 6 GETTING TOO REAL?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think? Is Rockstar going too far this time? Let me know in the comments below! #Gaming #GTA6 #RockstarGames",
-        "title": "GTA 6 TRAILER 2 REACTION! #Shorts #GTA6",
-        "source_views": 345682,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Craziest Things Found in GTA 6... So Far",
       "creator": "SidemenReacts",
       "event_category": "LIVE_STREAM_REACTION",
@@ -1528,27 +1509,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T09:42:20.219895+00:00",
-        "media_id": "18027106229723670"
-      }
-    },
-    {
-      "headline": "GTA 6 - All 16 Endings Explained (FINAL AND LAST) Jason & Lucia Cutscenes",
-      "creator": "GAMINGwithTZ",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=DrnO2AHik1E",
-      "stream_timestamp_offset": "00:06:42",
-      "section_range": "*00:06:42-00:07:47",
-      "viral_hook": "GTA 6 ENDINGS REVEALED AT LAST?",
-      "priority": 76,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the most epic GTA6 cutscenes with Jason & Lucia! What's your theory on the final ending? Share your thoughts in the comments below!",
-        "title": "GTA6 ENDINGS EXPLAINED! #Shorts #GTA6",
-        "source_views": 1259954,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-13T15:13:42.401821+00:00",
         "media_id": "18164140957573903"
       }
     },
@@ -4665,15 +4625,17 @@
       "stream_timestamp_offset": "00:06:15",
       "section_range": "*00:06:15-00:07:20",
       "viral_hook": "CAN I CLEAR THIS IMPOSSIBLE JUMP?",
-      "priority": 68,
-      "status": "SCHEDULED",
+      "priority": 76,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just tried the craziest stunt jump challenge in GTA 6 and I'm SHOOK! Can I actually clear this impossible jump? What do you think is the highest jump possible in GTA 6? Share your thoughts in the comments below!",
         "title": "GTA 6 Stunt Jump Challenge #3 #Shorts #GTA6",
         "source_views": 232173,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-13T15:42:43.185904+00:00",
+        "media_id": "17933209926439518"
       }
     },
     {
@@ -5670,25 +5632,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-10T10:42:33.661029+00:00",
         "media_id": "18484205062113392"
-      }
-    },
-    {
-      "headline": "Maze Gets His Car Stolen In GTA 6",
-      "creator": "Unknown Streamer",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=zdBsjNrzt1s",
-      "stream_timestamp_offset": "00:00:38",
-      "section_range": "*00:00:38-00:01:43",
-      "viral_hook": "MAZE'S BELOVED RIDE GONE!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got robbed in the new GTA 6! Who stole my ride? DM me your theories! @GTA",
-        "title": "GTA 6 Car Stolen! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -7186,25 +7129,6 @@
       }
     },
     {
-      "headline": "This Game is MORE REALISTIC Than GTA 6..",
-      "creator": "Unknown Streamer",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=7bhx_bMgtQk",
-      "stream_timestamp_offset": "00:05:42",
-      "section_range": "*00:05:42-00:06:47",
-      "viral_hook": "IS THIS THE NEW GTA REALISM?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched this unknown streamer's reaction to their new game and I'm SHOOK! They claim it's more realistic than GTA 6! What do you guys think? Share your thoughts in the DMs and let's get a debate going! #GamingDebates #GTA6VsOtherGames",
-        "title": "GTA 6 REALISM Compared! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "This New GTA 6 TRAILER is INCREDIBLE..",
       "creator": "Caylus  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7245,26 +7169,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18353383912282820"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 MELTDOWN EXPOSED?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the most EPIC fails in GTA 6 with IShowSpeed! 😂 What's the most ridiculous thing you've seen him do? DM me your favorite moments! 💬",
-        "title": "GTA 6 IShowSpeed Moments #Shorts #GTA6",
-        "source_views": 2966279,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-13T15:13:42.025709+00:00"
       }
     },
     {
