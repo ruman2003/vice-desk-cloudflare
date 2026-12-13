@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -5,
+    "Mythpat and MythPlays": -6,
     "Zynxize": 8,
     "Live Speedy": -12,
     "SpeedUniverse": -2,
@@ -120,17 +120,18 @@
     "GTA HIGHLIGHTS": 2,
     "IsuckAtDriving": 2,
     "Truffle": -1,
-    "Caylus GTA Movies": 2
+    "Caylus GTA Movies": 2,
+    "MoreBeckBros": 2
   },
   "winning_hooks": [
+    "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
     "OMG, you guys! I just watched the latest Caylus GTA Movies and I'm SHO",
     "Bro, that fastest ride just turned into a death trap! 😂 Who else gets",
     "Kya carryminati ne is kaam kar paya? Share apne reaction aur comment k",
     "Just watched the new GTA 6 gameplay and I'm SHOOK! What do you guys th",
     "Just got on the cruise ship in GTA 6 and I'm already finding some craz",
     "Just watched the most epic GTA 6 leak! What do you guys think about th",
-    "Just watched the most epic GTA 6 Awards 2026 and I'm SHOOK! Who do you",
-    "Bhai, ye naya game dekh ke mind blown ho gaya! Graphics, vibe—sab GTA6"
+    "Just watched the most epic GTA 6 Awards 2026 and I'm SHOOK! Who do you"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -159,18 +160,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "boost_Caylus GTA Movies",
+  "last_mutation_reason": "boost_MoreBeckBros",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-12T02:12:44.580698+00:00",
-      "reason": "low_watch_8.08s->tighter_pacing, boost_Rubhen925",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 38,
-          "to": 34
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-12T04:12:47.093974+00:00",
       "reason": "boost_Caylus",
@@ -242,6 +233,11 @@
     {
       "timestamp_utc": "2026-12-12T22:12:38.131967+00:00",
       "reason": "boost_Caylus GTA Movies",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-13T00:42:24.898673+00:00",
+      "reason": "boost_MoreBeckBros",
       "changed": {}
     }
   ]
