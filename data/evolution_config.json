@@ -20,13 +20,13 @@
     "Ducky Reloaded": -1,
     "Typical Gamer": 7,
     "T5G": 0,
-    "LazarBeam": 8,
+    "LazarBeam": 10,
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
     "Mythpat and MythPlays": -7,
     "Zynxize": 8,
-    "Live Speedy": -13,
+    "Live Speedy": -14,
     "SpeedUniverse": -2,
     "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
@@ -126,14 +126,14 @@
     "Joe Bartolozzi": 2
   },
   "winning_hooks": [
+    "Just got my hands on GTA 6 and it's absolute madness! Can't believe th",
     "Just watched Joe's insane GTA 6 gaming session! He lost it all... What",
     "Live with @liveinsaan as we see how 2 complete noobs handle GTA 5! Sha",
     "Just when I thought I'd seen it all... Nomad Naman takes the military",
     "Just watched some of the first GTA 6 user reviews and I'm SHOOK! What",
     "Just played the first part of GTA 6 and I'm SHOOK! What do you guys th",
     "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system",
-    "Just watched Caylus's 57 GTA 6 myths debunked and I'm SHOOK! What do y",
-    "Just played the new GTA 6 and I'm SHOOK! Who else thinks the 'Meme Oly"
+    "Just watched Caylus's 57 GTA 6 myths debunked and I'm SHOOK! What do y"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -162,13 +162,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "boost_Joe Bartolozzi",
+  "last_mutation_reason": "boost_LazarBeam",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-13T00:42:24.898673+00:00",
-      "reason": "boost_MoreBeckBros",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-13T01:42:54.199412+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -249,6 +244,11 @@
     {
       "timestamp_utc": "2026-12-13T18:13:04.429002+00:00",
       "reason": "boost_Joe Bartolozzi",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-13T20:42:35.536121+00:00",
+      "reason": "boost_LazarBeam",
       "changed": {}
     }
   ]
