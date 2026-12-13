@@ -62,7 +62,7 @@
     "Ben-Gun": 2,
     "Braderz": 2,
     "emerome and PastaroniRavioli": 2,
-    "Lobby Reactions": -1,
+    "Lobby Reactions": -2,
     "Asmongold Clips": 1,
     "MythPlays": 4,
     "Trojan": 2,
@@ -121,17 +121,18 @@
     "IsuckAtDriving": 2,
     "Truffle": -1,
     "Caylus GTA Movies": 2,
-    "MoreBeckBros": 2
+    "MoreBeckBros": 2,
+    "Nomad Naman": 2
   },
   "winning_hooks": [
+    "Just when I thought I'd seen it all... Nomad Naman takes the military",
     "Just watched some of the first GTA 6 user reviews and I'm SHOOK! What",
     "Just played the first part of GTA 6 and I'm SHOOK! What do you guys th",
     "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system",
     "Just watched Caylus's 57 GTA 6 myths debunked and I'm SHOOK! What do y",
     "Just played the new GTA 6 and I'm SHOOK! Who else thinks the 'Meme Oly",
     "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
-    "OMG, you guys! I just watched the latest Caylus GTA Movies and I'm SHO",
-    "Bro, that fastest ride just turned into a death trap! 😂 Who else gets"
+    "OMG, you guys! I just watched the latest Caylus GTA Movies and I'm SHO"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -160,13 +161,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "boost_Asmongold Clips",
+  "last_mutation_reason": "boost_Nomad Naman",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-12T17:12:49.355035+00:00",
-      "reason": "boost_GTA HIGHLIGHTS",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-12T19:12:34.522600+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -247,6 +243,11 @@
     {
       "timestamp_utc": "2026-12-13T11:42:24.557448+00:00",
       "reason": "boost_Asmongold Clips",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-13T13:42:35.587910+00:00",
+      "reason": "boost_Nomad Naman",
       "changed": {}
     }
   ]
