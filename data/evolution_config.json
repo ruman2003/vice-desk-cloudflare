@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -6,
+    "Mythpat and MythPlays": -7,
     "Zynxize": 8,
     "Live Speedy": -12,
     "SpeedUniverse": -2,
@@ -63,7 +63,7 @@
     "Braderz": 2,
     "emerome and PastaroniRavioli": 2,
     "Lobby Reactions": -1,
-    "Asmongold Clips": -1,
+    "Asmongold Clips": 1,
     "MythPlays": 4,
     "Trojan": 2,
     "MoreSwagg": -3,
@@ -124,14 +124,14 @@
     "MoreBeckBros": 2
   },
   "winning_hooks": [
+    "Just watched some of the first GTA 6 user reviews and I'm SHOOK! What",
     "Just played the first part of GTA 6 and I'm SHOOK! What do you guys th",
     "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system",
     "Just watched Caylus's 57 GTA 6 myths debunked and I'm SHOOK! What do y",
     "Just played the new GTA 6 and I'm SHOOK! Who else thinks the 'Meme Oly",
     "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
     "OMG, you guys! I just watched the latest Caylus GTA Movies and I'm SHO",
-    "Bro, that fastest ride just turned into a death trap! 😂 Who else gets",
-    "Kya carryminati ne is kaam kar paya? Share apne reaction aur comment k"
+    "Bro, that fastest ride just turned into a death trap! 😂 Who else gets"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -160,13 +160,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "ai_adapted_gen_1",
+  "last_mutation_reason": "boost_Asmongold Clips",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-12T14:43:01.307423+00:00",
-      "reason": "boost_LazarBeam",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-12T17:12:49.355035+00:00",
       "reason": "boost_GTA HIGHLIGHTS",
@@ -247,6 +242,11 @@
     {
       "timestamp_utc": "2026-12-13T09:12:42.413124+00:00",
       "reason": "ai_adapted_gen_1",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-13T11:42:24.557448+00:00",
+      "reason": "boost_Asmongold Clips",
       "changed": {}
     }
   ]

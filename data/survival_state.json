@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 498.96,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-13T11:12:33.554914+00:00",
+  "last_checkpoint_utc": "2026-12-13T11:42:23.472876+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 229,
+    "total_views": 439,
     "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 210,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18122233720812794",
-    "creator": "CaseOh",
-    "topic": "Just played the first part of GTA 6 and I'm SHOOK! What do you guys th",
-    "timestamp": "2026-12-13T08:16:29+0000",
-    "views": 106,
-    "reach": 40,
-    "likes": 1,
+    "id": "18065148464587923",
+    "creator": "Asmongold Clips",
+    "topic": "Just watched some of the first GTA 6 user reviews and I'm SHOOK! What ",
+    "timestamp": "2026-12-13T09:50:56+0000",
+    "views": 162,
+    "reach": 123,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 7.21,
-    "score": 18.12
+    "avg_watch_time_sec": 16.73,
+    "score": 33.2
   },
   "worst_reel_pattern": {
-    "id": "18116484725227065",
-    "creator": "Caylus",
-    "topic": "OMG, you won't believe the truth behind these GTA 6 myths! Share your ",
-    "timestamp": "2026-12-13T08:52:57+0000",
+    "id": "18137656562491797",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
+    "timestamp": "2026-12-13T09:23:38+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-13T09:12:39.439927+00:00"
+  "last_insights_fetch_utc": "2026-12-13T11:42:21.442133+00:00"
 }

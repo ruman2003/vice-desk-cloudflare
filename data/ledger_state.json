@@ -747,6 +747,26 @@
       }
     },
     {
+      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
+      "stream_timestamp_offset": "00:05:53",
+      "section_range": "*00:05:53-00:06:58",
+      "viral_hook": "GTA 6 SURVIVAL CHALLENGE REVEALED",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched Caylus try to survive 6 stars in GTA 6 and I'm SHOOK! What's your strategy for staying under the radar? DM me your tips or share in the comments below! #GTA6Survival #GamingCommunity",
+        "title": "6 Stars in GTA 6? #Shorts #GTA6",
+        "source_views": 1285701,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-13T11:43:12.338699+00:00"
+      }
+    },
+    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -4480,7 +4500,7 @@
       "section_range": "*00:03:32-00:04:37",
       "viral_hook": "GTA CLONES EXPOSED NOW!",
       "priority": 84,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just played some weird GTA clones and I'm SHOOK! Who else has tried these? Let me know in the comments below! #Gaming #GTA6",
         "title": "GTA 6 Fake Clones REACTED #Shorts #GTA6",
@@ -4489,7 +4509,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-13T10:12:54.070075+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -5631,6 +5652,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-09T23:42:29.893206+00:00",
         "media_id": "18156444073554024"
+      }
+    },
+    {
+      "headline": "Maze Reacts To GTA 6 Extended Look",
+      "creator": "Maze Extra",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=lvbnqVLhE5M",
+      "stream_timestamp_offset": "00:08:32",
+      "section_range": "*00:08:32-00:09:37",
+      "viral_hook": "IS GTA 6 TOO BIG FOR ITS BOOTS?",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 extended look and I'm SHOOK. What do you guys think about the new storyline? DM me your thoughts and let's get the debate started!",
+        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "source_views": 75,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-13T11:43:12.342132+00:00",
+        "media_id": "18139073893846998"
       }
     },
     {
@@ -7150,6 +7192,26 @@
       }
     },
     {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:39",
+      "section_range": "*00:02:39-00:03:44",
+      "viral_hook": "ISHOWSPEED'S GTA 6 SHOCKER REVEAL!",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "OMG, I just saw the craziest thing in GTA 6! IShowSpeed's reaction is PRICELESS! Did he really do that?! Share your thoughts in the comments below! #GamingCommunity #GTA6Moments",
+        "title": "ISHOWSPEED GTA 6 Funniest Moments #Shorts #GTA6",
+        "source_views": 2960169,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-13T11:43:12.020996+00:00"
+      }
+    },
+    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -8026,6 +8088,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "17919711897591308"
+      }
+    },
+    {
+      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 IN ROBLOX?!",
+      "priority": 75,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just hacked into GTA 6 inside Roblox LIVE! Is this a new trend or a glitch? Share your thoughts in the comments below! Let's get the conversation started! #GamingCommunity #GTA6Hacks",
+        "title": "GTA 6 Hacking in Roblox LIVE! #Shorts #GTA6",
+        "source_views": 681,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-13T11:43:12.340610+00:00"
       }
     },
     {
