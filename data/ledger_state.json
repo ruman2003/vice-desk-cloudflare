@@ -3871,14 +3871,16 @@
       "section_range": "*00:03:33-00:04:38",
       "viral_hook": "IS HE REALLY STEALING A TANK?!",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just when I thought I'd seen it all... Nomad Naman takes the military base by storm! What's the craziest thing you've done in GTA VI? Share your stories in the comments below! #GTA6Gaming #GTACommunity #GamingReactions",
         "title": "GTA VI 6 Star Rampage! #Shorts #GTA6",
         "source_views": 104,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-13T11:12:33.560753+00:00",
+        "media_id": "18207680887344953"
       }
     },
     {
