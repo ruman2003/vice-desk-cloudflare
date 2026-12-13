@@ -734,7 +734,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "6 STARS OR GAME OVER!",
       "priority": 76,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just got PULLED INTO a 6-star chase in GTA 6... what's the craziest thing that's happened to you in the game? DM me your wildest GTA moments! #GTA6 #Gaming",
         "title": "GTA 6 6 STAR CHALLENGE! #Shorts #GTA6",
@@ -744,26 +744,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T22:42:27.652911+00:00",
         "media_id": "17921477739551828"
-      }
-    },
-    {
-      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
-      "stream_timestamp_offset": "00:05:53",
-      "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "WHAT'S THE REAL GTA 6 LIMIT?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched Caylus try to survive 6 stars in GTA 6 and I'm SHOOK! What's the real limit? Can anyone top 6 stars? DM me your best GTA 6 survival tips! #GTA6 #GamersUnite #GamingCommunity",
-        "title": "6 Stars in GTA 6! #Shorts #GTA6",
-        "source_views": 1285299,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-13T07:15:43.933564+00:00"
       }
     },
     {
@@ -1826,25 +1806,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHO IN GTA 6?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the ending scene of GTA 6 and I'm still reeling from the twist! Did Jason dump Lucia or was it the other way around? Share your thoughts in the comments below and let's get the debate started! #GTA6Theories #GamingDebate #GTA6Community",
-        "title": "GTA 6 Jason vs Lucia DUMPED! #Shorts #GTA6",
-        "source_views": 265031,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2427,6 +2388,25 @@
       }
     },
     {
+      "headline": "GTA 6 FAILS - #8 (GTA 6 Funny Moments)",
+      "creator": "Red Arcade",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=-qIhJhkv9TM",
+      "stream_timestamp_offset": "00:07:16",
+      "section_range": "*00:07:16-00:08:21",
+      "viral_hook": "IS THIS GTA 6 LEAK REAL?!",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just when I thought I'd seen it all... What do you guys think about this new leak?! Share your thoughts in the comments below! And if you think I'm wrong, hit me up on DMs!",
+        "title": "GTA 6 FAILS - #8 #Shorts #GTA6",
+        "source_views": 2910491,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 FUNNIEST MOMENTS EVER",
       "creator": "MythPlays",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -2958,7 +2938,7 @@
       "section_range": "*00:00:59-00:02:04",
       "viral_hook": "WHAT'S IN THE NEW GTA 6?",
       "priority": 84,
-      "status": "SKIPPED_DEDUP",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just dropped! What's the craziest thing you're seeing in this new trailer? Share your thoughts in the comments below! And if you're as hyped as I am, let's get the conversation started in my DMs! #GamingCommunity #GTA6Trailer #GTA6Reactions",
         "title": "GTA 6 Official Trailer REACTION! #Shorts #GTA6",
@@ -2966,27 +2946,7 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-02T05:43:16.850636+00:00"
-      }
-    },
-    {
-      "headline": "GTA 6 MARATHON | Official Trailer",
-      "creator": "Kai Cenat Live",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=_AY5krZErfg",
-      "stream_timestamp_offset": "00:00:30",
-      "section_range": "*00:00:30-00:01:35",
-      "viral_hook": "IS GTA 6 A DISAPPOINTMENT?",
-      "priority": 84,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK. What do you guys think about the new storyline? Share your thoughts in the comments below! Is it a return to form or a step back? Let's discuss!",
-        "title": "GTA 6 Official Trailer #Shorts #GTA6",
-        "source_views": 3112441,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-13T07:15:43.936146+00:00",
+        "_processing_started_at": "2026-12-02T05:43:16.850636+00:00",
         "media_id": "18133883713848192"
       }
     },
@@ -3033,6 +2993,25 @@
       }
     },
     {
+      "headline": "GTA 6 Meme Olympics",
+      "creator": "LazarBeam",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=ixIaF7JbsOw",
+      "stream_timestamp_offset": "00:06:27",
+      "section_range": "*00:06:27-00:07:32",
+      "viral_hook": "WHAT'S NEXT FOR GTA 6?!",
+      "priority": 82,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got my hands on the latest GTA 6 leak and I'm SHOOK! What do you think about the new map? Share your thoughts in the comments below! Let's get the debate started!",
+        "title": "GTA 6 Meme Olympics #Shorts #GTA6",
+        "source_views": 5838120,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Musical Performance - The Game Awards 2026 (The Weeknd and Michael McDonald)",
       "creator": "Dan Allen Gaming",
       "event_category": "LIVE_STREAM_REACTION",
@@ -3073,6 +3052,25 @@
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18106812200385961",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "IS GTA 6 TRAILER OUT NOW?",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just dropped! Mythpat and I are blown away by the new GTA 6 trailer! What do you think about the gameplay and story? Share your thoughts in the comments below!",
+        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
+        "source_views": 4309455,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -3536,8 +3534,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-13T07:12:32.209942+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-13T07:42:22.218435+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -4444,6 +4442,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T23:42:37.691416+00:00",
         "media_id": "18118484963628385"
+      }
+    },
+    {
+      "headline": "I Played Fake GTA Clones 😖",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=3WuW1fcMTOo",
+      "stream_timestamp_offset": "00:03:32",
+      "section_range": "*00:03:32-00:04:37",
+      "viral_hook": "GTA CLONES EXPOSED NOW!",
+      "priority": 84,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just played some weird GTA clones and I'm SHOOK! Who else has tried these? Let me know in the comments below! #Gaming #GTA6",
+        "title": "GTA 6 Fake Clones REACTED #Shorts #GTA6",
+        "source_views": 22041309,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-13T07:44:48.392980+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -6577,25 +6596,6 @@
       }
     },
     {
-      "headline": "THE BOYS GTA 6 - LIVE",
-      "creator": "The Boys Gaming",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=yb1sV-lDWsU",
-      "stream_timestamp_offset": "01:00:00",
-      "section_range": "*01:00:00-01:01:05",
-      "viral_hook": "GTA 6 REVEAL LEAKED EARLY?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got a tip from a source that GTA 6 has been leaked early! What do you guys think? Share your thoughts in the comments below! And if you want to stay up-to-date with the latest gaming news, hit that DM button!",
-        "title": "GTA 6 LEAKED? #Shorts #GTA6",
-        "source_views": 878357,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "THE COOK CHALLENGE WITH CHEF RAMSAY | Platabush Animation",
       "creator": "PlataBush",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7129,17 +7129,17 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED'S CRAZIEST GTA 6 MOMENT? 🤔",
+      "viral_hook": "ISHOWSPEED GTA 6 EPIC FAILS REVEALED!",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "I'm DEAD 😂! Just watched IShowSpeed's craziest GTA 6 moment! Who else saw this? Share your funniest GTA 6 moments in the comments below! #GTA6 #IShowSpeed #GamingReactions",
-        "title": "ISHOWSPEED GTA 6 Funniest Moments #Shorts #GTA6",
-        "source_views": 2953335,
+        "caption": "Just watched the most EPIC fails in IShowSpeed's GTA 6 gameplay and I'm DYING 😂! Who else is with me? Share your favorite moments in the comments below! #GTA6 #IShowSpeed #Gaming",
+        "title": "Top 10 IShowSpeed GTA6 Moments! #Shorts #GTA6",
+        "source_views": 2954178,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-13T07:15:43.671198+00:00"
+        "_processing_started_at": "2026-12-13T07:44:47.964380+00:00"
       }
     },
     {
@@ -7660,6 +7660,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T15:45:16.997876+00:00",
         "media_id": "18085754120370123"
+      }
+    },
+    {
+      "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
+      "creator": "Live Speedy",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=mlguGHEeVO0",
+      "stream_timestamp_offset": "00:01:15",
+      "section_range": "*00:01:15-00:02:20",
+      "viral_hook": "GTA 6 REVEAL: WHAT'S THE HYPE?",
+      "priority": 84,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched the official GTA 6 trailer! What do you think, guys? Is this the game of the year? Share your thoughts in the comments below! @LiveSpeedy",
+        "title": "iShowSpeed Reacts To GTA 6 #Shorts #GTA6",
+        "source_views": 2471115,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-13T07:49:31.689395+00:00",
+        "media_id": "17917764390481544"
       }
     },
     {
