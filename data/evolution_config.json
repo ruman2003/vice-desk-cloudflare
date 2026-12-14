@@ -27,7 +27,7 @@
     "Mythpat and MythPlays": -8,
     "Zynxize": 8,
     "Live Speedy": -14,
-    "SpeedUniverse": -2,
+    "SpeedUniverse": -3,
     "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
     "Shirrako": 2,
@@ -35,7 +35,7 @@
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
-    "Jameson_Gaming": -5,
+    "Jameson_Gaming": -3,
     "N3ON": -1,
     "Hazardous": 8,
     "Asmongold TV": 1,
@@ -128,14 +128,14 @@
     "Agent 00 Gaming": 2
   },
   "winning_hooks": [
+    "Just got my hands on GTA 6 inside Roblox and I'm SHOOK! What do you gu",
     "Reacting to GTA 6 clips with an ex convict... but is it too real? Shar",
     "Bruh, that 106K bag limit is straight up broken 😂. Is it a hidden expl",
     "Just got taken down by a sniper in GTA 6! Who else has been caught off",
     "Just watched the latest GTA 6 leaks and I'm SHOOK! What do you guys th",
     "Just watched @Caylus break down 24 movie myths in GTA 6 and I'm SHOOK!",
     "Just watched IShowSpeed's GTA 6 launch stream hit 65 MILLION views! Mi",
-    "Just got my hands on GTA 6 and it's absolute madness! Can't believe th",
-    "Just watched Joe's insane GTA 6 gaming session! He lost it all... What"
+    "Just got my hands on GTA 6 and it's absolute madness! Can't believe th"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -164,13 +164,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "boost_Agent 00 Gaming",
+  "last_mutation_reason": "boost_Jameson_Gaming",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-13T18:13:04.429002+00:00",
-      "reason": "boost_Joe Bartolozzi",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-13T20:42:35.536121+00:00",
       "reason": "boost_LazarBeam",
@@ -251,6 +246,11 @@
     {
       "timestamp_utc": "2026-12-14T12:42:34.424544+00:00",
       "reason": "boost_Agent 00 Gaming",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-14T14:45:22.814119+00:00",
+      "reason": "boost_Jameson_Gaming",
       "changed": {}
     }
   ]
