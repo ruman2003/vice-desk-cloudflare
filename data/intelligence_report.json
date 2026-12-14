@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-14T05:42:25.248584+00:00",
+  "generated_at_utc": "2026-12-14T06:42:36.018353+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "PAUSED_TRANSIENT",
     "consecutive_pauses": 1,
-    "last_error": "Failed to create Instagram Reels container: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AYDUrspoBoXEOnlTZP1XFBJ\"}}",
+    "last_error": "Failed to create Instagram Reels container: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A8gwKGrWpJY6icq7_3A0DXL\"}}",
     "recovery_hint": "Temporary Meta publishing error; preserving scheduled event."
   },
   "survival": {
     "generation": 1,
-    "credits": 500.0,
+    "credits": 497.9,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -213,8 +213,8 @@
   },
   "evolution": {
     "clip_duration_target_sec": 34,
-    "hook_style_preset": "viral_gold",
-    "caption_tone": "hinglish_story_curiosity",
+    "hook_style_preset": "neon_cyan",
+    "caption_tone": "duo_share_banter",
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
