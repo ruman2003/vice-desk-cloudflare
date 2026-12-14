@@ -6746,14 +6746,16 @@
       "section_range": "*00:03:12-00:04:17",
       "viral_hook": "WHAT IF GTA6 DOMINATES EVERYTHING?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched Duvo's reaction to GTA 6 sweeping the Game Awards and I'm SHOOK! What do you guys think about this?! Share your thoughts in the comments below! #GTA6Reactions #GamingAwards",
         "title": "GTA 6 Wins EVERYTHING! #Shorts #GTA6",
         "source_views": 125983,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-14T10:42:29.222860+00:00",
+        "media_id": "18113924176930369"
       }
     },
     {

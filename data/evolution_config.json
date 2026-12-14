@@ -127,14 +127,14 @@
     "Europhile Gaming": 4
   },
   "winning_hooks": [
+    "Bruh, that 106K bag limit is straight up broken 😂. Is it a hidden expl",
     "Just got taken down by a sniper in GTA 6! Who else has been caught off",
     "Just watched the latest GTA 6 leaks and I'm SHOOK! What do you guys th",
     "Just watched @Caylus break down 24 movie myths in GTA 6 and I'm SHOOK!",
     "Just watched IShowSpeed's GTA 6 launch stream hit 65 MILLION views! Mi",
     "Just got my hands on GTA 6 and it's absolute madness! Can't believe th",
     "Just watched Joe's insane GTA 6 gaming session! He lost it all... What",
-    "Live with @liveinsaan as we see how 2 complete noobs handle GTA 5! Sha",
-    "Just when I thought I'd seen it all... Nomad Naman takes the military"
+    "Live with @liveinsaan as we see how 2 complete noobs handle GTA 5! Sha"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -163,22 +163,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Caylus",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-13T14:42:37.004852+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-13T15:42:43.179347+00:00",
       "reason": "boost_Mythpat",
@@ -260,6 +246,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-14T10:42:29.218006+00:00",
+      "reason": "boost_Caylus",
+      "changed": {}
     }
   ]
 }
