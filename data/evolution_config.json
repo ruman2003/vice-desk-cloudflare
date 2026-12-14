@@ -123,17 +123,17 @@
     "Caylus GTA Movies": 2,
     "MoreBeckBros": 2,
     "Nomad Naman": 2,
-    "Joe Bartolozzi": 2
+    "Joe Bartolozzi": 4
   },
   "winning_hooks": [
+    "Just watched the latest GTA 6 leaks and I'm SHOOK! What do you guys th",
     "Just watched @Caylus break down 24 movie myths in GTA 6 and I'm SHOOK!",
     "Just watched IShowSpeed's GTA 6 launch stream hit 65 MILLION views! Mi",
     "Just got my hands on GTA 6 and it's absolute madness! Can't believe th",
     "Just watched Joe's insane GTA 6 gaming session! He lost it all... What",
     "Live with @liveinsaan as we see how 2 complete noobs handle GTA 5! Sha",
     "Just when I thought I'd seen it all... Nomad Naman takes the military",
-    "Just watched some of the first GTA 6 user reviews and I'm SHOOK! What",
-    "Just played the first part of GTA 6 and I'm SHOOK! What do you guys th"
+    "Just watched some of the first GTA 6 user reviews and I'm SHOOK! What"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -162,22 +162,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "ai_adapted_gen_1",
+  "last_mutation_reason": "boost_Joe Bartolozzi",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-13T08:12:42.859717+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-13T09:12:42.413124+00:00",
       "reason": "ai_adapted_gen_1",
@@ -249,6 +235,11 @@
     {
       "timestamp_utc": "2026-12-14T03:12:52.537359+00:00",
       "reason": "ai_adapted_gen_1",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-14T03:42:58.738033+00:00",
+      "reason": "boost_Joe Bartolozzi",
       "changed": {}
     }
   ]

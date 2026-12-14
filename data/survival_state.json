@@ -1,55 +1,55 @@
 {
   "generation": 1,
-  "credits": 496.84,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-14T03:12:51.698078+00:00",
+  "last_checkpoint_utc": "2026-12-14T03:42:57.883007+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 166,
-    "total_likes": 1,
-    "total_comments": 0,
+    "total_views": 267,
+    "total_likes": 0,
+    "total_comments": 1,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
-    "likes": 1,
-    "comments": 0,
+    "views": 101,
+    "likes": 0,
+    "comments": 1,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17918365599284052",
-    "creator": "Caylus",
-    "topic": "Just watched @Caylus break down 24 movie myths in GTA 6 and I'm SHOOK!",
-    "timestamp": "2026-12-14T00:16:57+0000",
-    "views": 166,
-    "reach": 116,
-    "likes": 1,
-    "comments": 0,
+    "id": "17983987449134747",
+    "creator": "Joe Bartolozzi",
+    "topic": "Just watched the latest GTA 6 leaks and I'm SHOOK! What do you guys th",
+    "timestamp": "2026-12-14T02:17:56+0000",
+    "views": 117,
+    "reach": 103,
+    "likes": 0,
+    "comments": 1,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 14.13,
-    "score": 31.5
+    "avg_watch_time_sec": 8.49,
+    "score": 23.59
   },
   "worst_reel_pattern": {
-    "id": "18092738219288113",
-    "creator": "Mythpat and MythPlays",
-    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
-    "timestamp": "2026-12-13T23:18:41+0000",
-    "views": 0,
+    "id": "18141112537572878",
+    "creator": "LINARD ACTION",
+    "topic": "Yaar, 6‑star chase in Capri aur woh massive tank... kya andar koi secr",
+    "timestamp": "2026-12-14T03:16:20+0000",
+    "views": 17,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "avg_watch_time_sec": 0.0,
-    "score": 0.0
+    "score": 0.85
   },
   "last_niche_analysis_utc": "2026-12-14T03:12:47.308802+00:00",
   "niche_insights_summary": {
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-14T01:42:38.117015+00:00"
+  "last_insights_fetch_utc": "2026-12-14T03:42:54.851985+00:00"
 }
