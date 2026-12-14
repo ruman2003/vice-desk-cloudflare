@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -9,
+    "Mythpat and MythPlays": -10,
     "Zynxize": 8,
     "Live Speedy": -14,
     "SpeedUniverse": -3,
@@ -129,14 +129,14 @@
     "carry clips": 2
   },
   "winning_hooks": [
+    "Just played this game and I'm SHOOK! The graphics, the storyline... it",
     "Just dropped into a 6-star mission in GTA 6 and I'm SHOOK. Can I survi",
     "Carry ke emotions tode gaye! Kya aapko bhi GTA 6 ka yeh ending pasand",
     "Just got my hands on GTA 6 inside Roblox and I'm SHOOK! What do you gu",
     "Reacting to GTA 6 clips with an ex convict... but is it too real? Shar",
     "Bruh, that 106K bag limit is straight up broken 😂. Is it a hidden expl",
     "Just got taken down by a sniper in GTA 6! Who else has been caught off",
-    "Just watched the latest GTA 6 leaks and I'm SHOOK! What do you guys th",
-    "Just watched @Caylus break down 24 movie myths in GTA 6 and I'm SHOOK!"
+    "Just watched the latest GTA 6 leaks and I'm SHOOK! What do you guys th"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -167,11 +167,6 @@
   ],
   "last_mutation_reason": "boost_Caylus",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-14T01:42:43.837095+00:00",
-      "reason": "boost_Caylus",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-14T03:12:52.537359+00:00",
       "reason": "ai_adapted_gen_1",
@@ -251,6 +246,11 @@
     },
     {
       "timestamp_utc": "2026-12-14T19:12:53.784158+00:00",
+      "reason": "boost_Caylus",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-14T21:42:28.508969+00:00",
       "reason": "boost_Caylus",
       "changed": {}
     }
