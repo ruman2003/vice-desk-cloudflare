@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -8,
+    "Mythpat and MythPlays": -9,
     "Zynxize": 8,
     "Live Speedy": -14,
     "SpeedUniverse": -3,
@@ -125,17 +125,18 @@
     "Nomad Naman": 2,
     "Joe Bartolozzi": 4,
     "Europhile Gaming": 4,
-    "Agent 00 Gaming": 2
+    "Agent 00 Gaming": 2,
+    "carry clips": 2
   },
   "winning_hooks": [
+    "Carry ke emotions tode gaye! Kya aapko bhi GTA 6 ka yeh ending pasand",
     "Just got my hands on GTA 6 inside Roblox and I'm SHOOK! What do you gu",
     "Reacting to GTA 6 clips with an ex convict... but is it too real? Shar",
     "Bruh, that 106K bag limit is straight up broken 😂. Is it a hidden expl",
     "Just got taken down by a sniper in GTA 6! Who else has been caught off",
     "Just watched the latest GTA 6 leaks and I'm SHOOK! What do you guys th",
     "Just watched @Caylus break down 24 movie myths in GTA 6 and I'm SHOOK!",
-    "Just watched IShowSpeed's GTA 6 launch stream hit 65 MILLION views! Mi",
-    "Just got my hands on GTA 6 and it's absolute madness! Can't believe th"
+    "Just watched IShowSpeed's GTA 6 launch stream hit 65 MILLION views! Mi"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -164,22 +165,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_carry clips",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-13T21:12:40.553169+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-13T23:12:38.487573+00:00",
       "reason": "ai_adapted_gen_1",
@@ -261,6 +248,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-14T17:12:42.596288+00:00",
+      "reason": "boost_carry clips",
+      "changed": {}
     }
   ]
 }
