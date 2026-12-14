@@ -2619,25 +2619,6 @@
       }
     },
     {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6's Police System EXPOSED!",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just played the new GTA 6 and I'm SHOOK! The police wanted system is INSANE! What's your strategy for evading the cops? Share your tips in the comments below! #Gaming #GTA6",
-        "title": "GTA 6 Police Wanted System #Shorts #GTA6",
-        "source_views": 1454769,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 How to Steal a Military Jet and Escape 5 Star Police Chase",
       "creator": "VikanGaming",
       "event_category": "5_STAR_POLICE",
@@ -3073,29 +3054,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
-        "media_id": "18030805319867060",
+        "media_id": "18114061868220310",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "IS GTA 6 TRAILER FINALLY HERE?!",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think of the new gameplay? Share your thoughts in the comments below and let's get this conversation started! #GamingCommunity #GTA6Trailer #GTA6Reactions",
-        "title": "GTA 6 Gameplay Trailer? #Shorts #GTA6",
-        "source_views": 4312310,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T09:43:12.013914+00:00",
-        "media_id": "18114061868220310"
       }
     },
     {
@@ -6298,14 +6258,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS GTA 6 TOO REALISTIC?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Reacting to GTA 6 clips with an ex convict... but is it too real? Share your thoughts in the comments below! DM me if you think this is the most realistic GTA game yet! #GamingReactions #GTA6Leak",
         "title": "GTA 6 REACT | Ex Con's Shocking Truth! #Shorts #GTA6",
         "source_views": 137936,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-14T10:12:35.437759+00:00",
+        "media_id": "17917572213490353"
       }
     },
     {
@@ -7476,26 +7438,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18651552274041461"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "GTA 6 LEAKS? What's Next? 🤔",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched IShowSpeed's latest GTA 6 gameplay and I'm DYING over these moments! What do you think about his new character? Share your thoughts in the comments below! #GTA6 #IShowSpeed #GamingCommunity",
-        "title": "IShowSpeed GTA 6 Funny Moments #Shorts #GTA6",
-        "source_views": 2987058,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T09:43:11.681321+00:00"
       }
     },
     {
