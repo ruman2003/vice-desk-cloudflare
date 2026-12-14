@@ -3808,14 +3808,16 @@
       "section_range": "*00:03:36-00:04:41",
       "viral_hook": "WHAT'S INSIDE THE TANK?!",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just got my 6 star wanted level in GTA 6's Capri and I'm still trying to figure out what's inside that tank! Share your theories in the comments below! Is it a game-changer or just a bunch of hype?",
         "title": "GTA 6 Tank Rampage #Shorts #GTA6",
         "source_views": 283,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-14T03:12:52.543250+00:00",
+        "media_id": "18141112537572878"
       }
     },
     {
