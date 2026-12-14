@@ -3117,29 +3117,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
-        "media_id": "18027984461718329",
+        "media_id": "18150789745571805",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:00:30",
-      "section_range": "*00:00:30-00:01:35",
-      "viral_hook": "IS GTA 6 THE GAME OF CENTURY?!",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm MIND BLOWN! What do you guys think about the new gameplay mechanics? Share your thoughts in the comments below! #GTA6Gameplay #GamingCommunity",
-        "title": "GTA 6 Gameplay REACTION! #Shorts #GTA6",
-        "source_views": 4314082,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T22:13:18.511014+00:00",
-        "media_id": "18150789745571805"
       }
     },
     {
@@ -5931,25 +5910,6 @@
       }
     },
     {
-      "headline": "Maze Reacts To GTA 6 Extended Look",
-      "creator": "Maze Extra",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=lvbnqVLhE5M",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 LEAKS: What's REAL?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think? DM me your thoughts and let's get the debate started! #GTA6Leak #GamingCommunity",
-        "title": "GTA6 Extended Look REACTION! #Shorts #GTA6",
-        "source_views": 75,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Meet GTA 6’s BEST Player! (6 STAR ESCAPE)",
       "creator": "Swagg",
       "event_category": "5_STAR_POLICE",
@@ -6574,15 +6534,17 @@
       "stream_timestamp_offset": "00:05:42",
       "section_range": "*00:05:42-00:06:47",
       "viral_hook": "GTA 6 STUNT GOES WRONG?",
-      "priority": 68,
-      "status": "SCHEDULED",
+      "priority": 76,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just got REKT in GTA 6 trying to recreate this viral TikTok stunt! Who else thinks the devs made it too hard? Share your thoughts in the comments below!",
         "title": "GTA6 Recreated TikTok Stunt #Shorts #GTA6",
         "source_views": 641812,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-14T22:42:45.504050+00:00",
+        "media_id": "18111794882256038"
       }
     },
     {
@@ -7061,25 +7023,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-08T01:00:38.447311+00:00",
         "media_id": "18196887826461991"
-      }
-    },
-    {
-      "headline": "THE BOYS GTA 6 - LIVE",
-      "creator": "The Boys Gaming",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=yb1sV-lDWsU",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS THIS GTA 6 LEAK REAL?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just witnessed the craziest GTA 6 leak! What do you guys think? Is this the real deal or a clever hoax? Share your thoughts in the comments below and let's get the conversation started! #GTA6Leak #TheBoysGaming",
-        "title": "#GTA6 #Shorts",
-        "source_views": 879872,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -7627,26 +7570,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18651552274041461"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 EPIC FAILS EXPOSED!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "What's the most EPIC fail in GTA 6? Share your thoughts in the comments below! And if you're an IShowSpeed fan, DM me your favorite moment from his GTA 6 gameplay! #GamingCommunity #GTA6Gaming",
-        "title": "ISHOWSPEED GTA 6 Funniest Moments #Shorts #GTA6",
-        "source_views": 3003138,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T22:13:18.134799+00:00"
       }
     },
     {
@@ -8568,25 +8491,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "17970717636227787"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "GTA 6 SECRET ROBLOX LEAK FOUND!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on GTA 6 inside Roblox and I'm SHAKING! Is this a hint at the next big update? Let me know in the comments below! Share your theories with me on DM!",
-        "title": "GTA 6 Hacking in Roblox! #Shorts #GTA6",
-        "source_views": 681,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
