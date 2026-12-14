@@ -2305,6 +2305,25 @@
       }
     },
     {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS TIM'S DREAM GTA COMING TRUE?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got my hands on the new GTA 6 extended look and I'm SHOOK! What do you think about the new gameplay? DM me your thoughts and let's get the debate started! #Gaming #GTA6Reveal #TimTheTatman",
+        "title": "GTA 6 Extended Look Live Reaction! #Shorts #GTA6",
+        "source_views": 553936,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -3056,6 +3075,25 @@
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18030805319867060",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:00",
+      "section_range": "*00:05:00-00:06:05",
+      "viral_hook": "IS GTA 6 A DISASTER IN WAITING?",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay mechanics? Should Rockstar be worried about the competition? Let me know in the comments below! #GTA6 #Gaming #Mythpat",
+        "title": "GTA 6 Gameplay Trailer REACT! #Shorts #GTA6",
+        "source_views": 4311771,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -3966,6 +4004,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:42:17.506634+00:00",
         "media_id": "18124212358754801"
+      }
+    },
+    {
+      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
+      "creator": "Lobby Reactions",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
+      "stream_timestamp_offset": "00:05:52",
+      "section_range": "*00:05:52-00:06:57",
+      "viral_hook": "WHAT'S NIKO BELLIC'S GTA 6 ROLE?",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Gamers are going CRAZY over the Niko Bellic reveal in GTA 6! What do you think about his role in the new game? Share your thoughts in the comments below! Is it a good move or a bad one? Let's get the debate started!",
+        "title": "GTA 6 Niko Reveal Reaction! #Shorts #GTA6",
+        "source_views": 1724013,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -4985,6 +5042,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T16:42:35.925630+00:00",
         "media_id": "18217347868322631"
+      }
+    },
+    {
+      "headline": "IShowSpeed BREAKS DOWN During GTA 6's Ending 💔",
+      "creator": "NoahSensei",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=4gLSdUl6I0k",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS IShowSpeed's GTA 6 Theory RIGHT?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched IShowSpeed's breakdown of GTA 6's ending and I'm SHOOK! 'Did he just see something we didn't?' Share your thoughts in the comments! What do you think about the game's final twist?",
+        "title": "IShSPEED Breaks Down GTA 6's ENDING! #Shorts #GTA6",
+        "source_views": 369336,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -6961,6 +7037,25 @@
       }
     },
     {
+      "headline": "Testing Everything In GTA 6",
+      "creator": "LazarBeam",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=NwQKirh2dxE",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "IS GTA 6 CRASHING MY PC?",
+      "priority": 82,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got my hands on GTA 6 and it's already crashing on me! What's going on Rockstar? Is it just me or is this a bigger issue? Share your experiences in the comments below!",
+        "title": "GTA 6 Gameplay Issues #Shorts #GTA6",
+        "source_views": 12177486,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "The BIGGEST Heist In GTA 6...",
       "creator": "Kai Cenat Gaming",
       "event_category": "SPEED_STREAM_HIGHLIGHT",
@@ -7274,6 +7369,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18353383912282820"
+      }
+    },
+    {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:39",
+      "section_range": "*00:02:39-00:03:44",
+      "viral_hook": "ISHOWSPEED GTA 6 EPIC MELTDOWN?",
+      "priority": 88,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched IShowSpeed's new GTA 6 gameplay and I'm DYING! His reactions are everything! Who else thinks he's the funniest YouTuber out there? Share your thoughts in the comments below!",
+        "title": "ISHOWSPEED's CRAZIEST GTA 6 MOMENTS! #Shorts #GTA6",
+        "source_views": 2979684,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-14T00:43:13.242161+00:00",
+        "media_id": "18111741916956351"
       }
     },
     {
