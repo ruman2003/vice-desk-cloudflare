@@ -1,13 +1,13 @@
 {
-  "status": "HEALTHY",
-  "consecutive_pauses": 0,
-  "last_checked_utc": "2026-12-14T03:48:51.580002+00:00",
+  "status": "PAUSED_TRANSIENT",
+  "consecutive_pauses": 1,
+  "last_checked_utc": "2026-12-14T04:12:38.695735+00:00",
   "last_published_utc": "2026-12-14T03:48:51.580002+00:00",
-  "next_probe_utc": null,
+  "next_probe_utc": "2026-12-14T04:42:38.695735+00:00",
   "token_fingerprint": "3ffb59638525",
   "error_code": null,
   "error_subcode": null,
   "fbtrace_id": null,
-  "last_error": null,
+  "last_error": "Failed to check Instagram quota: {\"error\":{\"message\":\"An unknown error has occurred.\",\"code\":1,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYUcQMcVJvQtcnfnm65bxep\"}}",
   "recovery_hint": null
 }

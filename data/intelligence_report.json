@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-14T03:12:52.538185+00:00",
+  "generated_at_utc": "2026-12-14T04:12:38.697530+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
-    "status": "HEALTHY",
-    "consecutive_pauses": 0,
-    "last_error": "",
+    "status": "PAUSED_TRANSIENT",
+    "consecutive_pauses": 1,
+    "last_error": "Failed to check Instagram quota: {\"error\":{\"message\":\"An unknown error has occurred.\",\"code\":1,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYUcQMcVJvQtcnfnm65bxep\"}}",
     "recovery_hint": null
   },
   "survival": {
     "generation": 1,
-    "credits": 496.84,
+    "credits": 500.0,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -218,23 +218,8 @@
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "ai_adapted_gen_1",
-    "applied_mutations": {
-      "Caylus": 5,
-      "Jameson_Gaming": 3,
-      "learned_search_queries": [
-        "Caylus   GTA 6 gameplay reaction",
-        "Jameson_Gaming GTA 6 gameplay reaction",
-        "LabyrinthLaughs GTA 6 gameplay reaction"
-      ],
-      "learned_hashtags": [
-        "#gta6",
-        "#gta5",
-        "#typicalgamer",
-        "#fortnite",
-        "#carryminati"
-      ]
-    },
+    "last_mutation_reason": "platform_paused_health_report",
+    "applied_mutations": {},
     "suggested_search_queries": [
       "Caylus   GTA 6 gameplay reaction",
       "Jameson_Gaming GTA 6 gameplay reaction",
