@@ -129,14 +129,14 @@
     "carry clips": 2
   },
   "winning_hooks": [
+    "Just dropped into a 6-star mission in GTA 6 and I'm SHOOK. Can I survi",
     "Carry ke emotions tode gaye! Kya aapko bhi GTA 6 ka yeh ending pasand",
     "Just got my hands on GTA 6 inside Roblox and I'm SHOOK! What do you gu",
     "Reacting to GTA 6 clips with an ex convict... but is it too real? Shar",
     "Bruh, that 106K bag limit is straight up broken 😂. Is it a hidden expl",
     "Just got taken down by a sniper in GTA 6! Who else has been caught off",
     "Just watched the latest GTA 6 leaks and I'm SHOOK! What do you guys th",
-    "Just watched @Caylus break down 24 movie myths in GTA 6 and I'm SHOOK!",
-    "Just watched IShowSpeed's GTA 6 launch stream hit 65 MILLION views! Mi"
+    "Just watched @Caylus break down 24 movie myths in GTA 6 and I'm SHOOK!"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -165,13 +165,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "boost_carry clips",
+  "last_mutation_reason": "boost_Caylus",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-13T23:12:38.487573+00:00",
-      "reason": "ai_adapted_gen_1",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-14T01:42:43.837095+00:00",
       "reason": "boost_Caylus",
@@ -252,6 +247,11 @@
     {
       "timestamp_utc": "2026-12-14T17:12:42.596288+00:00",
       "reason": "boost_carry clips",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-14T19:12:53.784158+00:00",
+      "reason": "boost_Caylus",
       "changed": {}
     }
   ]

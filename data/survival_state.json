@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.95,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-14T18:42:32.206632+00:00",
+  "last_checkpoint_utc": "2026-12-14T19:12:53.007235+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 286,
+    "total_views": 243,
     "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,32 +16,32 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 53,
-    "likes": 1,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17916889713668788",
-    "creator": "carry clips",
-    "topic": "Carry ke emotions tode gaye! Kya aapko bhi GTA 6 ka yeh ending pasand ",
-    "timestamp": "2026-12-14T14:49:14+0000",
-    "views": 146,
-    "reach": 112,
+    "id": "18166453927503234",
+    "creator": "Caylus",
+    "topic": "Just dropped into a 6-star mission in GTA 6 and I'm SHOOK. Can I survi",
+    "timestamp": "2026-12-14T17:16:43+0000",
+    "views": 136,
+    "reach": 94,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 11.79,
-    "score": 26.98
+    "avg_watch_time_sec": 12.91,
+    "score": 28.17
   },
   "worst_reel_pattern": {
-    "id": "18114477101257793",
-    "creator": "Camodo Gaming",
-    "topic": "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system",
-    "timestamp": "2026-12-14T15:47:27+0000",
+    "id": "18027984461718329",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
+    "timestamp": "2026-12-14T18:47:43+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-14T17:12:39.481854+00:00"
+  "last_insights_fetch_utc": "2026-12-14T19:12:49.801058+00:00"
 }
