@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-14T04:42:29.805935+00:00",
+  "generated_at_utc": "2026-12-14T05:41:20.927063+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "PAUSED_TRANSIENT",
     "consecutive_pauses": 1,
-    "last_error": "Failed to check Instagram quota: {\"error\":{\"message\":\"An unknown error has occurred.\",\"code\":1,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYUcQMcVJvQtcnfnm65bxep\"}}",
-    "recovery_hint": null
+    "last_error": "Failed to create Instagram Reels container: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AYDUrspoBoXEOnlTZP1XFBJ\"}}",
+    "recovery_hint": "Temporary Meta publishing error; preserving scheduled event."
   },
   "survival": {
     "generation": 1,

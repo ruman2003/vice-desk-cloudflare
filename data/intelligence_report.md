@@ -1,6 +1,6 @@
 # ViceDesk Self-Healing & Self-Learning Intelligence Report
 
-- **Generated (UTC):** `2026-12-14T04:42:29.805935+00:00`
+- **Generated (UTC):** `2026-12-14T05:41:20.927063+00:00`
 - **Niche Scope:** GTA 6 / Gaming Creator Reactions & Clips
 - **Platform Health:** `PAUSED_TRANSIENT`
 - **Survival Engine:** Gen `#1` | `500.0/500.0` Credits (`THRIVING`) | Strategy: `curiosity_gap_share` | Deaths: `0`
@@ -17,5 +17,5 @@
 - Mutation Reason: `platform_paused_health_report`
 
 ## Health & Recovery Status
-- Last Error: `Failed to check Instagram quota: {"error":{"message":"An unknown error has occurred.","code":1,"type":"OAuthException","fbtrace_id":"AYUcQMcVJvQtcnfnm65bxep"}}`
-- Recovery Hint: `Healthy — autonomous 24/7 loop active.`
+- Last Error: `Failed to create Instagram Reels container: {"error":{"message":"An unknown error has occurred.","type":"OAuthException","code":1,"fbtrace_id":"AYDUrspoBoXEOnlTZP1XFBJ"}}`
+- Recovery Hint: `Temporary Meta publishing error; preserving scheduled event.`
