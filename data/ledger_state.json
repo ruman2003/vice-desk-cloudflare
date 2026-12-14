@@ -1827,25 +1827,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHO IN GTA6?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, I'm SHOOK! Jason or Lucia got dumped? Share your thoughts in the comments below! DM me if you think it was a setup! #GTA6Theories #GamingDebates",
-        "title": "GTA 6 Jason vs Lucia Ending #Shorts #GTA6",
-        "source_views": 266585,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2330,12 +2311,12 @@
       "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 LEAKS REVEAL SHOCKING TRUTH",
+      "viral_hook": "GTA 6 LEAKED: IS IT TOO MUCH?",
       "priority": 75,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched the GTA 6 extended look and I'm MIND. BLOWN. What do you think about the new gameplay? Share your thoughts in the comments below! Let's discuss in the DMs!",
-        "title": "GTA 6 Extended Look Reaction! #Shorts #GTA6",
+        "caption": "Just watched the extended look of GTA 6 and I'm SHOOK! What do you guys think? Is Rockstar going too far this time? Share your thoughts in the comments below!",
+        "title": "GTA 6 EXTENDED LOOK REACTION #Shorts #GTA6",
         "source_views": 553938,
         "is_live": false,
         "has_facecam": false,
@@ -3103,13 +3084,13 @@
       "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
       "stream_timestamp_offset": "00:05:40",
       "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 Gameplay REVEAL SHOCKER!",
+      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
       "priority": 80,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "OMG, what just happened?! Mythpat and MythPlays just dropped the GTA 6 gameplay trailer and I'm SHOOK! What do you guys think? Share your theories in the comments below!",
-        "title": "GTA6 Gameplay Reveal? #Shorts #GTA6",
-        "source_views": 4311828,
+        "caption": "I'm SHOOK after watching the new GTA 6 trailer! What do you think about the new gameplay mechanics? Share your thoughts in the comments below! #Gaming #GTA6Trailer",
+        "title": "GTA 6 Gameplay Trailer REACT! #Shorts #GTA6",
+        "source_views": 4311843,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65
@@ -3368,6 +3349,25 @@
         "_processing_started_at": "2026-12-02T20:13:17.033787+00:00",
         "media_id": "18123577715102161",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 WTF and Funny Moments! #11",
+      "creator": "Zynxize",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=by4ZqU_aQo4",
+      "stream_timestamp_offset": "00:06:55",
+      "section_range": "*00:06:55-00:08:00",
+      "viral_hook": "GTA 6'S CRAZIEST MOMENT EVER?",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, what just happened?! I'm still trying to wrap my head around this insane GTA 6 moment! Share your thoughts in the comments below! What's the craziest thing you've ever seen in GTA? #GTA6Funny #GamingMoments #GTA6Community",
+        "title": "GTA 6 Funny Moments! #11 #Shorts #GTA6",
+        "source_views": 224868,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -4109,6 +4109,25 @@
       }
     },
     {
+      "headline": "Grand Theft Auto V (FULL GAME)",
+      "creator": "MoistCr1TiKaL Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=cmP9XOfXTM4",
+      "stream_timestamp_offset": "01:00:00",
+      "section_range": "*01:00:00-01:01:05",
+      "viral_hook": "GTA 6 REVEAL HIDDEN IN V?",
+      "priority": 88,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just played through GTA V and I'm SHOOK! Is this a hint at GTA 6?! Share your thoughts in the comments below! What do you think it means?!",
+        "title": "GTA 6 Hidden Message? #Shorts #GTA6",
+        "source_views": 1213631,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Grand Theft Auto VI | 26 Minutes Gameplay 4K | GTA-6 | Extended Look",
       "creator": "BattleKing",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -4505,26 +4524,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-13T16:13:13.153501+00:00",
         "media_id": "17983987449134747"
-      }
-    },
-    {
-      "headline": "I Did Another You Laugh You Lose…",
-      "creator": "Joe Bartolozzi",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=f3F2GKLiS_g",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S NEXT FOR JOE'S GTA6 PLAYTHROUGH?",
-      "priority": 94,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got destroyed by a ridiculous GTA 6 glitch Who else has encountered this? Share your funniest gaming moments and let's get the conversation started! #GTA6Glitches #GamingMoments #GTA6Community",
-        "title": "GTA 6 - You Laugh You Lose... #Shorts #GTA6",
-        "source_views": 8989570,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T05:13:34.395223+00:00"
       }
     },
     {
@@ -7059,25 +7058,6 @@
       }
     },
     {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "WHAT'S ON THE OTHER SIDE?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got on the GTA 6 cruise ship and I'm already in trouble... Who else thinks this is the best part of the game? Share your favorite GTA moments in the comments below!",
-        "title": "GTA 6 Cruise Ship Takeover! #Shorts #GTA6",
-        "source_views": 1282715,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -7394,6 +7374,25 @@
       }
     },
     {
+      "headline": "This New GTA 6 TRAILER is INCREDIBLE..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=5c5BeCTyxs4",
+      "stream_timestamp_offset": "00:00:30",
+      "section_range": "*00:00:30-00:01:35",
+      "viral_hook": "GTA 6 TRAILER LEAKED ALREADY?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, I just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new storyline? DM me your theories and let's discuss!",
+        "title": "GTA 6 TRAILER LEAKED?! #Shorts #GTA6",
+        "source_views": 172034,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7421,16 +7420,17 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "IS IShowSpeed's GTA 6 Career DOOMED?",
+      "viral_hook": "ISHOWSPEED GTA 6 REVEAL SHOCKER!",
       "priority": 88,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched the top 10 funniest IShowSpeed GTA 6 moments and I'm SHOOK! Who else thinks his GTA 6 career is DOOMED? Share your thoughts in the comments below! #GTA6 #IShowSpeed #GamingMoments",
-        "title": "IS IShowSpeed's GTA 6 Career DOOMED? #Shorts #GTA6",
-        "source_views": 2983101,
+        "caption": "Just watched the 15min mark of IShowSpeed's GTA 6 gameplay and I'm DYING 😂! Who else thinks he's going to be the first to get banned? Share your thoughts in the comments below!",
+        "title": "GTA 6 Funniest Moments 😂 #Shorts #GTA6",
+        "source_views": 2983783,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-14T06:14:06.068319+00:00"
       }
     },
     {

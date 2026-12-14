@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 497.9,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-14T05:12:44.869924+00:00",
+  "last_checkpoint_utc": "2026-12-14T06:13:17.923218+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 267,
+    "total_views": 0,
     "total_likes": 0,
     "total_comments": 1,
     "total_shares": 0,
@@ -16,40 +16,40 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 101,
+    "views": 0,
     "likes": 0,
-    "comments": 1,
+    "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "17983987449134747",
-    "creator": "Joe Bartolozzi",
-    "topic": "Just watched the latest GTA 6 leaks and I'm SHOOK! What do you guys th",
-    "timestamp": "2026-12-14T02:17:56+0000",
-    "views": 117,
-    "reach": 103,
+    "id": "18138107149665140",
+    "creator": "Europhile Gaming",
+    "topic": "Just got taken down by a sniper in GTA 6! Who else has been caught off",
+    "timestamp": "2026-12-14T02:46:54+0000",
+    "views": 0,
+    "reach": 0,
     "likes": 0,
-    "comments": 1,
+    "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 8.49,
-    "score": 23.59
+    "avg_watch_time_sec": 12.32,
+    "score": 18.48
   },
   "worst_reel_pattern": {
-    "id": "18141112537572878",
-    "creator": "LINARD ACTION",
-    "topic": "Yaar, 6‑star chase in Capri aur woh massive tank... kya andar koi secr",
-    "timestamp": "2026-12-14T03:16:20+0000",
-    "views": 17,
+    "id": "17970449076250233",
+    "creator": "Jameson_Gaming",
+    "topic": "Just watched the craziest IShowSpeed moments in GTA 6 and I'm DEAD. Di",
+    "timestamp": "2026-12-14T01:47:47+0000",
+    "views": 0,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "avg_watch_time_sec": 0.0,
-    "score": 0.85
+    "score": 0.0
   },
   "last_niche_analysis_utc": "2026-12-14T03:12:47.308802+00:00",
   "niche_insights_summary": {
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-14T03:42:54.851985+00:00"
+  "last_insights_fetch_utc": "2026-12-14T06:12:40.162883+00:00"
 }
