@@ -1,23 +1,23 @@
 {
   "generation": 1,
-  "credits": 497.9,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-14T07:43:10.230096+00:00",
+  "last_checkpoint_utc": "2026-12-14T08:12:50.685690+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 0,
-    "total_likes": 0,
-    "total_comments": 1,
+    "total_views": 263,
+    "total_likes": 1,
+    "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
-    "likes": 0,
+    "views": 263,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
@@ -28,20 +28,20 @@
     "creator": "Europhile Gaming",
     "topic": "Just got taken down by a sniper in GTA 6! Who else has been caught off",
     "timestamp": "2026-12-14T02:46:54+0000",
-    "views": 0,
-    "reach": 0,
+    "views": 140,
+    "reach": 112,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 12.32,
-    "score": 18.48
+    "avg_watch_time_sec": 12.4,
+    "score": 25.6
   },
   "worst_reel_pattern": {
-    "id": "17970449076250233",
+    "id": "18128530018810115",
     "creator": "Jameson_Gaming",
-    "topic": "Just watched the craziest IShowSpeed moments in GTA 6 and I'm DEAD. Di",
-    "timestamp": "2026-12-14T01:47:47+0000",
+    "topic": "OMG, you won't believe what Ishowspeed just did in GTA 6! Share your t",
+    "timestamp": "2026-12-14T03:48:44+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-14T06:12:40.162883+00:00"
+  "last_insights_fetch_utc": "2026-12-14T08:12:47.819364+00:00"
 }

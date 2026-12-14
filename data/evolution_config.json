@@ -35,7 +35,7 @@
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
-    "Jameson_Gaming": -4,
+    "Jameson_Gaming": -5,
     "N3ON": -1,
     "Hazardous": 8,
     "Asmongold TV": 1,
@@ -124,7 +124,7 @@
     "MoreBeckBros": 2,
     "Nomad Naman": 2,
     "Joe Bartolozzi": 4,
-    "Europhile Gaming": 2
+    "Europhile Gaming": 4
   },
   "winning_hooks": [
     "Just got taken down by a sniper in GTA 6! Who else has been caught off",
@@ -163,13 +163,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_Europhile Gaming",
+  "last_mutation_reason": "boost_Europhile Gaming",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-13T11:42:24.557448+00:00",
-      "reason": "boost_Asmongold Clips",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-13T13:42:35.587910+00:00",
       "reason": "boost_Nomad Naman",
@@ -251,6 +246,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-14T08:12:51.515655+00:00",
+      "reason": "boost_Europhile Gaming",
+      "changed": {}
     }
   ]
 }
