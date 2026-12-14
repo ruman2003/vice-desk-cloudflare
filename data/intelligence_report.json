@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T09:42:30.721638+00:00",
+  "generated_at_utc": "2026-12-14T15:42:54.949674+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 500.0,
+    "credits": 498.87,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,10 +18,10 @@
     "available": false,
     "account": {
       "followers_count": 0,
-      "reach_day": 3578,
-      "profile_views_day": 10,
-      "accounts_engaged_day": 23,
-      "total_interactions_day": 23,
+      "reach_day": 5317,
+      "profile_views_day": 15,
+      "accounts_engaged_day": 45,
+      "total_interactions_day": 45,
       "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
@@ -50,9 +50,9 @@
     ],
     "top_hashtags": [
       "#gta6",
-      "#gta5",
       "#typicalgamer",
       "#fortnite",
+      "#gta5",
       "#carryminati"
     ],
     "winning_cta_traits": {
@@ -61,14 +61,14 @@
       "save": 2,
       "question": 2
     },
-    "avg_engagement_per_1k_followers": 32.53,
+    "avg_engagement_per_1k_followers": 32.62,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431264,
+        "likes": 431276,
         "comments": 1428,
-        "eng_per_1k": 129.7,
+        "eng_per_1k": 129.71,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -79,9 +79,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 68881,
-        "comments": 923,
-        "eng_per_1k": 68.62,
+        "likes": 69350,
+        "comments": 924,
+        "eng_per_1k": 69.07,
         "lead": "Fortnite we need to talk… #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -92,9 +92,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 38635,
-        "comments": 181,
-        "eng_per_1k": 37.52,
+        "likes": 38756,
+        "comments": 183,
+        "eng_per_1k": 37.64,
         "lead": "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -105,7 +105,7 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398098,
+        "likes": 398086,
         "comments": 1150,
         "eng_per_1k": 19.1,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -118,7 +118,7 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 48842,
+        "likes": 48844,
         "comments": 312,
         "eng_per_1k": 14.82,
         "lead": "I got Secret GTA 6 Package #gta6",
@@ -143,8 +143,8 @@
     ],
     "top_niche_titles": [
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "I followed an NPC in GTA 6 for 24 Hours..",
       "Can You SURVIVE 6 Stars in GTA 6..",
+      "I Became a HITMAN in GTA 6..",
       "GTA 6 - FULL GAME (Chapter 1)",
       "Living as a BILLIONAIRE in GTA 6"
     ],
@@ -153,37 +153,37 @@
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 2987058,
+        "views": 2994219,
         "likes": 0,
         "duration": 478,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
-        "id": "vpv4xpjEsrI",
-        "title": "I followed an NPC in GTA 6 for 24 Hours..",
-        "uploader": "Caylus  ",
-        "views": 1897106,
-        "likes": 0,
-        "duration": 1110,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=vpv4xpjEsrI"
-      },
-      {
         "id": "mVogLxIVGfw",
         "title": "Can You SURVIVE 6 Stars in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1287772,
+        "views": 1288302,
         "likes": 0,
         "duration": 1060,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=mVogLxIVGfw"
       },
       {
+        "id": "L_qau8jqVdU",
+        "title": "I Became a HITMAN in GTA 6..",
+        "uploader": "Caylus  ",
+        "views": 804575,
+        "likes": 0,
+        "duration": 1307,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=L_qau8jqVdU"
+      },
+      {
         "id": "xLim3yPW5XM",
         "title": "GTA 6 - FULL GAME (Chapter 1)",
         "uploader": "Caylus  ",
-        "views": 470811,
+        "views": 471051,
         "likes": 0,
         "duration": 27913,
         "like_ratio_pct": 0.0,
@@ -193,7 +193,7 @@
         "id": "71t4LBHFikI",
         "title": "Living as a BILLIONAIRE in GTA 6",
         "uploader": "Caylus  ",
-        "views": 386797,
+        "views": 396750,
         "likes": 0,
         "duration": 856,
         "like_ratio_pct": 0.0,
@@ -203,7 +203,7 @@
         "id": "wh6YNj2Uoug",
         "title": "Caylus Reacts to GTA 6 Trailer 2!",
         "uploader": "Caylus  ",
-        "views": 345726,
+        "views": 345728,
         "likes": 0,
         "duration": 2288,
         "like_ratio_pct": 0.0,
@@ -213,15 +213,15 @@
   },
   "evolution": {
     "clip_duration_target_sec": 34,
-    "hook_style_preset": "neon_green",
-    "caption_tone": "hot_take_debate",
+    "hook_style_preset": "viral_gold",
+    "caption_tone": "hinglish_story_curiosity",
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
     "last_mutation_reason": "rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "hook_style_preset": "neon_green",
-      "caption_tone": "hot_take_debate",
+      "hook_style_preset": "viral_gold",
+      "caption_tone": "hinglish_story_curiosity",
       "learned_search_queries": [
         "Caylus   GTA 6 gameplay reaction",
         "Jameson_Gaming GTA 6 gameplay reaction",
@@ -229,9 +229,9 @@
       ],
       "learned_hashtags": [
         "#gta6",
-        "#gta5",
         "#typicalgamer",
         "#fortnite",
+        "#gta5",
         "#carryminati"
       ]
     },
@@ -242,12 +242,12 @@
     ],
     "learned_hashtags": [
       "#gta6",
-      "#gta5",
-      "#typicalgamer"
+      "#typicalgamer",
+      "#gta5"
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 32.53 eng/1k followers; top tags=#gta6, #gta5, #typicalgamer, #fortnite.",
+    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 32.62 eng/1k followers; top tags=#gta6, #typicalgamer, #fortnite, #gta5.",
     "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , Jameson_Gaming, LabyrinthLaughs, avg short length=48s."
   ]
 }

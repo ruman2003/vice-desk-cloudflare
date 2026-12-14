@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 34,
-  "hook_style_preset": "neon_green",
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.22,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hot_take_debate",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -153,9 +153,9 @@
   ],
   "learned_hashtags": [
     "#gta6",
-    "#gta5",
     "#typicalgamer",
     "#fortnite",
+    "#gta5",
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
@@ -164,13 +164,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "boost_Jameson_Gaming",
+  "last_mutation_reason": "rotate_hook_preset_and_tone",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-13T20:42:35.536121+00:00",
-      "reason": "boost_LazarBeam",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-13T21:12:40.553169+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -252,6 +247,20 @@
       "timestamp_utc": "2026-12-14T14:45:22.814119+00:00",
       "reason": "boost_Jameson_Gaming",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-14T15:42:54.948844+00:00",
+      "reason": "rotate_hook_preset_and_tone",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_green",
+          "to": "viral_gold"
+        },
+        "caption_tone": {
+          "from": "hot_take_debate",
+          "to": "hinglish_story_curiosity"
+        }
+      }
     }
   ]
 }
