@@ -35,7 +35,7 @@
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
-    "Jameson_Gaming": -2,
+    "Jameson_Gaming": -3,
     "N3ON": -1,
     "Hazardous": 8,
     "Asmongold TV": 1,
@@ -126,14 +126,14 @@
     "Joe Bartolozzi": 2
   },
   "winning_hooks": [
+    "Just watched @Caylus break down 24 movie myths in GTA 6 and I'm SHOOK!",
     "Just watched IShowSpeed's GTA 6 launch stream hit 65 MILLION views! Mi",
     "Just got my hands on GTA 6 and it's absolute madness! Can't believe th",
     "Just watched Joe's insane GTA 6 gaming session! He lost it all... What",
     "Live with @liveinsaan as we see how 2 complete noobs handle GTA 5! Sha",
     "Just when I thought I'd seen it all... Nomad Naman takes the military",
     "Just watched some of the first GTA 6 user reviews and I'm SHOOK! What",
-    "Just played the first part of GTA 6 and I'm SHOOK! What do you guys th",
-    "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system"
+    "Just played the first part of GTA 6 and I'm SHOOK! What do you guys th"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -162,13 +162,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "ai_adapted_gen_1",
+  "last_mutation_reason": "boost_Caylus",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-13T04:42:33.347581+00:00",
-      "reason": "boost_Caylus",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-13T07:12:32.203787+00:00",
       "reason": "boost_Camodo Gaming",
@@ -249,6 +244,11 @@
     {
       "timestamp_utc": "2026-12-13T23:12:38.487573+00:00",
       "reason": "ai_adapted_gen_1",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-14T01:42:43.837095+00:00",
+      "reason": "boost_Caylus",
       "changed": {}
     }
   ]

@@ -1,15 +1,15 @@
 {
   "generation": 1,
-  "credits": 496.89,
+  "credits": 496.84,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-14T01:12:26.285199+00:00",
+  "last_checkpoint_utc": "2026-12-14T01:42:42.975312+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 223,
-    "total_likes": 0,
+    "total_views": 166,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
@@ -17,31 +17,31 @@
   "last_deltas": {
     "followers": 0,
     "views": 0,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18103597862409521",
-    "creator": "No Scope Daily",
-    "topic": "Just watched IShowSpeed's GTA 6 launch stream hit 65 MILLION views! Mi",
-    "timestamp": "2026-12-13T21:18:07+0000",
-    "views": 116,
-    "reach": 106,
-    "likes": 0,
+    "id": "17918365599284052",
+    "creator": "Caylus",
+    "topic": "Just watched @Caylus break down 24 movie myths in GTA 6 and I'm SHOOK!",
+    "timestamp": "2026-12-14T00:16:57+0000",
+    "views": 166,
+    "reach": 116,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 5.94,
-    "score": 14.71
+    "avg_watch_time_sec": 14.13,
+    "score": 31.5
   },
   "worst_reel_pattern": {
-    "id": "18123497056990108",
-    "creator": "Live Speedy",
-    "topic": "Gamer's shock as GTA 6 release date gets delayed! What do you think? D",
-    "timestamp": "2026-12-13T21:47:13+0000",
+    "id": "18092738219288113",
+    "creator": "Mythpat and MythPlays",
+    "topic": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys thi",
+    "timestamp": "2026-12-13T23:18:41+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-13T23:12:32.993747+00:00"
+  "last_insights_fetch_utc": "2026-12-14T01:42:38.117015+00:00"
 }
