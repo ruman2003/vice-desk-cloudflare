@@ -1792,15 +1792,17 @@
       "stream_timestamp_offset": "00:05:10",
       "section_range": "*00:05:10-00:06:15",
       "viral_hook": "CAN THIS R32 GT-R SURVIVE?",
-      "priority": 62,
-      "status": "SCHEDULED",
+      "priority": 64,
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, I just got destroyed by 5 cops and a helicopter! Who else thinks the R32 GT-R is underrated in GTA 6? Share your thoughts in the comments below! #GTA6 #R32GT-R #GamingCommunity",
         "title": "GTA 6 R32 GT-R 6 Star Wanted Level!",
         "source_views": 374229,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-14T20:42:57.458854+00:00",
+        "media_id": "18114042581220421"
       }
     },
     {
@@ -1885,25 +1887,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "17965962324252822"
-      }
-    },
-    {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHO IN GTA 6?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 ending scene and I'm still reeling from the twist! Who do you think deserved to be dumped? Share your thoughts in the comments below and let's get the debate going! #GTA6 #GamingDebates #LuciaVsJason",
-        "title": "GTA 6 ENDING SCENE REACT!",
-        "source_views": 267617,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -7522,27 +7505,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-09T09:47:09.635008+00:00",
-        "media_id": "17888079249527864"
-      }
-    },
-    {
-      "headline": "This Game is MORE REALISTIC Than GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=7bhx_bMgtQk",
-      "stream_timestamp_offset": "00:00:30",
-      "section_range": "*00:00:30-00:01:35",
-      "viral_hook": "GTA 6 FALLEN SHORT AGAIN?!",
-      "priority": 88,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just played this game and I'm SHOOK! The graphics, the storyline... it's giving me major GTA 6 vibes! What do you guys think? Is this the game we've been waiting for? Share your thoughts in the comments below!",
-        "title": "GTA 6 vs New Game #Shorts #GTA6",
-        "source_views": 2640476,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T20:13:30.386428+00:00",
         "media_id": "17961676224269399"
       }
     },
@@ -7587,26 +7549,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18651552274041461"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "IS IShowSpeed's GTA 6 Future SECURE?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched IShowSpeed's crazy GTA 6 moments and I'm SHOOK! What do you guys think? Is he still gonna be a top player? Share your thoughts in the comments below!",
-        "title": "IS IShowSpeed's GTA 6 Future SECURE? #Shorts #GTA6",
-        "source_views": 3000445,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T20:13:30.085089+00:00"
       }
     },
     {
@@ -8528,25 +8470,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "17970717636227787"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 HIDDEN IN ROBLOX?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on the new Roblox update and I think I found something HUGE! Is GTA 6 really hidden inside? Share your thoughts in the comments below! I'm going live with Jameson_Gaming to discuss this crazy find! #GTA6Hunt #RobloxLeaks #GamingCommunity",
-        "title": "GTA 6 Hack in Roblox! #Shorts #GTA6",
-        "source_views": 681,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
