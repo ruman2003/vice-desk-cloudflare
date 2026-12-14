@@ -1,13 +1,13 @@
 {
-  "status": "PAUSED_TRANSIENT",
-  "consecutive_pauses": 1,
-  "last_checked_utc": "2026-12-14T06:18:21.984562+00:00",
-  "last_published_utc": "2026-12-14T03:48:51.580002+00:00",
-  "next_probe_utc": "2026-12-14T06:48:21.984562+00:00",
+  "status": "HEALTHY",
+  "consecutive_pauses": 0,
+  "last_checked_utc": "2026-12-14T07:16:34.124398+00:00",
+  "last_published_utc": "2026-12-14T07:16:34.124398+00:00",
+  "next_probe_utc": null,
   "token_fingerprint": "3ffb59638525",
   "error_code": null,
   "error_subcode": null,
   "fbtrace_id": null,
-  "last_error": "Failed to create Instagram Reels container: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A8gwKGrWpJY6icq7_3A0DXL\"}}",
-  "recovery_hint": "Temporary Meta publishing error; preserving scheduled event."
+  "last_error": null,
+  "recovery_hint": null
 }
