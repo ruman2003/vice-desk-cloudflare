@@ -4745,25 +4745,6 @@
       }
     },
     {
-      "headline": "I Pushed GTA 6's Police System to Its LIMIT… How Good Is It REALLY??",
-      "creator": "L321",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MiWiwrvpEaY",
-      "stream_timestamp_offset": "00:05:28",
-      "section_range": "*00:05:28-00:06:33",
-      "viral_hook": "GTA 6 POLICE SYSTEM MIND-BLOWN?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just pushed GTA 6's police system to its limits and I'm still reeling from the results! Who else is hyped for the new cop AI? Share your thoughts in the comments below!",
-        "title": "GTA 6 Police System Limits #Shorts #GTA6",
-        "source_views": 235216,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "I Raced Kai Cenat To $1,000,000 In GTA 6..",
       "creator": "Live Speedy",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -5171,29 +5152,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T16:42:35.925630+00:00",
-        "media_id": "18217347868322631",
+        "media_id": "18349870903258006",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "IShowSpeed BREAKS DOWN During GTA 6's Ending 💔",
-      "creator": "NoahSensei",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=4gLSdUl6I0k",
-      "stream_timestamp_offset": "00:07:28",
-      "section_range": "*00:07:28-00:08:33",
-      "viral_hook": "WHAT'S GOING ON WITH ISHOWSPEED?",
-      "priority": 75,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "ISHSPEED's breakdown during GTA6's ending is REAL. What do you think is behind this? Share your theories in the comments below! #GTA6Theories #GamingReactions #IShowSpeed",
-        "title": "ISHSPEED MELTDOWN IN GTA6! #Shorts #GTA6",
-        "source_views": 376780,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T23:22:44.825203+00:00",
-        "media_id": "18349870903258006"
       }
     },
     {
@@ -7613,26 +7573,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 LEAKED SCANDAL?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "I'm SHAKING 😂 after watching these FUNNY moments from IShowSpeed's GTA 6 gameplay! What do you think about his reactions? Share your thoughts in the comments below! #GamingCommunity #GTA6Leaks",
-        "title": "ISHOWSPEED GTA 6 Moments #Shorts #GTA6",
-        "source_views": 3004510,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T23:22:44.203269+00:00"
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7885,14 +7825,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 REVEAL DATE LEAKED?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "WILL GTA 6 SWEEP THE GAME AWARDS 2026?! I'm live reacting to the biggest gaming night of the year! What do you think? Should Rockstar push the release date? Share your thoughts in the comments!",
         "title": "GTA 6 Reveal Date Leaked? #Shorts #GTA6",
         "source_views": 5013,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-14T23:43:01.940285+00:00",
+        "media_id": "18131149513913592"
       }
     },
     {
@@ -8570,25 +8512,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "17970717636227787"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 HACKABLE IN ROBLOX?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, you guys! Jameson_Gaming just hacked GTA 6 inside Roblox and I'm FREAKING OUT! Is this real or is it a scam? Share your thoughts in the comments below! #GTA6Hacks #RobloxGaming #GamingCommunity",
-        "title": "GTA 6 Hack Inside Roblox? #Shorts #GTA6",
-        "source_views": 681,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {

@@ -37,7 +37,7 @@
     "MoreClipsForYou": -1,
     "Jameson_Gaming": -3,
     "N3ON": -1,
-    "Hazardous": 8,
+    "Hazardous": 10,
     "Asmongold TV": 1,
     "AS Gaming": -1,
     "RetroTrack™": 2,
@@ -98,7 +98,7 @@
     "The Boys Gaming": 1,
     "NotYourAverageFlight": 2,
     "Sanflix": 2,
-    "NoahSensei": 2,
+    "NoahSensei": 1,
     "Rubhen925": 10,
     "Maoui Gaming": 2,
     "DashieGames": -1,
@@ -129,14 +129,14 @@
     "carry clips": 2
   },
   "winning_hooks": [
+    "Just got REKT in GTA 6 trying to recreate this viral TikTok stunt! Who",
     "Just played this game and I'm SHOOK! The graphics, the storyline... it",
     "Just dropped into a 6-star mission in GTA 6 and I'm SHOOK. Can I survi",
     "Carry ke emotions tode gaye! Kya aapko bhi GTA 6 ka yeh ending pasand",
     "Just got my hands on GTA 6 inside Roblox and I'm SHOOK! What do you gu",
     "Reacting to GTA 6 clips with an ex convict... but is it too real? Shar",
     "Bruh, that 106K bag limit is straight up broken 😂. Is it a hidden expl",
-    "Just got taken down by a sniper in GTA 6! Who else has been caught off",
-    "Just watched the latest GTA 6 leaks and I'm SHOOK! What do you guys th"
+    "Just got taken down by a sniper in GTA 6! Who else has been caught off"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -165,13 +165,8 @@
     12,
     11
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_Hazardous",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-14T03:42:58.738033+00:00",
-      "reason": "boost_Joe Bartolozzi",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-14T06:13:18.773378+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_Europhile Gaming",
@@ -262,6 +257,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-14T23:43:01.935189+00:00",
+      "reason": "boost_Hazardous",
+      "changed": {}
     }
   ]
 }
