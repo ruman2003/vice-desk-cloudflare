@@ -1785,25 +1785,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason & Lucia Love/Mixed Feelings/Hate each other at the junkyard (ALL CHOICES)",
-      "creator": "Unknown Streamer",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=f4_c4NzfPjE",
-      "stream_timestamp_offset": "00:03:38",
-      "section_range": "*00:03:38-00:04:43",
-      "viral_hook": "WHO'S GOT THE JUNKYARD HEART?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Jason and Lucia's relationship is TOXIC! Who do you think is the real villain? Share your thoughts in the comments below! @GTA6_Fans @GamingDebates",
-        "title": "GTA 6 - Junkyard Drama #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Breaks Up With Lucia (Broken Heart Bond Level)",
       "creator": "Shirrako",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -1843,6 +1824,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "17965962324252822"
+      }
+    },
+    {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "WHO DUMPED WHO IN GTA6?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Gamer reactions are REAL! Who do you think dumped who in GTA6? Share your thoughts in the comments below! I've got a theory... but I need your help to confirm it! #GTA6Theories #GamingDebates",
+        "title": "GTA 6 Jason vs Lucia Ending Scene #Shorts #GTA6",
+        "source_views": 267150,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -2032,25 +2032,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T00:42:30.536547+00:00",
         "media_id": "18392426743238569"
-      }
-    },
-    {
-      "headline": "GTA 6 - Lucia reveals the Truth to Jason Scene",
-      "creator": "Unknown Streamer",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=WtKDnL0Anco",
-      "stream_timestamp_offset": "00:01:25",
-      "section_range": "*00:01:25-00:02:30",
-      "viral_hook": "WHAT DID LUCIA JUST SAY?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, you guys, I just watched the craziest scene in GTA 6! Lucia spills the beans on Jason, and I'm left speechless! What do you think is going on? Share your theories in the comments below! #GTA6Theories #GamingCommunity",
-        "title": "GTA 6 - Lucia's Shocking Truth! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -2349,19 +2330,16 @@
       "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 LEAK: WHAT'S MISSING?",
+      "viral_hook": "GTA 6 SHOCKING NEW DETAILS?",
       "priority": 75,
-      "status": "FAILED_PERMANENT",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched the extended look of GTA 6 and I'm SHOOK! What do you think is missing from the game? Share your thoughts in the comments below!",
-        "title": "GTA 6 Extended Look Live Reaction! #Shorts #GTA6",
+        "caption": "TimTheTatman just got his hands on the extended GTA 6 look and I'M LOST FOR WORDS! What do you guys think about the new gameplay features? Let me know in the comments below! And if you want to discuss more, hit me up on DM!",
+        "title": "GTA 6 Extended Look LIVE REACTION! #Shorts #GTA6",
         "source_views": 553940,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T11:43:20.150085+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
+        "duration_sec": 65
       }
     },
     {
@@ -3116,6 +3094,27 @@
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18114061868220310",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:01:00",
+      "section_range": "*00:01:00-00:02:05",
+      "viral_hook": "IS GTA 6 FINALLY REVEALED?!",
+      "priority": 80,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Mythpat and I just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think of the new gameplay? Share your thoughts in the comments below and let's get the conversation started! #GamingCommunity #GTA6Reveal",
+        "title": "GTA 6 Gameplay Trailer Reaction #Shorts #GTA6",
+        "source_views": 4312835,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-14T12:13:19.232701+00:00",
+        "media_id": "17995974534119875"
       }
     },
     {
@@ -7489,19 +7488,16 @@
       "stream_url": "https://www.youtube.com/watch?v=5c5BeCTyxs4",
       "stream_timestamp_offset": "00:01:00",
       "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "WHAT'S NEW IN GTA 6?!?",
+      "viral_hook": "GTA 6 TRAILER JUST DROPPED WHEN?",
       "priority": 75,
-      "status": "FAILED_PERMANENT",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new storyline? Share your thoughts in the comments below and let's get the conversation started! #GTA6Trailer #GamingCommunity",
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you think about the new setting? DM me your thoughts and let's discuss! #GTA6Reveal #GamingCommunity",
         "title": "GTA 6 Trailer REACTION! #Shorts #GTA6",
         "source_views": 172035,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T11:44:46.371713+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
+        "duration_sec": 65
       }
     },
     {
@@ -7532,17 +7528,17 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED'S GTA 6 EPIC MELTDOWN!",
+      "viral_hook": "IS IShowSpeed's GTA 6 FUTURE SECURE?",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "OMG, I just watched IShowSpeed's most EPIC GTA 6 fails! Share your funniest gaming moments with me in the comments below! What's the most ridiculous thing you've ever done in a game? Let's get the conversation started! #GamingCommunity #GTA6Fails",
-        "title": "ISHOWSPEED GTA 6 FUNNY MOMENTS! #Shorts #GTA6",
-        "source_views": 2989527,
+        "caption": "Just watched IShowSpeed's crazy GTA 6 gameplay and I'm SHOOK! What do you guys think about his future in GTA 6? Should he be worried about his in-game reputation? Let me know in the comments below!",
+        "title": "IS IShowSpeed's GTA 6 Future Secure? #Shorts #GTA6",
+        "source_views": 2990198,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T11:43:19.605839+00:00"
+        "_processing_started_at": "2026-12-14T12:13:18.680351+00:00"
       }
     },
     {
@@ -8454,7 +8450,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 IN ROBLOX? LEAKED?",
       "priority": 77,
-      "status": "SKIPPED_DEDUP",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, you guys! I just hacked into Roblox and I think I found something HUGE! Is GTA 6 actually inside Roblox?!?! I need your guys' theories in the comments below! Share your thoughts and let's get to the bottom of this! #GamingCommunity #GTA6Leak",
         "title": "GTA 6 Leaked in Roblox! #Shorts #GTA6",
@@ -8463,7 +8459,7 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
-        "media_id": "17919711897591308"
+        "media_id": "17970717636227787"
       }
     },
     {
@@ -8473,18 +8469,16 @@
       "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 SECRETLY IN ROBLOX?",
+      "viral_hook": "IS ROBLOX HACKING GTA 6?!",
       "priority": 75,
-      "status": "PUBLISHED",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just got my hands on GTA 6 inside Roblox and I'm SHOOK! What do you guys think? Is this some kind of crazy Easter egg or is Rockstar actually working with Roblox? Let's discuss in the comments!",
-        "title": "GTA 6 INSIDE ROBLOX? #Shorts #GTA6",
+        "caption": "WOW, I just witnessed something CRAZY in Roblox! Can they really hack into GTA 6?! Share your thoughts in the comments below! DM me if you think this is a game-changer! #GamingCommunity #GTA6Hacks #RobloxGaming",
+        "title": "GTA 6 HACKING INSIDE ROBLOX! #Shorts #GTA6",
         "source_views": 681,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T11:46:16.314136+00:00",
-        "media_id": "17970717636227787"
+        "duration_sec": 65
       }
     },
     {
