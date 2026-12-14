@@ -1647,7 +1647,7 @@
       "section_range": "*00:01:29-00:02:34",
       "viral_hook": "WHAT IF GTA 6 FIGHTS GET REAL?",
       "priority": 68,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched IGN's new GTA 6 combat reveal and I'm SHOOK! What do you guys think about these new moves? DM me your thoughts and let's debate!",
         "title": "GTA 6 Advanced Combat Tech #Shorts #GTA6",
@@ -1655,8 +1655,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T13:49:46.250169+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-14T15:12:21.807752+00:00",
+        "media_id": "18245842486316158"
       }
     },
     {
