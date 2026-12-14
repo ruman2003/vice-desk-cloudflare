@@ -3385,14 +3385,16 @@
       "section_range": "*00:03:14-00:04:19",
       "viral_hook": "IS GTA 6 LOST ALREADY?!?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just got out of the beta and I'm SHOOK! What do you guys think about the new gameplay mechanics? Share your thoughts in the comments below! DM me if you want to discuss more! #GamingCommunity #GTA6Beta",
         "title": "GTA 6 Huge Problem! #Shorts #GTA6",
         "source_views": 330249,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-14T08:42:53.526844+00:00",
+        "media_id": "18127742909515162"
       }
     },
     {
