@@ -1236,25 +1236,6 @@
       }
     },
     {
-      "headline": "FLYING BIKES ARE BACK!! - GTA VI Physics Exploits and Stunting Techniques",
-      "creator": "Jungle Assassins",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=v7BiyzDTAwc",
-      "stream_timestamp_offset": "00:01:30",
-      "section_range": "*00:01:30-00:02:35",
-      "viral_hook": "WHAT'S NEW IN GTA VI?",
-      "priority": 68,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on the new GTA VI and I'm SHOOK! What are these flying bikes?! Is this the future of stunting in GTA?! Share your thoughts in the comments below! @JungleAssassins",
-        "title": "GTA VI Physics Exploits #Shorts #GTA6",
-        "source_views": 595744,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Finally Downloading GTA 6!",
       "creator": "Caylus  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -2324,25 +2305,6 @@
       }
     },
     {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S NEW IN GTA 6?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the extended GTA 6 look and I'm SHOOK! What do you guys think about the new features? Share your thoughts in the comments below and let's get the conversation started! #Gaming #GTA6Reveal #TimTheTatman",
-        "title": "GTA 6 EXTENDED LOOK REACTION #Shorts #GTA6",
-        "source_views": 553936,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -3092,29 +3054,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
-        "media_id": "18092738219288113",
+        "media_id": "18030805319867060",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 TRAILER JUST DROPPED?!",
-      "priority": 80,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay? Share your thoughts in the comments below! I'm low-key worried about the new storyline... #GTA6 #GamingCommunity #Mythpat",
-        "title": "GTA6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4311766,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-13T23:43:17.428754+00:00",
-        "media_id": "18030805319867060"
       }
     },
     {
@@ -4015,7 +3956,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 SECRET REVEAL UNCOVERED!",
       "priority": 75,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Gamers are SHOOK after seeing Niko Bellic in GTA 6! Share your thoughts in the comments below! Who else is hyped for the new game? #GTA6Reveal #GamingCommunity #NikoBellic",
         "title": "GTA 6 Niko Bellic Reveal REACT! #Shorts #GTA6",
@@ -4025,26 +3966,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:42:17.506634+00:00",
         "media_id": "18124212358754801"
-      }
-    },
-    {
-      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
-      "stream_timestamp_offset": "00:05:52",
-      "section_range": "*00:05:52-00:06:57",
-      "viral_hook": "GTA 6 NIKO BELLIC REVEAL SHOCKER!",
-      "priority": 84,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Gamers lost it when Niko Bellic was finally revealed in #GTA6! 'Is this the return of the classic character?' 'Will it live up to the hype?' Share your thoughts in the comments below!",
-        "title": "GTA 6 REACT Niko Bellic Reveal! #Shorts #GTA6",
-        "source_views": 1722883,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-13T23:43:17.426295+00:00"
       }
     },
     {
@@ -4350,14 +4271,16 @@
       "section_range": "*00:05:20-00:06:25",
       "viral_hook": "GTA 6 MYTHS BUSTED ALREADY?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched @Caylus break down 24 movie myths in GTA 6 and I'm SHOOK! What do you guys think about these theories? Share your thoughts in the comments below!",
         "title": "GTA 6 Myths Debunked! #Shorts #GTA6",
         "source_views": 443940,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-14T00:12:29.183148+00:00",
+        "media_id": "17918365599284052"
       }
     },
     {
@@ -7351,26 +7274,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18353383912282820"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "IS IShowSpeed's GTA 6 CRAZY?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just when I thought IShowSpeed couldn't get any wilder... then I saw this! What do you guys think about this insane moment? Share your thoughts in the comments below and let's get the debate started! #GTA6 #IShowSpeed #GamingMoments",
-        "title": "IS IShowSpeed's GTA 6 CRAZY? #Shorts #GTA6",
-        "source_views": 2978592,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-13T23:43:17.191438+00:00"
       }
     },
     {
