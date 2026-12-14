@@ -3059,25 +3059,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, just watched the new GTA 6 trailer and I'm MIND BLOWN! What do you guys think about the new gameplay mechanics? Share your thoughts in the comments below! #GTA6 #Gaming #Mythpat",
-        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4311779,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Ragdolls/Parkour/Physics Compilation ep.2",
       "creator": "Maoui Gaming",
       "event_category": "VEHICLE_PHYSICS",
@@ -3181,6 +3162,25 @@
         "_processing_started_at": "2026-11-27T08:49:53.464067+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Sniper vs Special Forces, Military & Cops: 5 Star wanted #gta6",
+      "creator": "Europhile Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=X8gG7rTqIk4",
+      "stream_timestamp_offset": "00:04:25",
+      "section_range": "*00:04:25-00:05:30",
+      "viral_hook": "WHO WILL TAKE HIM DOWN?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got taken down by a sniper in GTA 6! Who else has been caught off guard? Share your most intense gaming moments with me in the comments below! #GTA6 #Gaming",
+        "title": "GTA 6 Sniper Showdown! #Shorts #GTA6",
+        "source_views": 42,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3798,6 +3798,25 @@
       }
     },
     {
+      "headline": "GTA 6: Tank RAMPAGE in Capri - 6 Star Wanted Level",
+      "creator": "LINARD ACTION",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=qQAMmcj6vSs",
+      "stream_timestamp_offset": "00:03:36",
+      "section_range": "*00:03:36-00:04:41",
+      "viral_hook": "WHAT'S INSIDE THE TANK?!",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got my 6 star wanted level in GTA 6's Capri and I'm still trying to figure out what's inside that tank! Share your theories in the comments below! Is it a game-changer or just a bunch of hype?",
+        "title": "GTA 6 Tank Rampage #Shorts #GTA6",
+        "source_views": 283,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6: What Actually Happens At IRREDEEMABLE? Permanent Criminal Profile System Explained",
       "creator": "Unknown Player",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -4240,6 +4259,25 @@
       }
     },
     {
+      "headline": "I Became a HITMAN in GTA 6..",
+      "creator": "Unknown Streamer",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=L_qau8jqVdU",
+      "stream_timestamp_offset": "00:05:00",
+      "section_range": "*00:05:00-00:06:05",
+      "viral_hook": "WHAT IF I'M THE HITMAN?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just discovered I can become a HITMAN in GTA 6... Mind. Blown. Who else is excited about this new feature? Share your thoughts in the comments below! What's the first mission you'd take on as a HITMAN?",
+        "title": "GTA 6 HITMAN MODE #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I Became a POLICE OFFICER in GTA 6!",
       "creator": "Caylus  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -4425,6 +4463,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-13T16:13:13.153501+00:00",
         "media_id": "17950377477368976"
+      }
+    },
+    {
+      "headline": "I Did Another You Laugh You Lose…",
+      "creator": "Joe Bartolozzi",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=f3F2GKLiS_g",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 Leaks: What's The Truth?",
+      "priority": 94,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just watched the latest GTA 6 leaks and I'm SHOOK! What do you guys think? Was it a fake or the real deal? DM me your thoughts and let's get a debate going! #GTA6Leak #GamingCommunity #GTA6Theories",
+        "title": "#GTA6 #Shorts Did I Just See That?",
+        "source_views": 8984050,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-14T02:13:33.044074+00:00",
+        "media_id": "17983987449134747"
       }
     },
     {
@@ -5759,25 +5818,6 @@
       }
     },
     {
-      "headline": "Maze Reacts To GTA 6 Extended Look",
-      "creator": "Maze Extra",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=lvbnqVLhE5M",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6 FINALLY HERE?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new #GTA6 extended look and I'm SHOOK! What do you guys think about the new gameplay features? Share your thoughts in the comments below and let's get the conversation started! #Gaming #MazeReacts",
-        "title": "GTA 6 Extended Look REACT!",
-        "source_views": 75,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Meet GTA 6’s BEST Player! (6 STAR ESCAPE)",
       "creator": "Swagg",
       "event_category": "5_STAR_POLICE",
@@ -6788,25 +6828,6 @@
       }
     },
     {
-      "headline": "THE BOYS GTA 6 - LIVE",
-      "creator": "The Boys Gaming",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=yb1sV-lDWsU",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6 LATER THAN WE THINK?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on some crazy GTA 6 rumors! What do you guys think? Is it coming sooner than we think? Share your thoughts in the comments below! #TheBoysGaming #GamingCommunity",
-        "title": "GTA 6 LEAKS & RUMORS #Shorts #GTA6",
-        "source_views": 879097,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "THE COOK CHALLENGE WITH CHEF RAMSAY | Platabush Animation",
       "creator": "PlataBush",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7330,7 +7351,7 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
-        "media_id": "18123047473784085"
+        "media_id": "17970449076250233"
       }
     },
     {
@@ -7340,18 +7361,16 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 LEAKED ALREADY?!?",
+      "viral_hook": "ISHOWSPEED GTA 6 EPIC FAILS REVEALED?",
       "priority": 88,
-      "status": "PUBLISHED",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched the craziest IShowSpeed moments in GTA 6 and I'm DEAD. Did you guys think he was insane before? Share your thoughts in the comments below! What do you think about the new GTA 6 leaks? #Gaming #GTA6Leaks",
-        "title": "GTA 6 FUNNIEST MOMENTS! #Shorts #GTA6",
-        "source_views": 2980591,
+        "caption": "OMG, you guys won't believe what IShowSpeed did in GTA 6! What's your favorite IShowSpeed moment? Share in the comments below!",
+        "title": "Top 10 FUNNIEST GTA6 Moments! #Shorts #GTA6",
+        "source_views": 2980942,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-14T01:43:47.604698+00:00",
-        "media_id": "17970449076250233"
+        "duration_sec": 65
       }
     },
     {
@@ -8282,12 +8301,12 @@
       "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S ROCKING GTA 6 INSIDE ROBLOX?",
+      "viral_hook": "IS GTA 6 INSIDE ROBLOX?",
       "priority": 75,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "I just witnessed the craziest hack in GTA 6 inside Roblox! Share your thoughts on this wild gameplay in the DMs or comments below! What do you think is the future of GTA 6 mods? #GTA6Mods #RobloxGaming",
-        "title": "GTA 6 HACKING INSIDE ROBLOX #Shorts #GTA6",
+        "caption": "OMG, you guys! I just got hacked inside Roblox and I found something HUGE! What do you think it is? Share your theories in the comments below! Let's get to the bottom of this! #GTA6Hacking #RobloxGTA",
+        "title": "GTA 6 Hacked Inside Roblox? #Shorts #GTA6",
         "source_views": 681,
         "is_live": false,
         "has_facecam": false,
