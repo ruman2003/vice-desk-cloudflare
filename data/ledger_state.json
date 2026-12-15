@@ -421,7 +421,7 @@
       "section_range": "*00:03:09-00:04:14",
       "viral_hook": "IS TALIA'S FAVE GTA MOMENT?",
       "priority": 75,
-      "status": "PUBLISHED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "OMG, you guys! Talia's got some insane Sidemen GTA moments that I've never seen before! What's your fave? DM me and let's get the debate going! #SidemenGaming #GTA6",
         "title": "Sidemen GTA Moments #Shorts #GTA6",
@@ -430,27 +430,7 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-09T10:42:21.508941+00:00",
-        "media_id": "17963578509272799"
-      }
-    },
-    {
-      "headline": "BEST SIDEMEN GTA MOMENTS THAT I HAVE NOT SEEN",
-      "creator": "Talia Mar+",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=_JA2xdP11OE",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "IS SIDEMEN'S GTA SECRET EXPOSED?",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "OMG, you won't believe what Sidemen got up to in GTA! Who else is thinking they'd be a better gamer? Share your reactions and DM me your thoughts! #GamingCommunity #Sidemen",
-        "title": "GTA6 Sidemen Moments #Shorts #GTA6",
-        "source_views": 872195,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-15T03:19:51.773156+00:00",
+        "media_id": "17963578509272799",
         "_consecutive_failures": 1
       }
     },
@@ -3150,7 +3130,7 @@
       "section_range": "*00:02:00-00:03:05",
       "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
       "priority": 80,
-      "status": "PUBLISHED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new storyline? Share your thoughts in the comments below!",
         "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
@@ -3160,27 +3140,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18120603938024612",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "WHAT'S ROCKING GTA 6'S NEW TRAILER?",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay mechanics? Share your thoughts in the comments below! #GTA6 #Gaming #Mythpat",
-        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4314214,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-15T03:17:41.672273+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -4753,7 +4712,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT DID HE LEAD ME TO?",
       "priority": 88,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just spent 24 hours following this NPC in GTA 6 and I'm still trying to process what I saw... Was he leading me to a secret location or just messing with me? Share your theories in the comments below! #Gaming #GTA6",
         "title": "GTA 6 NPC Mystery | #Shorts #GTA6",
@@ -4761,8 +4720,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-15T03:15:35.349628+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-15T03:42:20.422705+00:00",
+        "media_id": "18024298922736614"
       }
     },
     {
@@ -7677,26 +7636,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 EPIC FAIL REVEALED",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "OMG did you see this? IShowSpeed's epic fail in GTA 6 has me DYING! Share your thoughts in the comments below! What's the craziest thing you've seen in GTA 6? #GTA6Gaming #GamingCommunity #IShowSpeed",
-        "title": "ISHOWSPEED GTA 6 Funniest Moments #Shorts #GTA6",
-        "source_views": 3007393,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-15T03:15:35.143493+00:00"
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7991,7 +7930,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT WE LEARNED FROM ROCKSTAR!",
       "priority": 74,
-      "status": "SKIPPED_DEDUP",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "We just got back from Rockstar Games and we're still trying to process everything we saw! What do you think about the new GTA 6 features? Share your thoughts in the comments below! #GTA6Reveal #GamingReaction #RockstarGames",
         "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
@@ -7999,27 +7938,7 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-03T16:44:15.318370+00:00"
-      }
-    },
-    {
-      "headline": "We Visited Rockstar! GTA 6 Extended Look Live Reaction - Kinda Funny Gamescast",
-      "creator": "Kinda Funny Games",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=Nd81Md-kByI",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 SECRET REVEAL HINTED?",
-      "priority": 75,
-      "status": "PUBLISHED",
-      "metadata_json": {
-        "caption": "Just visited Rockstar and got a glimpse of GTA 6! What do you think the new game will be like? Share your thoughts in the comments below! And let's discuss in the DMs - are you hyped for GTA 6? #GTA6Reveal #GamingCommunity",
-        "title": "GTA 6 Extended Look Live Reaction! #Shorts #GTA6",
-        "source_views": 278472,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-15T03:31:39.376769+00:00",
+        "_processing_started_at": "2026-12-03T16:44:15.318370+00:00",
         "media_id": "18038202155906946"
       }
     },
