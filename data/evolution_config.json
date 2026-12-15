@@ -31,7 +31,7 @@
     "Live Speedy and IShowSpeed": -1,
     "NextGenPlayz": 0,
     "Shirrako": 2,
-    "Caylus": 15,
+    "Caylus": 14,
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
@@ -126,17 +126,18 @@
     "Joe Bartolozzi": 4,
     "Europhile Gaming": 4,
     "Agent 00 Gaming": 2,
-    "carry clips": 2
+    "carry clips": 2,
+    "FoltynGaming": 2
   },
   "winning_hooks": [
+    "Just spent 24 hours following this NPC in GTA 6 and I'm still trying t",
     "Just played this new game and I'm SHOOK. The graphics, the gameplay, i",
     "Just got REKT in GTA 6 trying to recreate this viral TikTok stunt! Who",
     "Just played this game and I'm SHOOK! The graphics, the storyline... it",
     "Just dropped into a 6-star mission in GTA 6 and I'm SHOOK. Can I survi",
     "Carry ke emotions tode gaye! Kya aapko bhi GTA 6 ka yeh ending pasand",
     "Just got my hands on GTA 6 inside Roblox and I'm SHOOK! What do you gu",
-    "Reacting to GTA 6 clips with an ex convict... but is it too real? Shar",
-    "Bruh, that 106K bag limit is straight up broken 😂. Is it a hidden expl"
+    "Reacting to GTA 6 clips with an ex convict... but is it too real? Shar"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -160,18 +161,12 @@
     "#carryminati"
   ],
   "preferred_posting_hours_utc": [
-    9,
-    10,
-    12,
-    11
+    3,
+    4,
+    2
   ],
-  "last_mutation_reason": "boost_Caylus",
+  "last_mutation_reason": "boost_FoltynGaming",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-14T08:12:51.515655+00:00",
-      "reason": "boost_Europhile Gaming",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-14T09:42:30.720520+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -252,6 +247,11 @@
     {
       "timestamp_utc": "2026-12-15T02:13:04.080801+00:00",
       "reason": "boost_Caylus",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-15T04:42:42.434280+00:00",
+      "reason": "boost_FoltynGaming",
       "changed": {}
     }
   ]

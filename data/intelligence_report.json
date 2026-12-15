@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T22:12:30.567403+00:00",
+  "generated_at_utc": "2026-12-15T04:42:42.435325+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,28 +9,145 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 497.91,
+    "credits": 498.95,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": false,
+    "available": true,
     "account": {
-      "followers_count": 0,
-      "reach_day": 5793,
+      "followers_count": 9,
+      "reach_day": 6492,
       "profile_views_day": 17,
-      "accounts_engaged_day": 48,
-      "total_interactions_day": 50,
-      "peak_active_hours_utc": []
+      "accounts_engaged_day": 58,
+      "total_interactions_day": 64,
+      "peak_active_hours_utc": [
+        3,
+        4,
+        2
+      ]
     },
     "avg_share_rate_pct": 0.0,
     "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {},
-    "top_reel": null,
-    "worst_reel": null,
-    "reel_breakdowns": []
+    "creator_scores": {
+      "Cluckin' Bell": 0.2,
+      "FoltynGaming": 9.81,
+      "Kinda Funny Games": 1.94,
+      "Caylus": 0.0,
+      "Mythpat and MythPlays": 0.0
+    },
+    "top_reel": {
+      "id": "18024298922736614",
+      "creator": "FoltynGaming",
+      "topic": "Just spent 24 hours following this NPC in GTA 6 and I'm still trying t",
+      "timestamp": "2026-12-15T03:44:51+0000",
+      "views": 25,
+      "reach": 9,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 5.71,
+      "score": 9.81
+    },
+    "worst_reel": {
+      "id": "18120603938024612",
+      "creator": "Mythpat and MythPlays",
+      "topic": "What's going on with the new GTA 6 gameplay? I'm SHOOK! Share your tho",
+      "timestamp": "2026-12-15T02:18:15+0000",
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 0.0,
+      "score": 0.0
+    },
+    "reel_breakdowns": [
+      {
+        "id": "18024298922736614",
+        "creator": "FoltynGaming",
+        "topic": "Just spent 24 hours following this NPC in GTA 6 and I'm still trying t",
+        "views": 25,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 5.71,
+        "score": 9.81,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 2.78
+      },
+      {
+        "id": "18038202155906946",
+        "creator": "Kinda Funny Games",
+        "topic": "Just visited Rockstar and got a glimpse of GTA 6! What do you think th",
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 1.16,
+        "score": 1.94,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.44
+      },
+      {
+        "id": "17906908710372693",
+        "creator": "Cluckin' Bell",
+        "topic": "Just when I thought I'd seen it all... Watch till the end for the most",
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.2,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.44
+      },
+      {
+        "id": "18234930280336387",
+        "creator": "Caylus",
+        "topic": "Just when I thought I knew GTA 6... I busted 24 movie myths in this ep",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "18120603938024612",
+        "creator": "Mythpat and MythPlays",
+        "topic": "What's going on with the new GTA 6 gameplay? I'm SHOOK! Share your tho",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      }
+    ]
   },
   "niche_instagram": {
     "available": true,
@@ -61,14 +178,14 @@
       "save": 2,
       "question": 2
     },
-    "avg_engagement_per_1k_followers": 32.71,
+    "avg_engagement_per_1k_followers": 32.75,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431264,
+        "likes": 431257,
         "comments": 1428,
-        "eng_per_1k": 129.73,
+        "eng_per_1k": 129.74,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -79,9 +196,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 69876,
+        "likes": 70105,
         "comments": 932,
-        "eng_per_1k": 69.6,
+        "eng_per_1k": 69.82,
         "lead": "Fortnite we need to talk… #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -92,9 +209,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 38857,
+        "likes": 38931,
         "comments": 185,
-        "eng_per_1k": 37.74,
+        "eng_per_1k": 37.81,
         "lead": "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -105,8 +222,8 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398086,
-        "comments": 1151,
+        "likes": 398067,
+        "comments": 1152,
         "eng_per_1k": 19.1,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
@@ -118,7 +235,7 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 48853,
+        "likes": 48856,
         "comments": 312,
         "eng_per_1k": 14.83,
         "lead": "I got Secret GTA 6 Package #gta6",
@@ -142,18 +259,28 @@
       "LabyrinthLaughs"
     ],
     "top_niche_titles": [
+      "Busting 33 MYTHS In GTA 6!",
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
       "I followed an NPC in GTA 6 for 24 Hours..",
-      "Can You SURVIVE 6 Stars in GTA 6..",
-      "I Became a HITMAN in GTA 6..",
-      "GTA 6 - FULL GAME (Chapter 1)"
+      "GTA 6 - FULL GAME (Chapter 1)",
+      "Living as a BILLIONAIRE in GTA 6"
     ],
     "top_videos": [
+      {
+        "id": "wWXs9eKfllg",
+        "title": "Busting 33 MYTHS In GTA 6!",
+        "uploader": "Caylus  ",
+        "views": 3302579,
+        "likes": 0,
+        "duration": 1432,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=wWXs9eKfllg"
+      },
       {
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 3003138,
+        "views": 3008130,
         "likes": 0,
         "duration": 478,
         "like_ratio_pct": 0.0,
@@ -163,51 +290,41 @@
         "id": "vpv4xpjEsrI",
         "title": "I followed an NPC in GTA 6 for 24 Hours..",
         "uploader": "Caylus  ",
-        "views": 1905621,
+        "views": 1910142,
         "likes": 0,
         "duration": 1110,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=vpv4xpjEsrI"
       },
       {
-        "id": "mVogLxIVGfw",
-        "title": "Can You SURVIVE 6 Stars in GTA 6..",
-        "uploader": "Caylus  ",
-        "views": 1288817,
-        "likes": 0,
-        "duration": 1060,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=mVogLxIVGfw"
-      },
-      {
-        "id": "L_qau8jqVdU",
-        "title": "I Became a HITMAN in GTA 6..",
-        "uploader": "Caylus  ",
-        "views": 811911,
-        "likes": 0,
-        "duration": 1307,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=L_qau8jqVdU"
-      },
-      {
         "id": "xLim3yPW5XM",
         "title": "GTA 6 - FULL GAME (Chapter 1)",
         "uploader": "Caylus  ",
-        "views": 471464,
+        "views": 471642,
         "likes": 0,
         "duration": 27913,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=xLim3yPW5XM"
       },
       {
-        "id": "0Vth0mai-ww",
-        "title": "Fully Upgrading a BUGATTI in GTA 6..",
+        "id": "71t4LBHFikI",
+        "title": "Living as a BILLIONAIRE in GTA 6",
         "uploader": "Caylus  ",
-        "views": 266508,
+        "views": 410665,
         "likes": 0,
-        "duration": 863,
+        "duration": 856,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=0Vth0mai-ww"
+        "url": "https://www.youtube.com/watch?v=71t4LBHFikI"
+      },
+      {
+        "id": "wh6YNj2Uoug",
+        "title": "Caylus Reacts to GTA 6 Trailer 2!",
+        "uploader": "Caylus  ",
+        "views": 345747,
+        "likes": 0,
+        "duration": 2288,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=wh6YNj2Uoug"
       }
     ]
   },
@@ -218,10 +335,15 @@
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "rotate_hook_preset_and_tone",
+    "last_mutation_reason": "boost_FoltynGaming",
     "applied_mutations": {
-      "hook_style_preset": "neon_cyan",
-      "caption_tone": "duo_share_banter",
+      "winning_hooks": [
+        "Just spent 24 hours following this NPC in GTA 6 and I'm still trying t"
+      ],
+      "creator_boosts_delta": {
+        "FoltynGaming": 2,
+        "Caylus": -1
+      },
       "learned_search_queries": [
         "Caylus   GTA 6 gameplay reaction",
         "Jameson_Gaming GTA 6 gameplay reaction",
@@ -233,6 +355,11 @@
         "#fortnite",
         "#gta5",
         "#carryminati"
+      ],
+      "preferred_posting_hours_utc": [
+        3,
+        4,
+        2
       ]
     },
     "suggested_search_queries": [
@@ -247,7 +374,8 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 32.71 eng/1k followers; top tags=#gta6, #typicalgamer, #fortnite, #gta5.",
+    "Best Own Reel: 'Just spent 24 hours following this NPC in GTA 6 and I'm still trying t' (25 views, 0 likes, 0 shares, avg_watch=5.71s).",
+    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 32.75 eng/1k followers; top tags=#gta6, #typicalgamer, #fortnite, #gta5.",
     "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , Jameson_Gaming, LabyrinthLaughs, avg short length=48s."
   ]
 }
