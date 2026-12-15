@@ -421,7 +421,7 @@
       "section_range": "*00:03:09-00:04:14",
       "viral_hook": "IS TALIA'S FAVE GTA MOMENT?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, you guys! Talia's got some insane Sidemen GTA moments that I've never seen before! What's your fave? DM me and let's get the debate going! #SidemenGaming #GTA6",
         "title": "Sidemen GTA Moments #Shorts #GTA6",
@@ -2214,7 +2214,7 @@
       "section_range": "*00:03:20-00:04:25",
       "viral_hook": "WHAT'S UNDER THAT CRUSHED CAR?",
       "priority": 68,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just when I thought I'd seen it all... Watch till the end for the most EPIC car crash yet! Who else thinks the new Mount Kalaga map is the most realistic yet? Share your thoughts in the comments below!",
         "title": "GTA 6 Mount Kalaga Car Destruction #Shorts #GTA6",
@@ -2222,8 +2222,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-15T03:12:32.864564+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-15T04:12:21.376126+00:00",
+        "media_id": "17906908710372693"
       }
     },
     {
@@ -3130,7 +3130,7 @@
       "section_range": "*00:02:00-00:03:05",
       "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
       "priority": 80,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new storyline? Share your thoughts in the comments below!",
         "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
