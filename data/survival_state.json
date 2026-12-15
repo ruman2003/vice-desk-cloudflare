@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 498.95,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-15T17:01:21.360320+00:00",
+  "last_checkpoint_utc": "2026-12-15T17:26:21.886792+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 120,
-    "total_likes": 0,
+    "total_views": 213,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
-    "likes": 0,
+    "views": 93,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18080064059774743",
+    "id": "18103236551454480",
     "creator": "Caylus",
-    "topic": "Just got my 6 stars and I'm still trying to wrap my head around it... ",
-    "timestamp": "2026-12-15T12:48:32+0000",
-    "views": 119,
-    "reach": 106,
-    "likes": 0,
+    "topic": "Just witnessed the most insane car heist in GTA 6 history! Who else th",
+    "timestamp": "2026-12-15T14:45:50+0000",
+    "views": 167,
+    "reach": 138,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 10.11,
-    "score": 21.11
+    "avg_watch_time_sec": 15.25,
+    "score": 33.23
   },
   "worst_reel_pattern": {
-    "id": "18237519505330531",
-    "creator": "Lobby Reactions",
-    "topic": "Gamers went CRAZY when they first saw Niko Bellic in GTA6! Who else is",
-    "timestamp": "2026-12-15T13:17:21+0000",
+    "id": "17974344132191434",
+    "creator": "SpeedUniverse",
+    "topic": "Yo fam, iShowSpeed just jumped into GTA 6 for the first time and the c",
+    "timestamp": "2026-12-15T15:19:17+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,33 +51,34 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-15T11:12:33.537339+00:00",
+  "last_niche_analysis_utc": "2026-12-15T17:26:14.893240+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "Fortnite we need to talk… #fortnite #typicalgamer",
-      "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
-      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati"
+      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
+      "I got Secret GTA 6 Package #gta6"
     ],
     "ig_niche_hashtags": [
       "#gta6",
-      "#typicalgamer",
-      "#fortnite",
       "#gta5",
-      "#carryminati"
+      "#fortnite",
+      "#typicalgamer",
+      "#carryminati",
+      "#doomsday"
     ],
     "yt_top_creators": [
       "Caylus  ",
       "Jameson_Gaming",
-      "Caylus   and YouTube",
       "LabyrinthLaughs"
     ],
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": [
-      8,
-      10,
-      9
+      14,
+      16,
+      15,
+      17
     ]
   },
-  "last_insights_fetch_utc": "2026-12-15T15:13:02.119087+00:00"
+  "last_insights_fetch_utc": "2026-12-15T17:26:14.893240+00:00"
 }

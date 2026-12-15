@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T11:12:41.910746+00:00",
+  "generated_at_utc": "2026-12-15T17:26:22.603748+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -18,44 +18,45 @@
     "available": true,
     "account": {
       "followers_count": 9,
-      "reach_day": 3259,
+      "reach_day": 3795,
       "profile_views_day": 6,
-      "accounts_engaged_day": 35,
-      "total_interactions_day": 41,
+      "accounts_engaged_day": 39,
+      "total_interactions_day": 45,
       "peak_active_hours_utc": [
-        8,
-        10,
-        9
+        14,
+        16,
+        15,
+        17
       ]
     },
     "avg_share_rate_pct": 0.0,
     "avg_like_rate_pct": 0.12,
     "avg_save_rate_pct": 0.0,
     "creator_scores": {
-      "Mythpat and MythPlays": 0.0,
-      "Jameson_Gaming": 0.0,
-      "Caylus": 0.0,
-      "Hazardous": 32.54
+      "Caylus": 16.61,
+      "The Normies": 6.14,
+      "RicFazeres": 7.58,
+      "SpeedUniverse": 0.0
     },
     "top_reel": {
-      "id": "18101479310682567",
-      "creator": "Hazardous",
-      "topic": "Just watched the craziest stunt in GTA 6 and I'm still trying to proce",
-      "timestamp": "2026-12-15T08:19:34+0000",
-      "views": 165,
-      "reach": 118,
+      "id": "18103236551454480",
+      "creator": "Caylus",
+      "topic": "Just witnessed the most insane car heist in GTA 6 history! Who else th",
+      "timestamp": "2026-12-15T14:45:50+0000",
+      "views": 167,
+      "reach": 138,
       "likes": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
-      "avg_watch_time_sec": 14.86,
-      "score": 32.54
+      "avg_watch_time_sec": 15.25,
+      "score": 33.23
     },
     "worst_reel": {
-      "id": "18113689798942132",
-      "creator": "Caylus",
-      "topic": "Just watched the whole stream and I'm SHOOK! @Caylus, what's the deal ",
-      "timestamp": "2026-12-15T08:50:16+0000",
+      "id": "17974344132191434",
+      "creator": "SpeedUniverse",
+      "topic": "Yo fam, iShowSpeed just jumped into GTA 6 for the first time and the c",
+      "timestamp": "2026-12-15T15:19:17+0000",
       "views": 0,
       "reach": 0,
       "likes": 0,
@@ -67,73 +68,73 @@
     },
     "reel_breakdowns": [
       {
-        "id": "18101479310682567",
-        "creator": "Hazardous",
-        "topic": "Just watched the craziest stunt in GTA 6 and I'm still trying to proce",
-        "views": 165,
+        "id": "18103236551454480",
+        "creator": "Caylus",
+        "topic": "Just witnessed the most insane car heist in GTA 6 history! Who else th",
+        "views": 167,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_time_sec": 14.86,
-        "score": 32.54,
+        "avg_watch_time_sec": 15.25,
+        "score": 33.23,
         "share_rate_pct": 0.0,
         "save_rate_pct": 0.0,
-        "like_rate_pct": 0.61,
-        "views_per_follower": 18.33
+        "like_rate_pct": 0.6,
+        "views_per_follower": 18.56
       },
       {
-        "id": "18658056607046558",
-        "creator": "Mythpat and MythPlays",
-        "topic": "Mythpat and I just watched the new GTA 6 trailer and I'm SHOOK! What d",
-        "views": 0,
+        "id": "18065918759577422",
+        "creator": "RicFazeres",
+        "topic": "Just got my hands on GTA 6 2nd run on PS5 Pro! What do you think about",
+        "views": 35,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.0,
+        "avg_watch_time_sec": 3.89,
+        "score": 7.58,
         "share_rate_pct": 0.0,
         "save_rate_pct": 0.0,
         "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
+        "views_per_follower": 3.89
       },
       {
-        "id": "18141522349660951",
-        "creator": "Jameson_Gaming",
-        "topic": "OMG, you won't believe what I just found in Roblox! I'm live hacking G",
-        "views": 0,
+        "id": "17883022608633426",
+        "creator": "The Normies",
+        "topic": "OMG, you guys! We just got our hands on the Netflix exclusive first lo",
+        "views": 11,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.0,
+        "avg_watch_time_sec": 3.73,
+        "score": 6.14,
         "share_rate_pct": 0.0,
         "save_rate_pct": 0.0,
         "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
+        "views_per_follower": 1.22
       },
       {
-        "id": "17938729383146108",
-        "creator": "Mythpat and MythPlays",
-        "topic": "OMG, just watched the trailer and I'm SHOOK! What do you guys think ab",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.0,
-        "score": 0.0,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.0
-      },
-      {
-        "id": "18113689798942132",
+        "id": "18185009602452554",
         "creator": "Caylus",
-        "topic": "Just watched the whole stream and I'm SHOOK! @Caylus, what's the deal ",
+        "topic": "Just witnessed the most insane gameplay ever! What's your take on brea",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.0,
+        "score": 0.0,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.0
+      },
+      {
+        "id": "17974344132191434",
+        "creator": "SpeedUniverse",
+        "topic": "Yo fam, iShowSpeed just jumped into GTA 6 for the first time and the c",
         "views": 0,
         "likes": 0,
         "comments": 0,
@@ -160,16 +161,17 @@
     "top_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "Fortnite we need to talk… #fortnite #typicalgamer",
-      "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
-      "I got Secret GTA 6 Package #gta6"
+      "I got Secret GTA 6 Package #gta6",
+      "I tried controller… #fortnite #typicalgamer"
     ],
     "top_hashtags": [
       "#gta6",
-      "#typicalgamer",
-      "#fortnite",
       "#gta5",
-      "#carryminati"
+      "#fortnite",
+      "#typicalgamer",
+      "#carryminati",
+      "#doomsday"
     ],
     "winning_cta_traits": {
       "share": 0,
@@ -177,14 +179,14 @@
       "save": 2,
       "question": 2
     },
-    "avg_engagement_per_1k_followers": 32.78,
+    "avg_engagement_per_1k_followers": 28.68,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 431223,
-        "comments": 1428,
-        "eng_per_1k": 129.74,
+        "likes": 431163,
+        "comments": 1429,
+        "eng_per_1k": 129.75,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -195,9 +197,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 70210,
+        "likes": 70370,
         "comments": 933,
-        "eng_per_1k": 69.92,
+        "eng_per_1k": 70.08,
         "lead": "Fortnite we need to talk… #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -206,22 +208,9 @@
         "permalink": "https://www.instagram.com/reel/DgwLGuqRzhI/"
       },
       {
-        "handle": "typicalgamer",
-        "media_product_type": "REELS",
-        "likes": 38977,
-        "comments": 185,
-        "eng_per_1k": 37.86,
-        "lead": "What’s in the suitcase of disappointment? #fortnite #typicalgamer",
-        "hashtags": [
-          "#fortnite",
-          "#typicalgamer"
-        ],
-        "permalink": "https://www.instagram.com/reel/DgqxPtXOYCd/"
-      },
-      {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398032,
+        "likes": 398003,
         "comments": 1159,
         "eng_per_1k": 19.1,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -234,7 +223,7 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 48858,
+        "likes": 48855,
         "comments": 312,
         "eng_per_1k": 14.83,
         "lead": "I got Secret GTA 6 Package #gta6",
@@ -242,6 +231,19 @@
           "#gta6"
         ],
         "permalink": "https://www.instagram.com/reel/De_49sSMGoS/"
+      },
+      {
+        "handle": "typicalgamer",
+        "media_product_type": "REELS",
+        "likes": 13522,
+        "comments": 183,
+        "eng_per_1k": 13.48,
+        "lead": "I tried controller… #fortnite #typicalgamer",
+        "hashtags": [
+          "#fortnite",
+          "#typicalgamer"
+        ],
+        "permalink": "https://www.instagram.com/reel/DgvGlY5uYfy/"
       }
     ]
   },
@@ -255,76 +257,75 @@
     "top_niche_creators": [
       "Caylus  ",
       "Jameson_Gaming",
-      "Caylus   and YouTube",
       "LabyrinthLaughs"
     ],
     "top_niche_titles": [
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "I followed an NPC in GTA 6 for 24 Hours..",
       "Can You SURVIVE 6 Stars in GTA 6..",
-      "GTA 6 vs GTA 5 Ultimate Comparison",
       "I Became a HITMAN in GTA 6..",
-      "Exploring The SCARIEST GTA 6 Locations in REAL LIFE.."
+      "GTA 6 - FULL GAME (Chapter 1)"
     ],
     "top_videos": [
       {
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 3011810,
+        "views": 3016894,
         "likes": 0,
         "duration": 478,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
+        "id": "vpv4xpjEsrI",
+        "title": "I followed an NPC in GTA 6 for 24 Hours..",
+        "uploader": "Caylus  ",
+        "views": 1916413,
+        "likes": 0,
+        "duration": 1110,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=vpv4xpjEsrI"
+      },
+      {
         "id": "mVogLxIVGfw",
         "title": "Can You SURVIVE 6 Stars in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1289619,
+        "views": 1290079,
         "likes": 0,
         "duration": 1060,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=mVogLxIVGfw"
       },
       {
-        "id": "24RGKyK2PZM",
-        "title": "GTA 6 vs GTA 5 Ultimate Comparison",
-        "uploader": "Caylus  ",
-        "views": 947459,
-        "likes": 0,
-        "duration": 1600,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=24RGKyK2PZM"
-      },
-      {
         "id": "L_qau8jqVdU",
         "title": "I Became a HITMAN in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 824167,
+        "views": 829949,
         "likes": 0,
         "duration": 1307,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=L_qau8jqVdU"
       },
       {
-        "id": "DeaQvS6B8Is",
-        "title": "Exploring The SCARIEST GTA 6 Locations in REAL LIFE..",
-        "uploader": "Caylus   and YouTube",
-        "views": 491000,
-        "likes": 0,
-        "duration": 1921,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=DeaQvS6B8Is"
-      },
-      {
         "id": "xLim3yPW5XM",
         "title": "GTA 6 - FULL GAME (Chapter 1)",
         "uploader": "Caylus  ",
-        "views": 471935,
+        "views": 472227,
         "likes": 0,
         "duration": 27913,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=xLim3yPW5XM"
+      },
+      {
+        "id": "wh6YNj2Uoug",
+        "title": "Caylus Reacts to GTA 6 Trailer 2!",
+        "uploader": "Caylus  ",
+        "views": 345770,
+        "likes": 0,
+        "duration": 2288,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=wh6YNj2Uoug"
       }
     ]
   },
@@ -335,47 +336,49 @@
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "boost_Hazardous",
+    "last_mutation_reason": "boost_Caylus",
     "applied_mutations": {
       "winning_hooks": [
-        "Just watched the craziest stunt in GTA 6 and I'm still trying to proce"
+        "Just witnessed the most insane car heist in GTA 6 history! Who else th"
       ],
       "creator_boosts_delta": {
-        "Hazardous": 2,
-        "Mythpat and MythPlays": -1
+        "Caylus": 2,
+        "SpeedUniverse": -1
       },
       "learned_search_queries": [
         "Caylus   GTA 6 gameplay reaction",
         "Jameson_Gaming GTA 6 gameplay reaction",
-        "Caylus   and YouTube GTA 6 gameplay reaction"
+        "LabyrinthLaughs GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
-        "#typicalgamer",
-        "#fortnite",
         "#gta5",
-        "#carryminati"
+        "#fortnite",
+        "#typicalgamer",
+        "#carryminati",
+        "#doomsday"
       ],
       "preferred_posting_hours_utc": [
-        8,
-        10,
-        9
+        14,
+        16,
+        15,
+        17
       ]
     },
     "suggested_search_queries": [
       "Caylus   GTA 6 gameplay reaction",
       "Jameson_Gaming GTA 6 gameplay reaction",
-      "Caylus   and YouTube GTA 6 gameplay reaction"
+      "LabyrinthLaughs GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
-      "#typicalgamer",
-      "#gta5"
+      "#gta5",
+      "#typicalgamer"
     ]
   },
   "lessons": [
-    "Best Own Reel: 'Just watched the craziest stunt in GTA 6 and I'm still trying to proce' (165 views, 1 likes, 0 shares, avg_watch=14.86s).",
-    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 32.78 eng/1k followers; top tags=#gta6, #typicalgamer, #fortnite, #gta5.",
-    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , Jameson_Gaming, Caylus   and YouTube, avg short length=48s."
+    "Best Own Reel: 'Just witnessed the most insane car heist in GTA 6 history! Who else th' (167 views, 1 likes, 0 shares, avg_watch=15.25s).",
+    "Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 28.68 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , Jameson_Gaming, LabyrinthLaughs, avg short length=48s."
   ]
 }
