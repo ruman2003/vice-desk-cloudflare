@@ -1,22 +1,22 @@
 {
   "generation": 1,
-  "credits": 500.0,
+  "credits": 498.95,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-15T14:42:45.328469+00:00",
+  "last_checkpoint_utc": "2026-12-15T15:13:05.462756+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 206,
-    "total_likes": 1,
+    "total_views": 120,
+    "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 41,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18004983846029990",
+    "id": "18080064059774743",
     "creator": "Caylus",
-    "topic": "Yo, Caylus just smashed 34 GTA 6 myths—some are straight up insane! Wh",
-    "timestamp": "2026-12-15T11:18:38+0000",
-    "views": 139,
-    "reach": 113,
+    "topic": "Just got my 6 stars and I'm still trying to wrap my head around it... ",
+    "timestamp": "2026-12-15T12:48:32+0000",
+    "views": 119,
+    "reach": 106,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 12.37,
-    "score": 25.5
+    "avg_watch_time_sec": 10.11,
+    "score": 21.11
   },
   "worst_reel_pattern": {
-    "id": "18141522349660951",
-    "creator": "Jameson_Gaming",
-    "topic": "OMG, you won't believe what I just found in Roblox! I'm live hacking G",
-    "timestamp": "2026-12-15T09:46:52+0000",
+    "id": "18237519505330531",
+    "creator": "Lobby Reactions",
+    "topic": "Gamers went CRAZY when they first saw Niko Bellic in GTA6! Who else is",
+    "timestamp": "2026-12-15T13:17:21+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -79,5 +79,5 @@
       9
     ]
   },
-  "last_insights_fetch_utc": "2026-12-15T13:12:35.700978+00:00"
+  "last_insights_fetch_utc": "2026-12-15T15:13:02.119087+00:00"
 }
