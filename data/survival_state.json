@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 498.95,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-15T06:12:45.587211+00:00",
+  "last_checkpoint_utc": "2026-12-15T06:42:45.963439+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 33,
+    "total_views": 378,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 345,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18024298922736614",
-    "creator": "FoltynGaming",
-    "topic": "Just spent 24 hours following this NPC in GTA 6 and I'm still trying t",
-    "timestamp": "2026-12-15T03:44:51+0000",
-    "views": 25,
-    "reach": 9,
+    "id": "17906908710372693",
+    "creator": "Cluckin' Bell",
+    "topic": "Just when I thought I'd seen it all... Watch till the end for the most",
+    "timestamp": "2026-12-15T04:15:36+0000",
+    "views": 166,
+    "reach": 117,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 5.71,
-    "score": 9.81
+    "avg_watch_time_sec": 16.31,
+    "score": 32.77
   },
   "worst_reel_pattern": {
-    "id": "18120603938024612",
-    "creator": "Mythpat and MythPlays",
-    "topic": "What's going on with the new GTA 6 gameplay? I'm SHOOK! Share your tho",
-    "timestamp": "2026-12-15T02:18:15+0000",
+    "id": "18017506632001389",
+    "creator": "Jameson_Gaming",
+    "topic": "Just watched the 15min mark of IShowSpeed's GTA 6 gameplay and I'm DYI",
+    "timestamp": "2026-12-15T05:46:58+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -78,5 +78,5 @@
       2
     ]
   },
-  "last_insights_fetch_utc": "2026-12-15T04:42:28.331058+00:00"
+  "last_insights_fetch_utc": "2026-12-15T06:42:43.646390+00:00"
 }

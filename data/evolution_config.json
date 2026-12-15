@@ -35,7 +35,7 @@
     "mau": 2,
     "ZERO FAME": 2,
     "MoreClipsForYou": -1,
-    "Jameson_Gaming": -3,
+    "Jameson_Gaming": -4,
     "N3ON": -1,
     "Hazardous": 10,
     "Asmongold TV": 1,
@@ -127,17 +127,18 @@
     "Europhile Gaming": 4,
     "Agent 00 Gaming": 2,
     "carry clips": 2,
-    "FoltynGaming": 2
+    "FoltynGaming": 2,
+    "Cluckin' Bell": 2
   },
   "winning_hooks": [
+    "Just when I thought I'd seen it all... Watch till the end for the most",
     "Just spent 24 hours following this NPC in GTA 6 and I'm still trying t",
     "Just played this new game and I'm SHOOK. The graphics, the gameplay, i",
     "Just got REKT in GTA 6 trying to recreate this viral TikTok stunt! Who",
     "Just played this game and I'm SHOOK! The graphics, the storyline... it",
     "Just dropped into a 6-star mission in GTA 6 and I'm SHOOK. Can I survi",
     "Carry ke emotions tode gaye! Kya aapko bhi GTA 6 ka yeh ending pasand",
-    "Just got my hands on GTA 6 inside Roblox and I'm SHOOK! What do you gu",
-    "Reacting to GTA 6 clips with an ex convict... but is it too real? Shar"
+    "Just got my hands on GTA 6 inside Roblox and I'm SHOOK! What do you gu"
   ],
   "avoid_patterns": [
     "tried to hold up",
@@ -165,22 +166,8 @@
     4,
     2
   ],
-  "last_mutation_reason": "boost_FoltynGaming",
+  "last_mutation_reason": "boost_Cluckin' Bell",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-14T09:42:30.720520+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-14T10:42:29.218006+00:00",
       "reason": "boost_Caylus",
@@ -252,6 +239,11 @@
     {
       "timestamp_utc": "2026-12-15T04:42:42.434280+00:00",
       "reason": "boost_FoltynGaming",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:42:46.801210+00:00",
+      "reason": "boost_Cluckin' Bell",
       "changed": {}
     }
   ]
