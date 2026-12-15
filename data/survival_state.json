@@ -5,43 +5,43 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-15T01:42:55.207933+00:00",
+  "last_checkpoint_utc": "2026-12-15T02:13:03.112921+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 371,
+    "total_views": 150,
     "total_likes": 1,
     "total_comments": 0,
-    "total_shares": 0,
+    "total_shares": 1,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 200,
-    "likes": 1,
+    "views": 0,
+    "likes": 0,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18111794882256038",
-    "creator": "Hazardous",
-    "topic": "Just got REKT in GTA 6 trying to recreate this viral TikTok stunt! Who",
-    "timestamp": "2026-12-14T22:47:16+0000",
-    "views": 141,
-    "reach": 79,
+    "id": "18068643812547026",
+    "creator": "Caylus",
+    "topic": "Just played this new game and I'm SHOOK. The graphics, the gameplay, i",
+    "timestamp": "2026-12-15T00:48:42+0000",
+    "views": 131,
+    "reach": 109,
     "likes": 1,
     "comments": 0,
-    "shares": 0,
+    "shares": 1,
     "saves": 0,
-    "avg_watch_time_sec": 14.44,
-    "score": 30.71
+    "avg_watch_time_sec": 13.28,
+    "score": 36.47
   },
   "worst_reel_pattern": {
-    "id": "18150789745571805",
-    "creator": "Mythpat and MythPlays",
-    "topic": "Just watched the new GTA 6 trailer and I'm MIND BLOWN! What do you guy",
-    "timestamp": "2026-12-14T22:31:12+0000",
+    "id": "18198695164403820",
+    "creator": "ItsAFtv",
+    "topic": "Just when I thought I'd mastered GTA 6, ISEHSPD just pulled off the cr",
+    "timestamp": "2026-12-15T00:17:31+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-14T23:42:57.659259+00:00"
+  "last_insights_fetch_utc": "2026-12-15T02:13:00.356309+00:00"
 }
