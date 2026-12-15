@@ -3165,25 +3165,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "GTA 6 TRAILER LEAKED EARLY?!",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the GTA 6 gameplay trailer and I'm SHOOK! What do you guys think? Is this the return of Niko Bellic? Share your thoughts in the comments below and let's get the debate started! #GTA6Reactions #Gaming",
-        "title": "GTA6 Gameplay Trailer LEAKED! #Shorts #GTA6",
-        "source_views": 4315435,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Ragdolls/Parkour/Physics Compilation ep.2",
       "creator": "Maoui Gaming",
       "event_category": "VEHICLE_PHYSICS",
@@ -3839,25 +3820,6 @@
       }
     },
     {
-      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
-      "creator": "Champs Network",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
-      "stream_timestamp_offset": "00:07:02",
-      "section_range": "*00:07:02-00:08:07",
-      "viral_hook": "WE'RE ROBBING THE BIGGEST BANK EVER!",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just pulled off the CRAZIEST heist with Jason and Lucia! Who else thinks they could take down the 5-star cops? Share your own gaming fails and let's get the debate going! #GTA6Heist #GamingCommunity",
-        "title": "GTA 6 BIG HEIST #Shorts #GTA6",
-        "source_views": 282169,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 – Stealing a Military Humvee & Escaping 5 Star Wanted Level (4K 60FPS) PS5",
       "creator": "H&AHoney Gaming BG",
       "event_category": "5_STAR_POLICE",
@@ -4056,14 +4018,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT'S IN STORE FOR LIBERTY CITY?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, you guys! We just got our hands on the Netflix exclusive first look at GTA VI! We're SHOOK! What do you think about the new map and characters? Let me know in the comments below! DM us your theories and we might feature you in our next video!",
         "title": "GTA VI - Netflix First Look! #Shorts #GTA6",
         "source_views": 611177,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-15T16:13:05.099882+00:00",
+        "media_id": "17883022608633426"
       }
     },
     {
@@ -7757,25 +7721,6 @@
       }
     },
     {
-      "headline": "This New GTA 6 TRAILER is INCREDIBLE..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=5c5BeCTyxs4",
-      "stream_timestamp_offset": "00:00:15",
-      "section_range": "*00:00:15-00:01:20",
-      "viral_hook": "GTA 6 TRAILER LEAKED?! WATCH NOW!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, you guys, I just watched the new GTA 6 trailer and I'm SHOOK! What do you think about the new setting and characters? Let me know in the comments below! Share your thoughts with me and let's get the conversation started! #GTA6 #GamingCommunity #GamerReactions",
-        "title": "GTA 6 TRAILER REACTION! #Shorts #GTA6",
-        "source_views": 172044,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7794,25 +7739,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18226102192353179"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 SHOCKING MOMENTS!",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched IShowSpeed's crazy GTA 6 gameplay and I'm DYING over here! Who else thinks he's the king of GTA? DM me your favorite IShowSpeed moment and let's get the debate started! #GamingCommunity #GTA6Fun",
-        "title": "GTA 6 Funniest Moments #Shorts #GTA6",
-        "source_views": 3015386,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
