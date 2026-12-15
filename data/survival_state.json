@@ -1,47 +1,47 @@
 {
   "generation": 1,
-  "credits": 498.94,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-15T10:42:26.437459+00:00",
+  "last_checkpoint_utc": "2026-12-15T11:12:40.917094+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 35,
-    "total_likes": 0,
+    "total_views": 165,
+    "total_likes": 1,
     "total_comments": 0,
     "total_shares": 0,
     "total_saves": 0
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
-    "likes": 0,
+    "views": 130,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18134913991832160",
-    "creator": "SpeedZoneHD",
-    "topic": "I just got GTA 6 for FREE on Omegle... but is it legit? Share your tho",
-    "timestamp": "2026-12-15T07:46:17+0000",
-    "views": 35,
-    "reach": 28,
-    "likes": 0,
+    "id": "18101479310682567",
+    "creator": "Hazardous",
+    "topic": "Just watched the craziest stunt in GTA 6 and I'm still trying to proce",
+    "timestamp": "2026-12-15T08:19:34+0000",
+    "views": 165,
+    "reach": 118,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 3.46,
-    "score": 6.94
+    "avg_watch_time_sec": 14.86,
+    "score": 32.54
   },
   "worst_reel_pattern": {
-    "id": "18123068944814412",
-    "creator": "Jameson_Gaming",
-    "topic": "Bruh, IShowSpeed just went full chaos in GTA 6 😂 Who's got the wildest",
-    "timestamp": "2026-12-15T06:17:43+0000",
+    "id": "18113689798942132",
+    "creator": "Caylus",
+    "topic": "Just watched the whole stream and I'm SHOOK! @Caylus, what's the deal ",
+    "timestamp": "2026-12-15T08:50:16+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-15T04:42:28.331058+00:00",
+  "last_niche_analysis_utc": "2026-12-15T11:12:33.537339+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -69,14 +69,15 @@
     "yt_top_creators": [
       "Caylus  ",
       "Jameson_Gaming",
+      "Caylus   and YouTube",
       "LabyrinthLaughs"
     ],
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": [
-      3,
-      4,
-      2
+      8,
+      10,
+      9
     ]
   },
-  "last_insights_fetch_utc": "2026-12-15T08:42:46.202885+00:00"
+  "last_insights_fetch_utc": "2026-12-15T11:12:33.537339+00:00"
 }
