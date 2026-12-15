@@ -2227,6 +2227,25 @@
       }
     },
     {
+      "headline": "GTA 6 CAR DAMAGE COMPILATION #4 (Before VS After) Mount Kalaga Edition",
+      "creator": "Cluckin' Bell",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=dxjBpMtbKHA",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "IS THIS CAR SURVIVABLE?!",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched this insane car crash in GTA6 Mount Kalaga and I'm SHOOK! Who else thinks the new damage system is insane? Share your thoughts in the comments below!",
+        "title": "GTA6 Mount Kalaga Car Damage #Shorts #GTA6",
+        "source_views": 545911,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Cast Re-Enact Voice Lines From the Game & Thank the Fans",
       "creator": "Dan Allen Gaming",
       "event_category": "LIVE_STREAM_REACTION",
@@ -2387,28 +2406,6 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "age_gated"
-      }
-    },
-    {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S NEW IN GTA 6?!?!",
-      "priority": 75,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just watched the GTA 6 extended look and I'm SHOOK! What do you guys think about the new gameplay features? Share your thoughts in the comments below! Let's get the conversation started! #GamingCommunity #GTA6Reactions #GTA6Leak",
-        "title": "GTA 6 Extended Look Reaction! #Shorts #GTA6",
-        "source_views": 553945,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-15T04:43:40.774978+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -3163,6 +3160,25 @@
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18120603938024612",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "GTA 6 TRAILER LEAKED ALREADY?!",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I'm still reeling from the GTA 6 trailer leak! What do you guys think about the new gameplay features? Share your thoughts in the comments below! Let's discuss!",
+        "title": "GTA6 Trailer LEAKED? #Shorts #GTA6",
+        "source_views": 4314214,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -4851,6 +4867,25 @@
       }
     },
     {
+      "headline": "I Raced Kai Cenat To $1,000,000 In GTA 6..",
+      "creator": "Live Speedy",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=73dLnp7PS3A",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "KAI CENAT vs ME: WHO WON?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got roasted by @kaycenat in a GTA 6 racing challenge! Did I really lose? Share your thoughts in the comments below! #GTA6Racing #GamingCommunity #SpeedRun",
+        "title": "Racing Kai Cenat in GTA6 for $1,000,000 #Shorts #GTA6",
+        "source_views": 414055,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I STOLE A PLANE in GTA 6… 6 STAR WANTED LEVEL! 🚨 MILITARY JETS CHASING ME!",
       "creator": "GTA HIGHSKY",
       "event_category": "5_STAR_POLICE",
@@ -5995,6 +6030,25 @@
       }
     },
     {
+      "headline": "Maze Reacts To GTA 6 Extended Look",
+      "creator": "Maze Extra",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=lvbnqVLhE5M",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "GTA 6 LEAKS ARE REAL?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think? Is this the game we've been waiting for? Share your thoughts in the comments below!",
+        "title": "GTA 6 Extended Look REACTION!",
+        "source_views": 75,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Meet GTA 6’s BEST Player! (6 STAR ESCAPE)",
       "creator": "Swagg",
       "event_category": "5_STAR_POLICE",
@@ -6263,6 +6317,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-05T06:42:28.981636+00:00",
         "media_id": "17977560573158278"
+      }
+    },
+    {
+      "headline": "NickEh30's MOST EVIL GTA 6 Moments!",
+      "creator": "CouRage Reacts",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=L1zNv131D4Y",
+      "stream_timestamp_offset": "00:06:58",
+      "section_range": "*00:06:58-00:08:03",
+      "viral_hook": "WHAT'S THE DEEPEST GTA 6 SECRET?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "CouRage Reacts to NickEh30's CRAZIEST GTA 6 moments! I'm SHOOK. What do you think? Share your thoughts in the comments below! #GTA6Leaks #GamingCommunity",
+        "title": "GTA 6 EVIL MOMENTS! #Shorts #GTA6",
+        "source_views": 301604,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -7664,17 +7737,18 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "IShowSpeed's CRAZIEST GTA 6 Antics!",
+      "viral_hook": "ISHOWSPEED'S WORST GTA 6 FAILS?",
       "priority": 88,
-      "status": "SKIPPED_DEDUP",
+      "status": "PUBLISHED",
       "metadata_json": {
-        "caption": "OMG, IShowSpeed's GTA 6 gameplay is INSANE! What's your favorite moment? Share with me in the comments below! #GTA6 #IShowSpeed #Gaming",
-        "title": "IShowSpeed's FUNNIEST GTA 6 Moments! #Shorts #GTA6",
-        "source_views": 3008130,
+        "caption": "Just watched the 15min mark of IShowSpeed's GTA 6 gameplay and I'm DYING What's the worst fail you've seen so far? Share your thoughts in the comments below!",
+        "title": "ISHOWSPEED GTA 6 EPIC FAILS #Shorts #GTA6",
+        "source_views": 3008614,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-15T04:43:40.078402+00:00"
+        "_processing_started_at": "2026-12-15T05:43:20.568512+00:00",
+        "media_id": "18017506632001389"
       }
     },
     {
