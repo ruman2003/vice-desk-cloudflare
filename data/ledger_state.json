@@ -349,6 +349,25 @@
       }
     },
     {
+      "headline": "A Normal GTA 6 Police Chase Turned Into 6-Star Chaos",
+      "creator": "Phunix",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=iWrYrsVXTS0",
+      "stream_timestamp_offset": "00:08:30",
+      "section_range": "*00:08:30-00:09:35",
+      "viral_hook": "CHASE ESCALATES TO 6 STARS WHY?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "WHEN YOU GET CAUGHT IN A 6-STAR CHAOS Just got taken down by 5 cops and I'm still going! What would you do in this situation? DM me your reaction!",
+        "title": "GTA 6 Police Chase GOES WRONG! #Shorts #GTA6",
+        "source_views": 195441,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Anderson Cooper plays GTA 6",
       "creator": "CNN",
       "event_category": "LIVE_STREAM_REACTION",
@@ -5157,6 +5176,26 @@
       }
     },
     {
+      "headline": "IShowSpeed BREAKS DOWN During GTA 6's Ending 💔",
+      "creator": "NoahSensei",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=4gLSdUl6I0k",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS IShowSpeed's Mind BLOWN?!?!",
+      "priority": 75,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Watch as IShowSpeed's reaction goes from excitement to shock! What do you think about the GTA 6 ending? Share your thoughts in the comments below! #GTA6Reactions #GamingCommunity",
+        "title": "IShSpeed GTA 6 REACTION #Shorts #GTA6",
+        "source_views": 377022,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-15T00:13:28.927247+00:00"
+      }
+    },
+    {
       "headline": "IShowSpeed Discovers Creepy Vice City Easter Egg In 10M View Stream",
       "creator": "IShowSpeed",
       "event_category": "SPEED_EASTER_EGGS_10M",
@@ -7591,6 +7630,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-10T03:42:36.732845+00:00",
         "media_id": "18118778000141358"
+      }
+    },
+    {
+      "headline": "Top Speed Can FUNNIEST IShowSpeed GTA 6 Moments#gta6 #gtavi #shorts #gtavideos #gta #gtaonline",
+      "creator": "ItsAFtv",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=4coTtVjx3bA",
+      "stream_timestamp_offset": "00:02:50",
+      "section_range": "*00:02:50-00:03:55",
+      "viral_hook": "GTA 6 Speedrun WENT WRONG!",
+      "priority": 75,
+      "status": "PUBLISHED",
+      "metadata_json": {
+        "caption": "Just when I thought I'd mastered GTA 6, ISEHSPD just pulled off the craziest speedrun fail! What's the worst speedrun fail you've ever seen? Share your DMs in the comments!",
+        "title": "IShowSpeed GTA 6 Fail #Shorts #GTA6",
+        "source_views": 66,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-15T00:13:29.138715+00:00",
+        "media_id": "18198695164403820"
       }
     },
     {
