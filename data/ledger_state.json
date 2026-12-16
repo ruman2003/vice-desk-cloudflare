@@ -837,6 +837,25 @@
       }
     },
     {
+      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
+      "stream_timestamp_offset": "00:05:53",
+      "section_range": "*00:05:53-00:06:58",
+      "viral_hook": "WHAT'S THE SECRET TO 6 STARS?",
+      "priority": 88,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got my 6 stars in GTA 6... but how did I do it? DM me your strategies and let's get the debate started! #GTA6Tips #GamingCommunity",
+        "title": "Can You SURVIVE 6 Stars in GTA 6? #Shorts #GTA6",
+        "source_views": 1292317,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -981,6 +1000,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-09T21:12:42.471359+00:00",
         "media_id": "18136193728839044"
+      }
+    },
+    {
+      "headline": "Caylus Reacts to GTA 6 TRAILER!",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=QEkRE7gLdmo",
+      "stream_timestamp_offset": "00:03:07",
+      "section_range": "*00:03:07-00:04:12",
+      "viral_hook": "GTA 6 TRAILER LEAKS?!",
+      "priority": 75,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think? Is this the next big thing? Let's discuss in the comments below! #Gaming #GTA6",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 984982,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-16T23:22:10.617713+00:00"
       }
     },
     {
@@ -2288,7 +2327,7 @@
       "section_range": "*00:03:01-00:04:06",
       "viral_hook": "WHAT IF LUCIA BETRAYS YOU?",
       "priority": 64,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "When Lucia's loyalty is put to the test... Who do you choose? Share your thoughts in the comments below! DM me your favorite GTA 6 character and why! #GTA6Relationships #GamingDebates",
         "title": "GTA 6 Lucia Relationship Choices #Shorts #GTA6",
@@ -2296,8 +2335,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T22:45:38.865189+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-16T23:18:49.510862+00:00",
+        "_consecutive_failures": 3,
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -2546,28 +2587,6 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "age_gated"
-      }
-    },
-    {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 75,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 553962,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T22:57:21.307321+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -3325,6 +3344,25 @@
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18191366683420855",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "GTA 6 Gameplay REVEAL SHOCKER!",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm speechless! What do you guys think about the new gameplay features? Share your thoughts in the comments below! @Mythpat and I are still trying to wrap our heads around it... #GTA6 #GamingReactions #Mythpat",
+        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
+        "source_views": 4318310,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -4405,8 +4443,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T22:42:47.992743+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-16T23:15:58.232640+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -6080,6 +6118,25 @@
       }
     },
     {
+      "headline": "LET'S FINISH THE GAME!! NO GOING BACK NOW!!! THIS IS THE END! [GTA 6] [#11] [ENDING] [LIVE]",
+      "creator": "DashieGames",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=IJsu88HhGMQ",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "IS DASHIE FINALLY FREE?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, I'M SO HYPED!!! What do you guys think of the ending?!?! DM me your theories! Let's get the debate going! #GamingCommunity #GTA6Theories #DashieGames",
+        "title": "GTA 6 ENDING #Shorts #GTA6",
+        "source_views": 350209,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "LIVE 🌴 My first GTA game! Chapter 3 | GTA 6 - Pt 13",
       "creator": "TeaWithMandy",
       "event_category": "LIVE_STREAM_REACTION",
@@ -6258,7 +6315,7 @@
       "section_range": "*00:07:00-00:08:05",
       "viral_hook": "MARKIPLIER SEES THIS FIRST",
       "priority": 88,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "The silence before the chaos is unreal. 😱 Did you catch that shadow in the background? Drop a 🕶️ if you think this is a fake leak, or 🔥 if you believe it. Tag a friend who needs to see this! #Markiplier #GTA6 #GamingNews #React",
         "title": "Markiplier Reacts to GTA 6 Monochrome Trailer #Shorts #GTA6",
@@ -6266,30 +6323,9 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T10:18:04.841859+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-16T23:13:00.563495+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "MONOCHROME",
-      "creator": "Markiplier",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=2azaT1HxJHI",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 2859224,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T22:48:18.038463+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -6353,6 +6389,28 @@
         "_processing_started_at": "2026-12-09T23:42:29.893206+00:00",
         "media_id": "18139073893846998",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "Maze Reacts To GTA 6 Extended Look",
+      "creator": "Maze Extra",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=lvbnqVLhE5M",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "GTA 6 LEAKS REVEAL SHOCKING TRUTH",
+      "priority": 75,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 extended look and I'm FREAKING OUT! What do you think about the new map and gameplay? Share your thoughts in the comments below!",
+        "title": "GTA 6 Extended Look REACT!",
+        "source_views": 75,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-16T23:22:10.619837+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -7791,27 +7849,6 @@
       }
     },
     {
-      "headline": "Testing Everything In GTA 6",
-      "creator": "LazarBeam",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=NwQKirh2dxE",
-      "stream_timestamp_offset": "00:07:00",
-      "section_range": "*00:07:00-00:08:05",
-      "viral_hook": "GTA 6 BREAKS PHYSICS?",
-      "priority": 82,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "He actually did it 😭 Watch the car defy gravity! Tag who needs to see this. Is this a glitch or a feature? 👇 #GTA6 #LazarBeam #Gaming #Shorts",
-        "title": "LazarBeam Breaks GTA 6 Physics #Shorts #GTA6",
-        "source_views": 12335710,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T22:54:44.062112+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "The BIGGEST Heist In GTA 6...",
       "creator": "Kai Cenat Gaming",
       "event_category": "SPEED_STREAM_HIGHLIGHT",
@@ -8157,17 +8194,17 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "viral_hook": "ISHOWSPEED GTA 6 EPIC FAILS REVEALED",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 3040855,
+        "caption": "What's the craziest thing IShowSpeed did in GTA 6?! Let me know in the comments below! 👇 Share your own IShowSpeed GTA 6 fails with me! #GTA6Fails #IShowSpeedGTA",
+        "title": "GTA 6 IShowSpeed Moments 😂 #Shorts #GTA6",
+        "source_views": 3041359,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T22:48:17.561911+00:00"
+        "_processing_started_at": "2026-12-16T23:22:10.384090+00:00"
       }
     },
     {
@@ -8778,6 +8815,28 @@
       }
     },
     {
+      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
+      "creator": "Live Speedy and IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "IS SHOWSPEED FINISH GTA 6?",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed play the FULL GAME of GTA 6! What do you think about the ending? Share your thoughts in the comments below!",
+        "title": "GTA 6 FULL GAME PLAYTHROUGH #Shorts #GTA6",
+        "source_views": 1723770,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-16T23:29:23.878327+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -9038,17 +9097,17 @@
       "stream_url": "https://www.youtube.com/watch?v=Is0geNyXdRc",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "viral_hook": "WHAT ANIMALS WILL THEY ADD?",
       "priority": 88,
       "status": "FAILED",
       "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 2629739,
+        "caption": "Just when I thought I knew what to expect from GTA 6... I saw some crazy animal rumors! What do you guys think will make the cut? Let me know in the comments below! #GamingCommunity #GTA6Theories",
+        "title": "GTA 6 Animal Speculation #Shorts #GTA6",
+        "source_views": 2629882,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T22:52:20.706832+00:00",
+        "_processing_started_at": "2026-12-16T23:27:22.496609+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -9228,12 +9287,12 @@
       "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "viral_hook": "GTA 6 HACK IN ROBLOX?!",
       "priority": 75,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "caption": "I just found a way to hack into GTA 6 INSIDE ROBLOX! Mind blown! Who else is with me? Share your thoughts in the comments below! #GamingCommunity #GTA6Hacks",
+        "title": "GTA 6 HACK IN ROBLOX! #Shorts #GTA6",
         "source_views": 682,
         "is_live": false,
         "has_facecam": false,
