@@ -676,7 +676,7 @@
       "section_range": "*00:30:00-00:31:05",
       "viral_hook": "Kya Main Jeet Payega?",
       "priority": 72,
-      "status": "PUBLISHED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Bhaiyo, kya CarryMinati ko GTA 6 mein jeet payegi? Share apne vichaar DM mein aur main aapke comment par reply karo! #GamingInHindi #GTA6Hindi",
         "title": "#GTA6 #Shorts",
@@ -685,29 +685,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-01T20:18:33.611157+00:00",
-        "media_id": "18141477451634263"
-      }
-    },
-    {
-      "headline": "CARRYMINATI PLAYS GTA VI",
-      "creator": "CarryisLive",
-      "event_category": "CARRY_VICE_CITY",
-      "stream_url": "https://www.youtube.com/watch?v=irNhWMG560k",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "GTA 6 BREAKING INDIAN CHAOS",
-      "priority": 86,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Bro literally lost his mind when the police spawned around him! 😱🇮🇳\n\nWho else is waiting for the official release? Drop a 🔥 if you want Carry to play the full story mode!\n\n#GTA6 #CarryMinati #Gaming #HindiGamer #Viral",
-        "title": "GTA 6 HINDI CHAOS! CARRYMINATI REACTS #Shorts #GTA6",
-        "source_views": 19169241,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T18:54:57.801506+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
+        "media_id": "18141477451634263",
+        "_perm_failed": true
       }
     },
     {
@@ -2005,25 +1984,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 270720,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2342,6 +2302,27 @@
       }
     },
     {
+      "headline": "GTA 6 - Using The Fastest Car in the Game to Escape a 6 Star Wanted Level Chase",
+      "creator": "IsuckAtDriving",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 62,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 127435,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-16T19:28:39.627790+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 - Who Should You Let In The Club? (EVERY OUTCOME + WHAT HAPPENS) | Best VIP To Choose",
       "creator": "Luh Haiti",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -2580,11 +2561,11 @@
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 553957,
+        "source_views": 553958,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T18:58:59.035891+00:00",
+        "_processing_started_at": "2026-12-16T19:37:55.369427+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -7768,27 +7749,6 @@
       }
     },
     {
-      "headline": "Testing Everything In GTA 6",
-      "creator": "LazarBeam",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=NwQKirh2dxE",
-      "stream_timestamp_offset": "00:07:00",
-      "section_range": "*00:07:00-00:08:05",
-      "viral_hook": "HE BROKE THE GAME",
-      "priority": 82,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "I literally cannot believe what he just did to the map 😭🔥 Is this a bug or a feature? Drop a 🚔 if you want to see the full clip! #GTA6 #LazarBeam #Gaming #Shorts",
-        "title": "LazarBeam vs GTA6: Total Chaos #Shorts #GTA6",
-        "source_views": 12325737,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T18:56:24.536360+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "The BIGGEST Heist In GTA 6...",
       "creator": "Kai Cenat Gaming",
       "event_category": "SPEED_STREAM_HIGHLIGHT",
@@ -8140,11 +8100,11 @@
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 3036526,
+        "source_views": 3037183,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T18:52:46.665384+00:00"
+        "_processing_started_at": "2026-12-16T19:26:05.606543+00:00"
       }
     },
     {
@@ -8498,6 +8458,27 @@
         "media_id": "18119000558033517",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "VICE CITY KA NAYA RAAZ!",
+      "priority": 84,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "GTA 6 ka yeh naya area dekh ke toh dil dhadak gaya! 🔥 Kya aapko bhi lagta hai ki yeh part best hai? Comment mein batao! 👇 #GTA6Hindi #MythpatGaming #ViceCity #GamingShorts",
+        "title": "Mythpat in GTA 6 Vice City! 🌴 #Shorts #GTA6",
+        "source_views": 19267718,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-16T19:49:54.642249+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -9021,11 +9002,11 @@
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 2628744,
+        "source_views": 2628884,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T18:52:46.876026+00:00",
+        "_processing_started_at": "2026-12-16T19:26:05.946215+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -9207,14 +9188,15 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 682,
+        "source_views": 681,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-16T19:28:39.316991+00:00"
       }
     },
     {
@@ -9269,7 +9251,7 @@
       "section_range": "*00:07:00-00:08:05",
       "viral_hook": "SPEED FOUND THE SECRET",
       "priority": 92,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Bro literally broke the game lol 😭🔥 Did you see that easter egg? Drop a '👀' if you want part 2! #GTA6 #IShowSpeed #Gaming #ViceCity #GamerLife",
         "title": "IShowSpeed Finds GTA6 Secret? 🤯 #Shorts #GTA6",
@@ -9277,30 +9259,9 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T16:13:34.121432+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-16T19:21:59.580046+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "🔴EXPLORING VICE CITY - GTA 6 STREAM (EASTER EGGS)",
-      "creator": "IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=izXcd-bU72k",
-      "stream_timestamp_offset": "00:12:00",
-      "section_range": "*00:12:00-00:13:05",
-      "viral_hook": "SPEED FOUND HIDDEN SECRET",
-      "priority": 92,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "WTF is this easter egg?? 🤯 Tag a friend who needs to see this. Is this canon or just a joke? 👇 #GTA6 #IShowSpeed #Gaming #ViceCity #GTAStream",
-        "title": "IShowSpeed Finds GTA 6 Secret #Shorts #GTA6",
-        "source_views": 11118800,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T18:43:16.274937+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -9394,19 +9355,19 @@
       "creator": "IShowSpeed",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
       "stream_url": "https://www.youtube.com/watch?v=hwSg39yIBGU",
-      "stream_timestamp_offset": "00:02:25",
-      "section_range": "*00:02:25-00:03:30",
-      "viral_hook": "SPEED BREAKS GTA 6 IN 10 SEC",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "SPEED'S GTA 6 GLITCH?",
       "priority": 92,
       "status": "FAILED",
       "metadata_json": {
-        "caption": "Bro is actually screaming at the screen lol 😭 Who would win in a race: Speed or the AI? Drop your answer below! 👇 #GTA6 #IShowSpeed #Gaming #Viral #Gamer",
-        "title": "IShowSpeed Loses It Playing GTA 6 #Shorts #GTA6",
-        "source_views": 39303413,
+        "caption": "Bro actually found a hidden map in GTA 6?! 😱 Wait for the ending... Who else is playing this right now? Drop a 🔥 if you're hyped or 💀 if it's just lag. #GTA6 #IShowSpeed #Gaming #Viral #GamerLife",
+        "title": "IShowSpeed Finds Secret GTA 6 Easter Egg #Shorts #GTA6",
+        "source_views": 39303821,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T19:00:56.775972+00:00",
+        "_processing_started_at": "2026-12-16T19:34:45.341211+00:00",
         "_consecutive_failures": 1
       }
     }

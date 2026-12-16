@@ -132,7 +132,7 @@
     "SpeedZoneHD": 2,
     "Caylus   and YouTube": 2,
     "Glitch Girl Muskan": 2,
-    "GTAlert": 13
+    "GTAlert": 15
   },
   "winning_hooks": [
     "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh",
@@ -154,8 +154,8 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
-    "Caylus   GTA 6 gameplay reaction",
     "Jameson_Gaming GTA 6 gameplay reaction",
+    "Caylus   GTA 6 gameplay reaction",
     "LabyrinthLaughs GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
@@ -173,11 +173,6 @@
   ],
   "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-15T17:26:22.601662+00:00",
-      "reason": "boost_Caylus",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-15T19:43:01.683178+00:00",
       "reason": "boost_Caylus   and YouTube",
@@ -239,6 +234,11 @@
     },
     {
       "timestamp_utc": "2026-12-16T17:16:18.397346+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-16T19:21:59.570647+00:00",
       "reason": "boost_GTAlert",
       "changed": {}
     }
