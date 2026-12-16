@@ -1005,25 +1005,6 @@
       }
     },
     {
-      "headline": "Caylus Reacts to GTA 6 Trailer 2!",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=wh6YNj2Uoug",
-      "stream_timestamp_offset": "00:00:30",
-      "section_range": "*00:00:30-00:01:35",
-      "viral_hook": "WHAT'S NEXT FOR LEO? WE KNOW!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new setting? DM me your theories and let's discuss! #GTA6 #GamingReactions #RockstarGames",
-        "title": "GTA 6 TRAILER 2 REACT! #Shorts #GTA6",
-        "source_views": 345802,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Craziest Things Found in GTA 6... So Far",
       "creator": "SidemenReacts",
       "event_category": "LIVE_STREAM_REACTION",
@@ -1130,8 +1111,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T16:17:01.493589+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-16T17:16:18.403646+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -2249,8 +2230,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T16:20:25.620058+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-16T17:19:51.051751+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -2541,28 +2522,6 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "age_gated"
-      }
-    },
-    {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 A DISAPPOINTMENT? ",
-      "priority": 75,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just watched the extended look of GTA 6 and I'm SHOOK! What do you guys think? Should Rockstar push the release date or is it worth the wait? Share your thoughts in the comments below!",
-        "title": "GTA 6 EXTENDED LOOK REACTION! #Shorts #GTA6",
-        "source_views": 553957,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T16:40:34.632309+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -3997,8 +3956,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T16:34:49.817189+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-16T17:22:30.789391+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -7289,25 +7248,6 @@
       }
     },
     {
-      "headline": "Steven Z KILLER REACTS TO THE FUNNIEST GTA 6 MOMENTS | GTA 6 FAILS - #6 (GTA 6 Funny Moments)",
-      "creator": "Steven Z KILLER",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=nyfpczIq974",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "GTA 6 LEAK REVEALS SHOCKING TRUTH",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, you won't believe what I just saw in GTA 6! I'm still trying to process it... Was it just me or did you also get that weird glitch? Share your craziest GTA 6 moments in the comments below! #GTA6Leaks #GamingCommunity #GTA6FunnyMoments",
-        "title": "GTA 6 Funny Moments #6 #Shorts #GTA6",
-        "source_views": 13226,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Streamer Karen Crashes Live, GTA 6 is \"Bad\" Morals & More!",
       "creator": "Nogla & Terroriser React",
       "event_category": "LIVE_STREAM_REACTION",
@@ -8101,26 +8041,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 LEAKED SCANDAL? 🤔",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "OMG, you won't believe what IShowSpeed did in GTA 6! Share your thoughts in the comments below! Who else is hyped for the new game? Let's discuss! #GamingCommunity #GTA6Leaks",
-        "title": "ISHOWSPEED GTA 6 LEAKED MOMENTS! #Shorts #GTA6",
-        "source_views": 3034390,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T16:39:07.748563+00:00"
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -8728,28 +8648,6 @@
       }
     },
     {
-      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
-      "creator": "Live Speedy and IShowSpeed",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "IS SHOWSPEED CRASH GTA 6?",
-      "priority": 86,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Who else is hyped for GTA 6?! Speedy's reactions are EVERYTHING! Share your favorite moment in the comments below!",
-        "title": "GTA 6 CRAZY Moments #Shorts #GTA6",
-        "source_views": 1721966,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T16:39:08.254784+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -9224,7 +9122,7 @@
       "section_range": "*00:07:00-00:08:05",
       "viral_hook": "SPEED FOUND THE SECRET",
       "priority": 92,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Bro literally broke the game lol 😭🔥 Did you see that easter egg? Drop a '👀' if you want part 2! #GTA6 #IShowSpeed #Gaming #ViceCity #GamerLife",
         "title": "IShowSpeed Finds GTA6 Secret? 🤯 #Shorts #GTA6",
@@ -9233,7 +9131,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-16T16:13:34.121432+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
