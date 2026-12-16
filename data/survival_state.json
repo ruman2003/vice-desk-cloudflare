@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 498.35,
+  "credits": 496.28,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-16T06:57:06.541068+00:00",
+  "last_checkpoint_utc": "2026-12-16T07:56:51.270235+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 255,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 3,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -43,13 +43,13 @@
     "topic": "OMG, just watched the new GTA 6 trailer and I'm SHOOK! What do you guy",
     "timestamp": "2026-12-15T21:17:41+0000",
     "views": 1,
-    "reach": 0,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 0.0,
-    "score": 0.05
+    "avg_watch_time_sec": 0.22,
+    "score": 0.38
   },
   "last_niche_analysis_utc": "2026-12-16T06:57:02.290086+00:00",
   "niche_insights_summary": {
@@ -75,5 +75,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-16T05:12:42.687116+00:00"
+  "last_insights_fetch_utc": "2026-12-16T07:56:49.096454+00:00"
 }
