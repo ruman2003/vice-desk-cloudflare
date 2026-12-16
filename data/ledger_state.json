@@ -86,25 +86,6 @@
       }
     },
     {
-      "headline": "(GTA 6) 6 Star Wanted Level! INSANE Police Chase & CHAOS in Vice City [PS5 PRO] 4K 60FPS",
-      "creator": "NextGenPlayz",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=7AuuyNkhVSo",
-      "stream_timestamp_offset": "00:07:30",
-      "section_range": "*00:07:30-00:08:35",
-      "viral_hook": "POLICE CANNOT STOP THIS",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Bro, the physics on this 6-star chase are actually scary 😳💀. Is this the new meta or just a glitch? Drop a 🚔 if you'd survive this or 🏃 if you're running. #GTA6 #NextGenPlayz #GamingClips #PS5Pro #ViceCity",
-        "title": "GTA 6 6-Star Chaos Breaks PS5 Pro #Shorts #GTA6",
-        "source_views": 2725089,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
       "creator": "Typical Gamer",
       "event_category": "VEHICLE_PHYSICS",
@@ -2481,21 +2462,24 @@
     },
     {
       "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "Kai Cenat Live",
+      "creator": "TimTheTatman",
       "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=KiSG6rf_rf0",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "HE BROKE THE INTERNET",
-      "priority": 84,
-      "status": "SCHEDULED",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LEAKS REVEAL SHOCKING TRUTH",
+      "priority": 75,
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "Bro literally lost it when the new character model dropped 😭🔥 Is this the most realistic game ever or just hype? Sound off in the comments! 👇 #GTA6 #KaiCenat #Gaming #Viral #Twitch",
-        "title": "Kai Cenat Reacts to GTA 6 Extended Look #Shorts #GTA6",
-        "source_views": 1621913,
+        "caption": "Just watched the extended GTA 6 look and I'm SPEECHLESS! What do you guys think about the new features? Share your thoughts in the comments below and let's get the conversation started! #GamingCommunity #GTA6",
+        "title": "GTA 6 Extended Look LIVE REACTION #Shorts #GTA6",
+        "source_views": 553954,
         "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-16T08:52:17.862343+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -4269,25 +4253,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:42:17.506634+00:00",
         "media_id": "18237519505330531"
-      }
-    },
-    {
-      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "NIKOS FACE BREAKS THE INTERNET",
-      "priority": 84,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "The lobby went silent when that face loaded. Is this the return of the OG or a trap? Tag a friend who needs to see this. #GTA6 #GTA6Leaks #NikoBellic #GamingReactions",
-        "title": "Gamers React to Niko Bellic in GTA 6! #Shorts #GTA6",
-        "source_views": 1779519,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -6146,8 +6111,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T07:56:52.143396+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-16T08:28:59.205650+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -7189,8 +7154,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T08:03:59.289474+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-16T08:38:08.974040+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -7684,8 +7649,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T07:59:58.134879+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-16T08:31:05.724263+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -7991,17 +7956,17 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "viral_hook": "GTA 6 LEAKS REVEAL THE FUNNIEST MOMENTS!",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 3027421,
+        "caption": "Just watched IShowSpeed's craziest GTA 6 moments and I'm DYING 😂! What's your favorite moment? Share with me in the comments below! #GTA6Leaks #GamingCommunity",
+        "title": "IShowSpeed's CRAZY GTA 6 Moments! #Shorts #GTA6",
+        "source_views": 3027933,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T08:06:44.299443+00:00"
+        "_processing_started_at": "2026-12-16T08:50:51.029223+00:00"
       }
     },
     {
@@ -8308,8 +8273,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T08:01:59.497693+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-16T08:34:42.643416+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -8615,19 +8580,19 @@
       "creator": "Live Speedy and IShowSpeed",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
       "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "SPEED LOSES HIS MIND",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "IS SHOWSPEED FINISH GTA 6?",
       "priority": 88,
       "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "He literally screamed at the screen 😱🔥 Who else is ready for this drop? Tag a friend who needs to see this! 👇 #iShowSpeed #GTA6 #Gaming #Viral",
-        "title": "iShowSpeed Reacts to GTA 6 Chaos #Shorts #GTA6",
-        "source_views": 1719826,
+        "caption": "Who else is hyped about the new GTA 6? I'm still trying to wrap my head around the ending! What did you think of the game? Share your thoughts in the comments below!",
+        "title": "GTA 6 FULL GAME PLAYTHROUGH #Shorts #GTA6",
+        "source_views": 1719987,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T08:06:44.726177+00:00",
+        "_processing_started_at": "2026-12-16T08:50:51.327547+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -8798,27 +8763,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
         "media_id": "17974344132191434",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "iShowSpeed's First Time Playing GTA 6!",
-      "creator": "SpeedUniverse",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "SPEED BREAKS GTA 6 CONTROLS",
-      "priority": 86,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "He literally forgot how to steer 😭 Is this the most chaotic first playthrough ever? Drop a 🚗 if you think he's ready for Rockstar, or a 🛑 if he'll get banned in 5 mins. Tag a friend who plays like this! #GTA6 #iShowSpeed #Gaming #Memes #SpeedUniverse",
-        "title": "iShowSpeed's First GTA 6 Reaction | #Shorts #GTA6",
-        "source_views": 2361695,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T08:08:11.048050+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -9074,6 +9018,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18141522349660951"
+      }
+    },
+    {
+      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 INSIDE ROBLOX?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I'm SHOOK! Jameson_Gaming here, and I just found out that GTA 6 might be inside Roblox Live! What do you guys think? Share your thoughts in the comments below! #GTA6Roblox #GamingTheory #RobloxGTA",
+        "title": "GTA 6 INSIDE ROBLOX? #Shorts #GTA6",
+        "source_views": 681,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
