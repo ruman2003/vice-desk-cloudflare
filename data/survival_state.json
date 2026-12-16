@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 494.95,
+  "credits": 492.05,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-16T11:43:03.585132+00:00",
+  "last_checkpoint_utc": "2026-12-16T13:06:37.274004+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 255,
@@ -51,12 +51,12 @@
     "avg_watch_time_sec": 0.22,
     "score": 0.38
   },
-  "last_niche_analysis_utc": "2026-12-16T06:57:02.290086+00:00",
+  "last_niche_analysis_utc": "2026-12-16T13:06:27.725728+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
-      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
       "FINALLY activating the Pirate Token #fortnite #typicalgamer",
+      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
       "I got Secret GTA 6 Package #gta6"
     ],
     "ig_niche_hashtags": [
@@ -73,7 +73,11 @@
       "LabyrinthLaughs"
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": []
+    "own_peak_hours_utc": [
+      21,
+      20,
+      22
+    ]
   },
-  "last_insights_fetch_utc": "2026-12-16T10:17:02.132579+00:00"
+  "last_insights_fetch_utc": "2026-12-16T13:06:27.725728+00:00"
 }
