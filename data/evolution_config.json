@@ -132,7 +132,7 @@
     "SpeedZoneHD": 2,
     "Caylus   and YouTube": 2,
     "Glitch Girl Muskan": 2,
-    "GTAlert": 3
+    "GTAlert": 5
   },
   "winning_hooks": [
     "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh",
@@ -173,11 +173,6 @@
   ],
   "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-15T02:13:04.080801+00:00",
-      "reason": "boost_Caylus",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-15T04:42:42.434280+00:00",
       "reason": "boost_FoltynGaming",
@@ -230,6 +225,11 @@
     },
     {
       "timestamp_utc": "2026-12-16T02:42:38.776639+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-16T05:12:45.321581+00:00",
       "reason": "boost_GTAlert",
       "changed": {}
     }

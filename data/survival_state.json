@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 499.25,
+  "credits": 498.35,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-16T04:42:32.335551+00:00",
+  "last_checkpoint_utc": "2026-12-16T05:12:44.539718+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 252,
+    "total_views": 255,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 6,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -38,18 +38,18 @@
     "score": 26.33
   },
   "worst_reel_pattern": {
-    "id": "18494810035113082",
+    "id": "18136681045697437",
     "creator": "Mythpat and MythPlays",
-    "topic": "OMG, guys! Just watched the new GTA 6 trailer and I'm SHOOK! What do y",
-    "timestamp": "2026-12-15T20:47:47+0000",
-    "views": 0,
+    "topic": "OMG, just watched the new GTA 6 trailer and I'm SHOOK! What do you guy",
+    "timestamp": "2026-12-15T21:17:41+0000",
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
     "avg_watch_time_sec": 0.0,
-    "score": 0.0
+    "score": 0.05
   },
   "last_niche_analysis_utc": "2026-12-16T00:38:11.094638+00:00",
   "niche_insights_summary": {
@@ -79,5 +79,5 @@
       22
     ]
   },
-  "last_insights_fetch_utc": "2026-12-16T02:42:34.465967+00:00"
+  "last_insights_fetch_utc": "2026-12-16T05:12:42.687116+00:00"
 }
