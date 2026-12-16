@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 497.88,
+  "credits": 500.0,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-15T23:23:11.736413+00:00",
+  "last_checkpoint_utc": "2026-12-16T00:38:19.347518+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 111,
+    "total_views": 246,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 135,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -24,24 +24,24 @@
   },
   "deaths_history": [],
   "top_reel_pattern": {
-    "id": "18122744281802465",
-    "creator": "Glitch Girl Muskan",
-    "topic": "I just found out what happens to Lucia in GTA 6 and I'm SHOOK! What do",
-    "timestamp": "2026-12-15T20:18:03+0000",
-    "views": 111,
-    "reach": 94,
+    "id": "18655607038051476",
+    "creator": "GTAlert",
+    "topic": "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh",
+    "timestamp": "2026-12-15T21:49:32+0000",
+    "views": 133,
+    "reach": 111,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 9.73,
-    "score": 20.15
+    "avg_watch_time_sec": 13.26,
+    "score": 26.54
   },
   "worst_reel_pattern": {
-    "id": "18076340243788611",
-    "creator": "Caylus",
-    "topic": "Yo fam, that trailer just hit different! 🤯 Did Rockstar actually deliv",
-    "timestamp": "2026-12-15T19:49:18+0000",
+    "id": "18494810035113082",
+    "creator": "Mythpat and MythPlays",
+    "topic": "OMG, guys! Just watched the new GTA 6 trailer and I'm SHOOK! What do y",
+    "timestamp": "2026-12-15T20:47:47+0000",
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.0,
     "score": 0.0
   },
-  "last_niche_analysis_utc": "2026-12-15T17:26:14.893240+00:00",
+  "last_niche_analysis_utc": "2026-12-16T00:38:11.094638+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -74,11 +74,10 @@
     ],
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": [
-      14,
-      16,
-      15,
-      17
+      21,
+      20,
+      22
     ]
   },
-  "last_insights_fetch_utc": "2026-12-15T22:13:06.527676+00:00"
+  "last_insights_fetch_utc": "2026-12-16T00:38:11.094638+00:00"
 }
