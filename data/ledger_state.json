@@ -1111,8 +1111,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T14:52:49.723573+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-16T15:15:27.597104+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -1982,26 +1982,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 64,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 270657,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T14:45:39.852155+00:00"
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2250,8 +2230,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T14:55:43.105105+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-16T15:18:36.591467+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -2315,27 +2295,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-12T18:42:38.777326+00:00",
         "media_id": "18112480682206943",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 - Using The Fastest Car in the Game to Escape a 6 Star Wanted Level Chase",
-      "creator": "IsuckAtDriving",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 62,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 126786,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T14:45:39.854314+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -2582,7 +2541,7 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T14:50:04.592160+00:00",
+        "_processing_started_at": "2026-12-16T15:30:16.369667+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -4019,8 +3978,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T14:58:14.344468+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-16T15:22:16.879708+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -8116,11 +8075,11 @@
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 3032420,
+        "source_views": 3033019,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T14:45:39.551469+00:00"
+        "_processing_started_at": "2026-12-16T15:25:53.175163+00:00"
       }
     },
     {
@@ -8474,6 +8433,27 @@
         "media_id": "18119000558033517",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "VICE CITY IS BACK",
+      "priority": 84,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Vice City ka return itna realistic hai ki blood chad gayi! 💀 Kya aapko lagta hai GTA 6 mein Miami wala vibe wapas aayega? Comment mein batao! 👇\n\n#GTA6 #Mythpat #GamingHindi #ViceCity #Shorts",
+        "title": "GTA 6 Vice City Revealed? Mythpat's Reaction #Shorts #GTA6",
+        "source_views": 19266057,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-16T15:25:53.411801+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -9170,7 +9150,7 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T14:45:39.850002+00:00"
+        "_processing_started_at": "2026-12-16T15:29:43.771260+00:00"
       }
     },
     {
@@ -9233,8 +9213,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T14:42:33.650086+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-16T15:12:47.452066+00:00",
+        "_consecutive_failures": 3
       }
     },
     {

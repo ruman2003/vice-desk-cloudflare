@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 492.05,
+  "credits": 491.1,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-16T14:42:33.643626+00:00",
+  "last_checkpoint_utc": "2026-12-16T15:12:46.881110+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 255,
+    "total_views": 257,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -28,28 +28,28 @@
     "creator": "GTAlert",
     "topic": "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh",
     "timestamp": "2026-12-15T21:49:32+0000",
-    "views": 134,
-    "reach": 113,
+    "views": 135,
+    "reach": 114,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 13.09,
-    "score": 26.33
+    "avg_watch_time_sec": 13.01,
+    "score": 26.27
   },
   "worst_reel_pattern": {
     "id": "18136681045697437",
     "creator": "Mythpat and MythPlays",
     "topic": "OMG, just watched the new GTA 6 trailer and I'm SHOOK! What do you guy",
     "timestamp": "2026-12-15T21:17:41+0000",
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 0.22,
-    "score": 0.38
+    "avg_watch_time_sec": 0.91,
+    "score": 1.47
   },
   "last_niche_analysis_utc": "2026-12-16T13:06:27.725728+00:00",
   "niche_insights_summary": {
@@ -79,5 +79,5 @@
       22
     ]
   },
-  "last_insights_fetch_utc": "2026-12-16T13:06:27.725728+00:00"
+  "last_insights_fetch_utc": "2026-12-16T15:12:44.943661+00:00"
 }
