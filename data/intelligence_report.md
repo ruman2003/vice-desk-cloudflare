@@ -1,21 +1,20 @@
 # ViceDesk Self-Healing & Self-Learning Intelligence Report
 
-- **Generated (UTC):** `2026-12-16T00:38:20.103380+00:00`
+- **Generated (UTC):** `2026-12-16T06:57:06.845467+00:00`
 - **Niche Scope:** GTA 6 / Gaming Creator Reactions & Clips
 - **Platform Health:** `HEALTHY`
-- **Survival Engine:** Gen `#1` | `500.0/500.0` Credits (`THRIVING`) | Strategy: `curiosity_gap_share` | Deaths: `0`
+- **Survival Engine:** Gen `#1` | `498.35/500.0` Credits (`THRIVING`) | Strategy: `curiosity_gap_share` | Deaths: `0`
 
 ## Key Cross-Platform Learnings
-- Best Own Reel: 'Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh' (133 views, 0 likes, 0 shares, avg_watch=13.26s).
-- Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 28.11 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.
+- Niche IG Benchmark (9 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 22.35 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.
 - YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , Jameson_Gaming, LabyrinthLaughs, avg short length=48s.
 
 ## Self-Tuned Pipeline Parameters (`data/evolution_config.json`)
 - Clip Target Duration: `34s`
-- Hook Preset / Tone: `neon_cyan` / `duo_share_banter`
+- Hook Preset / Tone: `neon_green` / `hot_take_debate`
 - Split Ratio / Zoom: `30/70` (`top_facecam_pct=0.3`) / `1.22x`
 - Subtitles Gate: `verified_lip_sync_only`
-- Mutation Reason: `boost_GTAlert`
+- Mutation Reason: `rotate_hook_preset_and_tone`
 
 ## Health & Recovery Status
 - Last Error: `None`
