@@ -86,25 +86,6 @@
       }
     },
     {
-      "headline": "(GTA 6) 6 Star Wanted Level! INSANE Police Chase & CHAOS in Vice City [PS5 PRO] 4K 60FPS",
-      "creator": "NextGenPlayz",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=7AuuyNkhVSo",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "POLICE CAN'T CATCH THIS",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "The physics on this PS5 Pro build are actually insane 😱 Did the police finally get tired of chasing? Tell me in the comments! 👇 #GTA6 #Gaming #NextGenPlayz #PS5Pro #ViceCity",
-        "title": "GTA 6 6 Star Chaos! [PS5 PRO] #Shorts #GTA6",
-        "source_views": 2725959,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
       "creator": "Typical Gamer",
       "event_category": "VEHICLE_PHYSICS",
@@ -1223,19 +1204,19 @@
       "creator": "Mythpat",
       "event_category": "INDIAN_GAMER_GTA6",
       "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
+      "stream_timestamp_offset": "00:07:30",
+      "section_range": "*00:07:30-00:08:35",
       "viral_hook": "GTA 6 MAP REVEALED?",
       "priority": 80,
       "status": "FAILED",
       "metadata_json": {
-        "caption": "Yeh cars dekh ke toh dil hi thak gaya! 🤯 Kya aapko lagta hai ye map real hai? Comment mein batao! 👇\n\n#GTA6 #Mythpat #GamingHindi #Shorts",
-        "title": "GTA 6 Supercars & Map Exposed! #Shorts #GTA6",
-        "source_views": 3926755,
+        "caption": "Isi map mein ye supercars kahan hain? 🔥 Comment karo apna guess! DM me bhejo best moment ka screenshot. #GTA6 #Mythpat #GamingHindi #Shorts",
+        "title": "GTA 6 Full Map & Supercars Exposed! #Shorts #GTA6",
+        "source_views": 3926838,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T10:27:42.183823+00:00",
+        "_processing_started_at": "2026-12-16T10:56:55.927638+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -2185,8 +2166,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T10:17:05.067975+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-16T10:42:55.217775+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -3193,6 +3174,27 @@
       }
     },
     {
+      "headline": "GTA 6 MARATHON | Official Trailer",
+      "creator": "Kai Cenat Live",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=_AY5krZErfg",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "HE CRASHED THE SERVER?",
+      "priority": 84,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Bro literally lost it when the police sirens hit 🚔😭 Who else is ready for this? Tag your duo below 👇 #GTA6 #KaiCenat #Gaming #Shorts #GTA6Release",
+        "title": "Kai Cenat vs GTA 6 Trailer | #Shorts #GTA6",
+        "source_views": 3124685,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-16T10:51:06.787796+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 Map Escape With 6 Wanted Stars (Impossible?)",
       "creator": "Mogi",
       "event_category": "5_STAR_POLICE",
@@ -3894,6 +3896,27 @@
       }
     },
     {
+      "headline": "GTA 6 – CRAZY 5-Star Police Chase & Rampage at Vice Ocean Beach!",
+      "creator": "Champs Network",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=8-DRGbQ1IXc",
+      "stream_timestamp_offset": "00:03:00",
+      "section_range": "*00:03:00-00:04:05",
+      "viral_hook": "THEY CAME FOR ME",
+      "priority": 82,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "I thought I could outrun the whole police force at Vice Ocean Beach... big mistake. 😅 Do you think Rockstar made the cops too aggressive? Tell me in the comments! 👇\n\n#GTA6 #RockstarGames #GamingClips #ViceCity",
+        "title": "5-Star Chase Gone Wrong in Vice City #Shorts #GTA6",
+        "source_views": 7882568,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-16T10:53:21.938569+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 – CRAZY 6-Star Police Chase & Rampage at Vice Ocean Beach & Military Base!",
       "creator": "GameV",
       "event_category": "5_STAR_POLICE",
@@ -4292,26 +4315,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:42:17.506634+00:00",
         "media_id": "18237519505330531"
-      }
-    },
-    {
-      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "NIKO IS BACK??",
-      "priority": 84,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "The lobby went silent for a second... then chaos. Did you miss the first 5 seconds? Tag a friend who still thinks GTA 6 is just another sequel. Is this the end of the line for Los Santos? 👇 #GTA6 #RockstarGames #GamingReactions #NikoBellic",
-        "title": "Niko Bellic in GTA 6? Gamers Meltdown! #Shorts #GTA6",
-        "source_views": 1781158,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T10:27:41.753028+00:00"
       }
     },
     {
@@ -6184,7 +6187,7 @@
       "section_range": "*00:07:00-00:08:05",
       "viral_hook": "MARKIPLIER SEES THIS FIRST",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "The silence before the chaos is unreal. 😱 Did you catch that shadow in the background? Drop a 🕶️ if you think this is a fake leak, or 🔥 if you believe it. Tag a friend who needs to see this! #Markiplier #GTA6 #GamingNews #React",
         "title": "Markiplier Reacts to GTA 6 Monochrome Trailer #Shorts #GTA6",
@@ -6193,7 +6196,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-16T10:18:04.841859+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -6689,6 +6693,28 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T21:43:19.554770+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=miGclAow9KI",
+      "stream_timestamp_offset": "00:02:25",
+      "section_range": "*00:02:25-00:03:30",
+      "viral_hook": "SPEED LOSES IT OVER THIS",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "I literally lost my mind when this cutscene dropped 😭 The level of detail is insane. Is this the new standard or did Rockstar go too far? Drop your theory below 👇 #GTA6 #IShowSpeed #Gaming #React #Viral",
+        "title": "IShowSpeed BREAKS DOWN GTA 6 Trailer #Shorts #GTA6",
+        "source_views": 4470110,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-16T10:49:39.944889+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -8039,17 +8065,17 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "HE LOST HIS MIND HERE",
+      "viral_hook": "SPEED DID WHAT AT 15 MIN?",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Wait for the car flip at the end, I literally passed out 💀 Tag a friend who'd do this in RP! 👇 #GTA6 #IShowSpeed #GamingClips #Meme",
-        "title": "IShowSpeed Breaks GTA 6 Logic 😂 #Shorts #GTA6",
-        "source_views": 3028878,
+        "caption": "Bro literally lost his mind at this part 😭 Who else thinks Speed is the best streamer? Tag a friend who would cry laughing at this 👇 #GTA6 #IShowSpeed #Gaming #FunnyMoments #GamerLife",
+        "title": "IShowSpeed GTA6 Chaos 💀 #Shorts #GTA6",
+        "source_views": 3029140,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T10:23:46.922006+00:00"
+        "_processing_started_at": "2026-12-16T10:51:06.785456+00:00"
       }
     },
     {
@@ -8348,7 +8374,7 @@
       "section_range": "*00:04:33-00:05:38",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -8357,7 +8383,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-16T10:20:46.796513+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -8828,27 +8855,6 @@
       }
     },
     {
-      "headline": "iShowSpeed's First Time Playing GTA 6!",
-      "creator": "SpeedUniverse",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "HE CRIED AT THIS",
-      "priority": 86,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Bro genuinely lost it when he saw that car. 🚗💨 Would you try this? Tag a friend who can't handle the hype! 👇 #GTA6 #iShowSpeed #Gaming #SpeedUniverse",
-        "title": "iShowSpeed's GTA 6 Meltdown 😱 #Shorts #GTA6",
-        "source_views": 2363267,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-16T10:25:13.467860+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "psalmvandan Twins, Agent & Speed Break GTA 6 Gameplay With ZERO RULES & This Happened! 💀 Ep 4",
       "creator": "LabyrinthLaughs",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -9164,6 +9170,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:47:25.266929+00:00",
         "media_id": "18084586898356404",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "🔴FIRST TO MAKE $1 MILLION IN GTA 6 WINS! ft. Kai Cenat 💰",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=91c96JtcIFg",
+      "stream_timestamp_offset": "00:07:00",
+      "section_range": "*00:07:00-00:08:05",
+      "viral_hook": "SPEED BEATS KAI CENAT?",
+      "priority": 90,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "The tension when Speed pulls out the big move 😤. Who actually has the better strategy for the cash grab? Drop your pick in the comments and tag who you think would lose this instantly. #IShowSpeed #KaiCenat #GTA6 #Gaming #Meme",
+        "title": "Speed vs Kai: $1M GTA 6 Challenge #Shorts #GTA6",
+        "source_views": 6836714,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-16T10:44:23.149145+00:00",
         "_consecutive_failures": 1
       }
     },
