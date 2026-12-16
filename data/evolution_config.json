@@ -174,11 +174,6 @@
   "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
     {
-      "timestamp_utc": "2026-12-15T19:43:01.683178+00:00",
-      "reason": "boost_Caylus   and YouTube",
-      "changed": {}
-    },
-    {
       "timestamp_utc": "2026-12-15T22:13:10.413423+00:00",
       "reason": "boost_Glitch Girl Muskan",
       "changed": {}
@@ -239,6 +234,11 @@
     },
     {
       "timestamp_utc": "2026-12-16T19:21:59.570647+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-16T22:21:40.619434+00:00",
       "reason": "boost_GTAlert",
       "changed": {}
     }
