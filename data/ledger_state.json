@@ -17,8 +17,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-17T20:43:06.426926+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-17T21:12:34.799822+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -437,6 +437,25 @@
       }
     },
     {
+      "headline": "Alright...It's looking hella good - MAX REACTS: Grant Theft Auto 6 Trailer 2025",
+      "creator": "Maximilian Dood",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=fQec-un6Zow",
+      "stream_timestamp_offset": "00:06:16",
+      "section_range": "*00:06:16-00:07:21",
+      "viral_hook": "IS GTA 6 A MASTERPIECE?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm HYPED! But is it living up to our expectations? Share your thoughts in the comments below! #GamingCommunity #GTA6Reveal",
+        "title": "GTA 6 Trailer REACTION! #Shorts #GTA6",
+        "source_views": 242166,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Anderson Cooper plays GTA 6",
       "creator": "CNN",
       "event_category": "LIVE_STREAM_REACTION",
@@ -749,8 +768,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-17T20:53:06.562312+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-17T21:16:52.681886+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -1025,8 +1044,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-17T20:56:08.985526+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-17T21:19:48.570042+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -1132,6 +1151,25 @@
         "_processing_started_at": "2026-12-09T20:12:40.182594+00:00",
         "media_id": "18076340243788611",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "Caylus Reacts to GTA 6 Trailer 2!",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=wh6YNj2Uoug",
+      "stream_timestamp_offset": "00:01:00",
+      "section_range": "*00:01:00-00:02:05",
+      "viral_hook": "GTA 6 TRAILER 2 LEAKED?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Caylus here, just watched the new GTA 6 trailer and I'm SHOOK! What do you think about the new gameplay? Share your thoughts in the comments below and let's get a discussion going! #GTA6 #GamingReactions #GTA6Trailer",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 345866,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -2526,7 +2564,7 @@
       "section_range": "*00:04:14-00:05:19",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -2535,7 +2573,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-17T20:48:31.015937+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -2720,6 +2759,25 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "age_gated"
+      }
+    },
+    {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 GETTING TOO REAL?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the extended look of GTA 6 and I'm SHOOK! What do you guys think about the new features? Share your thoughts in the comments below and let's get the conversation started! #GTA6 #GamingCommunity #TimTheTatman",
+        "title": "GTA 6 Extended Look LIVE REACTION! #Shorts #GTA6",
+        "source_views": 553973,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -2992,8 +3050,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-17T20:14:17.683659+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-17T21:22:07.466234+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -3964,8 +4022,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-17T20:45:59.196758+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-17T21:14:53.665785+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -4405,7 +4463,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 84,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -4414,7 +4472,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-17T20:51:19.732461+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -4669,6 +4728,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:42:17.506634+00:00",
         "media_id": "18237519505330531"
+      }
+    },
+    {
+      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
+      "creator": "Lobby Reactions",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "IS NIKO BELLIC RETURNING?!",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Gamers are SHOOK after the Niko Bellic reveal in GTA 6! Who's hyped and who's disappointed? Share your thoughts in the comments below!",
+        "title": "GTA6 Reveal REACTIONS! #Shorts #GTA6",
+        "source_views": 1808164,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -5406,6 +5484,27 @@
         "_processing_started_at": "2026-12-13T10:12:54.070075+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "I Played GTA VI at 60 FPS",
+      "creator": "Linus Tech Tips",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=f0KK_4AaqLQ",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS 60 FPS ENOUGH FOR GTA VI?",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just played GTA VI at 60 FPS and I'm still trying to wrap my head around the graphics. Did Rockstar outdo themselves? Share your thoughts in the comments below! #Gaming #GTA6Reactions #LinusTechTips",
+        "title": "GTA VI 60 FPS Gameplay #Shorts #GTA6",
+        "source_views": 2627128,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-17T21:24:36.182588+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -8479,6 +8578,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18226102192353179"
+      }
+    },
+    {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:39",
+      "section_range": "*00:02:39-00:03:44",
+      "viral_hook": "ISHOWSPEED'S GTA 6 SHOCKING MOMENT!",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just when you thought IShowSpeed couldn't get any crazier... What's your take on this insane GTA 6 moment? Share your thoughts in the comments below! #GamingCommunity #GTA6Gaming",
+        "title": "ISHOWSPEED's GTA 6 EPIC FAIL #Shorts #GTA6",
+        "source_views": 3059243,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-17T21:24:35.628970+00:00"
       }
     },
     {
