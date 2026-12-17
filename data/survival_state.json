@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 472.98,
+  "credits": 470.31,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-17T16:43:04.907326+00:00",
+  "last_checkpoint_utc": "2026-12-17T18:00:03.169255+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 260,
@@ -76,5 +76,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-17T14:45:16.494240+00:00"
+  "last_insights_fetch_utc": "2026-12-17T18:00:00.876823+00:00"
 }
