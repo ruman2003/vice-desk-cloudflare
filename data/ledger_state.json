@@ -17,8 +17,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-17T22:48:42.279109+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-17T23:11:26.437076+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -453,8 +453,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-17T22:54:49.230958+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-17T23:21:39.648275+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -1776,8 +1776,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-17T22:45:21.390486+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-17T23:05:45.097532+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -4010,8 +4010,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-17T22:50:53.757723+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-17T23:13:43.502070+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -5472,8 +5472,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-17T22:53:00.135305+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-17T23:16:32.622607+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -8523,8 +8523,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-17T22:42:58.320126+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-17T23:19:06.138855+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
