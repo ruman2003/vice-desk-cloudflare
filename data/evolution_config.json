@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 40,
+  "clip_duration_target_sec": 34,
   "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 4500,
-  "zoom_factor": 1.18,
+  "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "duo_share_banter",
@@ -171,22 +171,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "Adjustments based on GTA 6 niche creator competitors' average scores and own Reels' performance. Increased clip duration to 40 seconds to improve watch time, ch",
+  "last_mutation_reason": "low_watch_5.89s->tighter_pacing, boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-16T06:57:06.843985+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-16T07:56:52.138620+00:00",
       "reason": "ai_adapted_gen_1",
@@ -269,6 +255,20 @@
         "caption_tone": {
           "from": "hinglish_story_curiosity",
           "to": "duo_share_banter"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-17T07:21:30.037094+00:00",
+      "reason": "low_watch_5.89s->tighter_pacing, boost_GTAlert",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 40,
+          "to": 34
+        },
+        "zoom_factor": {
+          "from": 1.18,
+          "to": 1.21
         }
       }
     }
