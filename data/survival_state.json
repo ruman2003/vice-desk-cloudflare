@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-17T12:43:04.323106+00:00",
+  "last_checkpoint_utc": "2026-12-17T14:02:03.387457+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 260,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-17T07:42:29.666991+00:00",
+  "last_niche_analysis_utc": "2026-12-17T14:01:58.887084+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -68,8 +68,9 @@
       "#doomsday"
     ],
     "yt_top_creators": [
-      "Caylus  ",
       "Jameson_Gaming",
+      "Caylus  ",
+      "Caylus   and YouTube",
       "LabyrinthLaughs"
     ],
     "yt_recommended_short_sec": 0,
