@@ -171,13 +171,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "steady_state_check",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-16T10:17:05.062450+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-16T13:06:38.300504+00:00",
       "reason": "boost_GTAlert",
@@ -270,6 +265,11 @@
     {
       "timestamp_utc": "2026-12-17T07:42:35.120445+00:00",
       "reason": "steady_state_check",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-17T09:42:54.711344+00:00",
+      "reason": "boost_GTAlert",
       "changed": {}
     }
   ]
