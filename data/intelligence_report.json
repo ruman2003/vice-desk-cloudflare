@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T14:02:04.140684+00:00",
+  "generated_at_utc": "2026-12-17T20:04:46.331362+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,28 +9,143 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 474.48,
+    "credits": 468.49,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": false,
+    "available": true,
     "account": {
-      "followers_count": 0,
-      "reach_day": 65,
+      "followers_count": 9,
+      "reach_day": 67,
       "profile_views_day": 1,
       "accounts_engaged_day": 0,
       "total_interactions_day": 0,
-      "peak_active_hours_utc": []
+      "peak_active_hours_utc": [
+        21,
+        20,
+        22
+      ]
     },
     "avg_share_rate_pct": 0.0,
     "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {},
-    "top_reel": null,
-    "worst_reel": null,
-    "reel_breakdowns": []
+    "creator_scores": {
+      "Mythpat and MythPlays": 3.76,
+      "GTAlert": 26.27,
+      "Glitch Girl Muskan": 19.65
+    },
+    "top_reel": {
+      "id": "18655607038051476",
+      "creator": "GTAlert",
+      "topic": "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh",
+      "timestamp": "2026-12-15T21:49:32+0000",
+      "views": 135,
+      "reach": 114,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 13.01,
+      "score": 26.27
+    },
+    "worst_reel": {
+      "id": "18136681045697437",
+      "creator": "Mythpat and MythPlays",
+      "topic": "OMG, just watched the new GTA 6 trailer and I'm SHOOK! What do you guy",
+      "timestamp": "2026-12-15T21:17:41+0000",
+      "views": 2,
+      "reach": 2,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_time_sec": 0.91,
+      "score": 1.47
+    },
+    "reel_breakdowns": [
+      {
+        "id": "18655607038051476",
+        "creator": "GTAlert",
+        "topic": "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh",
+        "views": 135,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 13.01,
+        "score": 26.27,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 15.0
+      },
+      {
+        "id": "18122744281802465",
+        "creator": "Glitch Girl Muskan",
+        "topic": "I just found out what happens to Lucia in GTA 6 and I'm SHOOK! What do",
+        "views": 116,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 9.23,
+        "score": 19.65,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 12.89
+      },
+      {
+        "id": "18191366683420855",
+        "creator": "Mythpat and MythPlays",
+        "topic": "Mythpat and I just watched the new GTA 6 trailer and we're SHOOK! What",
+        "views": 5,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 4.38,
+        "score": 6.82,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.56
+      },
+      {
+        "id": "18494810035113082",
+        "creator": "Mythpat and MythPlays",
+        "topic": "OMG, guys! Just watched the new GTA 6 trailer and I'm SHOOK! What do y",
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 1.92,
+        "score": 2.98,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.22
+      },
+      {
+        "id": "18136681045697437",
+        "creator": "Mythpat and MythPlays",
+        "topic": "OMG, just watched the new GTA 6 trailer and I'm SHOOK! What do you guy",
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "avg_watch_time_sec": 0.91,
+        "score": 1.47,
+        "share_rate_pct": 0.0,
+        "save_rate_pct": 0.0,
+        "like_rate_pct": 0.0,
+        "views_per_follower": 0.22
+      }
+    ]
   },
   "niche_instagram": {
     "available": true,
@@ -62,12 +177,12 @@
       "save": 1,
       "question": 2
     },
-    "avg_engagement_per_1k_followers": 26.09,
+    "avg_engagement_per_1k_followers": 26.21,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 430909,
+        "likes": 430882,
         "comments": 1429,
         "eng_per_1k": 129.72,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -80,9 +195,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 36366,
-        "comments": 248,
-        "eng_per_1k": 35.53,
+        "likes": 36595,
+        "comments": 249,
+        "eng_per_1k": 35.77,
         "lead": "FINALLY activating the Pirate Token #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -93,7 +208,7 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 397844,
+        "likes": 397861,
         "comments": 1161,
         "eng_per_1k": 19.11,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -106,9 +221,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 12038,
-        "comments": 148,
-        "eng_per_1k": 11.95,
+        "likes": 12180,
+        "comments": 151,
+        "eng_per_1k": 12.1,
         "lead": "Who will you choose? #fortnite #typicalgamer #doomsday",
         "hashtags": [
           "#fortnite",
@@ -120,7 +235,7 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 4208,
+        "likes": 4215,
         "comments": 57,
         "eng_per_1k": 4.2,
         "lead": "Will the pirate token return!? #typicalgamer #fortnite",
@@ -140,54 +255,65 @@
     "videos_analyzed": 10,
     "recommended_short_duration_sec": 0,
     "top_niche_creators": [
-      "Jameson_Gaming",
       "Caylus  ",
-      "Caylus   and YouTube",
-      "LabyrinthLaughs"
+      "Jameson_Gaming",
+      "Santasy",
+      "LabyrinthLaughs",
+      "Vice City Highlights"
     ],
     "top_niche_titles": [
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "I followed an NPC in GTA 6 for 24 Hours..",
-      "Exploring The SCARIEST GTA 6 Locations in REAL LIFE..",
-      "GTA 6 - FULL GAME (Chapter 1)",
-      "Caylus Reacts to GTA 6 Trailer 2!"
+      "Can You SURVIVE 6 Stars in GTA 6..",
+      "GTA 6 vs GTA 5 Ultimate Comparison",
+      "I Became a HITMAN in GTA 6..",
+      "GTA 6 - FULL GAME (Chapter 1)"
     ],
     "top_videos": [
       {
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 3051745,
+        "views": 3057924,
         "likes": 0,
         "duration": 478,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
-        "id": "vpv4xpjEsrI",
-        "title": "I followed an NPC in GTA 6 for 24 Hours..",
+        "id": "mVogLxIVGfw",
+        "title": "Can You SURVIVE 6 Stars in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1937695,
+        "views": 1293870,
         "likes": 0,
-        "duration": 1110,
+        "duration": 1060,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=vpv4xpjEsrI"
+        "url": "https://www.youtube.com/watch?v=mVogLxIVGfw"
       },
       {
-        "id": "DeaQvS6B8Is",
-        "title": "Exploring The SCARIEST GTA 6 Locations in REAL LIFE..",
-        "uploader": "Caylus   and YouTube",
-        "views": 503131,
+        "id": "24RGKyK2PZM",
+        "title": "GTA 6 vs GTA 5 Ultimate Comparison",
+        "uploader": "Caylus  ",
+        "views": 963636,
         "likes": 0,
-        "duration": 1921,
+        "duration": 1600,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=DeaQvS6B8Is"
+        "url": "https://www.youtube.com/watch?v=24RGKyK2PZM"
+      },
+      {
+        "id": "L_qau8jqVdU",
+        "title": "I Became a HITMAN in GTA 6..",
+        "uploader": "Caylus  ",
+        "views": 879191,
+        "likes": 0,
+        "duration": 1307,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=L_qau8jqVdU"
       },
       {
         "id": "xLim3yPW5XM",
         "title": "GTA 6 - FULL GAME (Chapter 1)",
         "uploader": "Caylus  ",
-        "views": 474285,
+        "views": 474559,
         "likes": 0,
         "duration": 27913,
         "like_ratio_pct": 0.0,
@@ -197,21 +323,11 @@
         "id": "wh6YNj2Uoug",
         "title": "Caylus Reacts to GTA 6 Trailer 2!",
         "uploader": "Caylus  ",
-        "views": 345855,
+        "views": 345862,
         "likes": 0,
         "duration": 2288,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=wh6YNj2Uoug"
-      },
-      {
-        "id": "0Vth0mai-ww",
-        "title": "Fully Upgrading a BUGATTI in GTA 6..",
-        "uploader": "Caylus  ",
-        "views": 272440,
-        "likes": 0,
-        "duration": 863,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=0Vth0mai-ww"
       }
     ]
   },
@@ -222,14 +338,18 @@
     "zoom_factor": 1.21,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "rotate_hook_preset_and_tone",
+    "last_mutation_reason": "boost_GTAlert",
     "applied_mutations": {
-      "hook_style_preset": "neon_green",
-      "caption_tone": "hot_take_debate",
+      "winning_hooks": [
+        "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh"
+      ],
+      "creator_boosts_delta": {
+        "GTAlert": 2
+      },
       "learned_search_queries": [
-        "Jameson_Gaming GTA 6 gameplay reaction",
         "Caylus   GTA 6 gameplay reaction",
-        "Caylus   and YouTube GTA 6 gameplay reaction"
+        "Jameson_Gaming GTA 6 gameplay reaction",
+        "Santasy GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
@@ -238,12 +358,17 @@
         "#typicalgamer",
         "#carryminati",
         "#doomsday"
+      ],
+      "preferred_posting_hours_utc": [
+        21,
+        20,
+        22
       ]
     },
     "suggested_search_queries": [
-      "Jameson_Gaming GTA 6 gameplay reaction",
       "Caylus   GTA 6 gameplay reaction",
-      "Caylus   and YouTube GTA 6 gameplay reaction"
+      "Jameson_Gaming GTA 6 gameplay reaction",
+      "Santasy GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -252,7 +377,8 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 26.09 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Jameson_Gaming, Caylus  , Caylus   and YouTube, avg short length=48s."
+    "Best Own Reel: 'Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh' (135 views, 0 likes, 0 shares, avg_watch=13.01s).",
+    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 26.21 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , Jameson_Gaming, Santasy, avg short length=48s."
   ]
 }

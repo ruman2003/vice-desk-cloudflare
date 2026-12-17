@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 470.31,
+  "credits": 468.49,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-17T19:12:26.804517+00:00",
+  "last_checkpoint_utc": "2026-12-17T20:04:45.506312+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 260,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-17T14:01:58.887084+00:00",
+  "last_niche_analysis_utc": "2026-12-17T20:04:39.213984+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -68,13 +68,18 @@
       "#doomsday"
     ],
     "yt_top_creators": [
-      "Jameson_Gaming",
       "Caylus  ",
-      "Caylus   and YouTube",
-      "LabyrinthLaughs"
+      "Jameson_Gaming",
+      "Santasy",
+      "LabyrinthLaughs",
+      "Vice City Highlights"
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": []
+    "own_peak_hours_utc": [
+      21,
+      20,
+      22
+    ]
   },
-  "last_insights_fetch_utc": "2026-12-17T18:00:00.876823+00:00"
+  "last_insights_fetch_utc": "2026-12-17T20:04:39.213984+00:00"
 }
