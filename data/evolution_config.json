@@ -171,13 +171,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "low_watch_5.89s->tighter_pacing, boost_GTAlert",
+  "last_mutation_reason": "steady_state_check",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-16T07:56:52.138620+00:00",
-      "reason": "ai_adapted_gen_1",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-16T10:17:05.062450+00:00",
       "reason": "boost_GTAlert",
@@ -271,6 +266,11 @@
           "to": 1.21
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-17T07:42:35.120445+00:00",
+      "reason": "steady_state_check",
+      "changed": {}
     }
   ]
 }
