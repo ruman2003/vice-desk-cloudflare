@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 460.25,
+  "credits": 457.09,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-18T07:24:07.085612+00:00",
+  "last_checkpoint_utc": "2026-12-18T08:55:01.888767+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 261,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-18T02:12:59.905720+00:00",
+  "last_niche_analysis_utc": "2026-12-18T08:54:53.460653+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -68,12 +68,16 @@
       "#doomsday"
     ],
     "yt_top_creators": [
-      "Jameson_Gaming",
       "Caylus  ",
+      "Jameson_Gaming",
       "LabyrinthLaughs"
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": []
+    "own_peak_hours_utc": [
+      21,
+      20,
+      22
+    ]
   },
-  "last_insights_fetch_utc": "2026-12-18T06:22:15.699796+00:00"
+  "last_insights_fetch_utc": "2026-12-18T08:54:53.460653+00:00"
 }
