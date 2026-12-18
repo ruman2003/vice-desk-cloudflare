@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T16:02:15.349823+00:00",
+  "generated_at_utc": "2026-12-18T22:12:58.583067+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 451.38,
+    "credits": 446.79,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,7 +18,7 @@
     "available": true,
     "account": {
       "followers_count": 9,
-      "reach_day": 23,
+      "reach_day": 30,
       "profile_views_day": 1,
       "accounts_engaged_day": 0,
       "total_interactions_day": 0,
@@ -177,14 +177,14 @@
       "save": 1,
       "question": 2
     },
-    "avg_engagement_per_1k_followers": 26.37,
+    "avg_engagement_per_1k_followers": 26.4,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 430806,
+        "likes": 430777,
         "comments": 1428,
-        "eng_per_1k": 129.7,
+        "eng_per_1k": 129.69,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -195,9 +195,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 36909,
+        "likes": 36995,
         "comments": 252,
-        "eng_per_1k": 36.08,
+        "eng_per_1k": 36.16,
         "lead": "FINALLY activating the Pirate Token #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -208,8 +208,8 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398178,
-        "comments": 1161,
+        "likes": 398261,
+        "comments": 1162,
         "eng_per_1k": 19.11,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
@@ -221,9 +221,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 12608,
-        "comments": 158,
-        "eng_per_1k": 12.54,
+        "likes": 12722,
+        "comments": 159,
+        "eng_per_1k": 12.64,
         "lead": "Who will you choose? #fortnite #typicalgamer #doomsday",
         "hashtags": [
           "#fortnite",
@@ -235,7 +235,7 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 4220,
+        "likes": 4221,
         "comments": 57,
         "eng_per_1k": 4.21,
         "lead": "Will the pirate token return!? #typicalgamer #fortnite",
@@ -255,44 +255,35 @@
     "videos_analyzed": 10,
     "recommended_short_duration_sec": 0,
     "top_niche_creators": [
-      "Caylus  ",
       "Jameson_Gaming",
+      "Caylus  ",
       "Caylus   and YouTube",
+      "ItsAFtv",
       "LabyrinthLaughs"
     ],
     "top_niche_titles": [
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "Can You SURVIVE 6 Stars in GTA 6..",
       "GTA 6 vs GTA 5 Ultimate Comparison",
       "I Became a HITMAN in GTA 6..",
-      "Exploring The SCARIEST GTA 6 Locations in REAL LIFE.."
+      "Exploring The SCARIEST GTA 6 Locations in REAL LIFE..",
+      "GTA 6 has a huge problem.."
     ],
     "top_videos": [
       {
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 3073057,
+        "views": 3079582,
         "likes": 0,
         "duration": 478,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
-        "id": "mVogLxIVGfw",
-        "title": "Can You SURVIVE 6 Stars in GTA 6..",
-        "uploader": "Caylus  ",
-        "views": 1295237,
-        "likes": 0,
-        "duration": 1060,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=mVogLxIVGfw"
-      },
-      {
         "id": "24RGKyK2PZM",
         "title": "GTA 6 vs GTA 5 Ultimate Comparison",
         "uploader": "Caylus  ",
-        "views": 968746,
+        "views": 970688,
         "likes": 0,
         "duration": 1600,
         "like_ratio_pct": 0.0,
@@ -302,7 +293,7 @@
         "id": "L_qau8jqVdU",
         "title": "I Became a HITMAN in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 896796,
+        "views": 903921,
         "likes": 0,
         "duration": 1307,
         "like_ratio_pct": 0.0,
@@ -312,21 +303,31 @@
         "id": "DeaQvS6B8Is",
         "title": "Exploring The SCARIEST GTA 6 Locations in REAL LIFE..",
         "uploader": "Caylus   and YouTube",
-        "views": 511509,
+        "views": 513398,
         "likes": 0,
         "duration": 1921,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=DeaQvS6B8Is"
       },
       {
-        "id": "xLim3yPW5XM",
-        "title": "GTA 6 - FULL GAME (Chapter 1)",
+        "id": "h1335gv1rYg",
+        "title": "GTA 6 has a huge problem..",
         "uploader": "Caylus  ",
-        "views": 475585,
+        "views": 359771,
         "likes": 0,
-        "duration": 27913,
+        "duration": 583,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=xLim3yPW5XM"
+        "url": "https://www.youtube.com/watch?v=h1335gv1rYg"
+      },
+      {
+        "id": "wh6YNj2Uoug",
+        "title": "Caylus Reacts to GTA 6 Trailer 2!",
+        "uploader": "Caylus  ",
+        "views": 345906,
+        "likes": 0,
+        "duration": 2288,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=wh6YNj2Uoug"
       }
     ]
   },
@@ -346,8 +347,8 @@
         "GTAlert": 2
       },
       "learned_search_queries": [
-        "Caylus   GTA 6 gameplay reaction",
         "Jameson_Gaming GTA 6 gameplay reaction",
+        "Caylus   GTA 6 gameplay reaction",
         "Caylus   and YouTube GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
@@ -365,8 +366,8 @@
       ]
     },
     "suggested_search_queries": [
-      "Caylus   GTA 6 gameplay reaction",
       "Jameson_Gaming GTA 6 gameplay reaction",
+      "Caylus   GTA 6 gameplay reaction",
       "Caylus   and YouTube GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
@@ -377,7 +378,7 @@
   },
   "lessons": [
     "Best Own Reel: 'Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh' (136 views, 0 likes, 0 shares, avg_watch=12.92s).",
-    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 26.37 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , Jameson_Gaming, Caylus   and YouTube, avg short length=48s."
+    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 26.4 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Jameson_Gaming, Caylus  , Caylus   and YouTube, avg short length=48s."
   ]
 }

@@ -158,8 +158,8 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
-    "Caylus   GTA 6 gameplay reaction",
     "Jameson_Gaming GTA 6 gameplay reaction",
+    "Caylus   GTA 6 gameplay reaction",
     "Caylus   and YouTube GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
@@ -177,11 +177,6 @@
   ],
   "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-17T18:00:03.494212+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-17T20:04:46.330478+00:00",
       "reason": "boost_GTAlert",
@@ -264,6 +259,11 @@
     },
     {
       "timestamp_utc": "2026-12-18T19:13:03.085856+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-18T22:12:58.582045+00:00",
       "reason": "boost_GTAlert",
       "changed": {}
     }
