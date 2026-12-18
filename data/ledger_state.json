@@ -1212,8 +1212,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T09:42:22.274768+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-18T10:43:04.770766+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -2832,6 +2832,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-06T18:12:44.286217+00:00",
         "media_id": "17918963088513314"
+      }
+    },
+    {
+      "headline": "GTA 6 Ending 1 Full Scene | Jason and Lucia Die | Emotional Ending",
+      "creator": "Lucia Caminos live",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=llYWYO46RYQ",
+      "stream_timestamp_offset": "00:01:18",
+      "section_range": "*00:01:18-00:02:23",
+      "viral_hook": "JASON'S TRAGIC FATE REVEALED!",
+      "priority": 64,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "I just watched Jason and Lucia die in the most emotional ending to GTA 6! What do you think about the new game? Share your thoughts in the comments below! #GTA6Reactions #GamingCommunity",
+        "title": "GTA 6 Ending 1 #Shorts #GTA6",
+        "source_views": 7,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-18T10:57:57.736962+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -4592,8 +4613,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T09:44:29.914169+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-18T10:45:52.403910+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -5540,8 +5561,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T09:17:22.521796+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-18T10:51:27.922402+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -5609,6 +5630,25 @@
       }
     },
     {
+      "headline": "I Pushed GTA 6's Police System to Its LIMIT… How Good Is It REALLY??",
+      "creator": "L321",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MiWiwrvpEaY",
+      "stream_timestamp_offset": "00:05:28",
+      "section_range": "*00:05:28-00:06:33",
+      "viral_hook": "CAN GTA 6'S POLICE SYSTEM KEEP UP?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got done playing GTA 6 and I'm still shook by the police AI! What's your take on it? Should Rockstar make it even harder? Share your thoughts in the comments!",
+        "title": "GTA 6 Police System LIMIT TEST! #Shorts #GTA6",
+        "source_views": 237872,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I Raced Kai Cenat To $1,000,000 In GTA 6..",
       "creator": "Live Speedy",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -5666,8 +5706,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T09:56:16.935779+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-18T10:48:39.559203+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -7131,6 +7171,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-05T06:42:28.981636+00:00",
         "media_id": "17977560573158278",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "NickEh30's MOST EVIL GTA 6 Moments!",
+      "creator": "CouRage Reacts",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=L1zNv131D4Y",
+      "stream_timestamp_offset": "00:06:58",
+      "section_range": "*00:06:58-00:08:03",
+      "viral_hook": "WHAT DID NICKEHW30 JUST DO?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched NickEh30's most evil GTA 6 moments and I'm SHOOK! What do you think he was thinking?! Share your thoughts in the comments below! #GTA6Gaming #NickEh30",
+        "title": "GTA 6 EVIL Moments! #Shorts #GTA6",
+        "source_views": 322675,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-18T10:55:09.418993+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -8706,6 +8767,26 @@
       }
     },
     {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:39",
+      "section_range": "*00:02:39-00:03:44",
+      "viral_hook": "ISHOWSPEED'S CRAZIEST GTA 6 MOMENTS?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "OMG, I almost died laughing! 🤣 What's the funniest moment for you? Share your top pick in the comments below! 👇 #GamingCommunity #IShowSpeed",
+        "title": "GTA 6 Funniest Moments 😂 #Shorts #GTA6",
+        "source_views": 3067449,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-18T10:55:08.722565+00:00"
+      }
+    },
+    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -9778,6 +9859,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18141522349660951"
+      }
+    },
+    {
+      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 HACKABLE IN ROBLOX?!",
+      "priority": 75,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just witnessed the craziest thing in Roblox! I'm live hacking GTA 6 and it's getting WILD! What do you guys think is possible? Share your thoughts in the comments below!",
+        "title": "GTA 6 Hack Inside Roblox! #Shorts #GTA6",
+        "source_views": 681,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-18T10:57:57.498591+00:00"
       }
     },
     {
