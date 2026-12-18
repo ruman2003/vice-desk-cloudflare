@@ -17,8 +17,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T01:49:35.834783+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-18T03:41:08.335703+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
@@ -108,25 +108,6 @@
       }
     },
     {
-      "headline": "(GTA 6) 6 Star Wanted Level! INSANE Police Chase & CHAOS in Vice City [PS5 PRO] 4K 60FPS",
-      "creator": "NextGenPlayz",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=7AuuyNkhVSo",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "THEY BROKE THE GAME",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "The police AI is actually broken in this build 🤯 Who's winning this chase? You or the cops? 👇 #GTA6 #Gaming #NextGenPlayz #PS5Pro #GTA6Leaks",
-        "title": "GTA 6 6-Star Chaos! #Shorts #GTA6",
-        "source_views": 2740158,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "1 Hour of GTA 6 Free Roam Gameplay! (No Spoilers)",
       "creator": "Typical Gamer",
       "event_category": "VEHICLE_PHYSICS",
@@ -167,25 +148,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-13T20:12:51.958449+00:00",
         "media_id": "18656974327058758"
-      }
-    },
-    {
-      "headline": "1 in 1,000,000 GTA 6 Moments!",
-      "creator": "Red Arcade",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=38DSzmnF0U0",
-      "stream_timestamp_offset": "00:05:00",
-      "section_range": "*00:05:00-00:06:05",
-      "viral_hook": "WAIT FOR THE END",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I literally screamed when this happened 😭 Have you seen this? Tag a friend who needs to see this madness 👇 #GTA6 #Gaming #Viral #Shorts",
-        "title": "1 in 1,000,000 GTA 6 Moments! #Shorts #GTA6",
-        "source_views": 2918045,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -1808,7 +1770,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS GTA 6'S STORYLINE A COPYCAT?",
       "priority": 94,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "What do you guys think about GTA 6's storyline being a copy of another game? DM me your thoughts and let's get a debate going! #GamingCommunity #GTA6Theories #GamerReactions",
         "title": "GTA 6 #3 #Shorts #GTA6",
@@ -1817,7 +1779,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-18T01:45:59.482044+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -2931,25 +2894,6 @@
         "_processing_started_at": "2026-12-06T17:15:14.788899+00:00",
         "media_id": "18137893456833808",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 FAILS - #8 (GTA 6 Funny Moments)",
-      "creator": "Red Arcade",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=-qIhJhkv9TM",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "HE DIDNT SEE THAT COMING",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I literally lost my breath waiting for the car to stop. 😭 Tag a friend who would 100% fail this. Did the AI glitch or is this just bad luck? 👇 #GTA6Leak #GamingFails #RedArcade #GamerLife",
-        "title": "GTA 6 Fail #8: The Physics Broke? #Shorts #GTA6",
-        "source_views": 3043258,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -4943,8 +4887,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T01:58:54.328084+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-18T03:37:31.066788+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -5574,8 +5518,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T01:52:46.424375+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-18T03:43:37.924973+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
@@ -8633,25 +8577,6 @@
       }
     },
     {
-      "headline": "This Is Why You Hate GTA 6 (rant)",
-      "creator": "DanTDM",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=paML_p4sbCo",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "GTA 6 IS BROKEN",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "DanTDM just dropped the truth bomb about why we're all frustrated with GTA 6. 😤 Do you agree or is he overreacting? Drop a 🍟 if you're tired of the wait! #GTA6 #DanTDM #GamingNews #RockstarGames #GamerRant",
-        "title": "DanTDM Exposes GTA 6's Fatal Flaw #Shorts #GTA6",
-        "source_views": 2970339,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "This New GTA 6 TRAILER is INCREDIBLE..",
       "creator": "Caylus  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -8692,25 +8617,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18226102192353179"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:05:45",
-      "section_range": "*00:05:45-00:06:50",
-      "viral_hook": "SPEED'S MOST CHAOTIC GTA6 MOMENT",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I literally lost it at this part 🤣😭 Which moment was the funniest? Drop your pick below! 👇 #GTA6 #IShowSpeed #GamingClips #FunnyGaming #Speed",
-        "title": "IShowSpeed Breaks GTA 6? 😱 #Shorts #GTA6",
-        "source_views": 3062783,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {

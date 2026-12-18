@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 40,
+  "clip_duration_target_sec": 34,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
-  "zoom_factor": 1.18,
+  "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hinglish_story_curiosity",
@@ -175,34 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "Adjusting to a more engaging clip duration, hook style, and tone to resonate with the GTA 6 niche. Boosting creator interactions with popular GTA 6 influencers.",
+  "last_mutation_reason": "low_watch_5.87s->tighter_pacing, boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-17T05:20:47.300794+00:00",
-      "reason": "Adjustments based on GTA 6 niche creator competitors' average scores and own Reels' performance. Increased clip duration to 40 seconds to improve watch time, ch",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 34,
-          "to": 40
-        },
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "hook_duration_ms": {
-          "from": 5500,
-          "to": 4500
-        },
-        "zoom_factor": {
-          "from": 1.22,
-          "to": 1.18
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-17T07:21:30.037094+00:00",
       "reason": "low_watch_5.89s->tighter_pacing, boost_GTAlert",
@@ -294,6 +268,20 @@
         "caption_tone": {
           "from": "hot_take_debate",
           "to": "hinglish_story_curiosity"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-18T03:37:31.059680+00:00",
+      "reason": "low_watch_5.87s->tighter_pacing, boost_GTAlert",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 40,
+          "to": 34
+        },
+        "zoom_factor": {
+          "from": 1.18,
+          "to": 1.21
         }
       }
     }
