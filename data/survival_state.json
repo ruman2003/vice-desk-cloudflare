@@ -1,14 +1,14 @@
 {
   "generation": 1,
-  "credits": 466.7,
+  "credits": 465.59,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-18T00:42:42.415149+00:00",
+  "last_checkpoint_utc": "2026-12-18T01:16:09.072809+00:00",
   "last_metrics": {
     "followers": 9,
-    "total_views": 260,
+    "total_views": 261,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0,
@@ -16,7 +16,7 @@
   },
   "last_deltas": {
     "followers": 0,
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -28,14 +28,14 @@
     "creator": "GTAlert",
     "topic": "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh",
     "timestamp": "2026-12-15T21:49:32+0000",
-    "views": 135,
-    "reach": 114,
+    "views": 136,
+    "reach": 115,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "avg_watch_time_sec": 13.01,
-    "score": 26.27
+    "avg_watch_time_sec": 12.92,
+    "score": 26.18
   },
   "worst_reel_pattern": {
     "id": "18136681045697437",
@@ -81,5 +81,5 @@
       22
     ]
   },
-  "last_insights_fetch_utc": "2026-12-17T22:42:55.300338+00:00"
+  "last_insights_fetch_utc": "2026-12-18T01:16:07.012413+00:00"
 }
