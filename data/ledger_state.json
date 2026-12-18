@@ -1212,8 +1212,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T11:12:26.335151+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-18T11:44:58.120847+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -2814,25 +2814,6 @@
       }
     },
     {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 WORTH THE HYPE?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "TimTheTatman's reaction to the extended GTA 6 look! What do you think about the new features? Share your thoughts in the comments below! #Gaming #GTA6",
-        "title": "GTA 6 Extended Look Live Reaction #Shorts #GTA6",
-        "source_views": 553979,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2870,8 +2851,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T11:19:53.434239+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-18T12:07:19.028855+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -4632,8 +4613,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T11:14:53.800207+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-18T11:47:04.951085+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -5706,8 +5687,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T11:17:10.600098+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-18T11:49:23.868671+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -8746,26 +8727,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED'S GTA6 WORST MOMENT EVER?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just when you think you've seen it all... IShowSpeed's crazy GTA6 moments will leave you laughing out loud! Who else thinks he's the king of gaming fails? Share your thoughts in the comments below!",
-        "title": "GTA6 IShowSpeed Funniest Moments! #Shorts #GTA6",
-        "source_views": 3067805,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T11:23:59.034070+00:00"
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -9672,27 +9633,6 @@
       }
     },
     {
-      "headline": "we need to talk about animals in GTA 6",
-      "creator": "Maya",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=Is0geNyXdRc",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "ARE ANIMALS COMING TO GTA 6?",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "OMG just heard rumors about GTA 6! What if they added animals to the game?! Would you want to ride a horse in Vice City or hunt for deer in Liberty City? DM me your thoughts! #GamingRumors #GTA6Leak",
-        "title": "GTA 6 Animal Rumors #Shorts #GTA6",
-        "source_views": 2636386,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T11:23:59.036376+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "when 2 NOOBS play GTA 5 with @liveinsaan",
       "creator": "Mythpat",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -9859,25 +9799,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18141522349660951"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 HACKED IN ROBLOX?!?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on GTA 6 inside Roblox and I'm SHOOK! What if Rockstar is secretly testing the game in Roblox? DM me your theories! #GamingTheorist #GTA6Leak",
-        "title": "GTA 6 HACKED IN ROBLOX! #Shorts #GTA6",
-        "source_views": 681,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
