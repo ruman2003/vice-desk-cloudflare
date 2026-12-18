@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 34,
-  "hook_style_preset": "neon_green",
+  "clip_duration_target_sec": 40,
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
-  "hook_duration_ms": 4500,
-  "zoom_factor": 1.21,
+  "hook_duration_ms": 5500,
+  "zoom_factor": 1.18,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hot_take_debate",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -132,7 +132,11 @@
     "SpeedZoneHD": 2,
     "Caylus   and YouTube": 2,
     "Glitch Girl Muskan": 15,
-    "GTAlert": 15
+    "GTAlert": 15,
+    "ned_luke": 10,
+    "solo118": 8,
+    "ogg_steven": 12,
+    "carryminati": 15
   },
   "winning_hooks": [
     "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh",
@@ -154,9 +158,9 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
-    "Caylus   GTA 6 gameplay reaction",
     "Jameson_Gaming GTA 6 gameplay reaction",
-    "Santasy GTA 6 gameplay reaction"
+    "Caylus   GTA 6 gameplay reaction",
+    "LabyrinthLaughs GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -171,13 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "boost_GTAlert",
+  "last_mutation_reason": "Adjusting to a more engaging clip duration, hook style, and tone to resonate with the GTA 6 niche. Boosting creator interactions with popular GTA 6 influencers.",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-17T02:47:47.489238+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-17T05:20:47.300794+00:00",
       "reason": "Adjustments based on GTA 6 niche creator competitors' average scores and own Reels' performance. Increased clip duration to 40 seconds to improve watch time, ch",
@@ -271,6 +270,32 @@
       "timestamp_utc": "2026-12-18T01:16:10.153910+00:00",
       "reason": "boost_GTAlert",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-18T02:13:06.523625+00:00",
+      "reason": "Adjusting to a more engaging clip duration, hook style, and tone to resonate with the GTA 6 niche. Boosting creator interactions with popular GTA 6 influencers.",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 34,
+          "to": 40
+        },
+        "hook_style_preset": {
+          "from": "neon_green",
+          "to": "viral_gold"
+        },
+        "hook_duration_ms": {
+          "from": 4500,
+          "to": 5500
+        },
+        "zoom_factor": {
+          "from": 1.21,
+          "to": 1.18
+        },
+        "caption_tone": {
+          "from": "hot_take_debate",
+          "to": "hinglish_story_curiosity"
+        }
+      }
     }
   ]
 }
