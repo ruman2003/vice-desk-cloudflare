@@ -151,6 +151,25 @@
       }
     },
     {
+      "headline": "1 in 1,000,000 GTA 6 Moments!",
+      "creator": "Red Arcade",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=38DSzmnF0U0",
+      "stream_timestamp_offset": "00:05:00",
+      "section_range": "*00:05:00-00:06:05",
+      "viral_hook": "IS THIS A GTA 6 LEAK?",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just when I thought I'd seen it all in GTA 6... This is insane! Did Rockstar just confirm a new game mode? Let me know in the comments below and I'll share some of the craziest theories I've received in my DMs! #GTA6Theories #GamingCommunity",
+        "title": "GTA 6 Moment of a LIFETIME! #Shorts #GTA6",
+        "source_views": 2973963,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "10 IShowSpeed GTA VI Moments That Went Sideways",
       "creator": "Vice City Highlights",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -1204,7 +1223,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT'S LURKING IN THE DEPTHS?!",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just caught a MASSIVE shark in GTA 6's deep sea fishing! Is it even possible to reel in a monster like this? Share your biggest catches in the comments below! #GTA6Fishing #GamingCommunity",
         "title": "GTA 6 Deep Sea Fishing #Shorts #GTA6",
@@ -1213,7 +1232,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-18T11:44:58.120847+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -2098,6 +2118,27 @@
       }
     },
     {
+      "headline": "GTA 6 - Greatest 5-Star Police Chase w/ Rocket Launcher",
+      "creator": "Truffle",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=0yfjLEyq1Yg",
+      "stream_timestamp_offset": "00:06:57",
+      "section_range": "*00:06:57-00:08:02",
+      "viral_hook": "WILL GTA 6 TOP THIS CHASE?",
+      "priority": 62,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "OMG, I just got my rocket launcher destroyed by a cop car! What do you think is the most epic way to take down the cops in GTA 6? Share your strategies in the comments below! #GTA6 #Gaming",
+        "title": "GTA 6 EPIC POLICE CHASE #Shorts #GTA6",
+        "source_views": 110887,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-18T12:55:30.193988+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 - How Long Can a R32 GT-R Survive in a 6 Star Wanted Level Chase?",
       "creator": "IsuckAtDriving",
       "event_category": "5_STAR_POLICE",
@@ -2814,6 +2855,28 @@
       }
     },
     {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 GETTING A NEW CITY?",
+      "priority": 75,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just got my hands on the new GTA 6 extended look and I'm SHOOK! Who else is hyped for this game? Let me know in the comments and I'll share my thoughts with you! #GTA6 #GamingReactions #TimTheTatman",
+        "title": "GTA 6 Extended Look LIVE REACTION! #Shorts #GTA6",
+        "source_views": 553978,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-18T12:54:00.244723+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2851,8 +2914,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-18T12:07:19.028855+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-18T12:46:21.334554+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -2937,6 +3000,25 @@
         "_processing_started_at": "2026-12-06T17:15:14.788899+00:00",
         "media_id": "18137893456833808",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 FAILS - #8 (GTA 6 Funny Moments)",
+      "creator": "Red Arcade",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=-qIhJhkv9TM",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "GTA 6 FAILS TO IMPRESS",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just played the latest GTA 6 update and I'm SHOOK. What's the craziest thing you've seen in the game? Share your worst moments in the comments below!",
+        "title": "GTA 6 Funny Moments #Shorts #GTA6",
+        "source_views": 3045639,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3612,6 +3694,25 @@
         "_processing_started_at": "2026-11-30T17:43:19.627516+00:00",
         "media_id": "18191366683420855",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "WHAT DID ROCKSTAR JUST SAY?",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Mind. Blown. Just watched the new GTA 6 trailer and I'm still reeling! What do you guys think about the new storyline? Share your thoughts in the comments below!",
+        "title": "#GTA6 #Shorts",
+        "source_views": 4321413,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -4605,7 +4706,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 INSANE ENOUGH?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched the latest GTA 6 gameplay and I'm SHOOK! What do you think about the new graphics? Share your thoughts in the comments below!",
         "title": "GTA 6 Meme Compilation #Shorts #GTA6",
@@ -4614,7 +4715,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-18T11:47:04.951085+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -5524,6 +5626,26 @@
       }
     },
     {
+      "headline": "I Found GTA 6 In Real Life!",
+      "creator": "Caylus   and YouTube",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=euRS0iLbmks",
+      "stream_timestamp_offset": "00:05:25",
+      "section_range": "*00:05:25-00:06:30",
+      "viral_hook": "IS THIS GTA 6 LEAK REAL?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just found GTA 6 in real life and I'm SHAKING! I need to know if this is a real leak or a clever prank! Share your theories in the comments below and let's get to the bottom of this! #GTA6Leak #GamingCommunity",
+        "title": "GTA 6 LEAKED IN PUBLIC?! #Shorts #GTA6",
+        "source_views": 2042536,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-18T12:52:33.152111+00:00"
+      }
+    },
+    {
       "headline": "I KILLED BIGFOOT IN GTA 6!",
       "creator": "FoltynGaming",
       "event_category": "VEHICLE_PHYSICS",
@@ -5553,7 +5675,7 @@
       "section_range": "*00:00:45-00:01:50",
       "viral_hook": "WHAT'S THE INSPIRATION BEHIND THIS?",
       "priority": 64,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just when you thought you knew the story, I'm calling out the cutscene that gave it away! Share your theories in the comments below and let's get the debate started! What do you think inspired this scene? #GamingCommunity #GTA6Theories",
         "title": "GTA 6 Cutscene REVEAL #Shorts #GTA6",
@@ -5562,7 +5684,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-18T11:22:05.830631+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -5679,7 +5802,7 @@
       "section_range": "*00:03:12-00:04:17",
       "viral_hook": "IS THIS GTA6 LIE EXPOSED?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just got done playing this insane new GTA 6 mission and I'm still trying to wrap my head around it! Is Spiderman's Supercar really in the game? Let me know in the comments below! DM me your thoughts on this crazy new gameplay!",
         "title": "GTA6 SPIDERMANS Supercar Heist #Shorts #GTA6",
@@ -5688,7 +5811,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-18T11:49:23.868671+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -6234,6 +6358,28 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:42:38.402167+00:00",
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
+      "creator": "Live Speedy",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LOOKS LIKE THIS NOW?",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay features? DM me your thoughts and let's get the debate going! #GTA6Reveal #GamingCommunity #GTA6Trailer",
+        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "source_views": 1804277,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-18T12:52:33.984136+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -7866,6 +8012,25 @@
       }
     },
     {
+      "headline": "Steven Z KILLER REACTS TO THE FUNNIEST GTA 6 MOMENTS | GTA 6 FAILS - #6 (GTA 6 Funny Moments)",
+      "creator": "Steven Z KILLER",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=nyfpczIq974",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "GTA 6 Moments So SHOCKINGLY BAD!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, you won't believe what I just saw in GTA 6! Share your craziest fails with me in the comments below! #GTA6FunnyMoments #GamingFails",
+        "title": "GTA 6 Funny Moments | #Shorts #GTA6",
+        "source_views": 13316,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Streamer Karen Crashes Live, GTA 6 is \"Bad\" Morals & More!",
       "creator": "Nogla & Terroriser React",
       "event_category": "LIVE_STREAM_REACTION",
@@ -8706,6 +8871,25 @@
       }
     },
     {
+      "headline": "This New GTA 6 TRAILER is INCREDIBLE..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=5c5BeCTyxs4",
+      "stream_timestamp_offset": "00:09:45",
+      "section_range": "*00:09:45-00:10:50",
+      "viral_hook": "YOU WON'T BELIEVE WHAT'S NEW IN GTA 6!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm MIND BLOWN! What do you think about the new storyline? Share your thoughts in the comments below! I'm loving the new graphics, but what about you? Let's discuss in the DMs!",
+        "title": "GTA 6 TRAILER LEAK! #Shorts #GTA6",
+        "source_views": 172095,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -8724,6 +8908,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18226102192353179"
+      }
+    },
+    {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:39",
+      "section_range": "*00:02:39-00:03:44",
+      "viral_hook": "GTA 6 IShowSpeed's BIGGEST MISTAKE EVER!",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "OMG, I just watched the most EPIC fails in GTA 6! IShowSpeed's reactions are EVERYTHING! Did he really just do that?! Share your favorite moments in the comments below!",
+        "title": "IShowSpeed GTA 6 FUNNIEST MOMENTS #Shorts #GTA6",
+        "source_views": 3069000,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-18T12:49:35.828473+00:00"
       }
     },
     {
@@ -9629,6 +9833,48 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T03:42:26.618479+00:00",
         "media_id": "17919330735499572",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "we need to talk about animals in GTA 6",
+      "creator": "Maya",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=Is0geNyXdRc",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "ARE ANIMALS COMING TO GTA 6?",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "OMG, you guys! I just saw some crazy rumors about GTA 6! Are they really going to add animals? I need to know! Share your thoughts in the comments below and let's get the debate going! #GamingCommunity #GTA6Theories",
+        "title": "GTA 6: Animal Speculation #Shorts #GTA6",
+        "source_views": 2636579,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-18T12:49:36.226883+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "we need to talk about animals in GTA 6",
+      "creator": "Maya",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=Is0geNyXdRc",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 GOING WILD?",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "I just saw the craziest thing in the new GTA 6 gameplay! Are they really including animals? Share your thoughts! What do you want to see in GTA 6? #GTA6 #GamingDebates #WildlifeInGTA",
+        "title": "GTA 6 Animals: The Truth #Shorts #GTA6",
+        "source_views": 2636608,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-18T13:00:30.347212+00:00",
         "_consecutive_failures": 1
       }
     },
