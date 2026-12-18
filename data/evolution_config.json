@@ -160,7 +160,7 @@
   "learned_search_queries": [
     "Caylus   GTA 6 gameplay reaction",
     "Jameson_Gaming GTA 6 gameplay reaction",
-    "LabyrinthLaughs GTA 6 gameplay reaction"
+    "Caylus   and YouTube GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -177,20 +177,6 @@
   ],
   "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-17T14:02:04.139701+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-17T14:45:18.948274+00:00",
       "reason": "boost_GTAlert",
@@ -273,6 +259,11 @@
     },
     {
       "timestamp_utc": "2026-12-18T13:42:45.930439+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-18T16:02:15.347744+00:00",
       "reason": "boost_GTAlert",
       "changed": {}
     }
