@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-19T10:12:44.342431+00:00",
+  "last_checkpoint_utc": "2026-12-19T10:42:30.263391+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 261,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-19T04:13:31.202484+00:00",
+  "last_niche_analysis_utc": "2026-12-19T10:42:24.598174+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -67,7 +67,12 @@
       "#carryminati",
       "#doomsday"
     ],
-    "yt_top_creators": [],
+    "yt_top_creators": [
+      "Jameson_Gaming",
+      "Caylus  ",
+      "ItsAFtv",
+      "LabyrinthLaughs"
+    ],
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
