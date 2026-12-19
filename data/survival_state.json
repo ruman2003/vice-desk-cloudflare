@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 426.8,
+  "credits": 426.16,
   "max_credits": 500.0,
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-19T22:42:32.300291+00:00",
+  "last_checkpoint_utc": "2026-12-19T23:00:52.214355+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 261,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-19T16:42:33.949371+00:00",
+  "last_niche_analysis_utc": "2026-12-19T23:00:45.509185+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -74,7 +74,11 @@
       "LabyrinthLaughs"
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": []
+    "own_peak_hours_utc": [
+      21,
+      20,
+      22
+    ]
   },
-  "last_insights_fetch_utc": "2026-12-19T20:50:30.667453+00:00"
+  "last_insights_fetch_utc": "2026-12-19T23:00:45.509185+00:00"
 }

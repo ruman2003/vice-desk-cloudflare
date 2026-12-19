@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 34,
+  "clip_duration_target_sec": 40,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
-  "hook_duration_ms": 5500,
-  "zoom_factor": 1.21,
+  "hook_duration_ms": 6000,
+  "zoom_factor": 1.18,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hinglish_story_curiosity",
@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -11,
+    "Mythpat and MythPlays": -6,
     "Zynxize": 8,
     "Live Speedy": -14,
     "SpeedUniverse": -4,
@@ -175,13 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "boost_GTAlert",
+  "last_mutation_reason": "Adjusting clip duration to 40 seconds to increase watch time, hook duration to 6 seconds to grab attention, zoom factor to 1.18 to create a sense of intimacy, a",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-19T00:51:58.226500+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-19T03:06:49.152610+00:00",
       "reason": "boost_GTAlert",
@@ -263,6 +258,24 @@
       "timestamp_utc": "2026-12-19T20:50:34.532041+00:00",
       "reason": "boost_GTAlert",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-19T23:00:53.870611+00:00",
+      "reason": "Adjusting clip duration to 40 seconds to increase watch time, hook duration to 6 seconds to grab attention, zoom factor to 1.18 to create a sense of intimacy, a",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 34,
+          "to": 40
+        },
+        "hook_duration_ms": {
+          "from": 5500,
+          "to": 6000
+        },
+        "zoom_factor": {
+          "from": 1.21,
+          "to": 1.18
+        }
+      }
     }
   ]
 }
