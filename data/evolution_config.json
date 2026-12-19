@@ -175,34 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-18T02:13:06.523625+00:00",
-      "reason": "Adjusting to a more engaging clip duration, hook style, and tone to resonate with the GTA 6 niche. Boosting creator interactions with popular GTA 6 influencers.",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 34,
-          "to": 40
-        },
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "hook_duration_ms": {
-          "from": 4500,
-          "to": 5500
-        },
-        "zoom_factor": {
-          "from": 1.21,
-          "to": 1.18
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-18T03:37:31.059680+00:00",
       "reason": "low_watch_5.87s->tighter_pacing, boost_GTAlert",
@@ -275,6 +249,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-19T05:30:09.027060+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }
