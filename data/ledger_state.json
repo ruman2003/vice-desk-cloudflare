@@ -1033,6 +1033,27 @@
       }
     },
     {
+      "headline": "CarryMinati GTA 6 CarryIsLive GTA VI Shocking Moment GTA 6 #GTA6 #GTAVI #CarryMinati #CarryIsLive",
+      "creator": "AA gaming",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=jHwUkmut2yQ",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "KYA HOGA GTA 6 KA NAYA CHALLENGE?",
+      "priority": 74,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Arjun CarryMinati ka reaction dekhkar aapko lagta hai ki yeh koi joke hai ya sach? Share karein apne comment mein kya aapne isse expect kiya tha! #GTA6 #Gaming #CarryIsLive",
+        "title": "GTA 6 CarryIsLive Shocking Moment #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-19T14:20:08.818149+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "CarryMinati Plays GTA 6 for the FIRST TIME! 😂🔥 | CarryisLive GTA VI Gameplay",
       "creator": "Naruto",
       "event_category": "CARRY_VICE_CITY",
@@ -1928,8 +1949,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-19T12:42:43.521055+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-19T14:10:05.618358+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -2340,14 +2361,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GIORGIO'S DEATH SECRET EXPOSED?",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "What's the real reason behind Giorgio's downfall? Share your theories in the comments! \"I knew it!\" DM me your craziest GTA 6 theories! #GTA6Theories #GamingDebate",
         "title": "GTA 6 - Jason & Lucia's Hunt #Shorts #GTA6",
         "source_views": 119310,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-19T14:03:23.042549+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -2659,17 +2682,17 @@
       "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "viral_hook": "CAN I SURVIVE THIS CHAOS?",
       "priority": 62,
       "status": "FAILED",
       "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 135570,
+        "caption": "Just got my 6-star wanted level and I'm in a world of trouble! Who else has ever pulled off a crazy escape like this? Share your own close calls in the comments below! #GTA6 #Gaming #WantedLevel",
+        "title": "GTA 6 6 STAR CHASE #Shorts #GTA6",
+        "source_views": 135690,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-19T12:58:20.403069+00:00",
+        "_processing_started_at": "2026-12-19T14:22:35.543153+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -2724,14 +2747,16 @@
       "section_range": "*00:02:18-00:03:23",
       "viral_hook": "IS LUCIA REALLY IN DANGER?",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched Jason sacrifice himself to save Lucia in the new GTA 6 bridge scene... is this the end of the game? What do you guys think? Share your theories in the comments below!",
         "title": "GTA 6 ENDING SCENE REACTION! #Shorts #GTA6",
         "source_views": 121,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-19T14:07:12.744957+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -2941,28 +2966,6 @@
       }
     },
     {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 75,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 553989,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-19T12:47:16.805306+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -2981,25 +2984,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-06T18:12:44.286217+00:00",
         "media_id": "17918963088513314"
-      }
-    },
-    {
-      "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
-      "creator": "MTX Cartoon",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=dqUdzfXR8zA",
-      "stream_timestamp_offset": "00:02:07",
-      "section_range": "*00:02:07-00:03:12",
-      "viral_hook": "GTA 6's SHOCKING Jason Twist!",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, just witnessed Jason's heart-wrenching fate in GTA 6! Did the devs go too far or is it a masterclass in storytelling? Share your thoughts in the comments below! #GTA6Story #GamingEmotions",
-        "title": "GTA 6 Emotional Ending #Shorts #GTA6",
-        "source_views": 2,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -3341,27 +3325,6 @@
         "media_id": "18114477101257793",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 POLICE CHASE GAME CHANGER?",
-      "priority": 76,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just got my hands on GTA 6 and I'm SHOOK by the new police wanted system! What do you guys think? Is it a game changer or just more of the same? Share your thoughts in the comments below! #GTA6 #Gaming #PoliceChase",
-        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
-        "source_views": 1468977,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-19T13:05:06.733027+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -3804,6 +3767,27 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!?",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay mechanics? Share your thoughts in the comments below! @Mythpat @MythPlays",
+        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
+        "source_views": 4324119,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-19T14:16:02.084723+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -5022,26 +5006,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:42:17.506634+00:00",
         "media_id": "18237519505330531"
-      }
-    },
-    {
-      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
-      "stream_timestamp_offset": "00:05:52",
-      "section_range": "*00:05:52-00:06:57",
-      "viral_hook": "GTA 6 NIKO BELLIC REVEAL TEASED?",
-      "priority": 84,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Gamers lose it when Niko Bellic is finally revealed in GTA 6! What do you think about the new character? Share your thoughts in the comments below! DM us your reactions and we might feature you in our next video! #GTA6Reveal #GamerReactions #NikoBellic",
-        "title": "GAMERS REACT TO GTA6 NIKO BELLIC REVEAL! #Shorts #GTA6",
-        "source_views": 1832369,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-19T13:05:06.275573+00:00"
       }
     },
     {
@@ -8995,17 +8959,17 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "viral_hook": "ISHOWSPEED GTA 6 EPIC FAIL REASON?",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 3092336,
+        "caption": "OMG I just watched the funniest IShowSpeed GTA 6 moments! I'm still laughing. What's your favorite IShowSpeed moment? Share with me in the comments below! #GamingCommunity #GTA6Fun",
+        "title": "Top 10 IShowSpeed GTA6 Moments! #Shorts #GTA6",
+        "source_views": 3094118,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-19T12:47:16.285242+00:00"
+        "_processing_started_at": "2026-12-19T14:16:01.734933+00:00"
       }
     },
     {
@@ -10126,26 +10090,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18141522349660951"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 75,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 681,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-19T12:58:20.111420+00:00"
       }
     },
     {
