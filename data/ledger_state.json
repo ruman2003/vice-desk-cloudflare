@@ -424,7 +424,7 @@
       "section_range": "*00:02:00-00:03:05",
       "viral_hook": "WE STOLE THE BANK",
       "priority": 80,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Day 5 chaos! Did we pull off the perfect robbery or get caught instantly? 👮‍♂️ Drop a 🔥 if you think the new police AI is too smart. Which mission should we hit next? #GTA6Leaks #GamingCommunity #LiveInsaan",
         "title": "GTA 6 Bank Heist Gone WRONG? 😱 #Shorts #GTA6",
@@ -2687,7 +2687,7 @@
       "section_range": "*00:06:35-00:07:40",
       "viral_hook": "CAN I SURVIVE THE CHASE?",
       "priority": 62,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just got my butt kicked by a cop car... again. How do you guys handle 6-star wanted levels? Share your tips in the comments below! #GTA6 #Gaming #WantedLevel",
         "title": "GTA6 6 Star Wanted Level ESCAPE!",
@@ -7131,8 +7131,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T04:30:24.423359+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-20T05:12:47.960174+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -9856,7 +9856,7 @@
       "section_range": "*00:00:44-00:01:49",
       "viral_hook": "WHAT THEY'RE HIDING IN GTA6?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched this crazy GTA6 clip and I'm still trying to wrap my head around it... Thoughts? Share your theories in the comments below! #GTA6Clips #GamingCommunity #GTAOnline",
         "title": "GTA6 Clip You Never Saw #Shorts #GTA6",
@@ -9865,7 +9865,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-20T03:48:58.516882+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
