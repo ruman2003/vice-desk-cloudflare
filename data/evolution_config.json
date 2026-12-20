@@ -176,13 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-19T20:50:34.532041+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-19T23:00:53.870611+00:00",
       "reason": "Adjusting clip duration to 40 seconds to increase watch time, hook duration to 6 seconds to grab attention, zoom factor to 1.18 to create a sense of intimacy, a",
@@ -329,6 +324,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-20T18:56:47.271276+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }
