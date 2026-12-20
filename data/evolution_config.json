@@ -176,22 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-19T16:42:39.831014+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-19T18:08:43.751157+00:00",
       "reason": "boost_GTAlert",
@@ -329,6 +315,11 @@
           "to": 1.18
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-20T15:42:42.115368+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }
