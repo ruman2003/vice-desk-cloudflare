@@ -1421,27 +1421,6 @@
       }
     },
     {
-      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
-      "stream_timestamp_offset": "00:01:30",
-      "section_range": "*00:01:30-00:02:35",
-      "viral_hook": "GTA 6 MAP LEAKS AND NEW CARS!",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Dekhne mein toh yeh kya hai? New Supercars aur full map ka live preview. Kya aapke expectations puri ho rahi hain? Share apne vichar DM mein!",
-        "title": "#GTA6 #Shorts",
-        "source_views": 3937774,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T13:55:06.500214+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "Exploring GTA 6’s Driving Mechanics",
       "creator": "Hazardous",
       "event_category": "VEHICLE_PHYSICS",
@@ -1471,7 +1450,7 @@
       "section_range": "*00:05:00-00:06:05",
       "viral_hook": "IS GTA6'S REAL LIFE BASED?",
       "priority": 75,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Just when I thought I knew my city, I stumbled upon these eerie GTA 6 locations in real life. What's the creepiest spot you've ever seen in a game? Share your thoughts in the comments below!",
         "title": "GTA 6 Scariest Locations in Real Life #Shorts #GTA6",
@@ -1481,26 +1460,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-15T17:26:22.610794+00:00",
         "media_id": "18135080068864317"
-      }
-    },
-    {
-      "headline": "Exploring The SCARIEST GTA 6 Locations in REAL LIFE..",
-      "creator": "Caylus   and YouTube",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=DeaQvS6B8Is",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "WHAT IF GTA 6 LOCATIONS EXIST?",
-      "priority": 75,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just found out these locations from the new GTA 6 game exist in real life?! Mind blown! What do you think, guys? Share your thoughts in the comments below or DM me! Is this just a coincidence or something more? #GTA6Locations #GamingCommunity",
-        "title": "GTA 6 Real-Life Locations REVEALED! #Shorts #GTA6",
-        "source_views": 522742,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T13:50:04.531883+00:00"
       }
     },
     {
@@ -2750,18 +2709,16 @@
       "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "CAN I SURVIVE 6 STAR CHAOS?",
+      "viral_hook": "CAN I ESCAPE 6 STARS?",
       "priority": 62,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just when I thought I had the fastest car in the game... Watch till the end for a crazy close call! What's the craziest thing you've done in GTA 6? Share your stories in the comments below! #GTA6 #GamingCommunity #WantedLevel",
-        "title": "GTA 6: Fastest Car Escape #Shorts #GTA6",
-        "source_views": 139744,
+        "caption": "Just got 6 starred and I'm FREAKING OUT!!! Who else gets these crazy wanted levels? Share your worst wanted level stories in the comments below!",
+        "title": "GTA 6 6 Star Escape Challenge! #Shorts #GTA6",
+        "source_views": 139943,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T13:52:11.045865+00:00",
-        "_consecutive_failures": 1
+        "duration_sec": 65
       }
     },
     {
@@ -3753,25 +3710,6 @@
       }
     },
     {
-      "headline": "GTA 6 MADE ME LOVE MEN!!!!!!!! | Day 1 :3",
-      "creator": "ARUUU",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=P2m0v38WgH0",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WHAT'S NEXT FOR THIS FAN?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, I'm SHOOK after playing GTA 6 Day 1! Who else is loving the new storyline? Let me know in the comments below! Also, DM me if you think I'm crazy for loving the new male protagonist",
-        "title": "GTA 6 DAY 1 REACTION #Shorts #GTA6",
-        "source_views": 123529,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 MARATHON | Official Trailer",
       "creator": "Kai Cenat Live",
       "event_category": "LIVE_STREAM_REACTION",
@@ -3877,27 +3815,6 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 TEASE OR GAME CHANGER?",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched the GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay? DM me your thoughts and let's get the debate going! #GamingCommunity #GTA6Trailer #GTA6Gameplay",
-        "title": "GTA6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4325986,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T13:46:37.030253+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -6984,6 +6901,25 @@
       }
     },
     {
+      "headline": "Kiara Reacts to the Abandoned House & Gator Attack in GTA 6 (Hololive EN)",
+      "creator": "VClips Ch",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=jXYapymJf04",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "GTA 6's Dark Secret EXPOSED",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just when I thought GTA 6 couldn't get any scarier... That abandoned house gave me CHILLS! What's the worst part? Share your reactions with me! @VClipsCh",
+        "title": "GTA 6 Abandoned House Horror #Shorts #GTA6",
+        "source_views": 816,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "LET'S FINISH THE GAME!! NO GOING BACK NOW!!! THIS IS THE END! [GTA 6] [#11] [ENDING] [LIVE]",
       "creator": "DashieGames",
       "event_category": "LIVE_STREAM_REACTION",
@@ -8318,14 +8254,16 @@
       "section_range": "*00:01:00-00:02:05",
       "viral_hook": "GTA 6 LEAKS?!?!?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "OMG, just got a tip about GTA 6! What do you guys think? Should I believe the rumors? Share your thoughts in the comments below! #GTA6 #GamingCommunity #GTA6Leaks",
         "title": "GTA 6 LEAKS? #Shorts #GTA6",
         "source_views": 18,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-20T14:30:47.215296+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -9197,17 +9135,17 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHEWSPEED'S GTA6 EPIC FAILS EXPOSED!",
+      "viral_hook": "WHAT IshawNTA Speed REALLY Did!",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "What's the most EPIC fail you've seen in GTA 6? Share your thoughts in the comments below! I've got some wild reactions to IShowSpeed's hilarious moments in the game.",
-        "title": "GTA 6 IShowSpeed Funny Moments #Shorts #GTA6",
-        "source_views": 3116711,
+        "caption": "I'm still laughing after watching these clips from IShowSpeed's GTA 6 gameplay! What's the funniest moment to you? Share your thoughts in the comments below! #GamingCommunity #GTA6",
+        "title": "IShowSpeed GTA 6 Funniest Moments! #Shorts #GTA6",
+        "source_views": 3117885,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T13:46:36.454746+00:00"
+        "_processing_started_at": "2026-12-20T14:51:50.647767+00:00"
       }
     },
     {
@@ -9585,6 +9523,25 @@
       }
     },
     {
+      "headline": "We Visited Rockstar! GTA 6 Extended Look Live Reaction - Kinda Funny Gamescast",
+      "creator": "Kinda Funny Games",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=Nd81Md-kByI",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "ROCKSTAR LEAKED GTA 6 DETAILS!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "We just got back from our visit to Rockstar Games and we're still reeling from what we saw! What do you think about the new GTA 6 gameplay? Share your thoughts in the comments below! #GTA6Reveal #GamingReaction #RockstarGames",
+        "title": "GTA 6 Extended Look Live Reaction! #Shorts #GTA6",
+        "source_views": 278975,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "We Waited 13 Years for THIS?! | GTA 6 Reaction",
       "creator": "Nuka Kitten",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -9615,14 +9572,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS THIS THE END OF WAITING?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 extended look and I'm SHOOK! What do you guys think about the new game? Share your thoughts in the comments below! Let's get the debate started! #Gaming #GTA6Reveal #GTA6Leak",
         "title": "GTA 6: Extended Look REACTION! #Shorts #GTA6",
         "source_views": 102875,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-20T14:32:53.689172+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -9891,14 +9850,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS iShowSpeed Making BANK?!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "What's the secret to iShowSpeed's insane GTA 6 earnings? Share your theories in the comments below! DM me if you think you can top his record! #GamingCommunity #GTA6",
         "title": "iShowSpeed Makes The Most Bills in GTA 6! #Shorts #GTA6",
         "source_views": 33,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-20T14:35:03.686449+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -9943,6 +9904,28 @@
         "media_id": "18475359493141678",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
+      "creator": "Live Speedy and IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "ISHOWSPEED'S GTA 6 DEBUT?!",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed play GTA 6 and I'm SHOOK! What's your take on the new game? DM me your thoughts!",
+        "title": "GTA 6 Gameplay #Shorts #GTA6",
+        "source_views": 1742216,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-20T14:51:51.209516+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -10386,8 +10369,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T13:42:34.543563+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-20T14:49:00.686862+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -10418,12 +10401,12 @@
       "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 IN ROBLOX?!",
+      "viral_hook": "WHAT IF GTA 6 IS IN ROBLOX?",
       "priority": 75,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just got hacked in Roblox and I think I found GTA 6?! Share your theories in the comments below! Is this a leak or just a prank? Let's discuss!",
-        "title": "GTA 6 Hack in Roblox?! #Shorts #GTA6",
+        "caption": "Just got hacked into GTA 6 INSIDE ROBLOX LIVE! What's going on here?! Share your theories in the comments below! @Jameson_Gaming #GTA6Roblox #GamingHacks #RobloxHacks",
+        "title": "GTA 6 INSIDE ROBLOX?! #Shorts #GTA6",
         "source_views": 681,
         "is_live": false,
         "has_facecam": false,
@@ -10534,8 +10517,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T13:50:05.006393+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-20T14:46:50.672461+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
