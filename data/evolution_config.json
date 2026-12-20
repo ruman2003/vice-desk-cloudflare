@@ -179,24 +179,6 @@
   "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
     {
-      "timestamp_utc": "2026-12-19T23:00:53.870611+00:00",
-      "reason": "Adjusting clip duration to 40 seconds to increase watch time, hook duration to 6 seconds to grab attention, zoom factor to 1.18 to create a sense of intimacy, a",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 34,
-          "to": 40
-        },
-        "hook_duration_ms": {
-          "from": 5500,
-          "to": 6000
-        },
-        "zoom_factor": {
-          "from": 1.21,
-          "to": 1.18
-        }
-      }
-    },
-    {
       "timestamp_utc": "2026-12-20T01:12:30.993379+00:00",
       "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
       "changed": {
@@ -327,6 +309,11 @@
     },
     {
       "timestamp_utc": "2026-12-20T18:56:47.271276+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-20T21:42:32.993632+00:00",
       "reason": "boost_GTAlert",
       "changed": {}
     }
