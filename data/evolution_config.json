@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 40,
+  "clip_duration_target_sec": 34,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 6000,
-  "zoom_factor": 1.18,
+  "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hinglish_story_curiosity",
@@ -175,13 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "Adjusting clip duration to 40 seconds to increase watch time, hook duration to 6 seconds to grab attention, zoom factor to 1.18 to create a sense of intimacy, a",
+  "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-19T03:06:49.152610+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-19T04:14:13.519705+00:00",
       "reason": "rotate_hook_preset_and_tone",
@@ -274,6 +269,20 @@
         "zoom_factor": {
           "from": 1.21,
           "to": 1.18
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T01:12:30.993379+00:00",
+      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 40,
+          "to": 34
+        },
+        "zoom_factor": {
+          "from": 1.18,
+          "to": 1.21
         }
       }
     }
