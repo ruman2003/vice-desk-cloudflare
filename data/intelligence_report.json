@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T11:13:03.096138+00:00",
+  "generated_at_utc": "2026-12-20T17:31:57.193623+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 416.62,
+    "credits": 413.42,
     "tier": "THRIVING",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,7 +18,7 @@
     "available": false,
     "account": {
       "followers_count": 0,
-      "reach_day": 25,
+      "reach_day": 28,
       "profile_views_day": 1,
       "accounts_engaged_day": 0,
       "total_interactions_day": 0,
@@ -62,14 +62,14 @@
       "save": 1,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 25.11,
+    "avg_engagement_per_1k_followers": 25.25,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 430580,
+        "likes": 430550,
         "comments": 1438,
-        "eng_per_1k": 129.66,
+        "eng_per_1k": 129.65,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -80,9 +80,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 37309,
+        "likes": 37342,
         "comments": 254,
-        "eng_per_1k": 36.48,
+        "eng_per_1k": 36.51,
         "lead": "FINALLY activating the Pirate Token #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -93,7 +93,7 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398366,
+        "likes": 398383,
         "comments": 1167,
         "eng_per_1k": 19.12,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -106,9 +106,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 4808,
-        "comments": 57,
-        "eng_per_1k": 4.77,
+        "likes": 5669,
+        "comments": 70,
+        "eng_per_1k": 5.63,
         "lead": "What else would the pickaxe be? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -119,9 +119,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 4267,
+        "likes": 4289,
         "comments": 15,
-        "eng_per_1k": 4.13,
+        "eng_per_1k": 4.15,
         "lead": "New secret vault in fortnite #typicalgamer #fortnite #doomsday",
         "hashtags": [
           "#typicalgamer",
@@ -147,8 +147,8 @@
     ],
     "top_niche_titles": [
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "I followed an NPC in GTA 6 for 24 Hours..",
       "Can You SURVIVE 6 Stars in GTA 6..",
+      "I Hunted Every Legendary Animal in GTA 6",
       "Living as a BILLIONAIRE in GTA 6",
       "GTA 6 - FULL GAME (Chapter 1)"
     ],
@@ -157,37 +157,37 @@
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 3115181,
+        "views": 3121516,
         "likes": 0,
         "duration": 478,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
-        "id": "vpv4xpjEsrI",
-        "title": "I followed an NPC in GTA 6 for 24 Hours..",
-        "uploader": "Caylus  ",
-        "views": 1966228,
-        "likes": 0,
-        "duration": 1110,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=vpv4xpjEsrI"
-      },
-      {
         "id": "mVogLxIVGfw",
         "title": "Can You SURVIVE 6 Stars in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1298505,
+        "views": 1299067,
         "likes": 0,
         "duration": 1060,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=mVogLxIVGfw"
       },
       {
+        "id": "4R-hqu1OLaY",
+        "title": "I Hunted Every Legendary Animal in GTA 6",
+        "uploader": "Caylus  ",
+        "views": 839830,
+        "likes": 0,
+        "duration": 2639,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=4R-hqu1OLaY"
+      },
+      {
         "id": "71t4LBHFikI",
         "title": "Living as a BILLIONAIRE in GTA 6",
         "uploader": "Caylus  ",
-        "views": 495937,
+        "views": 500145,
         "likes": 0,
         "duration": 856,
         "like_ratio_pct": 0.0,
@@ -197,47 +197,35 @@
         "id": "xLim3yPW5XM",
         "title": "GTA 6 - FULL GAME (Chapter 1)",
         "uploader": "Caylus  ",
-        "views": 477664,
+        "views": 477862,
         "likes": 0,
         "duration": 27913,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=xLim3yPW5XM"
       },
       {
-        "id": "wh6YNj2Uoug",
-        "title": "Caylus Reacts to GTA 6 Trailer 2!",
+        "id": "h1335gv1rYg",
+        "title": "GTA 6 has a huge problem..",
         "uploader": "Caylus  ",
-        "views": 345964,
+        "views": 368052,
         "likes": 0,
-        "duration": 2288,
+        "duration": 583,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=wh6YNj2Uoug"
+        "url": "https://www.youtube.com/watch?v=h1335gv1rYg"
       }
     ]
   },
   "evolution": {
-    "clip_duration_target_sec": 40,
-    "hook_style_preset": "viral_gold",
-    "caption_tone": "hinglish_story_curiosity",
-    "zoom_factor": 1.15,
+    "clip_duration_target_sec": 34,
+    "hook_style_preset": "neon_cyan",
+    "caption_tone": "duo_share_banter",
+    "zoom_factor": 1.18,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "Based on niche creator benchmarks, we will increase clip duration to 40 seconds to accommodate more engaging content. We will also boost the hook duration to 5 seconds to capture the audience's attention. The zoom factor will be adjusted to 1.15 to create a more immersive experience. The caption tone will remain the same to maintain the current audience engagement. The creator boosts will be allocated based on their average scores and niche relevance.",
+    "last_mutation_reason": "rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "clip_duration_target_sec": 40,
-      "hook_style_preset": "viral_gold",
-      "hook_duration_ms": 5000,
-      "zoom_factor": 1.15,
-      "caption_tone": "hinglish_story_curiosity",
-      "creator_boosts_delta": {
-        "ned_luke": 20,
-        "solo118": 15,
-        "ogg_steven": 10,
-        "Caylus": 25,
-        "Jameson_Gaming": 30,
-        "ItsAFtv": 20
-      },
-      "rationale": "Based on niche creator benchmarks, we will increase clip duration to 40 seconds to accommodate more engaging content. We will also boost the hook duration to 5 seconds to capture the audience's attention. The zoom factor will be adjusted to 1.15 to create a more immersive experience. The caption tone will remain the same to maintain the current audience engagement. The creator boosts will be allocated based on their average scores and niche relevance.",
+      "hook_style_preset": "neon_cyan",
+      "caption_tone": "duo_share_banter",
       "learned_search_queries": [
         "Caylus   GTA 6 gameplay reaction",
         "Jameson_Gaming GTA 6 gameplay reaction",
@@ -264,7 +252,7 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 25.11 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 25.25 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
     "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , Jameson_Gaming, ItsAFtv, avg short length=48s."
   ]
 }

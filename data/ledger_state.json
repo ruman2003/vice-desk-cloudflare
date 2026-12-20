@@ -6898,8 +6898,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T16:14:39.817481+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-20T17:31:57.199913+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -8245,8 +8245,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T16:26:27.116689+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-20T17:34:03.914191+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -9524,8 +9524,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T16:28:36.896496+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-20T17:36:14.039215+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -9802,8 +9802,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T16:30:47.246600+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-20T17:48:01.240954+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -10291,8 +10291,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T16:12:33.427039+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-20T17:52:21.222802+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -10442,8 +10442,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T15:53:39.055430+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-20T17:50:11.173384+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
