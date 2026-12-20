@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 34,
-  "hook_style_preset": "neon_cyan",
+  "clip_duration_target_sec": 40,
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
-  "hook_duration_ms": 6000,
-  "zoom_factor": 1.21,
+  "hook_duration_ms": 4500,
+  "zoom_factor": 1.15,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -6,
+    "Mythpat and MythPlays": -11,
     "Zynxize": 8,
     "Live Speedy": -14,
     "SpeedUniverse": -4,
@@ -175,13 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "Based on the insights, we've decided to increase the clip duration to 40 seconds to match the average watch time of GTAlert's best reel. We've also changed the ",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-19T07:56:30.993636+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-19T10:12:45.034722+00:00",
       "reason": "boost_GTAlert",
@@ -283,6 +278,32 @@
         "caption_tone": {
           "from": "hinglish_story_curiosity",
           "to": "duo_share_banter"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T06:16:59.621890+00:00",
+      "reason": "Based on the insights, we've decided to increase the clip duration to 40 seconds to match the average watch time of GTAlert's best reel. We've also changed the ",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 34,
+          "to": 40
+        },
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "viral_gold"
+        },
+        "hook_duration_ms": {
+          "from": 6000,
+          "to": 4500
+        },
+        "zoom_factor": {
+          "from": 1.21,
+          "to": 1.15
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hinglish_story_curiosity"
         }
       }
     }
