@@ -124,8 +124,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T17:17:55.534569+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-21T17:49:38.778205+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -964,8 +964,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T17:32:30.998593+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-21T17:46:13.140566+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -2824,7 +2824,7 @@
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 145404,
+        "source_views": 145516,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65
@@ -3098,6 +3098,28 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "age_gated"
+      }
+    },
+    {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 75,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 554011,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-21T17:59:54.917656+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -3545,27 +3567,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-06T10:12:36.046215+00:00",
         "media_id": "18460163866124512",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 IS CRAZY 😍😍😍",
-      "creator": "MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=i2kpDya7_zo",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 84,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 5772185,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T17:29:18.560877+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -4354,8 +4355,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T17:25:26.695368+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-21T17:43:05.413012+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -4800,8 +4801,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T17:22:52.627364+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-21T17:52:57.606352+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -9494,11 +9495,11 @@
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 3149434,
+        "source_views": 3149959,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T17:29:18.087442+00:00"
+        "_processing_started_at": "2026-12-21T17:59:27.476115+00:00"
       }
     },
     {
@@ -10572,7 +10573,7 @@
       "section_range": "*00:06:26-00:07:31",
       "viral_hook": "CAN WE SURVIVE GTA 6?",
       "priority": 80,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just when I thought I was good, GTA 6 takes me down a peg! What's the craziest thing that's happened to you in the game? Share your stories in the comments below!",
         "title": "GTA 6 HANDS TIED Challenge! #Shorts #GTA6",
@@ -10581,7 +10582,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-21T17:12:30.023437+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -10806,14 +10808,15 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
         "source_views": 681,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-21T17:59:27.729513+00:00"
       }
     },
     {
@@ -10987,6 +10990,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T10:12:30.074294+00:00",
         "media_id": "17892868047476817",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "🔴PLAYING GTA 6 RIGHT NOW GET IN HERE!",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=hwSg39yIBGU",
+      "stream_timestamp_offset": "00:07:30",
+      "section_range": "*00:07:30-00:08:35",
+      "viral_hook": "SPEED FINDS HIDDEN CAYO",
+      "priority": 92,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "He literally screamed when he found this spot 😭💀 Who else is playing? Drop a 🔥 if you think he cracked the code or just got lucky. #GTA6 #IShowSpeed #Gaming #Shorts",
+        "title": "IShowSpeed Breaks GTA 6 Map #Shorts #GTA6",
+        "source_views": 39379251,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-21T17:56:23.897803+00:00",
         "_consecutive_failures": 1
       }
     }
