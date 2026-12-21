@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 34,
+  "clip_duration_target_sec": 42,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
-  "hook_duration_ms": 6000,
-  "zoom_factor": 1.18,
+  "hook_duration_ms": 5500,
+  "zoom_factor": 1.15,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hinglish_story_curiosity",
@@ -176,26 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "boost_GTAlert",
+  "last_mutation_reason": "Adjustments made to improve engagement based on top-performing creators in the GTA 6 niche. The clip duration has been increased to 42 seconds to accommodate mo",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-20T11:13:03.094986+00:00",
-      "reason": "Based on niche creator benchmarks, we will increase clip duration to 40 seconds to accommodate more engaging content. We will also boost the hook duration to 5 ",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 34,
-          "to": 40
-        },
-        "hook_duration_ms": {
-          "from": 4500,
-          "to": 5000
-        },
-        "zoom_factor": {
-          "from": 1.18,
-          "to": 1.15
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-20T13:12:25.563806+00:00",
       "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
@@ -298,6 +280,24 @@
       "timestamp_utc": "2026-12-21T10:42:38.035136+00:00",
       "reason": "boost_GTAlert",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-21T12:29:26.868755+00:00",
+      "reason": "Adjustments made to improve engagement based on top-performing creators in the GTA 6 niche. The clip duration has been increased to 42 seconds to accommodate mo",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 34,
+          "to": 42
+        },
+        "hook_duration_ms": {
+          "from": 6000,
+          "to": 5500
+        },
+        "zoom_factor": {
+          "from": 1.18,
+          "to": 1.15
+        }
+      }
     }
   ]
 }
