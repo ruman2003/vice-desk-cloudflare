@@ -179,11 +179,6 @@
   "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
     {
-      "timestamp_utc": "2026-12-20T03:42:30.195044+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
-    {
       "timestamp_utc": "2026-12-20T05:12:47.940985+00:00",
       "reason": "rotate_hook_preset_and_tone",
       "changed": {
@@ -305,6 +300,11 @@
     },
     {
       "timestamp_utc": "2026-12-20T23:51:05.474092+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-21T02:26:35.849245+00:00",
       "reason": "boost_GTAlert",
       "changed": {}
     }
