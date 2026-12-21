@@ -124,8 +124,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T13:12:48.858753+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-21T15:25:33.762346+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -1464,6 +1464,25 @@
       }
     },
     {
+      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
+      "stream_timestamp_offset": "00:07:30",
+      "section_range": "*00:07:30-00:08:35",
+      "viral_hook": "GTA 6 MAP LEAKED?!",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Ye map dekh ke dil dhadak gaya! 🤯 Kya ye cars real hain? Comment mein batao! 👇 #GTA6 #Mythpat #GamingHindi #Shorts #GTA6Leaks",
+        "title": "Mythpat Explains GTA 6 Supercars & Map #Shorts #GTA6",
+        "source_views": 3941588,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Exploring GTA 6’s Driving Mechanics",
       "creator": "Hazardous",
       "event_category": "VEHICLE_PHYSICS",
@@ -1965,7 +1984,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT IF GTA 6 ENDS SO TRAGICALLY?",
       "priority": 64,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, I'm still reeling from the Jason & Lucia cutscenes! What do you think about the multiple endings in GTA 6? Share your theories in the comments below! #GamingCommunity #GTA6Theories",
         "title": "GTA 6 ENDINGS EXPLAINED! #Shorts #GTA6",
@@ -3061,6 +3080,25 @@
       }
     },
     {
+      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
+      "creator": "TimTheTatman",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 554011,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -3508,6 +3546,27 @@
       }
     },
     {
+      "headline": "GTA 6 IS CRAZY 😍😍😍",
+      "creator": "MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=i2kpDya7_zo",
+      "stream_timestamp_offset": "00:02:30",
+      "section_range": "*00:02:30-00:03:35",
+      "viral_hook": "WAIT FOR THE END",
+      "priority": 84,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "I genuinely didn't expect this level of detail 😳. Is this the new standard? Drop a 🚗 if you're hyped or 🛑 if you're skeptical. #GTA6 #RockstarGames #GamingShorts #GTA6Leaks",
+        "title": "GTA 6 Just Broke My Brain #Shorts #GTA6",
+        "source_views": 5771999,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-21T15:34:33.308330+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 IS FINALLY HERE?! 😱🔥 Downloading LIVE + My First Reaction! | GTA VI",
       "creator": "Unknown Gamerzz.",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -3917,7 +3976,7 @@
       "section_range": "*00:02:00-00:03:05",
       "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
       "priority": 80,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new storyline? Share your thoughts in the comments below!",
         "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
@@ -3929,6 +3988,25 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "GTA 6 BROKE MY BRAIN",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Mythpat literally lost it watching this! 😱 The level of detail is insane. Does this trailer ruin the hype or make it worse? Drop your take below! 👇 #GTA6 #GrandTheftAuto6 #Gaming #Mythpat #GamerLife",
+        "title": "GTA 6 Trailer: Mythpat's Reaction #Shorts #GTA6",
+        "source_views": 4328585,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -4717,8 +4795,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T13:30:40.420888+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-21T15:29:57.503490+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -7946,6 +8024,28 @@
       }
     },
     {
+      "headline": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=miGclAow9KI",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "HE LOST HIS MIND",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Bro actually screamed at the screen 🤯 Who else is ready for Vice City? DM this to your squad so you don't miss the drop! 👇 #GTA6 #IShowSpeed #Gaming #ViceCity #Shorts",
+        "title": "Speed Reacts To GTA 6 Trailer! #Shorts #GTA6",
+        "source_views": 4471075,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-21T15:33:06.535655+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "REACTING to GTA 6 Proves Streamers Are Ruining Gaming",
       "creator": "xChaseMoney",
       "event_category": "LIVE_STREAM_REACTION",
@@ -9399,6 +9499,26 @@
       }
     },
     {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:39",
+      "section_range": "*00:02:39-00:03:44",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 3147383,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-21T15:34:33.305902+00:00"
+      }
+    },
+    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -9963,8 +10083,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T12:29:26.876712+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-21T15:18:32.349721+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -10476,8 +10596,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T12:31:35.568875+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-21T15:21:11.747146+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
