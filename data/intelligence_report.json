@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T12:29:26.870035+00:00",
+  "generated_at_utc": "2026-12-21T18:43:05.209960+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 398.28,
+    "credits": 393.43,
     "tier": "HUNGRY",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,7 +18,7 @@
     "available": false,
     "account": {
       "followers_count": 0,
-      "reach_day": 18,
+      "reach_day": 21,
       "profile_views_day": 0,
       "accounts_engaged_day": 0,
       "total_interactions_day": 0,
@@ -62,12 +62,12 @@
       "save": 1,
       "question": 2
     },
-    "avg_engagement_per_1k_followers": 26.88,
+    "avg_engagement_per_1k_followers": 26.91,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 430441,
+        "likes": 430399,
         "comments": 1439,
         "eng_per_1k": 129.65,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -80,9 +80,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 37421,
+        "likes": 37437,
         "comments": 256,
-        "eng_per_1k": 36.59,
+        "eng_per_1k": 36.62,
         "lead": "FINALLY activating the Pirate Token #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -93,7 +93,7 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398525,
+        "likes": 398577,
         "comments": 1170,
         "eng_per_1k": 19.13,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -106,9 +106,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 13302,
-        "comments": 169,
-        "eng_per_1k": 13.24,
+        "likes": 13352,
+        "comments": 170,
+        "eng_per_1k": 13.28,
         "lead": "Who will you choose? #fortnite #typicalgamer #doomsday",
         "hashtags": [
           "#fortnite",
@@ -120,9 +120,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 6465,
-        "comments": 85,
-        "eng_per_1k": 6.44,
+        "likes": 6621,
+        "comments": 89,
+        "eng_per_1k": 6.6,
         "lead": "What else would the pickaxe be? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -140,106 +140,95 @@
     "videos_analyzed": 10,
     "recommended_short_duration_sec": 0,
     "top_niche_creators": [
-      "Caylus  ",
       "Jameson_Gaming",
+      "Caylus  ",
+      "Caylus Games",
       "ItsAFtv",
       "LabyrinthLaughs"
     ],
     "top_niche_titles": [
-      "Busting 33 MYTHS In GTA 6!",
       "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "I Broke EVERY LAW in GTA 6..",
-      "Living as a BILLIONAIRE in GTA 6",
-      "GTA 6 has a huge problem.."
+      "This Game Looks BETTER Than GTA 6..",
+      "GTA 6 vs GTA 5 Ultimate Comparison",
+      "GTA 6 has a huge problem..",
+      "Fully Upgrading a BUGATTI in GTA 6.."
     ],
     "top_videos": [
-      {
-        "id": "wWXs9eKfllg",
-        "title": "Busting 33 MYTHS In GTA 6!",
-        "uploader": "Caylus  ",
-        "views": 3427879,
-        "likes": 0,
-        "duration": 1432,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=wWXs9eKfllg"
-      },
       {
         "id": "WRmFAdM9Y7o",
         "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
         "uploader": "Jameson_Gaming",
-        "views": 3144830,
+        "views": 3150715,
         "likes": 0,
         "duration": 478,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
       },
       {
-        "id": "zj5Jvmc-kvA",
-        "title": "I Broke EVERY LAW in GTA 6..",
+        "id": "akhH6j0EGVY",
+        "title": "This Game Looks BETTER Than GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1120711,
+        "views": 1079603,
         "likes": 0,
-        "duration": 1850,
+        "duration": 568,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=zj5Jvmc-kvA"
+        "url": "https://www.youtube.com/watch?v=akhH6j0EGVY"
       },
       {
-        "id": "71t4LBHFikI",
-        "title": "Living as a BILLIONAIRE in GTA 6",
+        "id": "24RGKyK2PZM",
+        "title": "GTA 6 vs GTA 5 Ultimate Comparison",
         "uploader": "Caylus  ",
-        "views": 514336,
+        "views": 998166,
         "likes": 0,
-        "duration": 856,
+        "duration": 1600,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=71t4LBHFikI"
+        "url": "https://www.youtube.com/watch?v=24RGKyK2PZM"
       },
       {
         "id": "h1335gv1rYg",
         "title": "GTA 6 has a huge problem..",
         "uploader": "Caylus  ",
-        "views": 373300,
+        "views": 374661,
         "likes": 0,
         "duration": 583,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=h1335gv1rYg"
       },
       {
-        "id": "7RLePLnkvZo",
-        "title": "Collecting Decillionaire Supercars in GTA 6!",
+        "id": "0Vth0mai-ww",
+        "title": "Fully Upgrading a BUGATTI in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 251236,
+        "views": 280135,
         "likes": 0,
-        "duration": 713,
+        "duration": 863,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=7RLePLnkvZo"
+        "url": "https://www.youtube.com/watch?v=0Vth0mai-ww"
+      },
+      {
+        "id": "n7veXoOxHdo",
+        "title": "Deep Sea Fishing in GTA 6 is INSANE!",
+        "uploader": "Caylus Games",
+        "views": 172200,
+        "likes": 0,
+        "duration": 1487,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=n7veXoOxHdo"
       }
     ]
   },
   "evolution": {
-    "clip_duration_target_sec": 42,
+    "clip_duration_target_sec": 36,
     "hook_style_preset": "viral_gold",
     "caption_tone": "hinglish_story_curiosity",
-    "zoom_factor": 1.15,
+    "zoom_factor": 1.18,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "Adjustments made to improve engagement based on top-performing creators in the GTA 6 niche. The clip duration has been increased to 42 seconds to accommodate more content, while the hook duration has been reduced to 55 seconds to create a sense of urgency. The zoom factor has been adjusted to 1.15 to provide a clear view of the creator's face. The caption tone remains hinglish_story_curiosity to maintain the account's unique voice. Creator boosts have been added for top-performing creators in the niche to encourage collaboration and engagement.",
+    "last_mutation_reason": "steady_state_check",
     "applied_mutations": {
-      "clip_duration_target_sec": 42,
-      "hook_style_preset": "viral_gold",
-      "hook_duration_ms": 5500,
-      "zoom_factor": 1.15,
-      "caption_tone": "hinglish_story_curiosity",
-      "creator_boosts_delta": {
-        "ned_luke": 20,
-        "solo118": 15,
-        "ogg_steven": 10,
-        "carryminati": 8
-      },
-      "rationale": "Adjustments made to improve engagement based on top-performing creators in the GTA 6 niche. The clip duration has been increased to 42 seconds to accommodate more content, while the hook duration has been reduced to 55 seconds to create a sense of urgency. The zoom factor has been adjusted to 1.15 to provide a clear view of the creator's face. The caption tone remains hinglish_story_curiosity to maintain the account's unique voice. Creator boosts have been added for top-performing creators in the niche to encourage collaboration and engagement.",
       "learned_search_queries": [
-        "Caylus   GTA 6 gameplay reaction",
         "Jameson_Gaming GTA 6 gameplay reaction",
-        "ItsAFtv GTA 6 gameplay reaction"
+        "Caylus   GTA 6 gameplay reaction",
+        "Caylus Games GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
@@ -251,9 +240,9 @@
       ]
     },
     "suggested_search_queries": [
-      "Caylus   GTA 6 gameplay reaction",
       "Jameson_Gaming GTA 6 gameplay reaction",
-      "ItsAFtv GTA 6 gameplay reaction"
+      "Caylus   GTA 6 gameplay reaction",
+      "Caylus Games GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -262,7 +251,7 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 26.88 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , Jameson_Gaming, ItsAFtv, avg short length=48s."
+    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 26.91 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Jameson_Gaming, Caylus  , Caylus Games, avg short length=48s."
   ]
 }

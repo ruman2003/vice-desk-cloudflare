@@ -5,7 +5,7 @@
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-21T18:18:58.717348+00:00",
+  "last_checkpoint_utc": "2026-12-21T18:43:04.550805+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-21T12:29:21.163575+00:00",
+  "last_niche_analysis_utc": "2026-12-21T18:43:00.534465+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -68,8 +68,9 @@
       "#doomsday"
     ],
     "yt_top_creators": [
-      "Caylus  ",
       "Jameson_Gaming",
+      "Caylus  ",
+      "Caylus Games",
       "ItsAFtv",
       "LabyrinthLaughs"
     ],
