@@ -176,34 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "Increase clip duration to 40 seconds to improve watch time. Switch to viral_gold hook style preset to increase curiosity. Increase hook duration to 6 seconds to",
+  "last_mutation_reason": "steady_state_check",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-20T06:16:59.621890+00:00",
-      "reason": "Based on the insights, we've decided to increase the clip duration to 40 seconds to match the average watch time of GTAlert's best reel. We've also changed the ",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 34,
-          "to": 40
-        },
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "viral_gold"
-        },
-        "hook_duration_ms": {
-          "from": 6000,
-          "to": 4500
-        },
-        "zoom_factor": {
-          "from": 1.21,
-          "to": 1.15
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-20T08:42:32.841168+00:00",
       "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
@@ -319,6 +293,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-21T06:12:36.006953+00:00",
+      "reason": "steady_state_check",
+      "changed": {}
     }
   ]
 }

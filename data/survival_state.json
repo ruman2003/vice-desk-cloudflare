@@ -5,7 +5,7 @@
   "tier": "THRIVING",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-21T05:42:32.216453+00:00",
+  "last_checkpoint_utc": "2026-12-21T06:12:35.751874+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,13 +51,13 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-20T23:50:57.040170+00:00",
+  "last_niche_analysis_utc": "2026-12-21T06:12:31.301030+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "FINALLY activating the Pirate Token #fortnite #typicalgamer",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
-      "What else would the pickaxe be? #fortnite #typicalgamer"
+      "Who will you choose? #fortnite #typicalgamer #doomsday"
     ],
     "ig_niche_hashtags": [
       "#gta6",
@@ -74,11 +74,7 @@
       "LabyrinthLaughs"
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": [
-      21,
-      20,
-      22
-    ]
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-21T05:12:18.529414+00:00"
 }
