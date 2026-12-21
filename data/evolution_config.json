@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 42,
+  "clip_duration_target_sec": 36,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
-  "zoom_factor": 1.15,
+  "zoom_factor": 1.18,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hinglish_story_curiosity",
@@ -176,22 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "Adjustments made to improve engagement based on top-performing creators in the GTA 6 niche. The clip duration has been increased to 42 seconds to accommodate mo",
+  "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-20T13:12:25.563806+00:00",
-      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 40,
-          "to": 34
-        },
-        "zoom_factor": {
-          "from": 1.15,
-          "to": 1.18
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-20T15:42:42.115368+00:00",
       "reason": "boost_GTAlert",
@@ -296,6 +282,20 @@
         "zoom_factor": {
           "from": 1.18,
           "to": 1.15
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-21T13:12:48.651201+00:00",
+      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 42,
+          "to": 36
+        },
+        "zoom_factor": {
+          "from": 1.15,
+          "to": 1.18
         }
       }
     }
