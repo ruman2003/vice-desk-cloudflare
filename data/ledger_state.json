@@ -1049,8 +1049,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T07:46:20.577484+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-21T08:14:39.153048+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
@@ -1443,25 +1443,6 @@
       }
     },
     {
-      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "GTA 6 SUPER CARS EXPOSED",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Yeh map details toh sach me insane hain! 😱 Kya aapko lagta hai yeh vehicles real hain? Comment mein batao! 👇\n\n#GTA6 #Mythpat #GamingHindi #GTA6Leak #GamerLife",
-        "title": "GTA 6 Supercars & Full Map Revealed! #Shorts #GTA6",
-        "source_views": 3940223,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Exploring GTA 6’s Driving Mechanics",
       "creator": "Hazardous",
       "event_category": "VEHICLE_PHYSICS",
@@ -1759,8 +1740,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T07:42:41.058556+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-21T08:12:32.631911+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -3059,28 +3040,6 @@
       }
     },
     {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 LIVING UP TO HYPE?",
-      "priority": 75,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just watched the extended look at GTA 6 with @TimTheTatman and I'm SHOOK! What do you guys think? Share your thoughts in the comments below! Let's get the debate started!",
-        "title": "GTA 6 Extended Look Live Reaction! #Shorts #GTA6",
-        "source_views": 554010,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T07:55:57.337058+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -3462,27 +3421,6 @@
         "media_id": "18114477101257793",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6 POLICE CHASE GAME CHANGER?",
-      "priority": 76,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 and I'm MIND. BLOWN. The new police wanted system is insane! I've been wanted for like 10 minutes and the cops are everywhere! What do you guys think about this new system? Share your thoughts in the comments below!",
-        "title": "GTA 6's Police Wanted System REVEALED! #Shorts #GTA6",
-        "source_views": 1473474,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T07:49:28.937817+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -5255,26 +5193,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:42:17.506634+00:00",
         "media_id": "18237519505330531"
-      }
-    },
-    {
-      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
-      "stream_timestamp_offset": "00:05:52",
-      "section_range": "*00:05:52-00:06:57",
-      "viral_hook": "GTA 6 REVEAL CHANGES EVERYTHING?",
-      "priority": 84,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Gamers lose it when Niko Bellic is finally revealed in GTA 6! What do you think about this iconic character's return? Share your thoughts in the comments below! #GTA6Reactions #GamingCommunity",
-        "title": "GTA 6 Niko Bellic Reveal Compilation! #Shorts #GTA6",
-        "source_views": 1858235,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T07:49:28.935342+00:00"
       }
     },
     {
@@ -9011,27 +8929,6 @@
       }
     },
     {
-      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
-      "creator": "Typical Gamer",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
-      "stream_timestamp_offset": "00:07:06",
-      "section_range": "*00:07:06-00:08:11",
-      "viral_hook": "WHAT'S ON THE CRUISE SHIP?!",
-      "priority": 76,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just got to the cruise ship in GTA 6 and I'm already seeing some crazy stuff! Who else is playing this game? I need to know what you guys are finding on the ship! #GTA6Community #GamingReactions",
-        "title": "GTA 6 Cruise Ship Invasion #Shorts #GTA6",
-        "source_views": 1314732,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T07:52:37.336553+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -9444,36 +9341,17 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 LEAKS EXPOSED?",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "OMG, I just saw the craziest IShowSpeed GTA 6 leaks! What do you guys think is real and what's just a rumor? Share your theories in the comments below!",
-        "title": "ISHOWSPEED GTA 6 LEAKS 🤯 #Shorts #GTA6",
-        "source_views": 3140366,
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 3140868,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T07:49:28.605348+00:00"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:05",
-      "section_range": "*00:02:05-00:03:10",
-      "viral_hook": "SPEED CRIED IN VICE CITY",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "The way he reacted to that NPC glitch is pure chaos 🤣 Tag a friend who would actually cry over a game bug! 👇 #GTA6 #IShowSpeed #GamingMemes #ViralGaming",
-        "title": "IShowSpeed Broke GTA6? 😱 #Shorts #GTA6",
-        "source_views": 3140549,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
+        "_processing_started_at": "2026-12-21T08:17:35.444226+00:00"
       }
     },
     {
@@ -10736,17 +10614,17 @@
       "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 HIDDEN IN ROBLOX?!?",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "OMG, you guys! I just found GTA 6 INSIDE Roblox! Is this a teaser or a hack?! Share your thoughts in the comments below! DM me if you think I'm crazy! #GamingCommunity #GTA6Theories",
-        "title": "GTA 6 HACKING IN ROBLOX #Shorts #GTA6",
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
         "source_views": 681,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T07:57:23.986967+00:00"
+        "_processing_started_at": "2026-12-21T08:17:35.669339+00:00"
       }
     },
     {
@@ -10833,27 +10711,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:47:25.266929+00:00",
         "media_id": "18084586898356404",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "🔴FIRST TO MAKE $1 MILLION IN GTA 6 WINS! ft. Kai Cenat 💰",
-      "creator": "IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=91c96JtcIFg",
-      "stream_timestamp_offset": "00:07:30",
-      "section_range": "*00:07:30-00:08:35",
-      "viral_hook": "Speed Broke The Economy",
-      "priority": 92,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "The chaos in Los Santos is UNREAL. 😱 Speed is literally out of his mind trying to break the game. Who do you think actually secured the bag? Drop your pick below 👇 #GTA6 #IShowSpeed #KaiCenat #Gaming",
-        "title": "IShowSpeed vs Kai Cenat: Who Hit $1M First? #Shorts #GTA6",
-        "source_views": 6864162,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T07:58:06.591102+00:00",
         "_consecutive_failures": 1
       }
     },
