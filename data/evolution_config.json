@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 34,
-  "hook_style_preset": "neon_cyan",
+  "clip_duration_target_sec": 40,
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
-  "hook_duration_ms": 5000,
-  "zoom_factor": 1.18,
+  "hook_duration_ms": 6000,
+  "zoom_factor": 1.15,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -11,
+    "Mythpat and MythPlays": -15,
     "Zynxize": 8,
     "Live Speedy": -14,
     "SpeedUniverse": -4,
@@ -131,7 +131,7 @@
     "Cluckin' Bell": 2,
     "SpeedZoneHD": 2,
     "Caylus   and YouTube": 2,
-    "Glitch Girl Muskan": 15,
+    "Glitch Girl Muskan": 5,
     "GTAlert": 15,
     "ned_luke": 15,
     "solo118": 15,
@@ -176,22 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "boost_GTAlert",
+  "last_mutation_reason": "Increase clip duration to 40 seconds to improve watch time. Switch to viral_gold hook style preset to increase curiosity. Increase hook duration to 6 seconds to",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-20T05:12:47.940985+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-20T06:16:59.621890+00:00",
       "reason": "Based on the insights, we've decided to increase the clip duration to 40 seconds to match the average watch time of GTAlert's best reel. We've also changed the ",
@@ -307,6 +293,32 @@
       "timestamp_utc": "2026-12-21T02:26:35.849245+00:00",
       "reason": "boost_GTAlert",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-21T05:12:22.071391+00:00",
+      "reason": "Increase clip duration to 40 seconds to improve watch time. Switch to viral_gold hook style preset to increase curiosity. Increase hook duration to 6 seconds to",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 34,
+          "to": 40
+        },
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "viral_gold"
+        },
+        "hook_duration_ms": {
+          "from": 5000,
+          "to": 6000
+        },
+        "zoom_factor": {
+          "from": 1.18,
+          "to": 1.15
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hinglish_story_curiosity"
+        }
+      }
     }
   ]
 }
