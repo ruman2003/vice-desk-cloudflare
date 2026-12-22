@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 36,
-  "hook_style_preset": "neon_cyan",
+  "clip_duration_target_sec": 40,
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
-  "hook_duration_ms": 6000,
-  "zoom_factor": 1.18,
+  "hook_duration_ms": 5000,
+  "zoom_factor": 1.15,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -131,7 +131,7 @@
     "Cluckin' Bell": 2,
     "SpeedZoneHD": 2,
     "Caylus   and YouTube": 2,
-    "Glitch Girl Muskan": 15,
+    "Glitch Girl Muskan": 12,
     "GTAlert": 15,
     "ned_luke": 15,
     "solo118": 15,
@@ -159,30 +159,24 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
-    "Jameson_Gaming GTA 6 gameplay reaction",
     "Caylus   GTA 6 gameplay reaction",
-    "Caylus Games GTA 6 gameplay reaction"
+    "Jameson_Gaming GTA 6 gameplay reaction",
+    "ItsAFtv GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
     "#gta5",
     "#fortnite",
     "#typicalgamer",
-    "#carryminati",
-    "#doomsday"
+    "#carryminati"
   ],
   "preferred_posting_hours_utc": [
     21,
     20,
     22
   ],
-  "last_mutation_reason": "boost_GTAlert",
+  "last_mutation_reason": "To increase views and engagement, we'll adopt a more attention-grabbing hook style and tone, while also adjusting the clip duration to match the YouTube niche b",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-21T02:26:35.849245+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-21T05:12:22.071391+00:00",
       "reason": "Increase clip duration to 40 seconds to improve watch time. Switch to viral_gold hook style preset to increase curiosity. Increase hook duration to 6 seconds to",
@@ -320,6 +314,32 @@
       "timestamp_utc": "2026-12-21T23:11:12.869444+00:00",
       "reason": "boost_GTAlert",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-22T01:36:36.958100+00:00",
+      "reason": "To increase views and engagement, we'll adopt a more attention-grabbing hook style and tone, while also adjusting the clip duration to match the YouTube niche b",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 36,
+          "to": 40
+        },
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "viral_gold"
+        },
+        "hook_duration_ms": {
+          "from": 6000,
+          "to": 5000
+        },
+        "zoom_factor": {
+          "from": 1.18,
+          "to": 1.15
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hinglish_story_curiosity"
+        }
+      }
     }
   ]
 }

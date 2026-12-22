@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 388.08,
+  "credits": 386.19,
   "max_credits": 500.0,
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-22T00:42:06.902506+00:00",
+  "last_checkpoint_utc": "2026-12-22T01:36:35.292136+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,31 +51,33 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-21T18:43:00.534465+00:00",
+  "last_niche_analysis_utc": "2026-12-22T01:36:26.786202+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "FINALLY activating the Pirate Token #fortnite #typicalgamer",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
-      "Who will you choose? #fortnite #typicalgamer #doomsday"
+      "What else would the pickaxe be? #fortnite #typicalgamer"
     ],
     "ig_niche_hashtags": [
       "#gta6",
       "#gta5",
       "#fortnite",
       "#typicalgamer",
-      "#carryminati",
-      "#doomsday"
+      "#carryminati"
     ],
     "yt_top_creators": [
-      "Jameson_Gaming",
       "Caylus  ",
-      "Caylus Games",
+      "Jameson_Gaming",
       "ItsAFtv",
       "LabyrinthLaughs"
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": []
+    "own_peak_hours_utc": [
+      21,
+      20,
+      22
+    ]
   },
-  "last_insights_fetch_utc": "2026-12-21T23:11:09.202385+00:00"
+  "last_insights_fetch_utc": "2026-12-22T01:36:26.786202+00:00"
 }
