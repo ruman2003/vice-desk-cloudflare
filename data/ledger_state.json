@@ -1014,26 +1014,6 @@
       }
     },
     {
-      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
-      "stream_timestamp_offset": "00:05:53",
-      "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "6 STARS IN GTA 6? WHAT'S REAL?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched Caylus take on the impossible 6-star challenge in GTA 6! What do you think? Is it legit or just a glitch? Share your thoughts in the comments below and let's get the debate going! #GamingCommunity #GTA6",
-        "title": "GTA 6 6 STAR CHALLENGE! #Shorts #GTA6",
-        "source_views": 1303378,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T06:28:22.392523+00:00"
-      }
-    },
-    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -1106,7 +1086,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "AA GAMING UNSEEN GTA 6 MOMENT 😱🔥",
       "priority": 74,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Wait for the ending... AA gaming was not ready for this. 💀\n\nDid you expect this? Drop your thoughts in comments! 👇\n\n#GTA6 #ViceCity #GTA6Moments #GamingReels #IndianGaming #ViralGaming",
         "title": "What happened with AA gaming in GTA 6?! #Shorts #GTA6",
@@ -1114,30 +1094,9 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-21T11:26:19.642551+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-22T06:42:46.555480+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "CarryMinati GTA 6 CarryIsLive GTA VI Shocking Moment GTA 6 #GTA6 #GTAVI #CarryMinati #CarryIsLive",
-      "creator": "AA gaming",
-      "event_category": "CARRY_VICE_CITY",
-      "stream_url": "https://www.youtube.com/watch?v=jHwUkmut2yQ",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "Kya CarryMinati GTA 6 Me Hai?",
-      "priority": 74,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Mujhe laga ki CarryMinati GTA 6 me apne khelne ka style change karke aayenge. Kya aapke paas bhi koi guess hai? Share kare apne comment mein!",
-        "title": "CarryMinati GTA 6 Shocking Moment #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T06:23:25.839204+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -3313,8 +3272,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T06:19:02.417400+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-22T06:58:29.565493+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -3419,8 +3378,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T06:31:58.477002+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-22T06:54:51.119507+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -5235,8 +5194,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T06:12:49.447754+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-22T07:01:22.893708+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -9704,26 +9663,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED'S GTA 6 SHOCKER!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the 15 min mark and I'm still trying to process that insane moment! What's your take on it? DM me your thoughts! #GamingCommunity #GTA6Reactions #IShowSpeedGTA6",
-        "title": "GTA 6 IShowSpeed Moments #Shorts #GTA6",
-        "source_views": 3158242,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T06:23:25.576227+00:00"
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -10121,26 +10060,6 @@
       }
     },
     {
-      "headline": "We Visited Rockstar! GTA 6 Extended Look Live Reaction - Kinda Funny Gamescast",
-      "creator": "Kinda Funny Games",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=Nd81Md-kByI",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "WE SAW GTA 6'S BIGGEST SECRET!",
-      "priority": 75,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just got back from Rockstar and I'm still trying to process what we saw! Was it too much or just right? Share your thoughts in the comments below! What do you think about GTA 6's new features? Let's discuss! #GTA6Reveal #GamingReactions #RockstarGames",
-        "title": "GTA 6 Extended Look Reaction! #Shorts #GTA6",
-        "source_views": 279104,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T06:28:22.641711+00:00"
-      }
-    },
-    {
       "headline": "We Waited 13 Years for THIS?! | GTA 6 Reaction",
       "creator": "Nuka Kitten",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -10396,27 +10315,7 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T21:17:20.132325+00:00",
-        "media_id": "17897247576432961"
-      }
-    },
-    {
-      "headline": "iShowSpeed Beats GTA 6... (CRIES)",
-      "creator": "SpeedUniverse",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=qWhka_KYKic",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS iSHOWSPEED'S LUCK RUNNING OUT?",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just when you thought iShowSpeed was invincible... What do you think about his loss? Share your thoughts in the comments below! #GTA6 #Gaming #iShowSpeed",
-        "title": "iShowSpeed BEATS GTA 6... (CRIES) #Shorts #GTA6",
-        "source_views": 73520,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T06:28:22.644007+00:00",
+        "media_id": "17897247576432961",
         "_consecutive_failures": 1
       }
     },
@@ -11083,26 +10982,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18141522349660951"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 IN ROBLOX?!",
-      "priority": 75,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just got hacked into GTA 6 inside Roblox and I'm SHOOK! Share your theories in the comments below! Is this a legit leak or just a clever prank? Let's discuss! #GTA6Leak #RobloxHacks #GamingCommunity",
-        "title": "GTA 6 Leak in Roblox? #Shorts #GTA6",
-        "source_views": 681,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T06:23:25.837175+00:00"
       }
     },
     {
