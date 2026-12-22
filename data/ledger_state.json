@@ -1014,6 +1014,25 @@
       }
     },
     {
+      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
+      "stream_timestamp_offset": "00:05:53",
+      "section_range": "*00:05:53-00:06:58",
+      "viral_hook": "WHAT IF GTA 6 IS TOO HARD?",
+      "priority": 88,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched @Caylus get DESTROYED by 6-star difficulty in GTA 6! Can anyone actually beat this? DM me if you think you can take on the challenge! #GTA6Challenge #GamingCommunity",
+        "title": "GTA 6 6 Stars Challenge! #Shorts #GTA6",
+        "source_views": 1303183,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -2865,16 +2884,18 @@
       "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "viral_hook": "CAN I SURVIVE 6 STAR CHAOS?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 147877,
+        "caption": "Just when I thought I had this game on lock... that cop car appeared out of nowhere! Who else has ever been in a 6 star wanted level chase? Share your worst gaming moments in the comments below! #GamingFails #GTA6",
+        "title": "GTA 6 - FASTEST ESCAPE EVER! #Shorts #GTA6",
+        "source_views": 148178,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T05:54:13.737400+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -3275,6 +3296,27 @@
       }
     },
     {
+      "headline": "GTA 6 FAILS - #16 (GTA 6 Funny Moments)",
+      "creator": "Red Arcade",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=_1eW62vPlqQ",
+      "stream_timestamp_offset": "00:07:25",
+      "section_range": "*00:07:25-00:08:30",
+      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?",
+      "priority": 68,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just when I thought I was getting the hang of it... My GTA 6 skills are put to the test in this epic fail! Can you believe what just happened? Share your worst gaming fails with me in the comments below! #GamingFails #GTA6Fails #GamerReactions",
+        "title": "GTA 6 FAILS - #16 #Shorts #GTA6",
+        "source_views": 711422,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T05:51:22.778662+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 FAILS - #8 (GTA 6 Funny Moments)",
       "creator": "Red Arcade",
       "event_category": "VEHICLE_PHYSICS",
@@ -3529,6 +3571,27 @@
         "media_id": "18114477101257793",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:07:56",
+      "section_range": "*00:07:56-00:09:01",
+      "viral_hook": "WHAT HAPPENS WHEN YOU GET CAUGHT?",
+      "priority": 76,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just played the new GTA 6 and I'm still reeling from the insane police wanted system! You guys gotta try it out and share your craziest wanted moments with me! #GamingCommunity #GTA6",
+        "title": "GTA 6 Police Wanted System REACTED! #Shorts #GTA6",
+        "source_views": 1475833,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T05:46:42.229405+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -4726,25 +4789,6 @@
       }
     },
     {
-      "headline": "GTA 6 – CRAZY 5-Star Police Chase & Rampage at Vice Ocean Beach!",
-      "creator": "Champs Network",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=8-DRGbQ1IXc",
-      "stream_timestamp_offset": "00:03:00",
-      "section_range": "*00:03:00-00:04:05",
-      "viral_hook": "COPS CANNOT CATCH HIM",
-      "priority": 82,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "The police AI is absolutely cooked in this build 🤯 Who is winning this chase? Drop a 🚔 if you'd survive or 🏃 if you're running! #GTA6 #RockstarGames #GamingClips #ViceCity",
-        "title": "GTA 6 Vice City Rampage Gone Wrong #Shorts #GTA6",
-        "source_views": 7970855,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 – CRAZY 6-Star Police Chase & Rampage at Vice Ocean Beach & Military Base!",
       "creator": "GameV",
       "event_category": "5_STAR_POLICE",
@@ -5171,6 +5215,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-11T05:42:54.086965+00:00",
         "media_id": "18134856280694052"
+      }
+    },
+    {
+      "headline": "GTA VI - 6 Star Military Fighter Jet Dogfight",
+      "creator": "Ultra.Nas10",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=he2rkObCqJ8",
+      "stream_timestamp_offset": "00:03:54",
+      "section_range": "*00:03:54-00:04:59",
+      "viral_hook": "JET FIGHTER SECRETS LEAKED?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed the most insane 6-star dogfight in GTA 6! Anyone else get to fly a fighter jet? What's the most insane thing you've done in the game? Share your experiences in the comments below!",
+        "title": "GTA 6 Jet Dogfight #Shorts #GTA6",
+        "source_views": 6,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -6405,6 +6468,27 @@
       }
     },
     {
+      "headline": "I Survived 100 Hours In GTA 6",
+      "creator": "MrBeast Gaming",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=ymCHX_Dcc-U",
+      "stream_timestamp_offset": "00:10:07",
+      "section_range": "*00:10:07-00:11:12",
+      "viral_hook": "IS GTA 6 TOO TOUGH FOR ME?",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just survived 100 hours in GTA 6 and I'm SHOOK. What's the longest you've played a game? Share your story in the comments below! #GamingCommunity #GTA6Survival",
+        "title": "100 HOURS IN GTA 6! #Shorts #GTA6",
+        "source_views": 96958900,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T05:59:08.445774+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "I Survived the Police Army for 100 Days – GTA 6 Police Stars",
       "creator": "Mr. Chamo",
       "event_category": "5_STAR_POLICE",
@@ -7165,6 +7249,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:13:14.140792+00:00",
         "media_id": "18100984718672694"
+      }
+    },
+    {
+      "headline": "Impossible Tank Run: Military Base to Vice City Airport in GTA 6!",
+      "creator": "BIIZ GAMERZ",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MH0Bhe4TXM4",
+      "stream_timestamp_offset": "00:03:27",
+      "section_range": "*00:03:27-00:04:32",
+      "viral_hook": "WILL HE SURVIVE THE MILITARY RUN?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, you won't believe what happens when BIIZ GAMERZ takes his tank through the Military Base and all the way to Vice City Airport! 'Was that a glitch or a skill?' Share your thoughts in the comments below! #GTA6 #TankRun #GamingCommunity",
+        "title": "GTA 6 Tank Run Challenge #Shorts #GTA6",
+        "source_views": 94,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -8141,28 +8244,6 @@
       }
     },
     {
-      "headline": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
-      "creator": "IShowSpeed",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=miGclAow9KI",
-      "stream_timestamp_offset": "00:12:30",
-      "section_range": "*00:12:30-00:13:35",
-      "viral_hook": "SPEED LOSES IT IN GTA 6",
-      "priority": 86,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "I literally screamed when that music dropped! 🗣️ Are you ready for Rockstar or is this just hype? Tell me your #1 prediction for the release date below! 👇 #GTA6 #IShowSpeed #Gaming #NextGen",
-        "title": "IShowSpeed Reacts to GTA 6 Trailer 🤯 #Shorts #GTA6",
-        "source_views": 4471199,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T04:38:38.429787+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "REACTING to GTA 6 Proves Streamers Are Ruining Gaming",
       "creator": "xChaseMoney",
       "event_category": "LIVE_STREAM_REACTION",
@@ -8977,6 +9058,28 @@
       "metadata_json": {}
     },
     {
+      "headline": "THE BOYS GTA 6 (FIRST IMPRESSIONS)",
+      "creator": "The Boys Gaming",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=o1yqzfUgmsA",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "GTA 6 LEAKED? IS IT TRUE?",
+      "priority": 75,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just got my hands on the new GTA 6 and I'm SHOOK! What do you guys think about the new graphics and gameplay? Share your thoughts in the comments below! Let's get the conversation started!",
+        "title": "GTA 6 First Impressions! #Shorts #GTA6",
+        "source_views": 621521,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T05:49:55.041511+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "THE BOYS GTA 6 - LIVE",
       "creator": "The Boys Gaming",
       "event_category": "LIVE_STREAM_REACTION",
@@ -9622,17 +9725,17 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "viral_hook": "ISHOWSPEED GTA 6 GOING TOO FAR?!?",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 3157456,
+        "caption": "Just watched the 15th minute of IShowSpeed's GTA 6 gameplay and I'm DYING!!! Did he go too far this time? Share your thoughts in the comments below! #GTA6Gaming #IsShowSpeedTooFar",
+        "title": "ISHOWSPEED GTA 6 FUNNY MOMENTS! #Shorts #GTA6",
+        "source_views": 3158010,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T04:38:38.045566+00:00"
+        "_processing_started_at": "2026-12-22T05:46:42.013217+00:00"
       }
     },
     {
@@ -9954,7 +10057,7 @@
       "section_range": "*00:12:25-00:13:30",
       "viral_hook": "IS THAT A YETI?!",
       "priority": 80,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Bro I actually screamed at my monitor fr 😱 Is this the new Bigfoot or just a random NPC? Drop a 🐾 if you think this is canon! #GTA6 #Gaming #Mythpat #Shorts",
         "title": "GTA 6 HIDDEN MONSTER?! #Shorts #GTA6",
@@ -9962,8 +10065,10 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T04:14:28.901769+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-22T05:43:31.415028+00:00",
+        "_consecutive_failures": 3,
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -10961,16 +11066,17 @@
       "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "viral_hook": "IS GTA 6 INSIDE ROBLOX? 🔥",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "caption": "OMG, I'm freaking out! Is this a hint from Rockstar? Share your thoughts in the comments below! I need to know if this is real or just a prank. #Gaming #GTA6Theories",
+        "title": "GTA 6 INSIDE ROBLOX? #Shorts #GTA6",
         "source_views": 681,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T05:51:22.776458+00:00"
       }
     },
     {
@@ -11057,27 +11163,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:47:25.266929+00:00",
         "media_id": "18084586898356404",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "🔴FIRST TO MAKE $1 MILLION IN GTA 6 WINS! ft. Kai Cenat 💰",
-      "creator": "IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=91c96JtcIFg",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "SPEED CASHES OUT GTA 6?",
-      "priority": 92,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Bro actually pulled this off in GTA 6? 😱 Who do you think takes the crown, Speed or Kai? Drop your take in the comments and send this to your gaming squad! #GTA6 #IShowSpeed #KaiCenat #GamingClips",
-        "title": "IShowSpeed vs Kai Cenat: $1M GTA 6 Challenge #Shorts #GTA6",
-        "source_views": 6867971,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T04:26:54.044539+00:00",
         "_consecutive_failures": 1
       }
     },
