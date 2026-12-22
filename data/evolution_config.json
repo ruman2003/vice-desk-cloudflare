@@ -175,13 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-21T10:42:38.035136+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-21T12:29:26.868755+00:00",
       "reason": "Adjustments made to improve engagement based on top-performing creators in the GTA 6 niche. The clip duration has been increased to 42 seconds to accommodate mo",
@@ -328,6 +323,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-22T09:15:53.123912+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }
