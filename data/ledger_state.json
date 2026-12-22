@@ -1853,8 +1853,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T22:19:04.390962+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-22T23:42:59.772381+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -2406,6 +2406,25 @@
         "_processing_started_at": "2026-12-04T01:12:43.119177+00:00",
         "media_id": "18121511411107587",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 - Greatest 5-Star Police Chase w/ Rocket Launcher",
+      "creator": "Truffle",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=0yfjLEyq1Yg",
+      "stream_timestamp_offset": "00:06:57",
+      "section_range": "*00:06:57-00:08:02",
+      "viral_hook": "WILL GTA 6 SURPASS THE LIMIT?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed the craziest 5-star chase in GTA 6! I used a rocket launcher and took down like 10 cops What's the craziest thing you've done in GTA 6? Share your stories in the comments below!",
+        "title": "GTA 6 EPIC POLICE CHASE! #Shorts #GTA6",
+        "source_views": 113186,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -4969,6 +4988,27 @@
       }
     },
     {
+      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
+      "creator": "Champs Network",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
+      "stream_timestamp_offset": "00:07:02",
+      "section_range": "*00:07:02-00:08:07",
+      "viral_hook": "WHAT'S THE BIGGEST BANK HEIST EVER?",
+      "priority": 62,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just witnessed Jason and Lucia pull off the craziest 5-star police chase escape in GTA 6! Who else thinks they're the ultimate heist duo? Share your thoughts in the comments below!",
+        "title": "GTA 6 BIGGEST BANK HEIST! #Shorts #GTA6",
+        "source_views": 294391,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T23:56:59.134077+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 – STEALING A FIGHTER JET FROM MILITARY BASE + INSANE 5-STAR MILITARY ESCAPE!",
       "creator": "ZeroLagz Games",
       "event_category": "5_STAR_POLICE",
@@ -5886,8 +5926,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T22:21:12.187428+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-22T23:45:20.940213+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -6584,6 +6624,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-10T03:13:47.141465+00:00",
         "media_id": "18132768925875537",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "I Survived 100 Hours In GTA 6",
+      "creator": "MrBeast Gaming",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=ymCHX_Dcc-U",
+      "stream_timestamp_offset": "00:10:07",
+      "section_range": "*00:10:07-00:11:12",
+      "viral_hook": "IS GTA 6 TOO REAL?",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just survived 100 hours in GTA 6 and I'm SHOOK! What's the longest you've ever played a game? Share your own gaming marathon stories in the comments below!",
+        "title": "100 Hours in GTA 6! #Shorts #GTA6",
+        "source_views": 97198016,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T23:54:52.121239+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -7540,8 +7601,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T22:23:22.328926+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-22T23:46:59.311659+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -8350,8 +8411,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T22:25:32.485714+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-22T23:50:27.284646+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
