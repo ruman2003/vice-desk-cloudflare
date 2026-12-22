@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 34,
-  "hook_style_preset": "neon_cyan",
+  "clip_duration_target_sec": 42,
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
-  "hook_duration_ms": 5000,
-  "zoom_factor": 1.18,
+  "hook_duration_ms": 5500,
+  "zoom_factor": 1.15,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -131,7 +131,7 @@
     "Cluckin' Bell": 2,
     "SpeedZoneHD": 2,
     "Caylus   and YouTube": 2,
-    "Glitch Girl Muskan": 12,
+    "Glitch Girl Muskan": 7,
     "GTAlert": 15,
     "ned_luke": 15,
     "solo118": 15,
@@ -159,9 +159,8 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
-    "Caylus   GTA 6 gameplay reaction",
     "Asmongold TV   GTA 6 gameplay reaction",
-    "Kai Cenat Live GTA 6 gameplay reaction"
+    "Caylus   GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -175,13 +174,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "Based on the insights, we should increase the clip duration to 42 seconds to match the average watch time of 12.93 seconds. We should also change the hook style",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-21T18:43:05.209427+00:00",
-      "reason": "steady_state_check",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-21T20:17:47.128307+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
@@ -309,6 +303,32 @@
         "caption_tone": {
           "from": "hinglish_story_curiosity",
           "to": "duo_share_banter"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T21:24:43.454260+00:00",
+      "reason": "Based on the insights, we should increase the clip duration to 42 seconds to match the average watch time of 12.93 seconds. We should also change the hook style",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 34,
+          "to": 42
+        },
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "viral_gold"
+        },
+        "hook_duration_ms": {
+          "from": 5000,
+          "to": 5500
+        },
+        "zoom_factor": {
+          "from": 1.18,
+          "to": 1.15
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hinglish_story_curiosity"
         }
       }
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T14:47:12.040864+00:00",
+  "generated_at_utc": "2026-12-22T21:24:43.455926+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 375.88,
+    "credits": 369.67,
     "tier": "HUNGRY",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,7 +18,7 @@
     "available": true,
     "account": {
       "followers_count": 9,
-      "reach_day": 27,
+      "reach_day": 33,
       "profile_views_day": 0,
       "accounts_engaged_day": 0,
       "total_interactions_day": 0,
@@ -176,14 +176,14 @@
       "save": 0,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 25.25,
+    "avg_engagement_per_1k_followers": 25.74,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 430291,
-        "comments": 1438,
-        "eng_per_1k": 129.64,
+        "likes": 430241,
+        "comments": 1437,
+        "eng_per_1k": 129.63,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -194,7 +194,7 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398616,
+        "likes": 398669,
         "comments": 1170,
         "eng_per_1k": 19.13,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -207,9 +207,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 9425,
-        "comments": 40,
-        "eng_per_1k": 9.14,
+        "likes": 11376,
+        "comments": 42,
+        "eng_per_1k": 11.03,
         "lead": "Fortnite change this back! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -220,9 +220,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 7322,
-        "comments": 53,
-        "eng_per_1k": 7.16,
+        "likes": 8339,
+        "comments": 57,
+        "eng_per_1k": 8.15,
         "lead": "How to heal as Dr. Doom! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -233,9 +233,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 6901,
+        "likes": 7021,
         "comments": 91,
-        "eng_per_1k": 6.88,
+        "eng_per_1k": 6.99,
         "lead": "What else would the pickaxe be? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -250,19 +250,16 @@
     "own_channel": {
       "available": false
     },
-    "videos_analyzed": 10,
+    "videos_analyzed": 9,
     "recommended_short_duration_sec": 0,
     "top_niche_creators": [
-      "Caylus  ",
       "Asmongold TV  ",
-      "Kai Cenat Live",
-      "Unknown Player",
-      "thePJ and PJ Explained"
+      "Caylus  "
     ],
     "top_niche_titles": [
       "So I Played GTA 6..",
-      "GTA 6 MARATHON | Official Trailer",
-      "GTA 6: What Actually Happens At IRREDEEMABLE? Permanent Criminal Profile System Expla",
+      "GTA 6 has everyone fighting..",
+      "Bro thought this was in GTA 6..",
       "I followed an NPC in GTA 6 for 24 Hours..",
       "Can You SURVIVE 6 Stars in GTA 6.."
     ],
@@ -271,37 +268,37 @@
         "id": "oyHFwPNd_c4",
         "title": "So I Played GTA 6..",
         "uploader": "Asmongold TV  ",
-        "views": 3942396,
+        "views": 3943061,
         "likes": 0,
         "duration": 32186,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=oyHFwPNd_c4"
       },
       {
-        "id": "_AY5krZErfg",
-        "title": "GTA 6 MARATHON | Official Trailer",
-        "uploader": "Kai Cenat Live",
-        "views": 3139181,
+        "id": "GFynyp0hHfE",
+        "title": "GTA 6 has everyone fighting..",
+        "uploader": "Asmongold TV  ",
+        "views": 3017340,
         "likes": 0,
-        "duration": 179,
+        "duration": 2575,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=_AY5krZErfg"
+        "url": "https://www.youtube.com/watch?v=GFynyp0hHfE"
       },
       {
-        "id": "OkbcDIqppKE",
-        "title": "GTA 6: What Actually Happens At IRREDEEMABLE? Permanent Criminal Profile System Explained",
-        "uploader": "Unknown Player",
-        "views": 2585642,
+        "id": "t1oaqWOv-Wk",
+        "title": "Bro thought this was in GTA 6..",
+        "uploader": "Asmongold TV  ",
+        "views": 2724381,
         "likes": 0,
-        "duration": 390,
+        "duration": 1160,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=OkbcDIqppKE"
+        "url": "https://www.youtube.com/watch?v=t1oaqWOv-Wk"
       },
       {
         "id": "vpv4xpjEsrI",
         "title": "I followed an NPC in GTA 6 for 24 Hours..",
         "uploader": "Caylus  ",
-        "views": 1993015,
+        "views": 1996772,
         "likes": 0,
         "duration": 1110,
         "like_ratio_pct": 0.0,
@@ -311,7 +308,7 @@
         "id": "mVogLxIVGfw",
         "title": "Can You SURVIVE 6 Stars in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1304282,
+        "views": 1305225,
         "likes": 0,
         "duration": 1060,
         "like_ratio_pct": 0.0,
@@ -321,7 +318,7 @@
         "id": "24RGKyK2PZM",
         "title": "GTA 6 vs GTA 5 Ultimate Comparison",
         "uploader": "Caylus  ",
-        "views": 1005708,
+        "views": 1008724,
         "likes": 0,
         "duration": 1600,
         "like_ratio_pct": 0.0,
@@ -330,26 +327,31 @@
     ]
   },
   "evolution": {
-    "clip_duration_target_sec": 34,
+    "clip_duration_target_sec": 42,
     "hook_style_preset": "viral_gold",
     "caption_tone": "hinglish_story_curiosity",
-    "zoom_factor": 1.18,
+    "zoom_factor": 1.15,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+    "last_mutation_reason": "Based on the insights, we should increase the clip duration to 42 seconds to match the average watch time of 12.93 seconds. We should also change the hook style to viral_gold to make it more attention-grabbing. Additionally, we should increase the hook duration to 5500ms to make it more engaging. The zoom factor should be increased to 1.15 to make the video more dynamic. The caption tone should be changed to hinglish_story_curiosity to make it more relatable and engaging. We should also boost GTAlert's creator score by 20, decrease Mythpat and MythPlays' score by 15, and decrease Glitch Girl Muskan's score by 5 to reflect their performance.",
     "applied_mutations": {
+      "clip_duration_target_sec": 42,
+      "hook_style_preset": "viral_gold",
+      "hook_duration_ms": 5500,
+      "zoom_factor": 1.15,
+      "caption_tone": "hinglish_story_curiosity",
+      "creator_boosts_delta": {
+        "GTAlert": 20,
+        "Mythpat and MythPlays": -15,
+        "Glitch Girl Muskan": -5
+      },
+      "rationale": "Based on the insights, we should increase the clip duration to 42 seconds to match the average watch time of 12.93 seconds. We should also change the hook style to viral_gold to make it more attention-grabbing. Additionally, we should increase the hook duration to 5500ms to make it more engaging. The zoom factor should be increased to 1.15 to make the video more dynamic. The caption tone should be changed to hinglish_story_curiosity to make it more relatable and engaging. We should also boost GTAlert's creator score by 20, decrease Mythpat and MythPlays' score by 15, and decrease Glitch Girl Muskan's score by 5 to reflect their performance.",
       "winning_hooks": [
         "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh"
       ],
-      "hook_style_preset": "viral_gold",
-      "caption_tone": "hinglish_story_curiosity",
-      "creator_boosts_delta": {
-        "GTAlert": 2
-      },
       "learned_search_queries": [
-        "Caylus   GTA 6 gameplay reaction",
         "Asmongold TV   GTA 6 gameplay reaction",
-        "Kai Cenat Live GTA 6 gameplay reaction"
+        "Caylus   GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
@@ -365,9 +367,8 @@
       ]
     },
     "suggested_search_queries": [
-      "Caylus   GTA 6 gameplay reaction",
       "Asmongold TV   GTA 6 gameplay reaction",
-      "Kai Cenat Live GTA 6 gameplay reaction"
+      "Caylus   GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -377,7 +378,7 @@
   },
   "lessons": [
     "Best Own Reel: 'Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh' (137 views, 0 likes, 0 shares, avg_watch=12.93s).",
-    "Niche IG Benchmark (7 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 25.25 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , Asmongold TV  , Kai Cenat Live, avg short length=48s."
+    "Niche IG Benchmark (7 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 25.74 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (9 GTA 6 videos): top creators=Asmongold TV  , Caylus  , avg short length=48s."
   ]
 }

@@ -108,6 +108,25 @@
       }
     },
     {
+      "headline": "(GTA 6) 6 Star Wanted Level! INSANE Police Chase & CHAOS in Vice City [PS5 PRO] 4K 60FPS",
+      "creator": "NextGenPlayz",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=7AuuyNkhVSo",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "THEY BROKE THE GAME",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I didn't think the police could handle this much damage! 😱 Who's winning this chase? You or the cops? Drop a 🔥 if you'd survive the 6-star wanted level. #GTA6 #NextGenPlayz #Gaming #PS5Pro #Shorts",
+        "title": "GTA 6 6-Star Chaos | NextGenPlayz #Shorts #GTA6",
+        "source_views": 2784322,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "(PS5) GTA 6 - MILITARY BASE Invasion & TANK Rampage | 6 STAR WANTED LEVEL Chaos [4K]",
       "creator": "Based Piyush",
       "event_category": "5_STAR_POLICE",
@@ -761,6 +780,25 @@
       }
     },
     {
+      "headline": "Bro thought this was in GTA 6..",
+      "creator": "Asmongold TV  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=t1oaqWOv-Wk",
+      "stream_timestamp_offset": "00:02:22",
+      "section_range": "*00:02:22-00:03:27",
+      "viral_hook": "WAIT IS THIS GTA 6?",
+      "priority": 88,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "He really thought he cracked the code 😭🎮 Drop a 🔥 if you’d believe this too! #GTA6 #GamingFails #Asmongold",
+        "title": "Bro Thought This Was GTA 6 #Shorts #GTA6",
+        "source_views": 2724407,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "BrycexD Beats GTA 6 in 40 HOURS Straight ZERO SLEEP | GTA 6 |  Streamer Highlights | All Missions P1",
       "creator": "ItsAFtv",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -1077,26 +1115,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T22:42:27.652911+00:00",
         "media_id": "18080064059774743"
-      }
-    },
-    {
-      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
-      "stream_timestamp_offset": "00:05:53",
-      "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "IS GTA 6 TOO HARD FOR YOU?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just when I thought I was a pro... 6 stars in GTA 6 and I'm still struggling! Share your own 6 star survival stories in the comments below! #GamingCommunity #GTA6Challenge",
-        "title": "6 Star Survival in GTA 6 #Shorts #GTA6",
-        "source_views": 1305163,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T20:54:23.905001+00:00"
       }
     },
     {
@@ -1873,8 +1891,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T20:57:58.481965+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-22T21:31:10.768173+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -4647,6 +4665,27 @@
       }
     },
     {
+      "headline": "GTA 6 has everyone fighting..",
+      "creator": "Asmongold TV  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=GFynyp0hHfE",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "GTA 6 CHAOS IS REAL",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Wait, is this the new update or just full-on anarchy? 😱 Asmongold is losing his mind over this. Who else is seeing this behavior? Tell me in the comments if you'd report this or join in! 👇 #GTA6Leak #GamingNews #Asmongold #GTA6Community",
+        "title": "GTA 6 Players Are Actually Fighting? #Shorts #GTA6",
+        "source_views": 3017340,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T21:36:12.178184+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 is DYING already? (Rockstar is Panicking)",
       "creator": "Could You Survive History?",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -5905,8 +5944,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T20:42:39.701295+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-22T21:33:41.437408+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -6741,7 +6780,7 @@
       "section_range": "*00:02:14-00:03:19",
       "viral_hook": "CAN I REALLY ESCAPE?",
       "priority": 84,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched Frosher's insane escape attempt and I'm still trying to process... Did he really think that'd work? Share your thoughts in the comments below! #GTA6Gaming #GTA6Escape #Frosher",
         "title": "I Tried to Escape GTA 6 #Shorts #GTA6",
@@ -6750,7 +6789,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-22T20:47:36.242376+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -6855,6 +6895,25 @@
         "_processing_started_at": "2026-12-04T21:12:47.386280+00:00",
         "media_id": "18132715042905262",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "I followed an NPC in GTA 6 for 24 Hours..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=vpv4xpjEsrI",
+      "stream_timestamp_offset": "00:02:30",
+      "section_range": "*00:02:30-00:03:35",
+      "viral_hook": "NPC IGNORED ME FOR 24H",
+      "priority": 88,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "He literally walked into a wall for 3 hours 😭💀 Who else thinks this AI is too real? Drop a 🧠 if you’d follow him too! #GTA6 #GTA6Leaks #GamingCommunity #ShortsFeed",
+        "title": "GTA 6 NPC Followed For 24 Hours #Shorts #GTA6",
+        "source_views": 1996912,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -7550,14 +7609,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GAS Reacts to GTA 6's BIGGEST UPDATE!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "KAI CENAT's reaction to playing GTA 6 for the first time! What do you think of the new update? Share your thoughts in the comments below! #GamingCommunity #GTA6Reactions",
         "title": "GTA 6 First Playthrough #Shorts #GTA6",
         "source_views": 17,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T21:24:43.462241+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -7590,7 +7651,7 @@
       "section_range": "*00:03:26-00:04:31",
       "viral_hook": "IS GTA 6 REAL LIFE POSSIBLE?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Kai Cenat's insane GTA 6 gameplay has me wondering... Is this the future of gaming?! Can you imagine playing GTA 6 in real life?! Share your thoughts in the comments below! #Gaming #GTA6",
         "title": "GTA 6 Real Life Challenge! #Shorts #GTA6",
@@ -7599,7 +7660,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-22T20:51:18.219741+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -8134,8 +8196,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T20:44:15.520968+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-22T21:29:00.798626+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -8356,14 +8418,16 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "WHAT'S IN THE NEW GTA 6 UPDATE?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "OMG, you guys! Just got the latest GTA 6 update and I'm FREAKING OUT! What do you think about the new features? DM me your thoughts and let's get this debate going! #GTA6Update #GamingCommunity #PoppaBenjiReacts",
         "title": "GTA 6 LEAKS | Poppa Benji Reactions! #Shorts #GTA6",
         "source_views": 225,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T21:26:50.720704+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -8839,6 +8903,25 @@
         "_processing_started_at": "2026-12-13T00:13:07.343590+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "SMii7Y Plays GTA 6 For The First Time",
+      "creator": "SMii7Y and SMii7Yplays",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=eJKZKf0gL-s",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "HE ACTUALLY DID THIS",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Bro lost it when the loading screen hit 😭🔥 Who else is ready for this drop? Tag your duo below 👇 #GTA6 #SMii7Y #Gaming #Shorts",
+        "title": "SMii7Y's First GTA 6 Reaction is INSANE #Shorts #GTA6",
+        "source_views": 3221946,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -9342,27 +9425,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-08T01:00:38.447311+00:00",
         "media_id": "18196887826461991",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "THE BOYS GTA 6 - LIVE",
-      "creator": "The Boys Gaming",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=yb1sV-lDWsU",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "GTA 6 LEAKS BEFORE STREAM?",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just got my hands on some crazy GTA 6 rumors! Share your thoughts in the comments below! Are these leaks real or just a clever marketing ploy? Let's discuss!",
-        "title": "GTA 6 REACTION! #Shorts #GTA6",
-        "source_views": 887127,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T20:54:24.365396+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -10982,6 +11044,25 @@
         "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
         "media_id": "17974344132191434",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "iShowSpeed's First Time Playing GTA 6!",
+      "creator": "SpeedUniverse",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "SPEED BREAKS GTA 6 CONTROLS",
+      "priority": 88,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "He literally forgot how to steer 😭 Watch till the end, did he survive the first minute? Drop a 🚗 if you think he's ready, 🔥 if he needs a tutorial. #GTA6 #iShowSpeed #GamingClips #ViralGaming",
+        "title": "iShowSpeed's First GTA 6 Run GONE WRONG #Shorts #GTA6",
+        "source_views": 2463097,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
