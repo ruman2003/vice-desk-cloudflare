@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T01:36:36.959333+00:00",
+  "generated_at_utc": "2026-12-22T08:01:55.959304+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,143 +9,28 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 386.19,
+    "credits": 382.99,
     "tier": "HUNGRY",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": true,
+    "available": false,
     "account": {
-      "followers_count": 9,
-      "reach_day": 27,
+      "followers_count": 0,
+      "reach_day": 23,
       "profile_views_day": 0,
       "accounts_engaged_day": 0,
       "total_interactions_day": 0,
-      "peak_active_hours_utc": [
-        21,
-        20,
-        22
-      ]
+      "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
     "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {
-      "Mythpat and MythPlays": 3.2,
-      "GTAlert": 26.25,
-      "Glitch Girl Muskan": 19.65
-    },
-    "top_reel": {
-      "id": "18655607038051476",
-      "creator": "GTAlert",
-      "topic": "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh",
-      "timestamp": "2026-12-15T21:49:32+0000",
-      "views": 137,
-      "reach": 116,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 12.93,
-      "score": 26.25
-    },
-    "worst_reel": {
-      "id": "18136681045697437",
-      "creator": "Mythpat and MythPlays",
-      "topic": "OMG, just watched the new GTA 6 trailer and I'm SHOOK! What do you guy",
-      "timestamp": "2026-12-15T21:17:41+0000",
-      "views": 2,
-      "reach": 2,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 0.91,
-      "score": 1.47
-    },
-    "reel_breakdowns": [
-      {
-        "id": "18655607038051476",
-        "creator": "GTAlert",
-        "topic": "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh",
-        "views": 137,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 12.93,
-        "score": 26.25,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 15.22
-      },
-      {
-        "id": "18122744281802465",
-        "creator": "Glitch Girl Muskan",
-        "topic": "I just found out what happens to Lucia in GTA 6 and I'm SHOOK! What do",
-        "views": 116,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 9.23,
-        "score": 19.65,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 12.89
-      },
-      {
-        "id": "18191366683420855",
-        "creator": "Mythpat and MythPlays",
-        "topic": "Mythpat and I just watched the new GTA 6 trailer and we're SHOOK! What",
-        "views": 5,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 3.27,
-        "score": 5.16,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.56
-      },
-      {
-        "id": "18494810035113082",
-        "creator": "Mythpat and MythPlays",
-        "topic": "OMG, guys! Just watched the new GTA 6 trailer and I'm SHOOK! What do y",
-        "views": 2,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 1.92,
-        "score": 2.98,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.22
-      },
-      {
-        "id": "18136681045697437",
-        "creator": "Mythpat and MythPlays",
-        "topic": "OMG, just watched the new GTA 6 trailer and I'm SHOOK! What do you guy",
-        "views": 2,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.91,
-        "score": 1.47,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.22
-      }
-    ]
+    "creator_scores": {},
+    "top_reel": null,
+    "worst_reel": null,
+    "reel_breakdowns": []
   },
   "niche_instagram": {
     "available": true,
@@ -158,9 +43,9 @@
     "niche_posts_analyzed": 7,
     "top_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
-      "FINALLY activating the Pirate Token #fortnite #typicalgamer",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
       "What else would the pickaxe be? #fortnite #typicalgamer",
+      "Fortnite change this back! #fortnite #typicalgamer",
       "How to heal as Dr. Doom! #fortnite #typicalgamer"
     ],
     "top_hashtags": [
@@ -172,18 +57,18 @@
     ],
     "winning_cta_traits": {
       "share": 0,
-      "debate": 2,
+      "debate": 1,
       "save": 0,
       "question": 1
     },
-    "avg_engagement_per_1k_followers": 28.9,
+    "avg_engagement_per_1k_followers": 24.62,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 430363,
+        "likes": 430328,
         "comments": 1439,
-        "eng_per_1k": 129.65,
+        "eng_per_1k": 129.64,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -192,22 +77,9 @@
         "permalink": "https://www.instagram.com/reel/Df2XGnYBwDF/"
       },
       {
-        "handle": "typicalgamer",
-        "media_product_type": "REELS",
-        "likes": 37459,
-        "comments": 257,
-        "eng_per_1k": 36.64,
-        "lead": "FINALLY activating the Pirate Token #fortnite #typicalgamer",
-        "hashtags": [
-          "#fortnite",
-          "#typicalgamer"
-        ],
-        "permalink": "https://www.instagram.com/reel/Dg_mb9PREvm/"
-      },
-      {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398583,
+        "likes": 398577,
         "comments": 1170,
         "eng_per_1k": 19.13,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -220,9 +92,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 6763,
-        "comments": 90,
-        "eng_per_1k": 6.74,
+        "likes": 6841,
+        "comments": 91,
+        "eng_per_1k": 6.82,
         "lead": "What else would the pickaxe be? #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -233,9 +105,22 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 4391,
-        "comments": 36,
-        "eng_per_1k": 4.31,
+        "likes": 6822,
+        "comments": 32,
+        "eng_per_1k": 6.62,
+        "lead": "Fortnite change this back! #fortnite #typicalgamer",
+        "hashtags": [
+          "#fortnite",
+          "#typicalgamer"
+        ],
+        "permalink": "https://www.instagram.com/reel/DhO6Ut9ua9A/"
+      },
+      {
+        "handle": "typicalgamer",
+        "media_product_type": "REELS",
+        "likes": 6040,
+        "comments": 44,
+        "eng_per_1k": 5.91,
         "lead": "How to heal as Dr. Doom! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -254,107 +139,95 @@
     "recommended_short_duration_sec": 0,
     "top_niche_creators": [
       "Caylus  ",
+      "R-Man-Explain",
       "Jameson_Gaming",
-      "ItsAFtv",
       "LabyrinthLaughs"
     ],
     "top_niche_titles": [
-      "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "I followed an NPC in GTA 6 for 24 Hours..",
       "Can You SURVIVE 6 Stars in GTA 6..",
-      "GTA 6 vs GTA 5 Ultimate Comparison",
-      "I Became a HITMAN in GTA 6.."
+      "I Broke EVERY LAW in GTA 6..",
+      "Testing GTA 6 TikToks to See If They Work..",
+      "Living as a BILLIONAIRE in GTA 6",
+      "GTA 6 - FULL GAME (Chapter 1)"
     ],
     "top_videos": [
-      {
-        "id": "WRmFAdM9Y7o",
-        "title": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-        "uploader": "Jameson_Gaming",
-        "views": 3156060,
-        "likes": 0,
-        "duration": 478,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o"
-      },
-      {
-        "id": "vpv4xpjEsrI",
-        "title": "I followed an NPC in GTA 6 for 24 Hours..",
-        "uploader": "Caylus  ",
-        "views": 1987746,
-        "likes": 0,
-        "duration": 1110,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=vpv4xpjEsrI"
-      },
       {
         "id": "mVogLxIVGfw",
         "title": "Can You SURVIVE 6 Stars in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1302889,
+        "views": 1303518,
         "likes": 0,
         "duration": 1060,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=mVogLxIVGfw"
       },
       {
-        "id": "24RGKyK2PZM",
-        "title": "GTA 6 vs GTA 5 Ultimate Comparison",
+        "id": "zj5Jvmc-kvA",
+        "title": "I Broke EVERY LAW in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1001384,
+        "views": 1135399,
         "likes": 0,
-        "duration": 1600,
+        "duration": 1850,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=24RGKyK2PZM"
+        "url": "https://www.youtube.com/watch?v=zj5Jvmc-kvA"
       },
       {
-        "id": "L_qau8jqVdU",
-        "title": "I Became a HITMAN in GTA 6..",
+        "id": "VR6OqvwZ_fQ",
+        "title": "Testing GTA 6 TikToks to See If They Work..",
         "uploader": "Caylus  ",
-        "views": 961323,
+        "views": 660687,
         "likes": 0,
-        "duration": 1307,
+        "duration": 1060,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=L_qau8jqVdU"
+        "url": "https://www.youtube.com/watch?v=VR6OqvwZ_fQ"
       },
       {
-        "id": "h1335gv1rYg",
-        "title": "GTA 6 has a huge problem..",
+        "id": "71t4LBHFikI",
+        "title": "Living as a BILLIONAIRE in GTA 6",
         "uploader": "Caylus  ",
-        "views": 376963,
+        "views": 529392,
         "likes": 0,
-        "duration": 583,
+        "duration": 856,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=h1335gv1rYg"
+        "url": "https://www.youtube.com/watch?v=71t4LBHFikI"
+      },
+      {
+        "id": "xLim3yPW5XM",
+        "title": "GTA 6 - FULL GAME (Chapter 1)",
+        "uploader": "Caylus  ",
+        "views": 480290,
+        "likes": 0,
+        "duration": 27913,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=xLim3yPW5XM"
+      },
+      {
+        "id": "_fBGPD0pnu0",
+        "title": "GTA 6: Streamers vs Critics. Who's Right?",
+        "uploader": "R-Man-Explain",
+        "views": 1130,
+        "likes": 0,
+        "duration": 449,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=_fBGPD0pnu0"
       }
     ]
   },
   "evolution": {
-    "clip_duration_target_sec": 40,
-    "hook_style_preset": "viral_gold",
-    "caption_tone": "hinglish_story_curiosity",
-    "zoom_factor": 1.15,
+    "clip_duration_target_sec": 34,
+    "hook_style_preset": "neon_cyan",
+    "caption_tone": "duo_share_banter",
+    "zoom_factor": 1.18,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "To increase views and engagement, we'll adopt a more attention-grabbing hook style and tone, while also adjusting the clip duration to match the YouTube niche benchmark. Additionally, we'll boost GTAlert's creator score to reflect their high performance in the niche.",
+    "last_mutation_reason": "rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "clip_duration_target_sec": 40,
-      "hook_style_preset": "viral_gold",
-      "hook_duration_ms": 5000,
-      "zoom_factor": 1.15,
-      "caption_tone": "hinglish_story_curiosity",
-      "creator_boosts_delta": {
-        "GTAlert": 10,
-        "Mythpat and MythPlays": -5,
-        "Glitch Girl Muskan": -3
-      },
-      "rationale": "To increase views and engagement, we'll adopt a more attention-grabbing hook style and tone, while also adjusting the clip duration to match the YouTube niche benchmark. Additionally, we'll boost GTAlert's creator score to reflect their high performance in the niche.",
-      "winning_hooks": [
-        "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh"
-      ],
+      "hook_style_preset": "neon_cyan",
+      "caption_tone": "duo_share_banter",
       "learned_search_queries": [
         "Caylus   GTA 6 gameplay reaction",
-        "Jameson_Gaming GTA 6 gameplay reaction",
-        "ItsAFtv GTA 6 gameplay reaction"
+        "R-Man-Explain GTA 6 gameplay reaction",
+        "Jameson_Gaming GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
@@ -362,17 +235,12 @@
         "#fortnite",
         "#typicalgamer",
         "#carryminati"
-      ],
-      "preferred_posting_hours_utc": [
-        21,
-        20,
-        22
       ]
     },
     "suggested_search_queries": [
       "Caylus   GTA 6 gameplay reaction",
-      "Jameson_Gaming GTA 6 gameplay reaction",
-      "ItsAFtv GTA 6 gameplay reaction"
+      "R-Man-Explain GTA 6 gameplay reaction",
+      "Jameson_Gaming GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -381,8 +249,7 @@
     ]
   },
   "lessons": [
-    "Best Own Reel: 'Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh' (137 views, 0 likes, 0 shares, avg_watch=12.93s).",
-    "Niche IG Benchmark (7 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 28.9 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , Jameson_Gaming, ItsAFtv, avg short length=48s."
+    "Niche IG Benchmark (7 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 24.62 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Caylus  , R-Man-Explain, Jameson_Gaming, avg short length=48s."
   ]
 }

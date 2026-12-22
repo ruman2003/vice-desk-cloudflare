@@ -1094,8 +1094,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T06:42:46.555480+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-22T08:01:55.965002+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
@@ -1311,6 +1311,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-08T21:12:46.888287+00:00",
         "media_id": "17964402834011656"
+      }
+    },
+    {
+      "headline": "DAD DESTROYS GTA 6!",
+      "creator": "Foltyn Reacts",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=CKZKZQNq1DU",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WHAT'S HE GOT TO SAY?",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched my dad play GTA 6 for the first time and I'm SHOOK! He's got some thoughts on the new game... but is he right? Share your thoughts with me in the comments below!",
+        "title": "DAD DESTROYS GTA 6! #Shorts #GTA6",
+        "source_views": 2814975,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T08:25:14.855697+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -3214,6 +3235,25 @@
       }
     },
     {
+      "headline": "GTA 6 Extended Look Gameplay • Reaction",
+      "creator": "thePJ and PJ Explained",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=3IFIkkdViNY",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 LEAKS CONFIRMED YET?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Reacting to the latest GTA 6 gameplay leaks. Thoughts? Share your theories in the comments below! #GTA6Leak #GamingCommunity",
+        "title": "GTA 6 Gameplay Reaction! #Shorts #GTA6",
+        "source_views": 459608,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Extended Look is Here🔥 | Live Reaction 😍",
       "creator": "The GTA Assassin",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -3272,8 +3312,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T06:58:29.565493+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-22T08:18:01.357457+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -3378,8 +3418,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T06:54:51.119507+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-22T08:13:59.483699+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -3465,6 +3505,25 @@
         "_processing_started_at": "2026-12-13T10:19:53.976867+00:00",
         "media_id": "18140661322659001",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 HOGWATCH",
+      "creator": "HasanAbi",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=Zy7M_YcgaGU",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA 6 LEAKING EARLY?",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 leak and I'm SHOOK! What do you guys think is real and what's just a rumor? Share your thoughts in the comments below! #GTA6leak #GamingNews",
+        "title": "GTA 6 LEAK WATCH #Shorts #GTA6",
+        "source_views": 1207354,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -5194,8 +5253,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T07:01:22.893708+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-22T08:20:08.447755+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -7210,8 +7269,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T06:15:12.625179+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-22T08:22:18.466088+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -9663,6 +9722,26 @@
       }
     },
     {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:39",
+      "section_range": "*00:02:39-00:03:44",
+      "viral_hook": "ISHOWSPEED GTA 6 MELTDOWN REVEALED!",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the top 10 funniest moments from IShowSpeed's GTA 6 gameplay and I'm DYING 😂! What's the most epic fail you've seen in GTA 6? Share with me in the comments below! #GTA6Gaming #IShowSpeedGTA6 #GamingCommunity",
+        "title": "GTA 6 IShowSpeed Moments 😂 #Shorts #GTA6",
+        "source_views": 3159363,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T08:25:14.317700+00:00"
+      }
+    },
+    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -10057,6 +10136,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-03T16:44:15.318370+00:00",
         "media_id": "18038202155906946"
+      }
+    },
+    {
+      "headline": "We Visited Rockstar! GTA 6 Extended Look Live Reaction - Kinda Funny Gamescast",
+      "creator": "Kinda Funny Games",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=Nd81Md-kByI",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "WHAT WE LEARNED AT ROCKSTAR?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "We're still reeling from our visit to Rockstar Games! What did we learn about GTA 6? Share your theories with us in the comments! Let's get the debate started!",
+        "title": "GTA 6 Extended Look Live Reaction! #Shorts #GTA6",
+        "source_views": 279131,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -10982,6 +11080,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18141522349660951"
+      }
+    },
+    {
+      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
+      "creator": "Jameson_Gaming",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WHAT IF GTA 6 IS IN ROBLOX?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, you won't believe what I just found in Roblox! Is GTA 6 really inside?! Share your thoughts in the comments below and let's discuss! #GTA6Hacking #RobloxGTA #GamingCommunity",
+        "title": "GTA 6 Hacked in Roblox?! #Shorts #GTA6",
+        "source_views": 681,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
