@@ -231,8 +231,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T13:06:51.056891+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-22T14:47:12.046441+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -272,8 +272,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T13:24:43.428265+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-22T14:49:33.126007+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -2923,6 +2923,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Using The Fastest Car in the Game to Escape a 6 Star Wanted Level Chase",
+      "creator": "IsuckAtDriving",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WILL I SURVIVE THE CHASE?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got 6 starred in GTA6 and I'm FREAKING OUT! Who else is with me? Share your worst wanted level stories in the comments below! #GamingCommunity #GTA6",
+        "title": "GTA6 6 Star Escape #Shorts #GTA6",
+        "source_views": 149445,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - Who Should You Let In The Club? (EVERY OUTCOME + WHAT HAPPENS) | Best VIP To Choose",
       "creator": "Luh Haiti",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -3211,6 +3230,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-06T18:12:44.286217+00:00",
         "media_id": "17918963088513314"
+      }
+    },
+    {
+      "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
+      "creator": "Animals Cartoon",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=dqUdzfXR8zA",
+      "stream_timestamp_offset": "00:02:07",
+      "section_range": "*00:02:07-00:03:12",
+      "viral_hook": "WHAT HAPPENS TO JASON'S LOVE? 🤔",
+      "priority": 64,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "OMG, I just watched the final scene and I'm SHOOK! Did Jason and Lucia's love story have to end like this? Share your thoughts in the comments below! #GTA6Story #GamingEmotions",
+        "title": "GTA 6 Emotional Ending #Shorts #GTA6",
+        "source_views": 2,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T15:01:43.156901+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -7278,8 +7318,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T13:36:31.797258+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-22T14:52:20.456093+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -7320,8 +7360,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T11:14:51.330894+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-22T14:54:58.416428+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -7450,6 +7490,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T12:43:21.954287+00:00",
         "media_id": "18114177524273218"
+      }
+    },
+    {
+      "headline": "Kai Cenat Plays GTA 6 In Real Life!",
+      "creator": "Kai Cenat Live",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=ETWvry6twFA",
+      "stream_timestamp_offset": "00:03:26",
+      "section_range": "*00:03:26-00:04:31",
+      "viral_hook": "IS GTA 6 REAL LIFE POSSIBLE?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Kai Cenat's insane GTA 6 gameplay has me wondering... Is this the future of gaming?! Can you imagine playing GTA 6 in real life?! Share your thoughts in the comments below! #Gaming #GTA6",
+        "title": "GTA 6 Real Life Challenge! #Shorts #GTA6",
+        "source_views": 488241,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T14:57:56.048875+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
