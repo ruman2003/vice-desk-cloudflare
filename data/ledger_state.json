@@ -223,7 +223,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT'S LUCIA REALLY LIKE? ",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched 20 minutes of men ROASTING the women behind GTA 6's Lucia and I'm SHOOK! 'You're just a caricature' 'That's not even a real character' Share your thoughts in the comments below! #Gaming #GTA6 #Lucia",
         "title": "GTA 6 Lucia ROASTED #Shorts #GTA6",
@@ -232,7 +232,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-22T15:38:34.508022+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -264,7 +265,7 @@
       "section_range": "*00:01:00-00:02:05",
       "viral_hook": "GTA 6 Secrets Hidden in Plain Sight?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new setting? Share your theories in the comments below! I'm also answering some questions in the DMs, hit me up!",
         "title": "GTA6 Secrets REVEALED! #Shorts #GTA6",
@@ -273,7 +274,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-22T15:40:50.028729+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -753,8 +755,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T17:50:04.365926+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-22T18:54:31.950329+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -1077,6 +1079,25 @@
       }
     },
     {
+      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
+      "stream_timestamp_offset": "00:05:53",
+      "section_range": "*00:05:53-00:06:58",
+      "viral_hook": "IS GTA 6 TOO HARD FOR YOU?",
+      "priority": 88,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed the craziest 6-star fail in GTA 6! Who else is struggling to beat this game? Share your worst fails in the comments below! #GamingCommunity #GTA6Challenges",
+        "title": "GTA 6 6 STAR CHALLENGE! #Shorts #GTA6",
+        "source_views": 1304928,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -1160,6 +1181,25 @@
         "_processing_started_at": "2026-12-22T09:54:54.110051+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "CarryMinati GTA 6 CarryIsLive GTA VI Shocking Moment GTA 6 #GTA6 #GTAVI #CarryMinati #CarryIsLive",
+      "creator": "AA gaming",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=jHwUkmut2yQ",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "Kya CarryMinati Ne GTA 6 Ka Secret",
+      "priority": 74,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Kya aapko pata hai GTA 6 ka secret? CarryMinati ne kya shockingly moment share kiya? Share aapke vichar DM par ya comment mein! #GTA6 #CarryMinati #Gaming",
+        "title": "GTA 6 CarryIsLive Shocking Moment #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -4153,6 +4193,27 @@
       }
     },
     {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:00",
+      "section_range": "*00:05:00-00:06:05",
+      "viral_hook": "GTA 6 Gameplay TRAILER LEAKED?!",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "OH MY GOD, THIS IS IT! GTA 6 gameplay trailer just dropped and I'm SHOOK! What do you guys think about the new trailer? Share your thoughts in the comments below and let's get the debate started! #GTA6 #Gaming #Mythpat",
+        "title": "GTA6 Gameplay Trailer LEAKED! #Shorts #GTA6",
+        "source_views": 4330908,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T19:09:53.750935+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -4856,6 +4917,25 @@
         "_processing_started_at": "2026-11-26T12:00:45.225021+00:00",
         "media_id": "18112072352263043",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 – CRAZY 5-Star Police Chase & Rampage at Vice Ocean Beach!",
+      "creator": "Champs Network",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=8-DRGbQ1IXc",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "IS THIS THE END OF VICE CITY?",
+      "priority": 82,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, just witnessed the craziest police chase in Vice City! What's your take on the new GTA 6 update? Share your thoughts in the comments below!",
+        "title": "GTA 6 5-Star Chaos! #Shorts #GTA6",
+        "source_views": 7976690,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -6435,6 +6515,25 @@
       }
     },
     {
+      "headline": "I Pushed GTA 6's Police System to Its LIMIT… How Good Is It REALLY??",
+      "creator": "L321",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MiWiwrvpEaY",
+      "stream_timestamp_offset": "00:05:28",
+      "section_range": "*00:05:28-00:06:33",
+      "viral_hook": "GTA 6 COPS GOT SMASHED TODAY?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched L321 push GTA 6's police system to its limit! Mind blown! What do you think about the new system? Share your thoughts in the comments or DM me!",
+        "title": "GTA 6 Police System Limit Test #Shorts #GTA6",
+        "source_views": 239732,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I Raced Kai Cenat To $1,000,000 In GTA 6..",
       "creator": "Live Speedy",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -6684,8 +6783,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T18:10:49.766206+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-22T18:59:55.764256+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -7313,7 +7412,7 @@
       "section_range": "*00:04:06-00:05:11",
       "viral_hook": "WHAT IF GTA 6 MEETS SPIDEY?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched Asmongold's crazy idea for a GTA 6 and Spider-Man mashup! What do you guys think about this? DM me your thoughts and let's get a debate going! #Gaming #GTA6 #SpiderMan",
         "title": "GTA 6 x Spider-Man Mashup #Shorts #GTA6",
@@ -7322,7 +7421,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-22T15:43:15.455446+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -7513,8 +7613,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T15:45:21.930179+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-22T19:03:18.872723+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -8030,6 +8130,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-09T18:12:45.793005+00:00",
         "media_id": "17914623873568874"
+      }
+    },
+    {
+      "headline": "My PC exploded just watching this..",
+      "creator": "Asmongold Clips",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=JJZM_fJjdHU",
+      "stream_timestamp_offset": "00:01:05",
+      "section_range": "*00:01:05-00:02:10",
+      "viral_hook": "PC BLOWN BY GTA 6 LEAK?",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just when I thought I was ready for GTA 6... My PC literally EXPLODES after seeing this leak! What do you guys think about this? Share your thoughts in the comments below! #Gaming #GTA6Leak #PCGaming",
+        "title": "GTA6 Leak Explodes My PC! #Shorts #GTA6",
+        "source_views": 1362555,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T19:13:55.013483+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -9833,8 +9954,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T17:52:58.446508+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-22T18:57:47.969194+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
