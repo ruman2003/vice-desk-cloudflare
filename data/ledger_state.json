@@ -1094,8 +1094,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T09:19:30.426707+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-22T09:54:54.110051+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
@@ -1330,8 +1330,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T09:17:19.529267+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-22T09:43:10.190603+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
