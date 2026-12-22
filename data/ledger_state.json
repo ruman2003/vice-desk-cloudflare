@@ -215,6 +215,27 @@
       }
     },
     {
+      "headline": "20 Minutes Of Men ROASTING The Women Behind GTA 6's Lucia",
+      "creator": "Manosphere Highlights Daily",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=WUMFeRPh3sw",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WHAT'S LUCIA REALLY LIKE? ",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched 20 minutes of men ROASTING the women behind GTA 6's Lucia and I'm SHOOK! 'You're just a caricature' 'That's not even a real character' Share your thoughts in the comments below! #Gaming #GTA6 #Lucia",
+        "title": "GTA 6 Lucia ROASTED #Shorts #GTA6",
+        "source_views": 202767,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T11:26:32.584631+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "25 CRAZY Things in GTA 6 You Didn't Know You Could Do! #2",
       "creator": "BDZ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -232,6 +253,27 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-11T12:12:42.556717+00:00"
+      }
+    },
+    {
+      "headline": "34 things you didn’t catch in the GTA 6 Trailer",
+      "creator": "Fanum Live",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=huYZQddsJHc",
+      "stream_timestamp_offset": "00:01:00",
+      "section_range": "*00:01:00-00:02:05",
+      "viral_hook": "GTA 6 Secrets Hidden in Plain Sight?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new setting? Share your theories in the comments below! I'm also answering some questions in the DMs, hit me up!",
+        "title": "GTA6 Secrets REVEALED! #Shorts #GTA6",
+        "source_views": 830195,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T11:24:15.340416+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -1020,17 +1062,17 @@
       "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
       "stream_timestamp_offset": "00:05:53",
       "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "IS 6 STARS TOO MUCH?",
+      "viral_hook": "GTA 6 SURVIVAL CHALLENGE REVEALED?",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Just got my hands on 6 stars in GTA 6 and I'm SHAKING! Who else is playing this? DM me your highest star count and let's get a debate going! #GTA6 #GamingCommunity",
-        "title": "Can You SURVIVE 6 Stars? #Shorts #GTA6",
-        "source_views": 1303833,
+        "caption": "Just watched Caylus attempt 6 stars in GTA 6 and I'm SHOOK! What do you think? Can anyone actually do this? DM me your thoughts! #GTA6Survival #GamingCommunity",
+        "title": "6 Stars in GTA 6? #Shorts #GTA6",
+        "source_views": 1303881,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T10:57:29.546385+00:00"
+        "_processing_started_at": "2026-12-22T11:18:27.099087+00:00"
       }
     },
     {
@@ -1350,8 +1392,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T10:47:59.294862+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-22T11:12:25.465017+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -3434,7 +3476,7 @@
       "section_range": "*00:03:11-00:04:16",
       "viral_hook": "FREE BUGATTI CHASE IS COMING?!",
       "priority": 72,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Kya aapne GTA 6 mein isse pehle free Bugatti chori ki hai? Share karein apne experience ko ya koi baat nahi hai, toh comment karein!",
         "title": "GTA 6 Funny Moments #Shorts #GTA6",
@@ -3443,7 +3485,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-22T10:50:06.740329+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -3616,6 +3659,27 @@
         "media_id": "18114477101257793",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA 6'S WANTED SYSTEM TOO TOUGH?",
+      "priority": 76,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just played GTA 6 for the first time and I'm SHOOK! The new wanted system is CRAZY! Can you survive with a 5-star wanted level? Let me know in the comments below! Share your thoughts with me on DM!",
+        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
+        "source_views": 1476232,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T11:18:27.101423+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -5250,7 +5314,7 @@
       "section_range": "*00:03:54-00:04:59",
       "viral_hook": "JET FIGHTER SECRETS LEAKED?",
       "priority": 62,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just witnessed the most insane 6-star dogfight in GTA 6! Anyone else get to fly a fighter jet? What's the most insane thing you've done in the game? Share your experiences in the comments below!",
         "title": "GTA 6 Jet Dogfight #Shorts #GTA6",
@@ -5259,7 +5323,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-22T10:52:16.774323+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -7237,6 +7302,27 @@
       }
     },
     {
+      "headline": "If GTA 6 and Spider-Man were one game",
+      "creator": "Asmongold TV  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=_uR2wCFgkC0",
+      "stream_timestamp_offset": "00:04:06",
+      "section_range": "*00:04:06-00:05:11",
+      "viral_hook": "WHAT IF GTA 6 MEETS SPIDEY?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched Asmongold's crazy idea for a GTA 6 and Spider-Man mashup! What do you guys think about this? DM me your thoughts and let's get a debate going! #Gaming #GTA6 #SpiderMan",
+        "title": "GTA 6 x Spider-Man Mashup #Shorts #GTA6",
+        "source_views": 953019,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T11:21:30.012862+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "ImDOntai Reaxcts To GTA 6 Trailer after thinking it was a troll",
       "creator": "ImStillDontai",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7274,8 +7360,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T10:54:26.840867+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-22T11:14:51.330894+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -9733,17 +9819,17 @@
       "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
       "stream_timestamp_offset": "00:02:39",
       "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 EPIC FAILS REVEALED",
+      "viral_hook": "ISHOWSPEED'S WORST GTA 6 MOMENTS!",
       "priority": 88,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Just watched the 15th minute of IShowSpeed's GTA 6 stream and I'm SHAKING What's the funniest moment you've seen so far? Share your thoughts in the comments below! #GTA6 #IShowSpeed #GamingMoments",
-        "title": "ISHOWSPEED GTA 6 FUNNY MOMENTS #Shorts #GTA6",
-        "source_views": 3161165,
+        "caption": "OMG, did Ishowspeed just get REKT?! 😂 Share your thoughts in the comments! Was that a lucky shot or a skillful play? Let's get the debate going! #GTA6 #Gaming #IShowSpeed",
+        "title": "ISHOWSPEED GTA 6 Funny Moments! #Shorts #GTA6",
+        "source_views": 3161441,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T10:57:29.030908+00:00"
+        "_processing_started_at": "2026-12-22T11:18:26.778264+00:00"
       }
     },
     {
@@ -11066,26 +11152,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T00:11:49.841088+00:00",
         "media_id": "18141522349660951"
-      }
-    },
-    {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 INSIDE ROBLOX?!",
-      "priority": 75,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "OMG you guys I just found something CRAZY in Roblox... I think I might have hacked into GTA 6?! Share your thoughts in the comments below! Is this a game-changer or just a glitch? #GamingCommunity #GTA6Hacks",
-        "title": "GTA 6 HACKING IN ROBLOX! #Shorts #GTA6",
-        "source_views": 681,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T10:57:29.549344+00:00"
       }
     },
     {
