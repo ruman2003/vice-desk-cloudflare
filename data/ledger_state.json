@@ -1178,8 +1178,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T00:42:06.908189+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-22T02:42:36.193097+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -3136,14 +3136,17 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 554017,
+        "source_views": 554016,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T03:01:21.888637+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -5322,8 +5325,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T00:43:29.243585+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-22T02:45:54.982558+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -5408,6 +5411,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:42:17.506634+00:00",
         "media_id": "18237519505330531"
+      }
+    },
+    {
+      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
+      "creator": "Lobby Reactions",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "NIKO BELIC JUST BROKE THE INTERNET",
+      "priority": 84,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "The lobby went silent when the name dropped. 🕊️ Is Rockstar really bringing back the OG? Tell me in the comments: Team Niko or Team Trevor? 👇\n\n#GTA6 #NikoBellic #GTA6Leak #GamingCommunity #Shorts",
+        "title": "GTA 6 Niko Bellic Reaction Compilation #Shorts #GTA6",
+        "source_views": 1866728,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T02:53:04.206633+00:00"
       }
     },
     {
@@ -5588,7 +5611,7 @@
       "section_range": "*00:03:01-00:04:06",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 64,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -5597,7 +5620,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-22T00:45:23.572381+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -6358,6 +6382,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T12:49:41.714201+00:00",
         "media_id": "18100517294234266"
+      }
+    },
+    {
+      "headline": "I Stole The RAREST FERRARI in GTA 6",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=BgIISP2mi3o",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "STOLE THE UNOBTAINABLE FERRARI",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "My hands were literally shaking 😱🏎️ Is this even possible in the beta?? Tag a friend who needs to see this before it gets patched! 👇 #GTA6Leaks #Mythpat #Gaming #Shorts",
+        "title": "I Stole The RAREST FERRARI in GTA 6 #Shorts #GTA6",
+        "source_views": 2926148,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T02:57:22.264618+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -9583,11 +9628,11 @@
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 3155687,
+        "source_views": 3156722,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T00:51:58.406119+00:00"
+        "_processing_started_at": "2026-12-22T02:49:04.811703+00:00"
       }
     },
     {
@@ -9901,6 +9946,27 @@
       }
     },
     {
+      "headline": "WHAT IS THAT?? Monster?!? Yeti? BIG FOOT?! (GTA 6 Episode 2)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ZCGuCyNSajQ",
+      "stream_timestamp_offset": "00:12:25",
+      "section_range": "*00:12:25-00:13:30",
+      "viral_hook": "IS THAT A YETI?!",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Bro I actually screamed at my monitor fr 😱 Is this the new Bigfoot or just a random NPC? Drop a 🐾 if you think this is canon! #GTA6 #Gaming #Mythpat #Shorts",
+        "title": "GTA 6 HIDDEN MONSTER?! #Shorts #GTA6",
+        "source_views": 3028901,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T02:53:04.679726+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "WILL GTA 6 SWEEP??? • The Game Awards 2026 (Live Reaction)",
       "creator": "AllieStephens VODS and Allie Stephens",
       "event_category": "LIVE_STREAM_REACTION",
@@ -10029,27 +10095,6 @@
         "media_id": "18119000558033517",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
-      "stream_timestamp_offset": "00:07:30",
-      "section_range": "*00:07:30-00:08:35",
-      "viral_hook": "VICE CITY IS REAL?",
-      "priority": 84,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Ladkiyon ne toh rona chhor diya! 😭😂 Yeh Vice City ka naya look kya hai? Kya aapko bhi lagta hai ki GTA 6 ne barbaad kar diya? \n\nComment mein batao: Miami ya Los Santos? 👇\n\n#GTA6 #Mythpat #ViceCity #Gaming #HindiGaming",
-        "title": "GTA 6 LIVE: Vice City Opened! #Shorts #GTA6",
-        "source_views": 19293342,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T00:54:35.656406+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -10567,6 +10612,27 @@
       }
     },
     {
+      "headline": "iShowSpeed's First Time Playing GTA 6!",
+      "creator": "SpeedUniverse",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "SPEED BREAKS GTA 6",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "He literally screamed when the police spawned 🚔🔥 Is he ready for open world chaos? Tell me in the comments! 👇 #iShowSpeed #GTA6 #Gaming #Streamer #Viral",
+        "title": "iShowSpeed's First GTA 6 Reaction 😱 #Shorts #GTA6",
+        "source_views": 2451595,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-22T02:49:05.285688+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "most players never wait long enough to see this.. #gta6 #gtavi #gaming #gtaonline #gta #gta6clips",
       "creator": "ItsAFtv",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -10713,27 +10779,7 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-13T14:43:21.334817+00:00",
-        "media_id": "17912492466331756"
-      }
-    },
-    {
-      "headline": "when 2 NOOBS play GTA 5 with @liveinsaan",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=6KzmSiLFBxk",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "NOOBS DESTROY GTA 5",
-      "priority": 84,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Bro literally can't drive but plays like a pro 😭💀 Tag your friend who does this! 👇 #GTA5 #Mythpat #Liveinsaan #GamingMemes #HindiGaming",
-        "title": "2 Noobs vs GTA 5: Absolute Chaos #Shorts #GTA6",
-        "source_views": 29183692,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T00:51:58.686066+00:00",
+        "media_id": "17912492466331756",
         "_consecutive_failures": 1
       }
     },
@@ -10930,25 +10976,6 @@
       }
     },
     {
-      "headline": "🔴 HACKING GTA 6 INSIDE ROBLOX LIVE! 💀",
-      "creator": "Jameson_Gaming",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=0XZyX_MwkQE",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 681,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "🔴 LIVE❗️ GTA 6 Day! + Reacting",
       "creator": "Luke Stephens LIVE",
       "event_category": "LIVE_STREAM_REACTION",
@@ -11119,27 +11146,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T10:12:30.074294+00:00",
         "media_id": "17892868047476817",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "🔴PLAYING GTA 6 RIGHT NOW GET IN HERE!",
-      "creator": "IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=hwSg39yIBGU",
-      "stream_timestamp_offset": "00:03:00",
-      "section_range": "*00:03:00-00:04:05",
-      "viral_hook": "SPEED LOSES IT IN GTA 6",
-      "priority": 92,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "The scream was real 😱. Is this the moment the game breaks the internet? Drop a 🔥 if you think Speed is the new face of Rockstar. #GTA6 #IShowSpeed #Gaming #Viral",
-        "title": "IShowSpeed Breaks GTA 6 in Public #Shorts #GTA6",
-        "source_views": 39384367,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-22T00:48:49.874575+00:00",
         "_consecutive_failures": 1
       }
     }
