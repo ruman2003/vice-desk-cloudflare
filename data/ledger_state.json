@@ -223,7 +223,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 76,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -232,7 +232,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-23T18:27:09.257513+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -3379,7 +3380,7 @@
       "section_range": "*00:03:21-00:04:26",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 68,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -3388,7 +3389,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-23T18:35:19.756010+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -3688,6 +3690,25 @@
         "_processing_started_at": "2026-12-13T10:19:53.976867+00:00",
         "media_id": "18140661322659001",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 HOGWATCH",
+      "creator": "HasanAbi",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=Zy7M_YcgaGU",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "GTA 6 LEAKS ARE COMING!",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got a DM from a 'reliable source' claiming GTA 6 is coming sooner than we think! What do you guys think? Is it true or just a troll? #GamingLeaks #GTA6Reveal",
+        "title": "GTA 6 LEAKS! #Shorts #GTA6",
+        "source_views": 1208569,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -4288,6 +4309,27 @@
       }
     },
     {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "OMG, what did I just see?! Is this for real?! Share your theories in the comments below! DM me if you think I'm crazy for thinking this! #GTA6Reveal #GamingCommunity",
+        "title": "GTA 6 Gameplay Trailer REACTION #Shorts #GTA6",
+        "source_views": 4332734,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-23T19:01:41.979739+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -4568,6 +4610,25 @@
       }
     },
     {
+      "headline": "GTA 6 WTF and Funny Moments! #1",
+      "creator": "Zynxize",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=IO9NlaC1yGw",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "GTA 6 LEAKED GAMEPLAY REVEAL!",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 leak and I'm SHOOK! What do you guys think is real and what's fake? Share your theories in the comments below!",
+        "title": "GTA 6 Funny Moments! #Shorts #GTA6",
+        "source_views": 1434200,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 WTF and Funny Moments! #11",
       "creator": "Zynxize",
       "event_category": "VEHICLE_PHYSICS",
@@ -4629,6 +4690,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T14:12:41.654025+00:00",
         "media_id": "18088088222707919"
+      }
+    },
+    {
+      "headline": "GTA 6 Will Be my LAST GTA Game 😢",
+      "creator": "The GTA Assassin",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=IcQYzo0Gm1w",
+      "stream_timestamp_offset": "00:04:20",
+      "section_range": "*00:04:20-00:05:25",
+      "viral_hook": "IS GTA 6 REALLY THE END?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just finished playing GTA 6 and I'm SHOOK! Is this really the end of the series? Share your thoughts in the comments below! #GTA6 #GamingCommunity #RockstarGames",
+        "title": "GTA 6 Will Be My LAST Game?! #Shorts #GTA6",
+        "source_views": 613501,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -4713,6 +4793,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-14T08:42:53.526844+00:00",
         "media_id": "18127742909515162",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 has a massive problem",
+      "creator": "Sydney Watson",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=LjW7ID2Dct0",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 LOST IN SPACE?",
+      "priority": 84,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the latest GTA 6 leak and I'm FUMING. What do you guys think? Share your thoughts in the comments below! #GamingCommunity #GTA6Leak #GTA6Problems",
+        "title": "GTA 6's MASSIVE Problem! #Shorts #GTA6",
+        "source_views": 1317409,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-23T19:04:36.185857+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -5721,8 +5822,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T18:29:34.481300+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-23T18:42:36.160718+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -6230,8 +6331,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T18:12:25.546304+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-23T18:46:53.180076+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -7677,8 +7778,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T18:24:12.298708+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-23T18:49:03.117746+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -8715,8 +8816,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T18:32:22.209748+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-23T18:44:42.444458+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -10150,6 +10251,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T16:42:40.158209+00:00",
         "media_id": "18052462919819665"
+      }
+    },
+    {
+      "headline": "This Free Game Has GTA 6, Spider-Man & Watch Dogs Vibes 😵‍💫 | Ananta Trailer Reaction",
+      "creator": "Venom Gaming",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=_up7xWBA4jM",
+      "stream_timestamp_offset": "00:02:49",
+      "section_range": "*00:02:49-00:03:54",
+      "viral_hook": "IS THIS GTA 6 LEAK REAL?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the Ananta trailer and I'm SHOOK! What do you guys think about the GTA 6 vibes? Share your thoughts in the comments below! Also, if you want to see more reactions like this, DM me and let's get this conversation started! #GamingReactions #GTA6Leak",
+        "title": "GTA 6, Spider-Man & Watch Dogs Vibes? 🤯 #Shorts #GTA6",
+        "source_views": 60931,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
