@@ -352,14 +352,16 @@
       "section_range": "*00:06:30-00:07:35",
       "viral_hook": "3 DIFFERENT ENDINGS? WHAT'S GOING ON?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "OMG, I just watched 5 streamers get 3 different endings in GTA 6! Is this a glitch or a new game mechanic? Share your thoughts in the comments below! #GTA6Theories #GamingDebates #GTA6Leaks",
         "title": "5 Streamers Reveal GTA 6 Endings #GTA6 #Shorts",
         "source_views": 69532,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-23T05:42:37.670073+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -1206,25 +1208,6 @@
         "_processing_started_at": "2026-12-22T09:54:54.110051+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "CarryMinati GTA 6 CarryIsLive GTA VI Shocking Moment GTA 6 #GTA6 #GTAVI #CarryMinati #CarryIsLive",
-      "creator": "AA gaming",
-      "event_category": "CARRY_VICE_CITY",
-      "stream_url": "https://www.youtube.com/watch?v=jHwUkmut2yQ",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "Kya Carry Minati Kya Hai?",
-      "priority": 74,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Maine dekh liya GTA 6 ka sabse bada twist! Kya aapke pass bhi yeh saari baatein hain? Share kijiye apne reactions DM mein ya comment box mein! #GTA6 #Gaming #CarryIsLive",
-        "title": "GTA 6 Shocking Moment! #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -3737,7 +3720,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 POLICE CHASE IS OUT OF CONTROL 🚨💥🔥",
       "priority": 76,
-      "status": "PUBLISHED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "You won't believe what happens when you get a 6-star wanted level! 🤯 Police swarms, roadblocks, and more! 😱",
         "title": "GTA 6's CRAZY Police Wanted System! #Shorts #GTA6",
@@ -3749,27 +3732,6 @@
         "media_id": "18114477101257793",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "IS THIS THE END OF GTA?",
-      "priority": 76,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just got my hands on GTA 6 and I'm SHOOK! The new police wanted system is insane! What do you guys think? Should Rockstar make it even harder? Share your thoughts in the comments below!",
-        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
-        "source_views": 1478042,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T05:38:17.812768+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -6703,14 +6665,16 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "BEAT GTA 6 IN 1 STREAM?!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "I thought I was prepared for GTA 6 but 12 hours later I'm left with a pounding headache and a 'what was I thinking?' moment. Who else has streamed themselves into a corner? Share your worst streaming experiences in the comments below!",
         "title": "GTA 6 Marathon Ends in Disaster #Shorts #GTA6",
         "source_views": 539726,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-23T05:44:44.941980+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -9330,14 +9294,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT'S NEXT IN GTA 6?!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched MrisReactinG's reaction to the END OF CHAPTER 1 in GTA 6 and I'm SHOOK! What do you guys think is next? Share your theories in the comments below! #GTA6Theories #GamingCommunity #MrisReactinG",
         "title": "GTA 6 Chapter 1 END! #Shorts #GTA6",
         "source_views": 303423,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-23T06:02:39.953655+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
