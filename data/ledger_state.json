@@ -231,8 +231,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T13:21:20.869910+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-23T13:42:24.795531+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -1227,8 +1227,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T13:16:11.604263+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-23T13:47:09.980492+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -3036,27 +3036,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Using The Fastest Car in the Game to Escape a 6 Star Wanted Level Chase",
-      "creator": "IsuckAtDriving",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 62,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 152670,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T13:26:21.003880+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "GTA 6 - Who Should You Let In The Club? (EVERY OUTCOME + WHAT HAPPENS) | Best VIP To Choose",
       "creator": "Luh Haiti",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -3408,8 +3387,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T13:23:50.738373+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-23T13:49:36.354637+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -6567,8 +6546,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T13:18:41.354678+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-23T13:52:34.028238+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -8672,8 +8651,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T13:14:03.800952+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-23T13:44:43.080483+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -10240,26 +10219,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 3176389,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T13:26:20.659358+00:00"
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -10721,6 +10680,27 @@
         "media_id": "18119000558033517",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "VICE CITY IS BACK",
+      "priority": 84,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Bro, this 90s vibes hit different 🕶️🔥 Is this the new benchmark? Drop a 🔥 if you're ready or 💀 if you think it's just hype. Which character are you picking? 👇 #GTA6 #ViceCity #Mythpat #GamingHindi",
+        "title": "GTA 6 Vice City Reveal! #Shorts #GTA6",
+        "source_views": 19300682,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-23T13:56:56.941075+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
