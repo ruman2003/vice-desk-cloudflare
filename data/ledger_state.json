@@ -360,8 +360,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T07:00:05.417799+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-23T07:19:17.544763+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -799,8 +799,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T06:43:07.763187+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-23T07:12:26.080856+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -1478,8 +1478,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T07:03:49.085135+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-23T07:21:47.011097+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
@@ -3858,8 +3858,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T06:46:11.714366+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-23T07:14:47.407636+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -6673,8 +6673,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T07:06:43.686054+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-23T07:24:36.712032+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -9718,8 +9718,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T06:48:18.165664+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-23T07:16:42.232043+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
