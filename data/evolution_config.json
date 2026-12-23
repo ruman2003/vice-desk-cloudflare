@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 45,
+  "clip_duration_target_sec": 39,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
-  "zoom_factor": 1.18,
+  "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hinglish_story_curiosity",
@@ -175,22 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "Adjusting config to increase engagement: longer clip duration, more attention-grabbing hook style, and a more curious caption tone. Also, boosting creators with",
+  "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-22T18:54:31.942600+00:00",
-      "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-22T21:24:43.454260+00:00",
       "reason": "Based on the insights, we should increase the clip duration to 42 seconds to match the average watch time of 12.93 seconds. We should also change the hook style",
@@ -347,6 +333,20 @@
         "caption_tone": {
           "from": "duo_share_banter",
           "to": "hinglish_story_curiosity"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T20:12:33.607796+00:00",
+      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 45,
+          "to": 39
+        },
+        "zoom_factor": {
+          "from": 1.18,
+          "to": 1.21
         }
       }
     }
