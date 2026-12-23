@@ -360,8 +360,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T07:46:53.643886+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-23T08:16:16.741720+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -1122,6 +1122,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T22:42:27.652911+00:00",
         "media_id": "18080064059774743"
+      }
+    },
+    {
+      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
+      "stream_timestamp_offset": "00:05:53",
+      "section_range": "*00:05:53-00:06:58",
+      "viral_hook": "WHAT'S THE 6-STAR SECRET?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just tried to get 6 stars in GTA 6 and I'm SHOOK! Who else is still trying to beat it? DM me your worst gaming fails! #GamingCommunity #GTA6",
+        "title": "6 Stars in GTA 6? #Shorts #GTA6",
+        "source_views": 1306183,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-23T08:28:58.759230+00:00"
       }
     },
     {
@@ -2560,6 +2580,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "WHICH LOVER GETS DUMPED LAST?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the most SHOCKING ending scene in GTA6! Who do you think deserves better, Jason or Lucia? Share your thoughts in the comments below! #GTA6 #GamingReactions #LuciaVsJason",
+        "title": "GTA6 Lucia vs Jason DUMPED!",
+        "source_views": 278424,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -3850,7 +3889,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 BETRAYAL REVEALED NOW?",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched the latest GTA 6 stream and I'm SHOOK! MeatCanyon's take on the new game is REAL. Agree or disagree? DM me your thoughts!",
         "title": "GTA 6 Worst Features #Shorts #GTA6",
@@ -3859,7 +3898,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-23T07:42:36.625219+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -4241,6 +4281,27 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:00:30",
+      "section_range": "*00:00:30-00:01:35",
+      "viral_hook": "GTA 6 REVEAL, BUT WAIT...!",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new storyline? Share your theories in the comments below!",
+        "title": "GTA6 Gameplay Trailer REACTION! #Shorts #GTA6",
+        "source_views": 4331393,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-23T08:28:58.940810+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -5034,6 +5095,25 @@
         "_processing_started_at": "2026-12-03T03:42:46.161540+00:00",
         "media_id": "18390159049234038",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
+      "creator": "Champs Network",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
+      "stream_timestamp_offset": "00:07:02",
+      "section_range": "*00:07:02-00:08:07",
+      "viral_hook": "GTA 6 BANK HEIST FAILS EPICALLY?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched Jason and Lucia get robbed by the cops... AGAIN! Who else thinks they should've taken the easy money? DM me your thoughts! #GTA6Community #GamingReactions",
+        "title": "GTA6 BIGGEST BANK HEIST FAIL! #Shorts #GTA6",
+        "source_views": 294967,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -5997,8 +6077,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T07:53:24.892580+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-23T08:25:13.496970+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -6673,8 +6753,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T07:49:03.541042+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-23T08:19:23.369905+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -9302,8 +9382,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T07:51:13.658519+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-23T08:22:52.128387+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -9718,8 +9798,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T07:44:43.585112+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-23T08:13:26.150957+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -10083,6 +10163,25 @@
         "_processing_started_at": "2026-12-09T22:12:50.176629+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "This New GTA 6 TRAILER is INCREDIBLE..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=5c5BeCTyxs4",
+      "stream_timestamp_offset": "00:22:30",
+      "section_range": "*00:22:30-00:23:35",
+      "viral_hook": "YOU WON'T BELIEVE THE NEW GTA 6!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you think about the new storyline? DM me your thoughts and let's get the debate started! #GTA6 #GamingCommunity #NewTrailerAlert",
+        "title": "GTA 6 TRAILER REACTION #Shorts #GTA6",
+        "source_views": 172192,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
