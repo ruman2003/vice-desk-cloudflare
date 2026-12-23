@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 36,
-  "hook_style_preset": "neon_cyan",
+  "clip_duration_target_sec": 45,
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
-  "hook_duration_ms": 4500,
-  "zoom_factor": 1.22,
+  "hook_duration_ms": 5500,
+  "zoom_factor": 1.18,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -14,
+    "Mythpat and MythPlays": -4,
     "Zynxize": 8,
     "Live Speedy": -14,
     "SpeedUniverse": -4,
@@ -175,13 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "Adjusting config to increase engagement: longer clip duration, more attention-grabbing hook style, and a more curious caption tone. Also, boosting creators with",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-22T16:50:53.989327+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-22T18:54:31.942600+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
@@ -326,6 +321,32 @@
         "caption_tone": {
           "from": "hinglish_story_curiosity",
           "to": "duo_share_banter"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T18:12:25.538113+00:00",
+      "reason": "Adjusting config to increase engagement: longer clip duration, more attention-grabbing hook style, and a more curious caption tone. Also, boosting creators with",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 36,
+          "to": 45
+        },
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "viral_gold"
+        },
+        "hook_duration_ms": {
+          "from": 4500,
+          "to": 5500
+        },
+        "zoom_factor": {
+          "from": 1.22,
+          "to": 1.18
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hinglish_story_curiosity"
         }
       }
     }

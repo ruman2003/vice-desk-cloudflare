@@ -231,8 +231,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T17:42:45.529598+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-23T18:27:09.257513+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -3328,25 +3328,6 @@
       }
     },
     {
-      "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
-      "creator": "Animals Cartoon",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=dqUdzfXR8zA",
-      "stream_timestamp_offset": "00:02:07",
-      "section_range": "*00:02:07-00:03:12",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 2,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Ending 1 Full Scene | Jason and Lucia Die | Emotional Ending",
       "creator": "Lucia Caminos live",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -3406,8 +3387,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T17:47:32.116938+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-23T18:35:19.756010+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -5015,27 +4996,6 @@
       }
     },
     {
-      "headline": "GTA 6 – CRAZY 5-Star Police Chase & Rampage at Vice Ocean Beach!",
-      "creator": "Champs Network",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=8-DRGbQ1IXc",
-      "stream_timestamp_offset": "00:07:00",
-      "section_range": "*00:07:00-00:08:05",
-      "viral_hook": "POLICE CHASE GOES WRONG",
-      "priority": 82,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "The LSPD absolutely did not see this coming! 🚓💀 Would you have survived this? Drop a '1' if you'd run, '2' if you'd fight back. 👇 #GTA6 #GrandTheftAuto #Gaming #ViceCity #Shorts",
-        "title": "GTA 6 Police Rampage at Vice Beach #Shorts #GTA6",
-        "source_views": 7985589,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T17:52:34.047454+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "GTA 6 – CRAZY 6-Star Police Chase & Rampage at Vice Ocean Beach & Military Base!",
       "creator": "GameV",
       "event_category": "5_STAR_POLICE",
@@ -5761,8 +5721,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T17:56:49.979563+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-23T18:29:34.481300+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -6262,14 +6222,16 @@
       "section_range": "*00:01:52-00:02:57",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 68,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
         "source_views": 554488,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-23T18:12:25.546304+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -7707,14 +7669,16 @@
       "section_range": "*00:01:51-00:02:56",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
         "source_views": 0,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-23T18:24:12.298708+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -8751,8 +8715,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T17:45:02.575729+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-23T18:32:22.209748+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -9149,28 +9113,6 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-15T14:16:04.268544+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "So I Played GTA 6..",
-      "creator": "Asmongold TV  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=oyHFwPNd_c4",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "GTAVI BROKE MY BRAIN",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "I genuinely didn't expect the physics to be this wild 😳. Is this the real thing or a hoax? Drop your thoughts below 👇 #GTA6 #Asmongold #Gaming #Shorts",
-        "title": "Asmongold's First GTA 6 Reaction is INSANE #Shorts #GTA6",
-        "source_views": 3944680,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T17:51:06.930119+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
