@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 36,
-  "hook_style_preset": "viral_gold",
+  "clip_duration_target_sec": 42,
+  "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
-  "hook_duration_ms": 5500,
-  "zoom_factor": 1.18,
+  "hook_duration_ms": 4500,
+  "zoom_factor": 1.22,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hinglish_story_curiosity",
+  "caption_tone": "duo_share_banter",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -15,
+    "Mythpat and MythPlays": -14,
     "Zynxize": 8,
     "Live Speedy": -14,
     "SpeedUniverse": -4,
@@ -131,7 +131,7 @@
     "Cluckin' Bell": 2,
     "SpeedZoneHD": 2,
     "Caylus   and YouTube": 2,
-    "Glitch Girl Muskan": 7,
+    "Glitch Girl Muskan": 15,
     "GTAlert": 15,
     "ned_luke": 15,
     "solo118": 15,
@@ -174,13 +174,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
+  "last_mutation_reason": "Adjusting clip duration to 42 seconds to increase watch time. Switching to neon_cyan hook style to grab attention. Shortening hook duration to 4.5 seconds to ma",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-21T23:11:12.869444+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-22T01:36:36.958100+00:00",
       "reason": "To increase views and engagement, we'll adopt a more attention-grabbing hook style and tone, while also adjusting the clip duration to match the YouTube niche b",
@@ -329,6 +324,32 @@
         "zoom_factor": {
           "from": 1.15,
           "to": 1.18
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T01:50:38.803028+00:00",
+      "reason": "Adjusting clip duration to 42 seconds to increase watch time. Switching to neon_cyan hook style to grab attention. Shortening hook duration to 4.5 seconds to ma",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 36,
+          "to": 42
+        },
+        "hook_style_preset": {
+          "from": "viral_gold",
+          "to": "neon_cyan"
+        },
+        "hook_duration_ms": {
+          "from": 5500,
+          "to": 4500
+        },
+        "zoom_factor": {
+          "from": 1.18,
+          "to": 1.22
+        },
+        "caption_tone": {
+          "from": "hinglish_story_curiosity",
+          "to": "duo_share_banter"
         }
       }
     }
