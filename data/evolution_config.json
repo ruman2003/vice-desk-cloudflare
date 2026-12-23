@@ -160,37 +160,22 @@
   ],
   "learned_search_queries": [
     "Asmongold TV   GTA 6 gameplay reaction",
-    "Caylus   GTA 6 gameplay reaction",
-    "Caylus   and YouTube GTA 6 gameplay reaction"
+    "Caylus   GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
     "#gta5",
-    "#carryminati",
     "#fortnite",
-    "#typicalgamer"
+    "#typicalgamer",
+    "#carryminati"
   ],
   "preferred_posting_hours_utc": [
     21,
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-22T08:01:55.958211+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-22T09:15:53.123912+00:00",
       "reason": "boost_GTAlert",
@@ -337,6 +322,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-23T11:12:53.187354+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }

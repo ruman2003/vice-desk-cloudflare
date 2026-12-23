@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T04:43:44.900426+00:00",
+  "generated_at_utc": "2026-12-23T11:12:53.196719+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 362.44,
+    "credits": 359.32,
     "tier": "HUNGRY",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,7 +18,7 @@
     "available": true,
     "account": {
       "followers_count": 9,
-      "reach_day": 43,
+      "reach_day": 25,
       "profile_views_day": 0,
       "accounts_engaged_day": 0,
       "total_interactions_day": 0,
@@ -160,15 +160,15 @@
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
       "Fortnite change this back! #fortnite #typicalgamer",
-      "This is the most insane weapon in Fortnite history.. #fortnite #typicalgamer",
-      "Might be my favorite Christmas skin of all time #fortnite #typicalgamer"
+      "Might be my favorite Christmas skin of all time #fortnite #typicalgamer",
+      "This is the most insane weapon in Fortnite history.. #fortnite #typicalgamer"
     ],
     "top_hashtags": [
       "#gta6",
       "#gta5",
-      "#carryminati",
       "#fortnite",
-      "#typicalgamer"
+      "#typicalgamer",
+      "#carryminati"
     ],
     "winning_cta_traits": {
       "share": 0,
@@ -176,12 +176,12 @@
       "save": 1,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 23.65,
+    "avg_engagement_per_1k_followers": 24.12,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 430218,
+        "likes": 430174,
         "comments": 1437,
         "eng_per_1k": 129.63,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -194,9 +194,9 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398682,
+        "likes": 398721,
         "comments": 1170,
-        "eng_per_1k": 19.13,
+        "eng_per_1k": 19.14,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
         "hashtags": [
           "#gta6",
@@ -207,9 +207,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 12178,
-        "comments": 46,
-        "eng_per_1k": 11.8,
+        "likes": 12379,
+        "comments": 47,
+        "eng_per_1k": 11.99,
         "lead": "Fortnite change this back! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -220,28 +220,28 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 2335,
-        "comments": 50,
-        "eng_per_1k": 2.38,
-        "lead": "This is the most insane weapon in Fortnite history.. #fortnite #typicalgamer",
-        "hashtags": [
-          "#fortnite",
-          "#typicalgamer"
-        ],
-        "permalink": "https://www.instagram.com/reel/DhPETGuOxpZ/"
-      },
-      {
-        "handle": "typicalgamer",
-        "media_product_type": "REELS",
-        "likes": 1203,
-        "comments": 14,
-        "eng_per_1k": 1.2,
+        "likes": 3735,
+        "comments": 30,
+        "eng_per_1k": 3.67,
         "lead": "Might be my favorite Christmas skin of all time #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
           "#typicalgamer"
         ],
         "permalink": "https://www.instagram.com/reel/DhRmTzSOx51/"
+      },
+      {
+        "handle": "typicalgamer",
+        "media_product_type": "REELS",
+        "likes": 2389,
+        "comments": 36,
+        "eng_per_1k": 2.39,
+        "lead": "This is the most insane weapon in Fortnite history.. #fortnite #typicalgamer",
+        "hashtags": [
+          "#fortnite",
+          "#typicalgamer"
+        ],
+        "permalink": "https://www.instagram.com/reel/DhPETGuOxpZ/"
       }
     ]
   },
@@ -254,22 +254,21 @@
     "recommended_short_duration_sec": 0,
     "top_niche_creators": [
       "Asmongold TV  ",
-      "Caylus  ",
-      "Caylus   and YouTube"
+      "Caylus  "
     ],
     "top_niche_titles": [
       "So I Played GTA 6..",
       "GTA 6 has everyone fighting..",
-      "I followed an NPC in GTA 6 for 24 Hours..",
       "Can You SURVIVE 6 Stars in GTA 6..",
-      "GTA 6 vs GTA 5 Ultimate Comparison"
+      "GTA 6 vs GTA 5 Ultimate Comparison",
+      "I Became a HITMAN in GTA 6.."
     ],
     "top_videos": [
       {
         "id": "oyHFwPNd_c4",
         "title": "So I Played GTA 6..",
         "uploader": "Asmongold TV  ",
-        "views": 3943778,
+        "views": 3944332,
         "likes": 0,
         "duration": 32186,
         "like_ratio_pct": 0.0,
@@ -279,27 +278,17 @@
         "id": "GFynyp0hHfE",
         "title": "GTA 6 has everyone fighting..",
         "uploader": "Asmongold TV  ",
-        "views": 3017398,
+        "views": 3017448,
         "likes": 0,
         "duration": 2575,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=GFynyp0hHfE"
       },
       {
-        "id": "vpv4xpjEsrI",
-        "title": "I followed an NPC in GTA 6 for 24 Hours..",
-        "uploader": "Caylus  ",
-        "views": 2000984,
-        "likes": 0,
-        "duration": 1110,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=vpv4xpjEsrI"
-      },
-      {
         "id": "mVogLxIVGfw",
         "title": "Can You SURVIVE 6 Stars in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1305874,
+        "views": 1306399,
         "likes": 0,
         "duration": 1060,
         "like_ratio_pct": 0.0,
@@ -309,17 +298,27 @@
         "id": "24RGKyK2PZM",
         "title": "GTA 6 vs GTA 5 Ultimate Comparison",
         "uploader": "Caylus  ",
-        "views": 1011292,
+        "views": 1013318,
         "likes": 0,
         "duration": 1600,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=24RGKyK2PZM"
       },
       {
+        "id": "L_qau8jqVdU",
+        "title": "I Became a HITMAN in GTA 6..",
+        "uploader": "Caylus  ",
+        "views": 983951,
+        "likes": 0,
+        "duration": 1307,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=L_qau8jqVdU"
+      },
+      {
         "id": "_uR2wCFgkC0",
         "title": "If GTA 6 and Spider-Man were one game",
         "uploader": "Asmongold TV  ",
-        "views": 955373,
+        "views": 956160,
         "likes": 0,
         "duration": 738,
         "like_ratio_pct": 0.0,
@@ -329,32 +328,29 @@
   },
   "evolution": {
     "clip_duration_target_sec": 36,
-    "hook_style_preset": "neon_cyan",
-    "caption_tone": "duo_share_banter",
+    "hook_style_preset": "neon_green",
+    "caption_tone": "hot_take_debate",
     "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
+    "last_mutation_reason": "boost_GTAlert",
     "applied_mutations": {
       "winning_hooks": [
         "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh"
       ],
-      "clip_duration_target_sec": 36,
-      "zoom_factor": 1.22,
       "creator_boosts_delta": {
         "GTAlert": 2
       },
       "learned_search_queries": [
         "Asmongold TV   GTA 6 gameplay reaction",
-        "Caylus   GTA 6 gameplay reaction",
-        "Caylus   and YouTube GTA 6 gameplay reaction"
+        "Caylus   GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
         "#gta5",
-        "#carryminati",
         "#fortnite",
-        "#typicalgamer"
+        "#typicalgamer",
+        "#carryminati"
       ],
       "preferred_posting_hours_utc": [
         21,
@@ -364,8 +360,7 @@
     },
     "suggested_search_queries": [
       "Asmongold TV   GTA 6 gameplay reaction",
-      "Caylus   GTA 6 gameplay reaction",
-      "Caylus   and YouTube GTA 6 gameplay reaction"
+      "Caylus   GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -375,7 +370,7 @@
   },
   "lessons": [
     "Best Own Reel: 'Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh' (137 views, 0 likes, 0 shares, avg_watch=12.93s).",
-    "Niche IG Benchmark (7 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 23.65 eng/1k followers; top tags=#gta6, #gta5, #carryminati, #fortnite.",
-    "YouTube Niche Benchmark (9 GTA 6 videos): top creators=Asmongold TV  , Caylus  , Caylus   and YouTube, avg short length=48s."
+    "Niche IG Benchmark (7 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 24.12 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (9 GTA 6 videos): top creators=Asmongold TV  , Caylus  , avg short length=48s."
   ]
 }

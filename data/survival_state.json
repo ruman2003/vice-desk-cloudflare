@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 360.37,
+  "credits": 359.32,
   "max_credits": 500.0,
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-23T10:42:32.244199+00:00",
+  "last_checkpoint_utc": "2026-12-23T11:12:52.633225+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,25 +51,24 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-23T04:43:37.910121+00:00",
+  "last_niche_analysis_utc": "2026-12-23T11:12:45.678304+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
       "Fortnite change this back! #fortnite #typicalgamer",
-      "This is the most insane weapon in Fortnite history.. #fortnite #typicalgamer"
+      "Might be my favorite Christmas skin of all time #fortnite #typicalgamer"
     ],
     "ig_niche_hashtags": [
       "#gta6",
       "#gta5",
-      "#carryminati",
       "#fortnite",
-      "#typicalgamer"
+      "#typicalgamer",
+      "#carryminati"
     ],
     "yt_top_creators": [
       "Asmongold TV  ",
-      "Caylus  ",
-      "Caylus   and YouTube"
+      "Caylus  "
     ],
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": [
@@ -78,5 +77,5 @@
       22
     ]
   },
-  "last_insights_fetch_utc": "2026-12-23T09:12:41.771370+00:00"
+  "last_insights_fetch_utc": "2026-12-23T11:12:45.678304+00:00"
 }
