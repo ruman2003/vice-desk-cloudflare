@@ -360,8 +360,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T07:19:17.544763+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-23T07:46:53.643886+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -791,7 +791,7 @@
       "section_range": "*00:06:26-00:07:31",
       "viral_hook": "IS THIS GTA 6 LEAK REAL?",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just when we thought we knew what to expect from GTA 6, this gamer's reaction says otherwise! Share your thoughts in the comments below! What do you think is real and what's just a rumor? #GTA6 #GamingLeaks #AsmongoldTV",
         "title": "GTA 6 LEAK! You Won't Believe This!",
@@ -1470,7 +1470,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT'S LURKING IN THE DEPTHS?!",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just caught a MASSIVE shark in GTA 6's deep sea fishing! Is it even possible to reel in a monster like this? Share your biggest catches in the comments below! #GTA6Fishing #GamingCommunity",
         "title": "GTA 6 Deep Sea Fishing #Shorts #GTA6",
@@ -3858,8 +3858,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T07:14:47.407636+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-23T07:42:36.625219+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -5997,8 +5997,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T05:33:11.285982+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-23T07:53:24.892580+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -6673,8 +6673,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T07:24:36.712032+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-23T07:49:03.541042+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -9302,8 +9302,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T06:02:39.953655+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-23T07:51:13.658519+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -9718,8 +9718,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T07:16:42.232043+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-23T07:44:43.585112+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
