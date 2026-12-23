@@ -231,8 +231,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T13:42:24.795531+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-23T16:51:10.132628+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -1227,8 +1227,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T13:47:09.980492+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-23T16:57:26.134192+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
@@ -3387,8 +3387,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T13:49:36.354637+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-23T16:59:52.391212+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -6538,7 +6538,7 @@
       "section_range": "*00:02:30-00:03:35",
       "viral_hook": "MYTHPAT LOST EVERYTHING 😱",
       "priority": 66,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Bro actually went full panic mode here 😭📉 Would you have sold out or held? Drop a 📉 if you're scared to play, 📈 if you're still bullish. Tag a friend who needs to see this. #GTA6 #Mythpat #GamingCommunity #GTA6Leaks #Shorts",
         "title": "I Lost Everything 💔 #Shorts #GTA6",
@@ -6547,7 +6547,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-23T13:52:34.028238+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -8651,8 +8652,29 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T13:44:43.080483+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-23T16:54:12.551908+00:00",
+        "_consecutive_failures": 5
+      }
+    },
+    {
+      "headline": "RE: The GTA 6 Drama...",
+      "creator": "Luke Stephens",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=xd5qq8ondzE",
+      "stream_timestamp_offset": "00:09:48",
+      "section_range": "*00:09:48-00:10:53",
+      "viral_hook": "GTA 6 LEAKS EXPOSED NOW?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just got my hands on the latest GTA 6 leak and I'm SHOOK! Who else is with me? Share your thoughts in the comments below! What do you think about the new setting and characters? Let's discuss in the DMs!",
+        "title": "GTA 6 Leaks EXPOSED! #Shorts #GTA6",
+        "source_views": 691015,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-23T17:09:46.939060+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -10683,27 +10705,6 @@
       }
     },
     {
-      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "VICE CITY IS BACK",
-      "priority": 84,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Bro, this 90s vibes hit different 🕶️🔥 Is this the new benchmark? Drop a 🔥 if you're ready or 💀 if you think it's just hype. Which character are you picking? 👇 #GTA6 #ViceCity #Mythpat #GamingHindi",
-        "title": "GTA 6 Vice City Reveal! #Shorts #GTA6",
-        "source_views": 19300682,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T13:56:56.941075+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "What Happened to Nick Eh 30 in GTA 6... (Streamers React)",
       "creator": "Unknown Streamer",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -11215,6 +11216,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
         "media_id": "17974344132191434",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "iShowSpeed's First Time Playing GTA 6!",
+      "creator": "SpeedUniverse",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
+      "stream_timestamp_offset": "00:05:00",
+      "section_range": "*00:05:00-00:06:05",
+      "viral_hook": "IS ISHOWSPEED READY FOR GTA6?",
+      "priority": 86,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed's first playthrough of GTA 6 and I'm SHOOK! What do you think about the new graphics? Share your thoughts in the comments below and let's get the debate going!",
+        "title": "GTA 6 First Play! #Shorts #GTA6",
+        "source_views": 2473785,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-23T17:04:44.992106+00:00",
         "_consecutive_failures": 1
       }
     },
