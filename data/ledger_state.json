@@ -4755,8 +4755,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T19:46:40.438722+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-23T22:42:33.866480+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -5764,8 +5764,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T19:50:40.693008+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-23T22:44:46.076224+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -8750,7 +8750,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS ROCKSTAR FINALLY SPEAKING UP?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just got word that Luke Stephens is spilling the tea on the latest GTA 6 drama. I'm low-key shook, but what's the real deal? DM me your thoughts and let's get a discussion going! #GamingCommunity #GTA6Theories",
         "title": "GTA 6 Drama Explained! #Shorts #GTA6",
@@ -8759,7 +8759,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-23T19:52:47.810832+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -10212,8 +10213,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T19:42:33.865542+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-23T23:02:41.055853+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
