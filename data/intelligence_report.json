@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T21:24:43.455926+00:00",
+  "generated_at_utc": "2026-12-23T04:43:44.900426+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 369.67,
+    "credits": 362.44,
     "tier": "HUNGRY",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,7 +18,7 @@
     "available": true,
     "account": {
       "followers_count": 9,
-      "reach_day": 33,
+      "reach_day": 43,
       "profile_views_day": 0,
       "accounts_engaged_day": 0,
       "total_interactions_day": 0,
@@ -160,28 +160,28 @@
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
       "Fortnite change this back! #fortnite #typicalgamer",
-      "How to heal as Dr. Doom! #fortnite #typicalgamer",
-      "What else would the pickaxe be? #fortnite #typicalgamer"
+      "This is the most insane weapon in Fortnite history.. #fortnite #typicalgamer",
+      "Might be my favorite Christmas skin of all time #fortnite #typicalgamer"
     ],
     "top_hashtags": [
       "#gta6",
       "#gta5",
+      "#carryminati",
       "#fortnite",
-      "#typicalgamer",
-      "#carryminati"
+      "#typicalgamer"
     ],
     "winning_cta_traits": {
       "share": 0,
-      "debate": 1,
-      "save": 0,
-      "question": 1
+      "debate": 0,
+      "save": 1,
+      "question": 0
     },
-    "avg_engagement_per_1k_followers": 25.74,
+    "avg_engagement_per_1k_followers": 23.65,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 430241,
+        "likes": 430218,
         "comments": 1437,
         "eng_per_1k": 129.63,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -194,7 +194,7 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 398669,
+        "likes": 398682,
         "comments": 1170,
         "eng_per_1k": 19.13,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -207,9 +207,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 11376,
-        "comments": 42,
-        "eng_per_1k": 11.03,
+        "likes": 12178,
+        "comments": 46,
+        "eng_per_1k": 11.8,
         "lead": "Fortnite change this back! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -220,28 +220,28 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 8339,
-        "comments": 57,
-        "eng_per_1k": 8.15,
-        "lead": "How to heal as Dr. Doom! #fortnite #typicalgamer",
+        "likes": 2335,
+        "comments": 50,
+        "eng_per_1k": 2.38,
+        "lead": "This is the most insane weapon in Fortnite history.. #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
           "#typicalgamer"
         ],
-        "permalink": "https://www.instagram.com/reel/DhOdzpvS34E/"
+        "permalink": "https://www.instagram.com/reel/DhPETGuOxpZ/"
       },
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 7021,
-        "comments": 91,
-        "eng_per_1k": 6.99,
-        "lead": "What else would the pickaxe be? #fortnite #typicalgamer",
+        "likes": 1203,
+        "comments": 14,
+        "eng_per_1k": 1.2,
+        "lead": "Might be my favorite Christmas skin of all time #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
           "#typicalgamer"
         ],
-        "permalink": "https://www.instagram.com/reel/DhJeMrwT0NB/"
+        "permalink": "https://www.instagram.com/reel/DhRmTzSOx51/"
       }
     ]
   },
@@ -254,21 +254,22 @@
     "recommended_short_duration_sec": 0,
     "top_niche_creators": [
       "Asmongold TV  ",
-      "Caylus  "
+      "Caylus  ",
+      "Caylus   and YouTube"
     ],
     "top_niche_titles": [
       "So I Played GTA 6..",
       "GTA 6 has everyone fighting..",
-      "Bro thought this was in GTA 6..",
       "I followed an NPC in GTA 6 for 24 Hours..",
-      "Can You SURVIVE 6 Stars in GTA 6.."
+      "Can You SURVIVE 6 Stars in GTA 6..",
+      "GTA 6 vs GTA 5 Ultimate Comparison"
     ],
     "top_videos": [
       {
         "id": "oyHFwPNd_c4",
         "title": "So I Played GTA 6..",
         "uploader": "Asmongold TV  ",
-        "views": 3943061,
+        "views": 3943778,
         "likes": 0,
         "duration": 32186,
         "like_ratio_pct": 0.0,
@@ -278,27 +279,17 @@
         "id": "GFynyp0hHfE",
         "title": "GTA 6 has everyone fighting..",
         "uploader": "Asmongold TV  ",
-        "views": 3017340,
+        "views": 3017398,
         "likes": 0,
         "duration": 2575,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=GFynyp0hHfE"
       },
       {
-        "id": "t1oaqWOv-Wk",
-        "title": "Bro thought this was in GTA 6..",
-        "uploader": "Asmongold TV  ",
-        "views": 2724381,
-        "likes": 0,
-        "duration": 1160,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=t1oaqWOv-Wk"
-      },
-      {
         "id": "vpv4xpjEsrI",
         "title": "I followed an NPC in GTA 6 for 24 Hours..",
         "uploader": "Caylus  ",
-        "views": 1996772,
+        "views": 2000984,
         "likes": 0,
         "duration": 1110,
         "like_ratio_pct": 0.0,
@@ -308,7 +299,7 @@
         "id": "mVogLxIVGfw",
         "title": "Can You SURVIVE 6 Stars in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1305225,
+        "views": 1305874,
         "likes": 0,
         "duration": 1060,
         "like_ratio_pct": 0.0,
@@ -318,47 +309,52 @@
         "id": "24RGKyK2PZM",
         "title": "GTA 6 vs GTA 5 Ultimate Comparison",
         "uploader": "Caylus  ",
-        "views": 1008724,
+        "views": 1011292,
         "likes": 0,
         "duration": 1600,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=24RGKyK2PZM"
+      },
+      {
+        "id": "_uR2wCFgkC0",
+        "title": "If GTA 6 and Spider-Man were one game",
+        "uploader": "Asmongold TV  ",
+        "views": 955373,
+        "likes": 0,
+        "duration": 738,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=_uR2wCFgkC0"
       }
     ]
   },
   "evolution": {
-    "clip_duration_target_sec": 42,
-    "hook_style_preset": "viral_gold",
-    "caption_tone": "hinglish_story_curiosity",
-    "zoom_factor": 1.15,
+    "clip_duration_target_sec": 36,
+    "hook_style_preset": "neon_cyan",
+    "caption_tone": "duo_share_banter",
+    "zoom_factor": 1.22,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "Based on the insights, we should increase the clip duration to 42 seconds to match the average watch time of 12.93 seconds. We should also change the hook style to viral_gold to make it more attention-grabbing. Additionally, we should increase the hook duration to 5500ms to make it more engaging. The zoom factor should be increased to 1.15 to make the video more dynamic. The caption tone should be changed to hinglish_story_curiosity to make it more relatable and engaging. We should also boost GTAlert's creator score by 20, decrease Mythpat and MythPlays' score by 15, and decrease Glitch Girl Muskan's score by 5 to reflect their performance.",
+    "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
     "applied_mutations": {
-      "clip_duration_target_sec": 42,
-      "hook_style_preset": "viral_gold",
-      "hook_duration_ms": 5500,
-      "zoom_factor": 1.15,
-      "caption_tone": "hinglish_story_curiosity",
-      "creator_boosts_delta": {
-        "GTAlert": 20,
-        "Mythpat and MythPlays": -15,
-        "Glitch Girl Muskan": -5
-      },
-      "rationale": "Based on the insights, we should increase the clip duration to 42 seconds to match the average watch time of 12.93 seconds. We should also change the hook style to viral_gold to make it more attention-grabbing. Additionally, we should increase the hook duration to 5500ms to make it more engaging. The zoom factor should be increased to 1.15 to make the video more dynamic. The caption tone should be changed to hinglish_story_curiosity to make it more relatable and engaging. We should also boost GTAlert's creator score by 20, decrease Mythpat and MythPlays' score by 15, and decrease Glitch Girl Muskan's score by 5 to reflect their performance.",
       "winning_hooks": [
         "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh"
       ],
+      "clip_duration_target_sec": 36,
+      "zoom_factor": 1.22,
+      "creator_boosts_delta": {
+        "GTAlert": 2
+      },
       "learned_search_queries": [
         "Asmongold TV   GTA 6 gameplay reaction",
-        "Caylus   GTA 6 gameplay reaction"
+        "Caylus   GTA 6 gameplay reaction",
+        "Caylus   and YouTube GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
         "#gta5",
+        "#carryminati",
         "#fortnite",
-        "#typicalgamer",
-        "#carryminati"
+        "#typicalgamer"
       ],
       "preferred_posting_hours_utc": [
         21,
@@ -368,7 +364,8 @@
     },
     "suggested_search_queries": [
       "Asmongold TV   GTA 6 gameplay reaction",
-      "Caylus   GTA 6 gameplay reaction"
+      "Caylus   GTA 6 gameplay reaction",
+      "Caylus   and YouTube GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -378,7 +375,7 @@
   },
   "lessons": [
     "Best Own Reel: 'Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh' (137 views, 0 likes, 0 shares, avg_watch=12.93s).",
-    "Niche IG Benchmark (7 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 25.74 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (9 GTA 6 videos): top creators=Asmongold TV  , Caylus  , avg short length=48s."
+    "Niche IG Benchmark (7 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 23.65 eng/1k followers; top tags=#gta6, #gta5, #carryminati, #fortnite.",
+    "YouTube Niche Benchmark (9 GTA 6 videos): top creators=Asmongold TV  , Caylus  , Caylus   and YouTube, avg short length=48s."
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 42,
+  "clip_duration_target_sec": 36,
   "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 4500,
@@ -160,48 +160,23 @@
   ],
   "learned_search_queries": [
     "Asmongold TV   GTA 6 gameplay reaction",
-    "Caylus   GTA 6 gameplay reaction"
+    "Caylus   GTA 6 gameplay reaction",
+    "Caylus   and YouTube GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
     "#gta5",
+    "#carryminati",
     "#fortnite",
-    "#typicalgamer",
-    "#carryminati"
+    "#typicalgamer"
   ],
   "preferred_posting_hours_utc": [
     21,
     20,
     22
   ],
-  "last_mutation_reason": "Adjusting clip duration to 42 seconds to increase watch time. Switching to neon_cyan hook style to grab attention. Shortening hook duration to 4.5 seconds to ma",
+  "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-22T01:36:36.958100+00:00",
-      "reason": "To increase views and engagement, we'll adopt a more attention-grabbing hook style and tone, while also adjusting the clip duration to match the YouTube niche b",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 36,
-          "to": 40
-        },
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "viral_gold"
-        },
-        "hook_duration_ms": {
-          "from": 6000,
-          "to": 5000
-        },
-        "zoom_factor": {
-          "from": 1.18,
-          "to": 1.15
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-22T04:14:28.894937+00:00",
       "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
@@ -350,6 +325,16 @@
         "caption_tone": {
           "from": "hinglish_story_curiosity",
           "to": "duo_share_banter"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T04:43:44.899554+00:00",
+      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 42,
+          "to": 36
         }
       }
     }
