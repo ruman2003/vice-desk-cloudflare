@@ -1234,6 +1234,27 @@
       }
     },
     {
+      "headline": "CarryMinati GTA 6 CarryIsLive GTA VI Shocking Moment GTA 6 #GTA6 #GTAVI #CarryMinati #CarryIsLive",
+      "creator": "AA gaming",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=jHwUkmut2yQ",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "KABHI KABHI GTA 6 KIYA HOTA HAI?",
+      "priority": 74,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Aaj ki GTA 6 live stream mein kya ho raha hai? Dekhna toh dekhna hi padega! Kya CarryMinati ne apni gaming skills ka jaduu dikhaya? Share karo apne reaction aur comment mein kya kehna hai! #GTA6 #GamingCommunity #CarryMinati",
+        "title": "CarryMinati GTA 6 Shocking Moment! #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-24T03:15:43.050975+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "CarryMinati Plays GTA 6 for the FIRST TIME! 😂🔥 | CarryisLive GTA VI Gameplay",
       "creator": "Naruto",
       "event_category": "CARRY_VICE_CITY",
@@ -3037,6 +3058,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Using The Fastest Car in the Game to Escape a 6 Star Wanted Level Chase",
+      "creator": "IsuckAtDriving",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "CAN I OUTRUN 6 STARS?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched IsuckAtDriving's insane GTA 6 6-star wanted level chase! Can he really escape in the fastest car? DM me your thoughts! #GTA6Wanted #GTA6Gaming #FastCarEscape",
+        "title": "GTA 6 Fastest Car Escape! #Shorts #GTA6",
+        "source_views": 154458,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - Who Should You Let In The Club? (EVERY OUTCOME + WHAT HAPPENS) | Best VIP To Choose",
       "creator": "Luh Haiti",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -4290,6 +4330,27 @@
       }
     },
     {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:00",
+      "section_range": "*00:05:00-00:06:05",
+      "viral_hook": "GTA 6 TRAILER LEAKED EARLY?",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the GTA 6 trailer and I'm SHOOK! What do you think about the new gameplay features? Share your thoughts in the comments below!",
+        "title": "#GTA6 #Shorts Gameplay Trailer REVEAL",
+        "source_views": 4332896,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-24T03:12:08.290439+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -4747,7 +4808,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS GTA 6 LOST IN SPACE?",
       "priority": 84,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched the latest GTA 6 leak and I'm FUMING. What do you guys think? Share your thoughts in the comments below! #GamingCommunity #GTA6Leak #GTA6Problems",
         "title": "GTA 6's MASSIVE Problem! #Shorts #GTA6",
@@ -4756,7 +4817,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-24T01:44:34.010740+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -5120,6 +5182,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-03T03:42:46.161540+00:00",
         "media_id": "18390159049234038",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
+      "creator": "Champs Network",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
+      "stream_timestamp_offset": "00:07:02",
+      "section_range": "*00:07:02-00:08:07",
+      "viral_hook": "IS THIS THE BIGGEST HEIST EVER?",
+      "priority": 62,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched Jason and Lucia rob the biggest bank in Liberty City and I'm SHOOK! What do you guys think is the craziest heist in GTA 6 so far? Share your thoughts in the comments below!",
+        "title": "GTA 6 BIGGEST BANK HEIST! #Shorts #GTA6",
+        "source_views": 296332,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-24T03:18:09.606089+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -6266,7 +6349,7 @@
       "section_range": "*00:01:52-00:02:57",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 68,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -6275,7 +6358,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-24T01:48:52.153484+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -6722,6 +6806,25 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T13:15:17.077674+00:00"
+      }
+    },
+    {
+      "headline": "I Pushed GTA 6's Police System to Its LIMIT… How Good Is It REALLY??",
+      "creator": "L321",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MiWiwrvpEaY",
+      "stream_timestamp_offset": "00:05:28",
+      "section_range": "*00:05:28-00:06:33",
+      "viral_hook": "CAN GTA 6 COPS KEEP UP?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just played the new GTA 6 police system for hours and I'm still confused. Can GTA 6's AI keep up with my crazy driving? Share your thoughts in the comments below! #GTA6Police #Gaming",
+        "title": "GTA 6 Police Limit Test #Shorts #GTA6",
+        "source_views": 240246,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -7721,8 +7824,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T20:01:00.424061+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-24T03:06:41.923392+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -10214,8 +10317,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T01:46:42.152402+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-24T03:03:02.283989+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -11156,6 +11259,28 @@
         "media_id": "18475359493141678",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
+      "creator": "Live Speedy and IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "ISHOWSPEED CRASHES GTA6?!?",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched iShowSpeed play GTA 6 and I'm SHOOK! What do you think about the new game? Share your thoughts in the comments below!",
+        "title": "GTA 6 EPIC FAIL #Shorts #GTA6",
+        "source_views": 1760192,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-24T03:10:40.865904+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
