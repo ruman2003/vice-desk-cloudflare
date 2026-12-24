@@ -2029,8 +2029,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T06:22:16.785388+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-24T06:44:38.669723+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -4650,8 +4650,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T06:12:39.721295+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-24T06:46:48.766835+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -5570,8 +5570,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T06:25:09.361563+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-24T06:48:58.594863+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -5870,8 +5870,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T06:27:40.518950+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-24T06:51:09.186472+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -6337,8 +6337,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T06:16:07.905009+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-24T06:53:19.954901+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -7207,8 +7207,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T06:19:21.950305+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-24T06:42:31.680582+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
