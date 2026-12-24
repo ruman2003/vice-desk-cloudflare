@@ -175,22 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-23T22:42:33.859574+00:00",
-      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 39,
-          "to": 34
-        },
-        "zoom_factor": {
-          "from": 1.21,
-          "to": 1.22
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-23T23:44:39.907057+00:00",
       "reason": "steady_state_check",
@@ -303,6 +289,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-24T20:40:42.830983+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }
