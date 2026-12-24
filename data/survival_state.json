@@ -5,7 +5,7 @@
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-24T11:19:43.465889+00:00",
+  "last_checkpoint_utc": "2026-12-24T12:22:04.656703+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,20 +51,20 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-24T06:12:33.036402+00:00",
+  "last_niche_analysis_utc": "2026-12-24T12:21:59.966494+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
-      "Bas Jitendra ji jitna confidence mangta hai life mein",
       "The RAREST token in Fortnite! #typicalgamer #fortnite",
+      "Bas Jitendra ji jitna confidence mangta hai life mein",
       "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati"
     ],
     "ig_niche_hashtags": [
       "#gta6",
       "#gta5",
-      "#carryminati",
       "#typicalgamer",
       "#fortnite",
+      "#carryminati",
       "#modiji"
     ],
     "yt_top_creators": [
@@ -72,11 +72,7 @@
       "Caylus  "
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": [
-      21,
-      20,
-      22
-    ]
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-24T11:19:41.355484+00:00"
 }
