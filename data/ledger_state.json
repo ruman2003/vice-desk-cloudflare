@@ -534,7 +534,7 @@
       "section_range": "*00:02:00-00:03:05",
       "viral_hook": "WE STOLE THE BANK",
       "priority": 80,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Day 5 chaos! Did we pull off the perfect robbery or get caught instantly? 👮‍♂️ Drop a 🔥 if you think the new police AI is too smart. Which mission should we hit next? #GTA6Leaks #GamingCommunity #LiveInsaan",
         "title": "GTA 6 Bank Heist Gone WRONG? 😱 #Shorts #GTA6",
@@ -542,30 +542,9 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-20T04:12:32.674896+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-24T15:54:11.590082+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "Aaj Karenge Bank Robbery in GTA 6 🛑 (Day 5)",
-      "creator": "Live Insaan",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=xie05_Uj7sk",
-      "stream_timestamp_offset": "00:07:00",
-      "section_range": "*00:07:00-00:08:05",
-      "viral_hook": "STOLE BANK IN GTA 6",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "The police response in this update is insane 😱 Did I make the right call going in solo? Let me know in the comments 👇 #GTA6 #Gaming #Heist #LiveInsaan",
-        "title": "GTA 6 Heist Gone Wrong? 🚔 #Shorts #GTA6",
-        "source_views": 1668341,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T15:16:29.811245+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -835,7 +814,7 @@
       "section_range": "*00:06:26-00:07:31",
       "viral_hook": "IS THIS GTA 6 LEAK REAL?",
       "priority": 88,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just when we thought we knew what to expect from GTA 6, this gamer's reaction says otherwise! Share your thoughts in the comments below! What do you think is real and what's just a rumor? #GTA6 #GamingLeaks #AsmongoldTV",
         "title": "GTA 6 LEAK! You Won't Believe This!",
@@ -843,31 +822,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T07:12:26.080856+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-24T15:51:40.847385+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "Bro thought this was in GTA 6..",
-      "creator": "Asmongold TV  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=t1oaqWOv-Wk",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "WAIT... IS THIS GTA 6?",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "The way he realized it wasn't actually the new game 💀 Tag a friend who always thinks they've found the leak! Is this the best fake trailer yet? 👇 #GTA6 #GamingMemes #Asmongold #GTA5 #GamerLife",
-        "title": "He Thought This Was GTA 6 😱 #Shorts #GTA6",
-        "source_views": 2734392,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T15:10:58.899482+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -1749,6 +1707,25 @@
         "_processing_started_at": "2026-11-26T09:26:03.531810+00:00",
         "media_id": "18037138892879565",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
+      "stream_timestamp_offset": "00:07:30",
+      "section_range": "*00:07:30-00:08:35",
+      "viral_hook": "GTA 6 MAP EXPOSED?",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Ye map dekh ke dil dhadak gaya! 🔥 Kya ye supercars real hain? Comment mein batao! 👇 #GTA6 #Mythpat #Gaming #HindiGamer #Shorts",
+        "title": "GTA 6 Supercars & Full Map Leak #Shorts #GTA6",
+        "source_views": 3950527,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -4398,6 +4375,25 @@
       }
     },
     {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "GTA 6 BROKE MY BRAIN",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Mythpat and MythPlays are absolutely SHAKING after this. The level of detail in this trailer is insane. Do you think this is the most realistic game ever? Drop your theory in the comments! 👇 #GTA6 #Gaming #Mythpat #GrandTheftAuto #GamerLife",
+        "title": "GTA 6 Trailer Just Changed Everything #Shorts #GTA6",
+        "source_views": 4334330,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -6878,6 +6874,27 @@
       }
     },
     {
+      "headline": "I Only Have 1 Hour Left To Live...Can I Play GTA 6?",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=9fdsRKdJBr0",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "1 HOUR TO LIVE",
+      "priority": 84,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Mythpat tried to beat GTA 6 in literally one hour and the results are chaotic 🤯 Do you think anyone could actually do it? Tag a friend who’d fail instantly 👇 #GTA6 #Mythpat #Gaming #Speedrun #Shorts",
+        "title": "Can I Finish GTA 6 in 1 Hour? #Shorts #GTA6",
+        "source_views": 7294819,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-24T16:02:33.388556+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "I Played Fake GTA Clones 😖",
       "creator": "Mythpat",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -9028,6 +9045,28 @@
       }
     },
     {
+      "headline": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=miGclAow9KI",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "SPEED CANNOT BELIEVE THIS",
+      "priority": 86,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "He literally screamed at the screen! 😱 Did they just confirm the release date? Drop a 🔥 if you're pre-ordering or a 💀 if you're still waiting. #GTA6 #IShowSpeed #Gaming #Shorts",
+        "title": "IShowSpeed Loses Mind Over GTA 6 Reveal #Shorts #GTA6",
+        "source_views": 4471608,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-24T16:01:03.284941+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "REACTING to GTA 6 Proves Streamers Are Ruining Gaming",
       "creator": "xChaseMoney",
       "event_category": "LIVE_STREAM_REACTION",
@@ -9250,27 +9289,7 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-14T22:42:45.504050+00:00",
-        "media_id": "18111794882256038"
-      }
-    },
-    {
-      "headline": "Recreating VIRAL TikTok Stunts In GTA 6 #1",
-      "creator": "Hazardous",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=98Q7wt4YSvY",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "HE DID THIS IN GAME?",
-      "priority": 68,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "I literally didn't think this was possible in the beta... 😱 Wait for the landing. What stunt should we try next? Drop your ideas below! 👇 #GTA6 #GTA6Leaks #GamingShorts #GTACommunity",
-        "title": "GTA 6 Viral Stunt #1: Impossible? #Shorts #GTA6",
-        "source_views": 692815,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T15:20:14.443031+00:00",
+        "media_id": "18111794882256038",
         "_consecutive_failures": 1
       }
     },
@@ -9403,28 +9422,6 @@
       }
     },
     {
-      "headline": "SMii7Y Plays GTA 6 For The First Time",
-      "creator": "SMii7Y and SMii7Yplays",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=eJKZKf0gL-s",
-      "stream_timestamp_offset": "00:02:05",
-      "section_range": "*00:02:05-00:03:10",
-      "viral_hook": "HE ACTUALLY DID THIS",
-      "priority": 84,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "I genuinely didn't expect him to react like that to the car physics. Did he see the hidden detail at the end? DM me your theory below! 👇 #GTA6 #SMii7Y #GamingLeaks #GamerLife",
-        "title": "SMii7Y's First GTA 6 Reaction is INSANE #Shorts #GTA6",
-        "source_views": 3229216,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T15:16:18.304462+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "So I Played GTA 6..",
       "creator": "Asmongold TV  ",
       "event_category": "LIVE_STREAM_REACTION",
@@ -9451,19 +9448,19 @@
       "creator": "Asmongold TV  ",
       "event_category": "LEARNED_NICHE_WINNER",
       "stream_url": "https://www.youtube.com/watch?v=oyHFwPNd_c4",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "HE ACTUALLY PLAYED IT?",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "HE ACTUALLY BOUGHT IT",
       "priority": 88,
       "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "I genuinely did not expect him to be this quiet. 😳 The atmosphere is insane. Do you think he's ready for the full release? Drop your take below! 👇 #GTA6 #Asmongold #GamingReels #GTA #GamerLife",
-        "title": "Asmongold Reacts to GTA 6 Gameplay #Shorts #GTA6",
-        "source_views": 3946677,
+        "caption": "I genuinely thought he was joking until the loading screen hit. 😳 Is this the real deal or a fake? Drop a 'REAL' or 'FAKE' in the comments! 👇 #GTA6Leak #Asmongold #GamingNews",
+        "title": "Asmongold Plays GTA 6? You Won't Believe This #Shorts #GTA6",
+        "source_views": 3946743,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T15:10:47.480763+00:00",
+        "_processing_started_at": "2026-12-24T15:59:36.730434+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -11657,27 +11654,6 @@
       }
     },
     {
-      "headline": "iShowSpeed's First Time Playing GTA 6!",
-      "creator": "SpeedUniverse",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
-      "stream_timestamp_offset": "00:02:25",
-      "section_range": "*00:02:25-00:03:30",
-      "viral_hook": "SPEED LOSES IT INSTANTLY",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "He actually broke the game in 5 mins 😭 Who else thinks he's the best streamer for this? Drop a 🚗 if you want a part 2! #GTA6 #iShowSpeed #Gaming #Viral #PCGaming",
-        "title": "iShowSpeed vs GTA 6: Total Chaos #Shorts #GTA6",
-        "source_views": 2485548,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T15:12:48.790661+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "most players never wait long enough to see this.. #gta6 #gtavi #gaming #gtaonline #gta #gta6clips",
       "creator": "ItsAFtv",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -12104,6 +12080,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:47:25.266929+00:00",
         "media_id": "18084586898356404",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "🔴FIRST TO MAKE $1 MILLION IN GTA 6 WINS! ft. Kai Cenat 💰",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=91c96JtcIFg",
+      "stream_timestamp_offset": "00:07:30",
+      "section_range": "*00:07:30-00:08:35",
+      "viral_hook": "SPENDS MILLION IN 10 SECS",
+      "priority": 90,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Kai literally broke the economy 😭 Who do you think actually won the race? Drop your vote in the comments 👇 #GTA6 #IShowSpeed #KaiCenat #GamingClips",
+        "title": "Speed vs Kai: First to $1M in GTA 6? #Shorts #GTA6",
+        "source_views": 6879284,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-24T15:57:20.867382+00:00",
         "_consecutive_failures": 1
       }
     },
