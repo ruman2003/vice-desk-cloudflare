@@ -4755,8 +4755,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T22:42:33.866480+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-23T23:44:39.915949+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -5756,7 +5756,7 @@
       "section_range": "*00:01:20-00:02:25",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -5765,7 +5765,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-23T22:44:46.076224+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -6273,8 +6274,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T19:56:38.237783+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-24T00:04:46.781765+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -10213,8 +10214,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T23:02:41.055853+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-23T23:46:51.490228+00:00",
+        "_consecutive_failures": 3
       }
     },
     {

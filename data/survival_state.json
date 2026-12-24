@@ -5,7 +5,7 @@
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-23T22:42:32.135471+00:00",
+  "last_checkpoint_utc": "2026-12-23T23:44:38.521597+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-23T17:42:40.588048+00:00",
+  "last_niche_analysis_utc": "2026-12-23T23:44:32.554476+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -69,7 +69,9 @@
     ],
     "yt_top_creators": [
       "Asmongold TV  ",
-      "Caylus  "
+      "Caylus  ",
+      "Caylus   and YouTube",
+      "Caylus Games"
     ],
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []

@@ -160,7 +160,8 @@
   ],
   "learned_search_queries": [
     "Asmongold TV   GTA 6 gameplay reaction",
-    "Caylus   GTA 6 gameplay reaction"
+    "Caylus   GTA 6 gameplay reaction",
+    "Caylus   and YouTube GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -175,22 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
+  "last_mutation_reason": "steady_state_check",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-22T23:42:59.765050+00:00",
-      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 42,
-          "to": 36
-        },
-        "zoom_factor": {
-          "from": 1.15,
-          "to": 1.18
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-23T01:50:38.803028+00:00",
       "reason": "Adjusting clip duration to 42 seconds to increase watch time. Switching to neon_cyan hook style to grab attention. Shortening hook duration to 4.5 seconds to ma",
@@ -337,6 +324,11 @@
           "to": 1.22
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-23T23:44:39.907057+00:00",
+      "reason": "steady_state_check",
+      "changed": {}
     }
   ]
 }
