@@ -175,34 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-23T18:12:25.538113+00:00",
-      "reason": "Adjusting config to increase engagement: longer clip duration, more attention-grabbing hook style, and a more curious caption tone. Also, boosting creators with",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 36,
-          "to": 45
-        },
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "viral_gold"
-        },
-        "hook_duration_ms": {
-          "from": 4500,
-          "to": 5500
-        },
-        "zoom_factor": {
-          "from": 1.22,
-          "to": 1.18
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-23T20:12:33.607796+00:00",
       "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
@@ -324,6 +298,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-24T18:15:07.605366+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }
