@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 345.52,
+  "credits": 344.48,
   "max_credits": 500.0,
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-24T05:42:40.737837+00:00",
+  "last_checkpoint_utc": "2026-12-24T06:12:38.955413+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,30 +51,32 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-23T23:44:32.554476+00:00",
+  "last_niche_analysis_utc": "2026-12-24T06:12:33.036402+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "Bas Jitendra ji jitna confidence mangta hai life mein",
-      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
-      "Fortnite change this back! #fortnite #typicalgamer"
+      "The RAREST token in Fortnite! #typicalgamer #fortnite",
+      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati"
     ],
     "ig_niche_hashtags": [
       "#gta6",
       "#gta5",
       "#carryminati",
-      "#modiji",
-      "#internet",
-      "#fortnite"
+      "#typicalgamer",
+      "#fortnite",
+      "#modiji"
     ],
     "yt_top_creators": [
       "Asmongold TV  ",
-      "Caylus  ",
-      "Caylus   and YouTube",
-      "Caylus Games"
+      "Caylus  "
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": []
+    "own_peak_hours_utc": [
+      21,
+      20,
+      22
+    ]
   },
-  "last_insights_fetch_utc": "2026-12-24T03:46:51.360330+00:00"
+  "last_insights_fetch_utc": "2026-12-24T06:12:33.036402+00:00"
 }

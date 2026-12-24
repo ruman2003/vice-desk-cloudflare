@@ -160,29 +160,23 @@
   ],
   "learned_search_queries": [
     "Asmongold TV   GTA 6 gameplay reaction",
-    "Caylus   GTA 6 gameplay reaction",
-    "Caylus   and YouTube GTA 6 gameplay reaction"
+    "Caylus   GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
     "#gta5",
     "#carryminati",
-    "#modiji",
-    "#internet",
-    "#fortnite"
+    "#typicalgamer",
+    "#fortnite",
+    "#modiji"
   ],
   "preferred_posting_hours_utc": [
     21,
     20,
     22
   ],
-  "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-23T07:12:26.075369+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-23T09:12:44.409223+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
@@ -325,6 +319,11 @@
           "to": 1.21
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-24T06:12:39.631583+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }
