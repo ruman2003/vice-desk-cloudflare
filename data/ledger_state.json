@@ -1228,8 +1228,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T05:51:17.051106+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-24T07:40:12.038327+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -2021,7 +2021,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS IT WORTH THE WAIT?!",
       "priority": 84,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "We finally got our hands on GTA 6! We're blown away by the graphics and gameplay. What do you think about the new features? Share your thoughts in the comments below! #GamingCommunity #GTA6",
         "title": "GTA 6 First Playthrough #Shorts #GTA6",
@@ -2030,7 +2030,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-24T07:14:40.121124+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -4650,8 +4651,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T07:16:50.596923+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-24T07:33:30.441450+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -5562,7 +5563,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS THIS GTA VI LEAK REAL?!?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just witnessed the most insane GTA VI gameplay reveal! What do you think about the new graphics? DM me your thoughts! I'm still trying to process the open-world gameplay... #GTA6 #GamingReactions #Minmax",
         "title": "#GTA6 #Shorts",
@@ -5571,7 +5572,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-24T07:19:00.605520+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -5862,7 +5864,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "WHAT'S CAUSING 97% OF QUITTERS?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched Asmongold and xQC's GTA 6 gameplay on PS5 and Xbox... and I'm SHOOK! What's causing 97% of players to quit? Is it the new mechanics or the graphics? Let me know in the comments below! #GamingCommunity #GTA6Controversy",
         "title": "GTA 6: 97% Quit Already?! #Shorts #GTA6",
@@ -5871,7 +5873,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-24T07:21:11.301669+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -6337,8 +6340,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T07:23:22.951168+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-24T07:36:52.648018+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -7199,7 +7202,7 @@
       "section_range": "*00:05:09-00:06:14",
       "viral_hook": "IS GROUCHY ASMONGOLD TOXIC?",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched Asmongold's hilarious reaction to something in GTA 6! Is he being toxic or just having fun? Share your thoughts in the comments below! #GamingCommunity #GTA6",
         "title": "Asmongold GTA 6 LAUGHING SPREE #Shorts #GTA6",
@@ -7208,7 +7211,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-24T07:12:33.226010+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
