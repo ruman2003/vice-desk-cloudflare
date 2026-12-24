@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 42,
+  "clip_duration_target_sec": 36,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 6000,
-  "zoom_factor": 1.18,
+  "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hinglish_story_curiosity",
@@ -176,18 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "Adjusting parameters to maximize engagement based on top-performing creators and own Reel insights. Increasing clip duration to 42 seconds to accommodate more e",
+  "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-23T04:43:44.899554+00:00",
-      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 42,
-          "to": 36
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-23T07:12:26.075369+00:00",
       "reason": "boost_GTAlert",
@@ -319,6 +309,20 @@
         "zoom_factor": {
           "from": 1.22,
           "to": 1.18
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T03:46:54.700162+00:00",
+      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 42,
+          "to": 36
+        },
+        "zoom_factor": {
+          "from": 1.18,
+          "to": 1.21
         }
       }
     }
