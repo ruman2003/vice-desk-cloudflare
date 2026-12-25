@@ -175,26 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-24T01:44:34.004706+00:00",
-      "reason": "Adjusting parameters to maximize engagement based on top-performing creators and own Reel insights. Increasing clip duration to 42 seconds to accommodate more e",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 34,
-          "to": 42
-        },
-        "hook_duration_ms": {
-          "from": 5500,
-          "to": 6000
-        },
-        "zoom_factor": {
-          "from": 1.22,
-          "to": 1.18
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-24T03:46:54.700162+00:00",
       "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
@@ -303,6 +285,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-25T01:26:52.771447+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }

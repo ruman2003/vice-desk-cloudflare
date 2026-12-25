@@ -245,7 +245,7 @@
       "section_range": "*00:04:51-00:05:56",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -253,8 +253,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T00:15:13.422770+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-25T01:29:19.037593+00:00",
+        "_consecutive_failures": 4,
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -2565,6 +2567,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Greatest 5-Star Police Chase w/ Rocket Launcher",
+      "creator": "Truffle",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=0yfjLEyq1Yg",
+      "stream_timestamp_offset": "00:06:57",
+      "section_range": "*00:06:57-00:08:02",
+      "viral_hook": "CAN WE TAKE DOWN A POLICE STATION?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just when I thought I was safe... 5-star police shows up and I'm like 'okay, let's do this!' What's the craziest thing you've done in GTA? Share your wildest moments in the comments below!",
+        "title": "GTA 6 - 5-Star Police Chaos!",
+        "source_views": 114338,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - How Long Can a R32 GT-R Survive in a 6 Star Wanted Level Chase?",
       "creator": "IsuckAtDriving",
       "event_category": "5_STAR_POLICE",
@@ -3996,6 +4017,27 @@
       }
     },
     {
+      "headline": "GTA 6 Is The Worst...",
+      "creator": "MeatCanyon",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=ub7aZWE94Cs",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA 6 A DISASTER?",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just got done playing GTA 6 and I'm SHOOK. What's going on Rockstar? Did they just phone this one in? Share your thoughts in the comments below! #GamingCommunity #GTA6Controversy",
+        "title": "GTA 6 Worst Game Ever? #Shorts #GTA6",
+        "source_views": 7333466,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T01:37:33.580716+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 Jason & Lucia ! LOVE ENDING Movement ! GTA 6 Sad Moment ! ",
       "creator": "Kallu Driver Vlogs ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -4556,7 +4598,7 @@
       "section_range": "*00:04:18-00:05:23",
       "viral_hook": "GTA 6 Streamers REVEAL DARK SECRET?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Gamer reactions are REAL! What's the craziest thing you've seen in GTA 6? Share your own moments or DM us! #GTA6Community #GamingReactions #GTA6Leaks",
         "title": "GTA 6 Streamers GO WILD! #Shorts #GTA6",
@@ -4564,8 +4606,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T00:17:36.667162+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-25T01:31:49.187442+00:00",
+        "_consecutive_failures": 2,
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -4587,6 +4631,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T06:12:35.215148+00:00",
         "media_id": "17917328139514982"
+      }
+    },
+    {
+      "headline": "GTA 6 True Ending (Jason Sacrifices Himself)",
+      "creator": "ExoGhost",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=dfE4RRYSlDw",
+      "stream_timestamp_offset": "00:03:44",
+      "section_range": "*00:03:44-00:04:49",
+      "viral_hook": "GTA 6 TRUE ENDING REVEALED?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the true GTA 6 ending and I'm SHOOK! What do you think ExoGhost, is this the right call? Share your thoughts in the comments!",
+        "title": "GTA 6 Jason Sacrifices Himself #Shorts #GTA6",
+        "source_views": 50598,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -4963,7 +5026,7 @@
       "section_range": "*00:02:00-00:03:05",
       "viral_hook": "GTA 6 BROKE THE INTERNET",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Asmongold is NOT okay with this. 😭 Watch his face when it hits. Did you see that? Drop a 🚨 if you're ready for release day. #GTA6 #Asmongold #Gaming #Shorts #GTA6Leak",
         "title": "Asmongold Reacts to GTA 6 Chaos #Shorts #GTA6",
@@ -4971,8 +5034,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T00:12:27.490113+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-25T01:26:52.777163+00:00",
+        "_consecutive_failures": 4,
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -6537,6 +6602,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-12T20:12:54.039409+00:00",
         "media_id": "18185009602452554",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "I Broke EVERY LAW in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=zj5Jvmc-kvA",
+      "stream_timestamp_offset": "00:10:16",
+      "section_range": "*00:10:16-00:11:21",
+      "viral_hook": "I'M WANTED IN GTA 6 NOW!",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just broke every law in #GTA6 and now I'm on the run! What would you do in my shoes? DM me your crazy gaming stories and let's get a debate going! #GamingCommunity #GTA6",
+        "title": "GTA 6 Chaos Ensues! #Shorts #GTA6",
+        "source_views": 1191175,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T01:39:30.400887+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -8263,8 +8349,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T00:19:49.019815+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-25T01:34:19.522264+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
