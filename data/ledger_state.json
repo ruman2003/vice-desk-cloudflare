@@ -2672,26 +2672,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 64,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 280425,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T17:25:55.286208+00:00"
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -5601,8 +5581,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T17:15:30.420480+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-25T17:44:40.237154+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -6222,6 +6202,27 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-15T01:45:10.047296+00:00"
+      }
+    },
+    {
+      "headline": "Grand Theft Auto VI (GTA6) All Cutscenes Reaction Mashup|GTA6|2026|Full Game Movie Reaction|Part 7",
+      "creator": "All Game React",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=ZGrywH45v2k",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 130180,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T17:54:13.518354+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -11114,7 +11115,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -11122,8 +11123,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T17:23:25.547840+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-25T17:42:33.703444+00:00",
+        "_consecutive_failures": 1,
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -11213,6 +11216,27 @@
       }
     },
     {
+      "headline": "Was Rockstar Lying About GTA6's Rooftops and Alleys?",
+      "creator": "Any Austin",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=mTolQeOISoA",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 82,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 5140088,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T17:52:04.240133+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "We Reacted to The BEST Roaster On YouTube...",
       "creator": "Techy Plays",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -11286,7 +11310,7 @@
       "section_range": "*00:05:00-00:06:05",
       "viral_hook": "GTA 6 IS BROKEN",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "The streamer is SHOOK. 🤯 Have you seen this yet? Tell me your theory in the comments! 👇 #GTA6 #Asmongold #Gaming #Rockstar #Shorts",
         "title": "Asmongold Reacts to GTA 6 Chaos #Shorts #GTA6",
@@ -11295,7 +11319,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-25T17:13:02.778872+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -11348,19 +11373,19 @@
       "creator": "Mythpat",
       "event_category": "INDIAN_GAMER_GTA6",
       "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
-      "stream_timestamp_offset": "00:07:30",
-      "section_range": "*00:07:30-00:08:35",
-      "viral_hook": "VICE CITY IS REAL",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "VICE CITY KA RAJA?",
       "priority": 84,
       "status": "FAILED",
       "metadata_json": {
-        "caption": "Yeh Vice City ka look toh actual movie jaisa hai! 🔥 Kya aapko bhi lagta hai GTA 6 ek dum next level hoga? Comment mein batao! 👇\n#GTA6 #Mythpat #ViceCity #GamingIndia",
-        "title": "GTA 6 Vice City Reveal! #Shorts #GTA6",
-        "source_views": 19312170,
+        "caption": "Bhai, Vice City abhi bhi itna clean hai? 🔥 Yeh scene miss mat karo. Comment mein batao, GTA 6 mein pehle kya kheloge? 👇 #GTA6 #Mythpat #GamingHindi #Shorts",
+        "title": "GTA 6 Vice City Live! Mythpat Reacts #Shorts #GTA6",
+        "source_views": 19312345,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T17:20:58.660279+00:00",
+        "_processing_started_at": "2026-12-25T17:49:30.605700+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -11466,8 +11491,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T17:18:00.664472+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-25T17:46:51.769000+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
