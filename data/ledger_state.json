@@ -1251,8 +1251,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T13:52:06.946106+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-25T15:08:35.361732+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
@@ -1558,8 +1558,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T13:54:33.267331+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-25T15:10:25.341589+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -4380,6 +4380,27 @@
       }
     },
     {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:10:00",
+      "section_range": "*00:10:00-00:11:05",
+      "viral_hook": "GTA 6 BROKE MY BRAIN",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Mythpat and MythPlays are completely SHAKEN by this new footage! 😱 The detail is insane. Who else is losing their mind? 👇\n\nDrop a 🤯 if you're ready for 2025. Who do you think is the main character? DM us your theory! #GTA6 #Mythpat #GamerReaction #Shorts",
+        "title": "GTA 6 Trailer Just HILed Our Brains 🤯 #Shorts #GTA6",
+        "source_views": 4336154,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T15:14:36.377715+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -5581,8 +5602,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T13:42:26.396240+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-25T15:12:15.491004+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -6830,7 +6851,7 @@
       "section_range": "*00:05:43-00:06:48",
       "viral_hook": "IS GTA 6 A DISAPPOINTMENT?",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just finished GTA 6 and I'm still trying to process everything! Was it worth the hype? Share your thoughts in the comments below! DM me if you agree or disagree with my review!",
         "title": "GTA 6 Review - Did it Live Up? #Shorts #GTA6",
@@ -6839,7 +6860,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-25T14:30:30.337200+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -7468,7 +7490,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 A GAME CHANGER?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it worth the hype? Let me know in the comments below and we can discuss! #Gaming #GTA6",
         "title": "GTA 6 Review - Does it Live Up? #Shorts #GTA6",
@@ -7477,7 +7499,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-25T14:42:17.898721+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -11251,8 +11274,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T14:12:38.759423+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-25T15:06:48.796411+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -11382,6 +11405,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-08T04:43:15.632963+00:00",
         "media_id": "18384920317211749",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "Why Doesn't The Military Chase You In GTA 6?",
+      "creator": "Cynic",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=PN9vtzFVrI8",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 62,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 172244,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T15:16:23.020195+00:00",
         "_consecutive_failures": 1
       }
     },
