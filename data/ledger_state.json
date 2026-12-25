@@ -253,8 +253,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T23:55:23.030705+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-25T00:15:13.422770+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -3124,25 +3124,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Using The Fastest Car in the Game to Escape a 6 Star Wanted Level Chase",
-      "creator": "IsuckAtDriving",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "CAN I ESCAPE THE FEDS?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got a 6 star wanted level in GTA 6 and I'm trying to escape in the fastest car... can I make it? Share your thoughts in the comments below! What's the fastest way to lose the cops? #GTA6 #GamingCommunity #WantedLevel",
-        "title": "GTA 6 - 6 Star Wanted Level CHASE!",
-        "source_views": 156779,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Who Should You Let In The Club? (EVERY OUTCOME + WHAT HAPPENS) | Best VIP To Choose",
       "creator": "Luh Haiti",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -3886,25 +3867,6 @@
       }
     },
     {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "WHAT IF YOU CAN'T ESCAPE?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my butt kicked by the cops in GTA 6... Can they really keep up with me? Share your worst wanted experience in the comments below!",
-        "title": "GTA 6 Police Wanted System EXPOSED! #Shorts #GTA6",
-        "source_views": 1481858,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 How to Steal a Military Jet and Escape 5 Star Police Chase",
       "creator": "VikanGaming",
       "event_category": "5_STAR_POLICE",
@@ -4415,27 +4377,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 LEAKED! WHAT'S NEXT?",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched the GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay? Share your thoughts in the comments below! @Mythpat @MythPlays",
-        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4334810,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T00:02:06.213847+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -4623,8 +4564,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T23:49:22.175180+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-25T00:17:36.667162+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -5030,8 +4971,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T23:52:21.194852+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-25T00:12:27.490113+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -8322,8 +8263,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T23:57:55.459259+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-25T00:19:49.019815+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -11545,28 +11486,6 @@
         "media_id": "18475359493141678",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
-      "creator": "Live Speedy and IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "ISHOWSPEED PLAYS GTA 6... OR DOES HE?",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just watched iShowSpeed play through the FULL GTA 6 game! What did you think of the new storyline? DM me your thoughts! #GamingCommunity #GTA6Reactions",
-        "title": "GTA 6 FULL GAME PLAYTHROUGH #Shorts #GTA6",
-        "source_views": 1764396,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T00:00:39.852811+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
