@@ -2672,26 +2672,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 64,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 280569,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T22:22:45.544686+00:00"
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -3416,28 +3396,6 @@
       }
     },
     {
-      "headline": "GTA 6 EXTENDED LOOK LIVE REACTION",
-      "creator": "TimTheTatman",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=zQY3Q6VjBeY",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 75,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 554053,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T22:23:16.862499+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
       "creator": "MTX GAMING ",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -3498,8 +3456,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T22:16:18.988651+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-25T22:49:02.545907+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -7216,7 +7174,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "BEAT GTA 6 IN 1 STREAM?!",
       "priority": 75,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "I thought I was prepared for GTA 6 but 12 hours later I'm left with a pounding headache and a 'what was I thinking?' moment. Who else has streamed themselves into a corner? Share your worst streaming experiences in the comments below!",
         "title": "GTA 6 Marathon Ends in Disaster #Shorts #GTA6",
@@ -7224,30 +7182,9 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-23T08:19:23.369905+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-25T22:44:42.636300+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "I Streamed Until I Beat GTA 6. It was a mistake ",
-      "creator": "Ludwig",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=ljqnB9PoMP8",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 613562,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T22:20:25.246226+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -7587,6 +7524,25 @@
         "_processing_started_at": "2026-12-25T14:42:17.898721+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
+      "creator": "mandersnatch",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 78046,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -8464,8 +8420,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T22:18:28.684562+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-25T22:51:12.568020+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
@@ -9104,8 +9060,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T22:12:19.593007+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-25T22:42:35.932426+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -10452,6 +10408,25 @@
       }
     },
     {
+      "headline": "Testing Everything In GTA 6",
+      "creator": "LazarBeam",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=NwQKirh2dxE",
+      "stream_timestamp_offset": "00:12:00",
+      "section_range": "*00:12:00-00:13:05",
+      "viral_hook": "HE BROKE THE GAME",
+      "priority": 82,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I didn't think this was possible... 😱 Tag a friend who needs to see this glitch! Is this the new meta? 👇 #GTA6 #LazarBeam #Gaming #Glitch #Shorts",
+        "title": "LazarBeam Finds Hidden GTA 6 Secret #Shorts #GTA6",
+        "source_views": 12662047,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "The BEST GTA VI LAUNCH Of All Time [PS5 Pro] [Part 1]",
       "creator": "DarkViperAU",
       "event_category": "LIVE_STREAM_REACTION",
@@ -11166,8 +11141,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T22:13:55.680326+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-25T22:46:52.593619+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -12440,6 +12415,27 @@
         "_processing_started_at": "2026-12-21T05:42:32.223022+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "🔴EXPLORING VICE CITY - GTA 6 STREAM (EASTER EGGS)",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=izXcd-bU72k",
+      "stream_timestamp_offset": "00:20:45",
+      "section_range": "*00:20:45-00:21:50",
+      "viral_hook": "SPEED FOUND HIDDEN SECRET",
+      "priority": 90,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "I literally screamed when this loaded 😱 Did you catch it in the stream? DM me your best guess on what this means for the release! 👇\n\n#GTA6 #IShowSpeed #Gaming #ViceCity #GTA6Leaks",
+        "title": "IShowSpeed Finds Insane GTA 6 Easter Egg! #Shorts #GTA6",
+        "source_views": 11169135,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T22:53:51.024390+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
