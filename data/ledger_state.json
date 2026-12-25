@@ -1243,7 +1243,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "AA GAMING UNSEEN GTA 6 MOMENT 😱🔥",
       "priority": 74,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Wait for the ending... AA gaming was not ready for this. 💀\n\nDid you expect this? Drop your thoughts in comments! 👇\n\n#GTA6 #ViceCity #GTA6Moments #GamingReels #IndianGaming #ViralGaming",
         "title": "What happened with AA gaming in GTA 6?! #Shorts #GTA6",
@@ -2669,6 +2669,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "18164448802507825"
+      }
+    },
+    {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 64,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 280425,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T17:25:55.286208+00:00"
       }
     },
     {
@@ -4380,27 +4400,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 TRAILER LEAKED?!?!",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "OMG, guys! Mythpat just dropped the hottest GTA 6 gameplay trailer leak! What do you think? DM me your reactions and let's get the debate started! #Gaming #GTA6Trailer #GTA6Leak",
-        "title": "GTA6 Gameplay Trailer LEAKED! #Shorts #GTA6",
-        "source_views": 4336393,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T16:50:37.841846+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -5602,8 +5601,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T16:41:34.759737+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-25T17:15:30.420480+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -11107,6 +11106,27 @@
       }
     },
     {
+      "headline": "WAIT I ACTUALLY LOVE THIS GAME | GTA VI",
+      "creator": "parkenharbor VODS",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=b1fSqjEBlSc",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 128111,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T17:23:25.547840+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "WELCOME TO THE ADVENTURE OF A LIFETIME - GTA 6 - Part 1 [4K]",
       "creator": "Skyytea",
       "event_category": "LIVE_STREAM_REACTION",
@@ -11274,8 +11294,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T16:36:19.290868+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-25T17:13:02.778872+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -11321,6 +11341,27 @@
         "media_id": "18119000558033517",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
+      "stream_timestamp_offset": "00:07:30",
+      "section_range": "*00:07:30-00:08:35",
+      "viral_hook": "VICE CITY IS REAL",
+      "priority": 84,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Yeh Vice City ka look toh actual movie jaisa hai! 🔥 Kya aapko bhi lagta hai GTA 6 ek dum next level hoga? Comment mein batao! 👇\n#GTA6 #Mythpat #ViceCity #GamingIndia",
+        "title": "GTA 6 Vice City Reveal! #Shorts #GTA6",
+        "source_views": 19312170,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T17:20:58.660279+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -11425,8 +11466,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T16:45:30.285761+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-25T17:18:00.664472+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
