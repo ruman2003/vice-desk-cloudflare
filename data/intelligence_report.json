@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T19:34:46.525458+00:00",
+  "generated_at_utc": "2026-12-25T02:03:30.131915+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 333.97,
+    "credits": 328.06,
     "tier": "HUNGRY",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,7 +18,7 @@
     "available": false,
     "account": {
       "followers_count": 0,
-      "reach_day": 16,
+      "reach_day": 21,
       "profile_views_day": 0,
       "accounts_engaged_day": 0,
       "total_interactions_day": 0,
@@ -62,14 +62,14 @@
       "save": 0,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 37.28,
+    "avg_engagement_per_1k_followers": 39.07,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 429967,
+        "likes": 429948,
         "comments": 1437,
-        "eng_per_1k": 129.6,
+        "eng_per_1k": 129.59,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
         "hashtags": [
           "#gta5",
@@ -80,9 +80,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 75878,
-        "comments": 766,
-        "eng_per_1k": 74.51,
+        "likes": 83618,
+        "comments": 842,
+        "eng_per_1k": 82.03,
         "lead": "The RAREST token in Fortnite! #typicalgamer #fortnite",
         "hashtags": [
           "#typicalgamer",
@@ -93,9 +93,9 @@
       {
         "handle": "carryminati",
         "media_product_type": "REELS",
-        "likes": 937081,
-        "comments": 4759,
-        "eng_per_1k": 51.95,
+        "likes": 944259,
+        "comments": 4798,
+        "eng_per_1k": 52.35,
         "lead": "Bas Jitendra ji jitna confidence mangta hai life mein",
         "hashtags": [
           "#carryminati",
@@ -107,7 +107,7 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 399213,
+        "likes": 399226,
         "comments": 1168,
         "eng_per_1k": 19.12,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -120,9 +120,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 12564,
-        "comments": 185,
-        "eng_per_1k": 12.5,
+        "likes": 18993,
+        "comments": 232,
+        "eng_per_1k": 18.75,
         "lead": "Our biggest announcement ever… #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -137,35 +137,46 @@
     "own_channel": {
       "available": false
     },
-    "videos_analyzed": 9,
+    "videos_analyzed": 10,
     "recommended_short_duration_sec": 0,
     "top_niche_creators": [
+      "Asmongold TV  ",
       "Caylus  ",
-      "Asmongold TV  "
+      "Caylus   and YouTube"
     ],
     "top_niche_titles": [
-      "This Game is MORE REALISTIC Than GTA 6..",
+      "So I Played GTA 6..",
+      "GTA 6 has everyone fighting..",
       "GTA 6 has turned RIDICULOUS..",
       "I followed an NPC in GTA 6 for 24 Hours..",
-      "Can You SURVIVE 6 Stars in GTA 6..",
-      "GTA 6 is not beating the allegations.."
+      "GTA 6 is OUT OF CONTROL.."
     ],
     "top_videos": [
       {
-        "id": "7bhx_bMgtQk",
-        "title": "This Game is MORE REALISTIC Than GTA 6..",
-        "uploader": "Caylus  ",
-        "views": 2663473,
+        "id": "oyHFwPNd_c4",
+        "title": "So I Played GTA 6..",
+        "uploader": "Asmongold TV  ",
+        "views": 3947670,
         "likes": 0,
-        "duration": 1027,
+        "duration": 32186,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=7bhx_bMgtQk"
+        "url": "https://www.youtube.com/watch?v=oyHFwPNd_c4"
+      },
+      {
+        "id": "GFynyp0hHfE",
+        "title": "GTA 6 has everyone fighting..",
+        "uploader": "Asmongold TV  ",
+        "views": 3017806,
+        "likes": 0,
+        "duration": 2575,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=GFynyp0hHfE"
       },
       {
         "id": "eQ0LhWrcuKQ",
         "title": "GTA 6 has turned RIDICULOUS..",
         "uploader": "Asmongold TV  ",
-        "views": 2457103,
+        "views": 2457610,
         "likes": 0,
         "duration": 17286,
         "like_ratio_pct": 0.0,
@@ -175,58 +186,60 @@
         "id": "vpv4xpjEsrI",
         "title": "I followed an NPC in GTA 6 for 24 Hours..",
         "uploader": "Caylus  ",
-        "views": 2018431,
+        "views": 2021180,
         "likes": 0,
         "duration": 1110,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=vpv4xpjEsrI"
       },
       {
-        "id": "mVogLxIVGfw",
-        "title": "Can You SURVIVE 6 Stars in GTA 6..",
+        "id": "2XsCQhNqs0w",
+        "title": "GTA 6 is OUT OF CONTROL..",
+        "uploader": "Asmongold TV  ",
+        "views": 1079485,
+        "likes": 0,
+        "duration": 21332,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=2XsCQhNqs0w"
+      },
+      {
+        "id": "L_qau8jqVdU",
+        "title": "I Became a HITMAN in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1309243,
+        "views": 1028914,
         "likes": 0,
-        "duration": 1060,
+        "duration": 1307,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=mVogLxIVGfw"
-      },
-      {
-        "id": "tWLGN2nj3ec",
-        "title": "GTA 6 is not beating the allegations..",
-        "uploader": "Asmongold TV  ",
-        "views": 1295754,
-        "likes": 0,
-        "duration": 20780,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=tWLGN2nj3ec"
-      },
-      {
-        "id": "7Guz4LGG4_Q",
-        "title": "GTA 6 just took a turn..",
-        "uploader": "Asmongold TV  ",
-        "views": 1131831,
-        "likes": 0,
-        "duration": 17110,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=7Guz4LGG4_Q"
+        "url": "https://www.youtube.com/watch?v=L_qau8jqVdU"
       }
     ]
   },
   "evolution": {
     "clip_duration_target_sec": 36,
-    "hook_style_preset": "neon_cyan",
-    "caption_tone": "duo_share_banter",
+    "hook_style_preset": "neon_green",
+    "caption_tone": "hot_take_debate",
     "zoom_factor": 1.21,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "rotate_hook_preset_and_tone",
+    "last_mutation_reason": "Based on the benchmarked IG niche creators' hooks and YouTube niche top creators, we will increase the clip duration to 36 seconds, maintain the neon_green hook style preset, and adjust the hook duration to 6000ms. We will also boost the zoom factor to 1.21 and maintain the hot_take_debate caption tone. Additionally, we will apply creator boosts to the top-performing creators in the niche.",
     "applied_mutations": {
-      "hook_style_preset": "neon_cyan",
-      "caption_tone": "duo_share_banter",
+      "clip_duration_target_sec": 36,
+      "hook_style_preset": "neon_green",
+      "hook_duration_ms": 6000,
+      "zoom_factor": 1.21,
+      "caption_tone": "hot_take_debate",
+      "creator_boosts_delta": {
+        "ned_luke": 10,
+        "solo118": 8,
+        "ogg_steven": 12,
+        "Asmongold TV": 15,
+        "Caylus": 18
+      },
+      "rationale": "Based on the benchmarked IG niche creators' hooks and YouTube niche top creators, we will increase the clip duration to 36 seconds, maintain the neon_green hook style preset, and adjust the hook duration to 6000ms. We will also boost the zoom factor to 1.21 and maintain the hot_take_debate caption tone. Additionally, we will apply creator boosts to the top-performing creators in the niche.",
       "learned_search_queries": [
+        "Asmongold TV   GTA 6 gameplay reaction",
         "Caylus   GTA 6 gameplay reaction",
-        "Asmongold TV   GTA 6 gameplay reaction"
+        "Caylus   and YouTube GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#gta6",
@@ -238,8 +251,9 @@
       ]
     },
     "suggested_search_queries": [
+      "Asmongold TV   GTA 6 gameplay reaction",
       "Caylus   GTA 6 gameplay reaction",
-      "Asmongold TV   GTA 6 gameplay reaction"
+      "Caylus   and YouTube GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#gta6",
@@ -248,7 +262,7 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 37.28 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
-    "YouTube Niche Benchmark (9 GTA 6 videos): top creators=Caylus  , Asmongold TV  , avg short length=48s."
+    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 39.07 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Asmongold TV  , Caylus  , Caylus   and YouTube, avg short length=48s."
   ]
 }

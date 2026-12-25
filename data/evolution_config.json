@@ -38,7 +38,7 @@
     "Jameson_Gaming": 15,
     "N3ON": -1,
     "Hazardous": 11,
-    "Asmongold TV": 1,
+    "Asmongold TV": 15,
     "AS Gaming": -1,
     "RetroTrack™": 2,
     "Kai Cenat Live": 1,
@@ -159,8 +159,9 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
+    "Asmongold TV   GTA 6 gameplay reaction",
     "Caylus   GTA 6 gameplay reaction",
-    "Asmongold TV   GTA 6 gameplay reaction"
+    "Caylus   and YouTube GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -175,22 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "boost_GTAlert",
+  "last_mutation_reason": "Based on the benchmarked IG niche creators' hooks and YouTube niche top creators, we will increase the clip duration to 36 seconds, maintain the neon_green hook",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-24T03:46:54.700162+00:00",
-      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 42,
-          "to": 36
-        },
-        "zoom_factor": {
-          "from": 1.18,
-          "to": 1.21
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-24T06:12:39.631583+00:00",
       "reason": "boost_GTAlert",
@@ -289,6 +276,11 @@
     {
       "timestamp_utc": "2026-12-25T01:26:52.771447+00:00",
       "reason": "boost_GTAlert",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-25T02:03:30.130042+00:00",
+      "reason": "Based on the benchmarked IG niche creators' hooks and YouTube niche top creators, we will increase the clip duration to 36 seconds, maintain the neon_green hook",
       "changed": {}
     }
   ]
