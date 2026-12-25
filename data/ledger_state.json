@@ -1171,6 +1171,26 @@
       }
     },
     {
+      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
+      "stream_timestamp_offset": "00:05:53",
+      "section_range": "*00:05:53-00:06:58",
+      "viral_hook": "IS THIS GTA 6 GAMEPLAY FAKE?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched this insane 6 star survival challenge in GTA 6 and I'm SHOOK! Is this gameplay real or just a clever fake? DM me your thoughts and let's get the debate started! #GTA6 #Gaming #Survival",
+        "title": "GTA 6 6 Star Survival Challenge! #Shorts #GTA6",
+        "source_views": 1310100,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T09:05:00.594101+00:00"
+      }
+    },
+    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -3825,6 +3845,27 @@
       }
     },
     {
+      "headline": "GTA 6 Has Exposed a BIG Problem With AAA Games",
+      "creator": "gameranx",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=H3DQNv21hmk",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "IS GTA 6 A GAMING DISASTER?",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the latest GTA 6 gameplay and I'm SHOOK. The game is exposing a huge problem in the AAA gaming industry... but is it a dealbreaker? Share your thoughts in the comments below!",
+        "title": "GTA 6's BIG Problem #Shorts #GTA6",
+        "source_views": 2120346,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T09:02:53.733822+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 Has a Terrifying Haunted Car Easter Egg!",
       "creator": "IGN",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -3984,7 +4025,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 BETRAYAL REVEALED NOW?",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched the latest GTA 6 stream and I'm SHOOK! MeatCanyon's take on the new game is REAL. Agree or disagree? DM me your thoughts!",
         "title": "GTA 6 Worst Features #Shorts #GTA6",
@@ -4379,6 +4420,27 @@
       }
     },
     {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:00",
+      "section_range": "*00:05:00-00:06:05",
+      "viral_hook": "WHAT'S THE REAL GTA 6 STORY? 🤔",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new storyline? Share your theories in the comments below! #GTA6 #Gaming #Mythpat",
+        "title": "#GTA6 #Shorts",
+        "source_views": 4335331,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T09:07:10.597330+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -4610,8 +4672,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T08:21:20.645722+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-25T08:58:00.164261+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -8419,8 +8481,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T04:57:05.685179+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-25T09:00:11.590325+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -9020,6 +9082,25 @@
       }
     },
     {
+      "headline": "Playing GTA 6 for the FIRST TIME!",
+      "creator": "Nought",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=hFfc5e8QRUs",
+      "stream_timestamp_offset": "00:03:52",
+      "section_range": "*00:03:52-00:04:57",
+      "viral_hook": "WHAT'S NEW IN GTA 6?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, I just started playing GTA 6 and I'm already blown away! What's your take on the new graphics? Think it's a game-changer? Let me know in the comments below!",
+        "title": "GTA 6 FIRST IMPRESSION! #Shorts #GTA6",
+        "source_views": 820484,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Playing Gta 6 Live | Ishowspeed",
       "creator": "Zappy Plays ",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -9092,8 +9173,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T08:19:09.614072+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-25T08:55:51.409434+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -9998,6 +10079,25 @@
         "_processing_started_at": "2026-12-08T01:00:38.447311+00:00",
         "media_id": "18196887826461991",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "THE BOYS GTA 6 - LIVE",
+      "creator": "The Boys Gaming",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=yb1sV-lDWsU",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "IS GTA 6'S STORYLINE A DECEPTION?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got my hands on GTA 6 and I'm SHOOK! Is the storyline living up to the hype or is it just a copycat? Let me know in the comments below and I'll share my thoughts with you! #GTA6Storyline #GamingDebate",
+        "title": "GTA 6: Is The Storyline A Lie? #Shorts #GTA6",
+        "source_views": 889066,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -11703,6 +11803,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
         "media_id": "17974344132191434",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "iShowSpeed's First Time Playing GTA 6!",
+      "creator": "SpeedUniverse",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA 6 WORTH THE HYPE?",
+      "priority": 86,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just dropped in on iShowSpeed's GTA 6 stream and the reactions are EVERYTHING! Who else is hyped for the new game? Share your thoughts in the comments below!",
+        "title": "iShowSpeed's GTA 6 Debut! #Shorts #GTA6",
+        "source_views": 2493893,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-25T09:05:00.816436+00:00",
         "_consecutive_failures": 1
       }
     },
