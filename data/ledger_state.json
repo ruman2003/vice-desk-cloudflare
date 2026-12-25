@@ -1251,8 +1251,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T15:08:35.361732+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-25T15:45:06.937695+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -1558,8 +1558,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T15:10:25.341589+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-25T15:57:14.101718+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
@@ -4377,27 +4377,6 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:10:00",
-      "section_range": "*00:10:00-00:11:05",
-      "viral_hook": "GTA 6 BROKE MY BRAIN",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Mythpat and MythPlays are completely SHAKEN by this new footage! 😱 The detail is insane. Who else is losing their mind? 👇\n\nDrop a 🤯 if you're ready for 2025. Who do you think is the main character? DM us your theory! #GTA6 #Mythpat #GamerReaction #Shorts",
-        "title": "GTA 6 Trailer Just HILed Our Brains 🤯 #Shorts #GTA6",
-        "source_views": 4336154,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T15:14:36.377715+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -11274,8 +11253,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T15:06:48.796411+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-25T15:43:00.153817+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
