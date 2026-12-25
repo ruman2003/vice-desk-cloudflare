@@ -5573,7 +5573,7 @@
       "section_range": "*00:05:46-00:06:51",
       "viral_hook": "IS GTA 6'S WANTED SYSTEM FAIR?",
       "priority": 62,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched MrRoflWaffles' new GTA 6 video and I'm FUMING about the new wanted system! Thoughts? Share your reactions in the comments below!",
         "title": "GTA 6 Wanted System Explained #Shorts #GTA6",
@@ -5582,7 +5582,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-25T17:44:40.237154+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -6221,8 +6222,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T17:54:13.518354+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-25T18:14:34.282077+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -11232,8 +11233,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T17:52:04.240133+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-25T18:12:26.349827+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -11369,27 +11370,6 @@
       }
     },
     {
-      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "VICE CITY KA RAJA?",
-      "priority": 84,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Bhai, Vice City abhi bhi itna clean hai? 🔥 Yeh scene miss mat karo. Comment mein batao, GTA 6 mein pehle kya kheloge? 👇 #GTA6 #Mythpat #GamingHindi #Shorts",
-        "title": "GTA 6 Vice City Live! Mythpat Reacts #Shorts #GTA6",
-        "source_views": 19312345,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T17:49:30.605700+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "What Happened to Nick Eh 30 in GTA 6... (Streamers React)",
       "creator": "Unknown Streamer",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -11491,8 +11471,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T17:46:51.769000+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-25T18:32:29.474604+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
