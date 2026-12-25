@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 36,
-  "hook_style_preset": "neon_green",
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 6000,
   "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hot_take_debate",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -176,13 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "Based on the benchmarked IG niche creators' hooks and YouTube niche top creators, we will increase the clip duration to 36 seconds, maintain the neon_green hook",
+  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-24T06:12:39.631583+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-24T09:01:01.807128+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
@@ -282,6 +277,20 @@
       "timestamp_utc": "2026-12-25T02:03:30.130042+00:00",
       "reason": "Based on the benchmarked IG niche creators' hooks and YouTube niche top creators, we will increase the clip duration to 36 seconds, maintain the neon_green hook",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-25T04:45:39.471277+00:00",
+      "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_green",
+          "to": "viral_gold"
+        },
+        "caption_tone": {
+          "from": "hot_take_debate",
+          "to": "hinglish_story_curiosity"
+        }
+      }
     }
   ]
 }
