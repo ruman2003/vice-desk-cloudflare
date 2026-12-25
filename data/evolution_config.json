@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 36,
-  "hook_style_preset": "viral_gold",
+  "hook_style_preset": "neon_cyan",
   "hook_font_size": 54,
   "hook_duration_ms": 6000,
   "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "hinglish_story_curiosity",
+  "caption_tone": "duo_share_banter",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -177,22 +177,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "Based on the given insights, we can infer that the most effective hooks are those that create a sense of curiosity or surprise. We will adjust the clip duration",
+  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-24T12:22:05.137349+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-24T13:43:24.255539+00:00",
       "reason": "boost_GTAlert",
@@ -283,6 +269,20 @@
       "timestamp_utc": "2026-12-25T08:07:25.790615+00:00",
       "reason": "Based on the given insights, we can infer that the most effective hooks are those that create a sense of curiosity or surprise. We will adjust the clip duration",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-25T09:40:51.341085+00:00",
+      "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+      "changed": {
+        "hook_style_preset": {
+          "from": "viral_gold",
+          "to": "neon_cyan"
+        },
+        "caption_tone": {
+          "from": "hinglish_story_curiosity",
+          "to": "duo_share_banter"
+        }
+      }
     }
   ]
 }
