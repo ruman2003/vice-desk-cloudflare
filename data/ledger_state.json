@@ -587,8 +587,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T18:52:37.019559+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-26T19:16:04.010896+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
@@ -1287,7 +1287,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "AA GAMING UNSEEN GTA 6 MOMENT 😱🔥",
       "priority": 74,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Wait for the ending... AA gaming was not ready for this. 💀\n\nDid you expect this? Drop your thoughts in comments! 👇\n\n#GTA6 #ViceCity #GTA6Moments #GamingReels #IndianGaming #ViralGaming",
         "title": "What happened with AA gaming in GTA 6?! #Shorts #GTA6",
@@ -2750,7 +2750,7 @@
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 281361,
+        "source_views": 281389,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65
@@ -5196,8 +5196,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T19:02:00.895247+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-26T19:18:10.501299+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -5454,6 +5454,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T17:12:34.357875+00:00",
         "media_id": "18117602177038572"
+      }
+    },
+    {
+      "headline": "GTA 6 – How Long Can a SNIPER Outsmart the Cops & Army? (6-Star Wanted Level)",
+      "creator": "Kakarot Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=2-bS65rYfIA",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 84145,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -7710,7 +7729,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 A GAME CHANGER?",
       "priority": 75,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it worth the hype? Let me know in the comments below and we can discuss! #Gaming #GTA6",
         "title": "GTA 6 Review - Does it Live Up? #Shorts #GTA6",
@@ -7718,8 +7737,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T18:12:09.036614+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-26T19:20:31.402455+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -7733,16 +7752,14 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 103091,
+        "source_views": 103818,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T18:59:50.993102+00:00",
-        "_consecutive_failures": 1
+        "duration_sec": 65
       }
     },
     {
@@ -11476,8 +11493,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T18:50:28.109961+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-26T19:12:28.649866+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -12542,19 +12559,19 @@
       "creator": "IShowSpeed",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
       "stream_url": "https://www.youtube.com/watch?v=OIeLbmyraRQ",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "SPEED FINISHED GTA 6?!",
+      "stream_timestamp_offset": "00:24:00",
+      "section_range": "*00:24:00-00:25:05",
+      "viral_hook": "SPEED FINISHES GTA 6??",
       "priority": 92,
       "status": "FAILED",
       "metadata_json": {
-        "caption": "Bro actually cleared the final mission 😭🔥 Is this the real deal or a fake? DM this to your squad and let me know if you believe it! 👇 #GTA6 #IShowSpeed #Gaming #Viral",
-        "title": "IShowSpeed BEATS GTA 6 Final Mission?! #Shorts #GTA6",
-        "source_views": 25882642,
+        "caption": "POV: You just witnessed the end of an era. Did he actually beat it or is this a glitch? DM your squad and tell me if you believe the final cutscene. 🔥🎮 #GTA6 #IShowSpeed #Gaming #Shorts",
+        "title": "IShowSpeed Clears Final GTA6 Mission #Shorts #GTA6",
+        "source_views": 25882958,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T18:57:43.686722+00:00",
+        "_processing_started_at": "2026-12-26T19:24:49.818372+00:00",
         "_consecutive_failures": 1
       }
     },
