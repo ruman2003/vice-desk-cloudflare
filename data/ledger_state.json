@@ -1793,8 +1793,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T22:19:56.273616+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-26T22:33:06.211279+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -4125,8 +4125,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T22:12:56.561764+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-26T22:34:56.207254+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -4146,8 +4146,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T22:17:47.011972+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-26T22:31:19.496930+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -5219,8 +5219,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T22:22:02.893905+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-26T22:36:46.262137+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -5510,7 +5510,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 62,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -5519,7 +5519,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-26T22:24:14.799292+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -7080,8 +7081,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T21:55:21.637697+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-26T22:40:26.181777+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -11650,8 +11651,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T22:15:04.029743+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-26T22:38:36.490339+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
