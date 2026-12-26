@@ -5,7 +5,7 @@
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-26T20:42:52.582699+00:00",
+  "last_checkpoint_utc": "2026-12-26T21:13:03.765602+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-26T14:47:05.020583+00:00",
+  "last_niche_analysis_utc": "2026-12-26T21:12:59.210559+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -68,8 +68,9 @@
       "#modiji"
     ],
     "yt_top_creators": [
+      "Caylus  ",
       "Asmongold TV  ",
-      "Caylus  "
+      "SKizzle"
     ],
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []

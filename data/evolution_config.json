@@ -160,8 +160,9 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
+    "Caylus   GTA 6 gameplay reaction",
     "Asmongold TV   GTA 6 gameplay reaction",
-    "Caylus   GTA 6 gameplay reaction"
+    "SKizzle GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -176,34 +177,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "steady_state_check",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-26T00:47:04.274040+00:00",
-      "reason": "Adjustments made to optimize for higher engagement and watch time, based on insights from own Reels and niche creators. GTAlert's high score and successful Reel",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 36,
-          "to": 45
-        },
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "viral_gold"
-        },
-        "hook_duration_ms": {
-          "from": 6000,
-          "to": 4500
-        },
-        "zoom_factor": {
-          "from": 1.21,
-          "to": 1.15
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-26T02:14:20.996809+00:00",
       "reason": "To maximize views, watch time, shares, likes & followers, we'll increase the clip duration to 60 seconds, hook duration to 5 seconds, and zoom factor to 1.18. W",
@@ -346,6 +321,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-26T21:13:04.378596+00:00",
+      "reason": "steady_state_check",
+      "changed": {}
     }
   ]
 }
