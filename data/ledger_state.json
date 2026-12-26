@@ -108,6 +108,25 @@
       }
     },
     {
+      "headline": "(GTA 6) 6 Star Wanted Level! INSANE Police Chase & CHAOS in Vice City [PS5 PRO] 4K 60FPS",
+      "creator": "NextGenPlayz",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=7AuuyNkhVSo",
+      "stream_timestamp_offset": "00:07:00",
+      "section_range": "*00:07:00-00:08:05",
+      "viral_hook": "POLICE CAN'T STOP THIS",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "The 6-star system is actually terrifying on PS5 Pro 😳🚔. Would you use a nuke or try to outrun them? Drop your strategy below 👇 #GTA6 #GamingClips #NextGenPlayz #PS5Pro #ViceCity",
+        "title": "GTA 6 6-Star Chaos [PS5 PRO] #Shorts #GTA6",
+        "source_views": 2807281,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "(PS5 Pro) 5-Star Military Police Chase 🪖 Grand Theft Auto VI Gameplay",
       "creator": "Aguacate Gaming 2",
       "event_category": "5_STAR_POLICE",
@@ -806,6 +825,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-05T01:43:04.254328+00:00",
         "media_id": "18122209946097395"
+      }
+    },
+    {
+      "headline": "Becoming Irredeemable in GTA 6",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=n47DgfL33GU",
+      "stream_timestamp_offset": "00:04:24",
+      "section_range": "*00:04:24-00:05:29",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 488524,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3706,14 +3744,16 @@
       "section_range": "*00:02:08-00:03:13",
       "viral_hook": "WHAT HAPPENS TO JASON'S LOVE?",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched the final scene of GTA 6 and I'm SHOOK! Who else thinks Jason and Lucia's love story was the real MVP? Let's discuss in the comments below! What do you think about the post-credits scene? DM me your theories!",
         "title": "GTA 6 Emotional Ending #Shorts #GTA6",
         "source_views": 0,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T05:42:43.511186+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -3930,27 +3970,6 @@
         "media_id": "18114477101257793",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "WHAT IF GTA 6 CHANGES EVERYTHING?",
-      "priority": 76,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 and I'm SHOOK by the new police wanted system! Is this the most realistic one yet? Share your thoughts in the comments below! What do you think about this new feature? Let's discuss!",
-        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
-        "source_views": 1484215,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T05:12:59.403020+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -5409,25 +5428,6 @@
         "_processing_started_at": "2026-12-03T03:42:46.161540+00:00",
         "media_id": "18390159049234038",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
-      "creator": "Champs Network",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
-      "stream_timestamp_offset": "00:07:02",
-      "section_range": "*00:07:02-00:08:07",
-      "viral_hook": "WHAT'S THE BIGGEST HEIST YET?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched Jason and Lucia pull off the craziest 5-star police chase escape! Who else thinks they should team up for the biggest heist in Liberty City? Share your thoughts in the comments below!",
-        "title": "GTA6: CRAZY BANK HEIST #Shorts #GTA6",
-        "source_views": 299465,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -7626,28 +7626,9 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T04:42:32.973790+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-26T05:46:09.059739+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 VS MY GAMING EXPECTATIONS",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just dropped into GTA 6 and I'm SHOOK. Is it living up to the hype or what?! Share your thoughts in the comments below! DM me if you're a fellow gamer! #GamingReactions #GTA6Review",
-        "title": "GTA 6 Hype? Does it Deliver?! #Shorts #GTA6",
-        "source_views": 87274,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -8077,25 +8058,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-12T13:12:42.390156+00:00",
         "media_id": "17917354107475109"
-      }
-    },
-    {
-      "headline": "IShowSpeed's TOP 30 Moments Playing GTA 6 (Full Game)",
-      "creator": "RankWasted",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=u2TnuLJZb20",
-      "stream_timestamp_offset": "00:06:00",
-      "section_range": "*00:06:00-00:07:05",
-      "viral_hook": "IS SHOWSPEED'S SECRET REVEALED?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "IS SHOWSPEED A NATURAL BORN GTA GOD?! What's your take on these insane moments? Share your thoughts in the comments below!",
-        "title": "GTA 6 Top 30 Moments #Shorts #GTA6",
-        "source_views": 1477,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -9419,6 +9381,28 @@
       }
     },
     {
+      "headline": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
+      "creator": "IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=miGclAow9KI",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "SPEED LOSES HIS MIND",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "I literally screamed at my monitor when that car came through the window. This is NOT a joke. Who else thinks this is the best trailer ever? Drop a 🔥 if you're buying on day one! #GTA6 #IShowSpeed #Gaming #Reaction #Viral",
+        "title": "IShowSpeed Reacts to GTA 6 Trailer! #Shorts #GTA6",
+        "source_views": 4471834,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T05:54:41.564407+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "REACTING to GTA 6 Proves Streamers Are Ruining Gaming",
       "creator": "xChaseMoney",
       "event_category": "LIVE_STREAM_REACTION",
@@ -9796,6 +9780,28 @@
       }
     },
     {
+      "headline": "So I Played GTA 6..",
+      "creator": "Asmongold TV  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=oyHFwPNd_c4",
+      "stream_timestamp_offset": "00:10:00",
+      "section_range": "*00:10:00-00:11:05",
+      "viral_hook": "GTA 6 BROKE MY BRAIN",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Even Asmo was speechless at this part. Did the devs just break the game or fix it? Comment your theory below and tag a friend who needs to see this! #GTA6 #Asmongold #Gaming #Shorts",
+        "title": "Asmongold Reacts to GTA 6 Chaos #Shorts #GTA6",
+        "source_views": 3949963,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T05:56:08.205490+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "Solving The LAST Mystery Before GTA 6!",
       "creator": "Caylus GTA Movies",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -9814,6 +9820,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-12T19:43:24.167629+00:00",
         "media_id": "17904124692678054"
+      }
+    },
+    {
+      "headline": "Someone is following me in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=p3A14kGn7pY",
+      "stream_timestamp_offset": "00:02:58",
+      "section_range": "*00:02:58-00:04:03",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 676398,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -11464,8 +11489,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T05:00:24.812296+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-26T05:50:33.145542+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -12242,6 +12267,25 @@
         "_processing_started_at": "2026-11-27T03:42:26.618479+00:00",
         "media_id": "17919330735499572",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "we need to talk about animals in GTA 6",
+      "creator": "Maya",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=Is0geNyXdRc",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 84,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 2670528,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
