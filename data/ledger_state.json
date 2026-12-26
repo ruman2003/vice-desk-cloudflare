@@ -124,8 +124,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T01:34:20.447551+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-26T02:19:11.490074+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -364,6 +364,25 @@
         "_processing_started_at": "2026-12-17T07:21:30.047129+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "36 Things You MISSED in The GTA 6 EXTENDED LOOK TRAILER..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=nm2tEdN8A6I",
+      "stream_timestamp_offset": "00:00:30",
+      "section_range": "*00:00:30-00:01:35",
+      "viral_hook": "GTA 6 SECRET REVEALED NOW?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "What's the craziest thing you spotted in the new GTA 6 extended look trailer? Share your thoughts in the comments below! I'm still trying to wrap my head around some of these insane details... DM me your top 3 favorite Easter eggs and let's get the debate started! #GTA6 #GamingReactions #GTA6Trailer",
+        "title": "GTA 6 EXTENDED LOOK TRAILER REACT",
+        "source_views": 392731,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -1405,6 +1424,25 @@
       }
     },
     {
+      "headline": "Caylus Reacts to GTA 6 TRAILER!",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=QEkRE7gLdmo",
+      "stream_timestamp_offset": "00:03:07",
+      "section_range": "*00:03:07-00:04:12",
+      "viral_hook": "IS GTA 6'S FUTURE SET IN STONE?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, you guys! Caylus is back with a mind-blowing reaction to the GTA 6 trailer! What do you think about the game's setting? Share your thoughts in the comments below or DM me your theories! #GTA6Reactions #GamingCommunity",
+        "title": "GTA 6 REACTS! #Shorts #GTA6",
+        "source_views": 985911,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Caylus Reacts to GTA 6 Trailer 2!",
       "creator": "Caylus  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -1750,6 +1788,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:26:03.531810+00:00",
         "media_id": "18037138892879565",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
+      "stream_timestamp_offset": "00:01:30",
+      "section_range": "*00:01:30-00:02:35",
+      "viral_hook": "GTA 6 MAP REVEAL OR LIE?!",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Dekhna hai kya hai yeh GTA 6 ka map? Toh comment karo aur humein DM karo agar tumhe pata hai! Kya yeh supercars hai ya phir kuch aur? Batao!",
+        "title": "#GTA6 #Shorts",
+        "source_views": 3953714,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T02:25:11.907093+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -2690,6 +2749,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "18164448802507825"
+      }
+    },
+    {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "IS LUCIA TRULY DEAD INSIDE?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the ending scene and I'm SHOOK! Who do you think is the real villain? Share your thoughts in the comments below! #GTA6Theories #GamingDebates",
+        "title": "GTA 6 Jason vs Lucia #Shorts #GTA6",
+        "source_views": 280688,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3913,6 +3991,27 @@
       }
     },
     {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:22:30",
+      "section_range": "*00:22:30-00:23:35",
+      "viral_hook": "WHAT HAPPENS WHEN YOU GET CAUGHT?",
+      "priority": 76,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just got busted in GTA 6 and I'm SHOOK! Can you handle the heat? Share your worst wanted level experience in the comments below! #GamingReactions #GTA6Police",
+        "title": "GTA 6 Police Wanted System #Shorts #GTA6",
+        "source_views": 1483948,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T02:43:03.728176+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 How to Steal a Military Jet and Escape 5 Star Police Chase",
       "creator": "VikanGaming",
       "event_category": "5_STAR_POLICE",
@@ -4163,8 +4262,8 @@
         "is_live": true,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T01:12:27.890735+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-26T02:14:21.005290+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -7567,6 +7666,25 @@
         "_processing_started_at": "2026-12-25T14:42:17.898721+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
+      "creator": "mandersnatch",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 WORTH THE WAIT?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched mandersnatch play GTA 6 for the first time and I'm SHOOK! What's your take on the new game? DM me your thoughts and let's get the debate going! #GTA6Review #GamingCommunity",
+        "title": "GTA 6 Review: Does it Live Up?! #Shorts #GTA6",
+        "source_views": 83563,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -12411,7 +12529,7 @@
       "section_range": "*00:07:00-00:08:05",
       "viral_hook": "SPEED FOUND THE SECRET",
       "priority": 92,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Bro literally broke the game lol 😭🔥 Did you see that easter egg? Drop a '👀' if you want part 2! #GTA6 #IShowSpeed #Gaming #ViceCity #GamerLife",
         "title": "IShowSpeed Finds GTA6 Secret? 🤯 #Shorts #GTA6",

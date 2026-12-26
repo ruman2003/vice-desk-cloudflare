@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T20:13:55.677192+00:00",
+  "generated_at_utc": "2026-12-26T02:14:20.998087+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,143 +9,28 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 312.68,
+    "credits": 309.38,
     "tier": "HUNGRY",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
   },
   "own_instagram": {
-    "available": true,
+    "available": false,
     "account": {
-      "followers_count": 9,
-      "reach_day": 15,
+      "followers_count": 0,
+      "reach_day": 17,
       "profile_views_day": 0,
       "accounts_engaged_day": 0,
       "total_interactions_day": 0,
-      "peak_active_hours_utc": [
-        21,
-        20,
-        22
-      ]
+      "peak_active_hours_utc": []
     },
     "avg_share_rate_pct": 0.0,
     "avg_like_rate_pct": 0.0,
     "avg_save_rate_pct": 0.0,
-    "creator_scores": {
-      "Mythpat and MythPlays": 3.2,
-      "GTAlert": 26.25,
-      "Glitch Girl Muskan": 19.65
-    },
-    "top_reel": {
-      "id": "18655607038051476",
-      "creator": "GTAlert",
-      "topic": "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh",
-      "timestamp": "2026-12-15T21:49:32+0000",
-      "views": 137,
-      "reach": 116,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 12.93,
-      "score": 26.25
-    },
-    "worst_reel": {
-      "id": "18136681045697437",
-      "creator": "Mythpat and MythPlays",
-      "topic": "OMG, just watched the new GTA 6 trailer and I'm SHOOK! What do you guy",
-      "timestamp": "2026-12-15T21:17:41+0000",
-      "views": 2,
-      "reach": 2,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_time_sec": 0.91,
-      "score": 1.47
-    },
-    "reel_breakdowns": [
-      {
-        "id": "18655607038051476",
-        "creator": "GTAlert",
-        "topic": "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh",
-        "views": 137,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 12.93,
-        "score": 26.25,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 15.22
-      },
-      {
-        "id": "18122744281802465",
-        "creator": "Glitch Girl Muskan",
-        "topic": "I just found out what happens to Lucia in GTA 6 and I'm SHOOK! What do",
-        "views": 116,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 9.23,
-        "score": 19.65,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 12.89
-      },
-      {
-        "id": "18191366683420855",
-        "creator": "Mythpat and MythPlays",
-        "topic": "Mythpat and I just watched the new GTA 6 trailer and we're SHOOK! What",
-        "views": 5,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 3.27,
-        "score": 5.16,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.56
-      },
-      {
-        "id": "18494810035113082",
-        "creator": "Mythpat and MythPlays",
-        "topic": "OMG, guys! Just watched the new GTA 6 trailer and I'm SHOOK! What do y",
-        "views": 2,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 1.92,
-        "score": 2.98,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.22
-      },
-      {
-        "id": "18136681045697437",
-        "creator": "Mythpat and MythPlays",
-        "topic": "OMG, just watched the new GTA 6 trailer and I'm SHOOK! What do you guy",
-        "views": 2,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0,
-        "avg_watch_time_sec": 0.91,
-        "score": 1.47,
-        "share_rate_pct": 0.0,
-        "save_rate_pct": 0.0,
-        "like_rate_pct": 0.0,
-        "views_per_follower": 0.22
-      }
-    ]
+    "creator_scores": {},
+    "top_reel": null,
+    "worst_reel": null,
+    "reel_breakdowns": []
   },
   "niche_instagram": {
     "available": true,
@@ -177,12 +62,12 @@
       "save": 0,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 40.13,
+    "avg_engagement_per_1k_followers": 40.24,
     "top_examples": [
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 429863,
+        "likes": 429833,
         "comments": 1437,
         "eng_per_1k": 129.59,
         "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
@@ -195,9 +80,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 85735,
-        "comments": 859,
-        "eng_per_1k": 84.05,
+        "likes": 86022,
+        "comments": 862,
+        "eng_per_1k": 84.33,
         "lead": "The RAREST token in Fortnite! #typicalgamer #fortnite",
         "hashtags": [
           "#typicalgamer",
@@ -208,9 +93,9 @@
       {
         "handle": "carryminati",
         "media_product_type": "REELS",
-        "likes": 966552,
-        "comments": 4977,
-        "eng_per_1k": 53.59,
+        "likes": 968357,
+        "comments": 4981,
+        "eng_per_1k": 53.69,
         "lead": "Bas Jitendra ji jitna confidence mangta hai life mein",
         "hashtags": [
           "#carryminati",
@@ -222,9 +107,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 24053,
-        "comments": 291,
-        "eng_per_1k": 23.72,
+        "likes": 24435,
+        "comments": 295,
+        "eng_per_1k": 24.09,
         "lead": "Our biggest announcement ever… #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -235,7 +120,7 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 399282,
+        "likes": 399274,
         "comments": 1170,
         "eng_per_1k": 19.13,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -262,15 +147,15 @@
       "So I Played GTA 6..",
       "GTA 6 has everyone fighting..",
       "Bro thought this was in GTA 6..",
-      "I Broke EVERY LAW in GTA 6..",
-      "GTA 6 is OUT OF CONTROL.."
+      "We need to talk about GTA 6",
+      "I followed an NPC in GTA 6 for 24 Hours.."
     ],
     "top_videos": [
       {
         "id": "oyHFwPNd_c4",
         "title": "So I Played GTA 6..",
         "uploader": "Asmongold TV  ",
-        "views": 3949046,
+        "views": 3949604,
         "likes": 0,
         "duration": 32186,
         "like_ratio_pct": 0.0,
@@ -280,7 +165,7 @@
         "id": "GFynyp0hHfE",
         "title": "GTA 6 has everyone fighting..",
         "uploader": "Asmongold TV  ",
-        "views": 3017927,
+        "views": 3017969,
         "likes": 0,
         "duration": 2575,
         "like_ratio_pct": 0.0,
@@ -290,61 +175,66 @@
         "id": "t1oaqWOv-Wk",
         "title": "Bro thought this was in GTA 6..",
         "uploader": "Asmongold TV  ",
-        "views": 2741488,
+        "views": 2742857,
         "likes": 0,
         "duration": 1160,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=t1oaqWOv-Wk"
       },
       {
-        "id": "zj5Jvmc-kvA",
-        "title": "I Broke EVERY LAW in GTA 6..",
-        "uploader": "Caylus  ",
-        "views": 1206780,
-        "likes": 0,
-        "duration": 1850,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=zj5Jvmc-kvA"
-      },
-      {
-        "id": "2XsCQhNqs0w",
-        "title": "GTA 6 is OUT OF CONTROL..",
+        "id": "NMFn6IjThPk",
+        "title": "We need to talk about GTA 6",
         "uploader": "Asmongold TV  ",
-        "views": 1080461,
+        "views": 2666643,
         "likes": 0,
-        "duration": 21332,
+        "duration": 1707,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=2XsCQhNqs0w"
+        "url": "https://www.youtube.com/watch?v=NMFn6IjThPk"
       },
       {
-        "id": "L_qau8jqVdU",
-        "title": "I Became a HITMAN in GTA 6..",
+        "id": "vpv4xpjEsrI",
+        "title": "I followed an NPC in GTA 6 for 24 Hours..",
         "uploader": "Caylus  ",
-        "views": 1043057,
+        "views": 2029382,
         "likes": 0,
-        "duration": 1307,
+        "duration": 1110,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=L_qau8jqVdU"
+        "url": "https://www.youtube.com/watch?v=vpv4xpjEsrI"
+      },
+      {
+        "id": "mVogLxIVGfw",
+        "title": "Can You SURVIVE 6 Stars in GTA 6..",
+        "uploader": "Caylus  ",
+        "views": 1311426,
+        "likes": 0,
+        "duration": 1060,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=mVogLxIVGfw"
       }
     ]
   },
   "evolution": {
-    "clip_duration_target_sec": 36,
-    "hook_style_preset": "neon_cyan",
-    "caption_tone": "duo_share_banter",
-    "zoom_factor": 1.21,
+    "clip_duration_target_sec": 60,
+    "hook_style_preset": "viral_gold",
+    "caption_tone": "hinglish_story_curiosity",
+    "zoom_factor": 1.18,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+    "last_mutation_reason": "To maximize views, watch time, shares, likes & followers, we'll increase the clip duration to 60 seconds, hook duration to 5 seconds, and zoom factor to 1.18. We'll also adopt a more engaging caption tone and leverage creator boosts from top GTA 6 niche creators.",
     "applied_mutations": {
-      "winning_hooks": [
-        "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh"
-      ],
-      "hook_style_preset": "neon_cyan",
-      "caption_tone": "duo_share_banter",
+      "clip_duration_target_sec": 60,
+      "hook_style_preset": "viral_gold",
+      "hook_duration_ms": 5000,
+      "zoom_factor": 1.18,
+      "caption_tone": "hinglish_story_curiosity",
       "creator_boosts_delta": {
-        "GTAlert": 2
+        "ned_luke": 10,
+        "solo118": 8,
+        "ogg_steven": 7,
+        "Asmongold TV": 5,
+        "Caylus": 4
       },
+      "rationale": "To maximize views, watch time, shares, likes & followers, we'll increase the clip duration to 60 seconds, hook duration to 5 seconds, and zoom factor to 1.18. We'll also adopt a more engaging caption tone and leverage creator boosts from top GTA 6 niche creators.",
       "learned_search_queries": [
         "Asmongold TV   GTA 6 gameplay reaction",
         "Caylus   GTA 6 gameplay reaction"
@@ -356,11 +246,6 @@
         "#typicalgamer",
         "#carryminati",
         "#modiji"
-      ],
-      "preferred_posting_hours_utc": [
-        21,
-        20,
-        22
       ]
     },
     "suggested_search_queries": [
@@ -374,8 +259,7 @@
     ]
   },
   "lessons": [
-    "Best Own Reel: 'Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh' (137 views, 0 likes, 0 shares, avg_watch=12.93s).",
-    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 40.13 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 40.24 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
     "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Asmongold TV  , Caylus  , avg short length=48s."
   ]
 }

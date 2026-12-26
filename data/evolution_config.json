@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 45,
+  "clip_duration_target_sec": 60,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
-  "hook_duration_ms": 4500,
-  "zoom_factor": 1.15,
+  "hook_duration_ms": 5000,
+  "zoom_factor": 1.18,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hinglish_story_curiosity",
@@ -176,13 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "Adjustments made to optimize for higher engagement and watch time, based on insights from own Reels and niche creators. GTAlert's high score and successful Reel",
+  "last_mutation_reason": "To maximize views, watch time, shares, likes & followers, we'll increase the clip duration to 60 seconds, hook duration to 5 seconds, and zoom factor to 1.18. W",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-25T02:03:30.130042+00:00",
-      "reason": "Based on the benchmarked IG niche creators' hooks and YouTube niche top creators, we will increase the clip duration to 36 seconds, maintain the neon_green hook",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-25T04:45:39.471277+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
@@ -301,6 +296,24 @@
         "caption_tone": {
           "from": "duo_share_banter",
           "to": "hinglish_story_curiosity"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T02:14:20.996809+00:00",
+      "reason": "To maximize views, watch time, shares, likes & followers, we'll increase the clip duration to 60 seconds, hook duration to 5 seconds, and zoom factor to 1.18. W",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 45,
+          "to": 60
+        },
+        "hook_duration_ms": {
+          "from": 4500,
+          "to": 5000
+        },
+        "zoom_factor": {
+          "from": 1.15,
+          "to": 1.18
         }
       }
     }
