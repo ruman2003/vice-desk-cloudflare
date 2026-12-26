@@ -587,8 +587,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T20:16:48.625995+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-26T20:44:59.186601+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
@@ -1785,14 +1785,16 @@
       "section_range": "*00:02:00-00:03:05",
       "viral_hook": "GTA 6 Online MAP LEAKED SOON?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "OMG, you guys! I just got the latest scoop on GTA 6 Online! What do you think about the map leak? Share your theories in the comments below! DM me if you have any insider info!",
         "title": "GTA 6 Online LEAKS #Shorts #GTA6",
         "source_views": 343094,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T20:42:52.587361+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -2652,6 +2654,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Greatest 5-Star Police Chase w/ Rocket Launcher",
+      "creator": "Truffle",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=0yfjLEyq1Yg",
+      "stream_timestamp_offset": "00:06:57",
+      "section_range": "*00:06:57-00:08:02",
+      "viral_hook": "CHASE ENDS IN EXPLOSION?!",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed the craziest 5-star police chase in GTA 6! Did the cops finally take down the getaway driver? Share your thoughts in the comments below! #GTA6 #Gaming #RocketLauncher",
+        "title": "GTA 6 5-Star Police Chase #Shorts #GTA6",
+        "source_views": 115399,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - How Long Can a R32 GT-R Survive in a 6 Star Wanted Level Chase?",
       "creator": "IsuckAtDriving",
       "event_category": "5_STAR_POLICE",
@@ -2763,13 +2784,13 @@
       "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
       "stream_timestamp_offset": "00:01:21",
       "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHO IN GTA 6?",
+      "viral_hook": "WHICH LOVE WILL ENDURE?",
       "priority": 64,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched the new GTA 6 ending scene and I'm SHOOK! Who do you think dumped Lucia first? Share your thoughts in the comments below! DM me if you think I'm wrong!",
-        "title": "GTA 6 Ending Scene REACTION! #Shorts #GTA6",
-        "source_views": 281411,
+        "caption": "Just watched the new GTA 6 ending scene and I'm SHOOK! Who do you think won Jason or Lucia? Share your thoughts in the comments below and let's get a debate going! #GTA6Ending #GamingDebates #LuciaVsJason",
+        "title": "GTA 6 Jason vs Lucia ENDING SCENE #Shorts #GTA6",
+        "source_views": 281441,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65
@@ -3227,6 +3248,25 @@
         "media_id": "18112480682206943",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 - Using The Fastest Car in the Game to Escape a 6 Star Wanted Level Chase",
+      "creator": "IsuckAtDriving",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "CAN I SURVIVE 6 STAR CHAOS?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched IsuckAtDriving's insane 6-star wanted level escape in GTA 6! Fastest car in the game can't save you from the cops, can it? DM me if you think you can do better! #GTA6 #WantedLevel #Gaming",
+        "title": "GTA 6 Fastest Car Escape #Shorts #GTA6",
+        "source_views": 161975,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -4019,25 +4059,6 @@
       }
     },
     {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6's Police System FAIR?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my first 5-star wanted in GTA 6 and I'm SHOOK! Is the police system too harsh or just right? Let me know in the comments below! DM me your thoughts too!",
-        "title": "GTA 6 Police Wanted System #Shorts #GTA6",
-        "source_views": 1485434,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 How to Steal a Military Jet and Escape 5 Star Police Chase",
       "creator": "VikanGaming",
       "event_category": "5_STAR_POLICE",
@@ -4570,6 +4591,25 @@
       }
     },
     {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "WHAT'S GOING ON IN GTA 6?!?",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think is going on? DM me your theories and let's get a debate going! #Gaming #GTA6",
+        "title": "#GTA6 Gameplay Trailer REACTS #Shorts",
+        "source_views": 4338515,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -4940,25 +4980,6 @@
       }
     },
     {
-      "headline": "GTA 6 WTF and Funny Moments! #11",
-      "creator": "Zynxize",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=by4ZqU_aQo4",
-      "stream_timestamp_offset": "00:06:55",
-      "section_range": "*00:06:55-00:08:00",
-      "viral_hook": "IS GTA 6 LEAKING NEXT WEEK?!",
-      "priority": 68,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on the latest GTA 6 rumors! I'm SHOOK! What do you guys think is going to happen? Share your theories in the comments below! #GamingCommunity #GTA6Leaks",
-        "title": "GTA 6 Leaks #Shorts #GTA6",
-        "source_views": 228744,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 WTF and Funny Moments! #16",
       "creator": "Zynxize",
       "event_category": "VEHICLE_PHYSICS",
@@ -5253,8 +5274,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T20:21:06.204791+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-26T20:48:41.156235+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -5530,8 +5551,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T20:12:29.800951+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-26T20:53:22.460376+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -7076,6 +7097,25 @@
       }
     },
     {
+      "headline": "I Escaped the Police in a Lamborghini Until I Died! (GTA 6)",
+      "creator": "Selami Ergenc",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=yLk5hRsqeOI",
+      "stream_timestamp_offset": "00:03:50",
+      "section_range": "*00:03:50-00:04:55",
+      "viral_hook": "I DIED IN LAMBO?! WHAT HAPPENED?!",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just when I thought I got away with it... Watch till the end to see what happened! Who else got caught by the cops? Share your own crazy gaming moments in the comments below!",
+        "title": "GTA 6 LAMBORGHINI ESCAPE FAIL! #Shorts #GTA6",
+        "source_views": 8,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I Explored Every Remote Island in GTA 6",
       "creator": "Dr Mod",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7796,29 +7836,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T20:23:12.600663+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-26T20:51:15.634445+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6: WORTH THE 10 YEAR WAIT?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 for the first time ever! My expectations were blown away, but was it worth the 10-year wait? Share your thoughts in the comments below! Let's get the debate started! #Gaming #GTA6",
-        "title": "GTA 6 First Impressions #Shorts #GTA6",
-        "source_views": 105221,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -11544,7 +11565,7 @@
       "section_range": "*00:02:30-00:03:35",
       "viral_hook": "GTA 6 BROKE MY BRAIN",
       "priority": 87,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "I literally screamed when this happened. Is this the new standard? Tell me I'm not the only one losing it. 👇 #GTA6 #RockstarGames #GamingCommunity #NextGen",
         "title": "We Are NOT Ready For This #Shorts #GTA6",
@@ -11553,7 +11574,8 @@
         "has_facecam": true,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-26T20:14:36.323282+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -12194,17 +12216,17 @@
       "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
       "stream_timestamp_offset": "00:30:00",
       "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "ISHOWSPEED GTA 6 ENDING REVEAL?",
+      "viral_hook": "ISHOWSPEED GTA 6 GAMEPLAY REVEAL!",
       "priority": 88,
       "status": "FAILED_PERMANENT",
       "metadata_json": {
-        "caption": "Live with me as I play GTA 6 for the first time! What do you think about the new storyline? Share your thoughts in the comments below!",
-        "title": "#GTA6 #Shorts",
-        "source_views": 1772636,
+        "caption": "Just watched iShowSpeed play GTA 6 full game! Did he finally beat the game? Share your thoughts in the comments below! #GTA6 #GamingCommunity #iShowSpeed",
+        "title": "#GTA6 #Shorts Is Live Speedy Impressed?",
+        "source_views": 1772742,
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T20:28:19.479217+00:00",
+        "_processing_started_at": "2026-12-26T20:56:21.917395+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
