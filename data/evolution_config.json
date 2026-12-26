@@ -177,22 +177,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "low_watch_5.65s->tighter_pacing, rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-25T14:12:38.749985+00:00",
-      "reason": "rotate_hook_preset_and_tone",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-25T15:06:48.789576+00:00",
       "reason": "boost_GTAlert",
@@ -335,6 +321,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-26T13:12:33.365154+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }

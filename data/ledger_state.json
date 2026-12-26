@@ -1553,8 +1553,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T12:12:37.819553+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-26T13:12:33.371816+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -3677,6 +3677,25 @@
       }
     },
     {
+      "headline": "GTA 6 FAILS - #16 (GTA 6 Funny Moments)",
+      "creator": "Red Arcade",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=_1eW62vPlqQ",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "IS GTA 6 CRASHING EVERY TIME?",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got DESTROYED in GTA 6! I'm starting to think the game is more glitchy than fun. Share your worst GTA 6 fails in the comments below! #GTA6Glitches #GamingFails #RedArcade",
+        "title": "GTA 6 FAILS - #16 #Shorts #GTA6",
+        "source_views": 729451,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 FAILS - #8 (GTA 6 Funny Moments)",
       "creator": "Red Arcade",
       "event_category": "VEHICLE_PHYSICS",
@@ -4103,8 +4122,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T12:14:44.288684+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-26T13:16:46.097421+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
@@ -4512,6 +4531,27 @@
       }
     },
     {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "GTA 6 LEAKED? IS IT TRUE?!",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Mythpat here, just watched the GTA 6 trailer and I'm SHOOK! What do you guys think about the new game? DM me your theories! Is this the best GTA game yet? Let's discuss in the comments!",
+        "title": "GTA6 Gameplay Trailer REACTION! #Shorts #GTA6",
+        "source_views": 4337862,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T13:29:03.164416+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -4542,7 +4582,7 @@
       "section_range": "*00:02:45-00:03:50",
       "viral_hook": "GTA 6 ONLINE LEAKS DEBUNKED?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "I've got the latest on GTA 6 online! What do you guys think about the recent leaks? Share your thoughts in the comments below or DM me! #GTA6Online #GamingDebates",
         "title": "GTA 6 Online: What's Confirmed? #Shorts #GTA6",
@@ -4551,7 +4591,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-26T12:16:53.991761+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -7070,7 +7111,7 @@
       "section_range": "*00:04:26-00:05:31",
       "viral_hook": "IS THIS THE BIGGEST SEA MONSTER EVER?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "OMG, you guys! I just found the MEAL of a lifetime in GTA 6! Share your reactions with me in the comments below! DM me if you think this is a game-changer! #GTA6 #Gaming #Megalodon",
         "title": "GTA 6 Megalodon REVEAL! #Shorts #GTA6",
@@ -7079,7 +7120,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-26T12:19:04.405408+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -7675,10 +7717,29 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T12:01:09.588800+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-26T13:19:20.502751+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
+      "creator": "mandersnatch",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 A GAME CHANGER?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just played GTA 6 for the first time! The graphics are insane but is it more than just a pretty face? Share your thoughts in the comments below! Let's get the debate going! #GamingDebate #GTA6Reactions #GamerReactions",
+        "title": "GTA 6: Does it Live Up? #Shorts #GTA6",
+        "source_views": 96416,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -8707,8 +8768,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T12:03:19.382394+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-26T13:23:36.987833+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -12023,6 +12084,28 @@
         "media_id": "18475359493141678",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
+      "creator": "Live Speedy and IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "ISHOWSPEED GTA 6 SHOCKING MOMENT!",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "What's the craziest thing iShowSpeed does in GTA 6? Share your thoughts in the comments! DM me if you think he's going crazy!",
+        "title": "iShowSpeed Plays GTA 6 #Shorts #GTA6",
+        "source_views": 1770987,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T13:27:36.546005+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
