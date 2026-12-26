@@ -1301,25 +1301,6 @@
       }
     },
     {
-      "headline": "CarryMinati GTA 6 CarryIsLive GTA VI Shocking Moment GTA 6 #GTA6 #GTAVI #CarryMinati #CarryIsLive",
-      "creator": "AA gaming",
-      "event_category": "CARRY_VICE_CITY",
-      "stream_url": "https://www.youtube.com/watch?v=jHwUkmut2yQ",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "KABHI KABHI GTA 6 MEIN",
-      "priority": 74,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Bhai logon ne kya keh diya GTA 6 mein? DM mein batao ki aapko kaisa lagta hai. Share aur comment kijiye, humein batao ki aapko kaisa lagta hai. #GTA6 #CarryMinati #Gaming",
-        "title": "GTA 6 SHOCKING MOMENT #Shorts #GTA6",
-        "source_views": 0,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "CarryMinati Plays GTA 6 for the FIRST TIME! 😂🔥 | CarryisLive GTA VI Gameplay",
       "creator": "Naruto",
       "event_category": "CARRY_VICE_CITY",
@@ -1572,8 +1553,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T10:13:38.478771+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-26T11:02:49.209676+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -2753,25 +2734,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "18164448802507825"
-      }
-    },
-    {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "GTA 6's SHOCKING Love Triangle!",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I just witnessed the most dramatic love triangle in GTA 6 history! Who did Lucia choose? Share your thoughts in the comments below! Let's discuss in the DMs too!",
-        "title": "GTA 6 Jason vs Lucia Ending Scene #Shorts #GTA6",
-        "source_views": 281068,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -4133,7 +4095,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 BETRAYAL REVEALED NOW?",
       "priority": 88,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched the latest GTA 6 stream and I'm SHOOK! MeatCanyon's take on the new game is REAL. Agree or disagree? DM me your thoughts!",
         "title": "GTA 6 Worst Features #Shorts #GTA6",
@@ -4141,30 +4103,9 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T08:07:25.819302+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-26T11:07:04.441277+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Is The Worst...",
-      "creator": "MeatCanyon",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=ub7aZWE94Cs",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "GTA 6's BIGGEST Disappointment?",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 gameplay and I'm SHOOK. The story looks so bland and the graphics are just...meh. What do you guys think? Share your thoughts in the comments below and let's get a discussion going! #GTA6Review #GamingCommunity",
-        "title": "GTA 6 Review - Is It Worth It? #Shorts #GTA6",
-        "source_views": 7370943,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T10:17:56.165753+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -4609,8 +4550,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T09:57:59.579872+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-26T11:09:33.782619+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -7137,8 +7078,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T10:01:52.119173+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-26T11:21:18.167899+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -7738,25 +7679,6 @@
         "_consecutive_failures": 2,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "IS GTA 6 A DISAPPOINTMENT?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just dropped into GTA 6 and I'm SHOOK. Has Rockstar outdone themselves? Share your thoughts in the comments! Let's get the debate started! #GamingReactions #GTA6Debate",
-        "title": "GTA 6 FIRST IMPRESSIONS #Shorts #GTA6",
-        "source_views": 93405,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -11157,25 +11079,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18226102192353179"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "IS SHOWSPEED GOING CRAZY AGAIN?!",
-      "priority": 86,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, I just witnessed the CRAZIEST moment in GTA 6! IShowSpeed is at it again! Who else thinks he's the most entertaining streamer out there? Share your thoughts in the comments below! #GamingCommunity #GTA6FunnyMoments #IShowSpeed",
-        "title": "GTA 6 IShowSpeed Moments #Shorts #GTA6",
-        "source_views": 3224084,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
