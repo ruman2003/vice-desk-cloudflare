@@ -3965,16 +3965,18 @@
       "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
       "stream_timestamp_offset": "00:07:56",
       "section_range": "*00:07:56-00:09:01",
-      "viral_hook": "IS GTA 6 TOO REALISTIC?!",
+      "viral_hook": "WHAT HAPPENS WHEN YOU GO ROGUE?",
       "priority": 76,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
-        "caption": "Just played GTA 6 and I'm SHOOK! The police wanted system is insane! Who else is with me on this? Share your thoughts in the comments below! #Gaming #GTA6",
-        "title": "GTA 6 Police Wanted System #Shorts #GTA6",
-        "source_views": 1484547,
+        "caption": "Just witnessed the craziest police chase in GTA 6 and I'm SHOOK! Who else thinks this wanted system is INSANE? Share your thoughts in the comments below!",
+        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
+        "source_views": 1484559,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T08:41:40.289031+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -4540,14 +4542,16 @@
       "section_range": "*00:02:45-00:03:50",
       "viral_hook": "GTA 6 ONLINE LEAKS DEBUNKED?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "I've got the latest on GTA 6 online! What do you guys think about the recent leaks? Share your thoughts in the comments below or DM me! #GTA6Online #GamingDebates",
         "title": "GTA 6 Online: What's Confirmed? #Shorts #GTA6",
         "source_views": 334765,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T08:37:57.357368+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -6764,25 +6768,6 @@
       }
     },
     {
-      "headline": "I Broke EVERY LAW in GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=zj5Jvmc-kvA",
-      "stream_timestamp_offset": "00:10:16",
-      "section_range": "*00:10:16-00:11:21",
-      "viral_hook": "IS GTA 6 TOO REALISTIC?",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 and I'm SHOOK! I broke every law in the game and it felt SO realistic! What's the most insane thing you've done in GTA? Share your crazy stories in the comments below!",
-        "title": "GTA 6 LATEST NEWS #Shorts #GTA6",
-        "source_views": 1218481,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "I Busted 24 Movie Myths in GTA 6",
       "creator": "Caylus  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7074,6 +7059,27 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-12T01:13:23.086879+00:00"
+      }
+    },
+    {
+      "headline": "I Found The Megalodon in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=QT2j7okq1R4",
+      "stream_timestamp_offset": "00:04:26",
+      "section_range": "*00:04:26-00:05:31",
+      "viral_hook": "IS THIS THE BIGGEST SEA MONSTER EVER?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "OMG, you guys! I just found the MEAL of a lifetime in GTA 6! Share your reactions with me in the comments below! DM me if you think this is a game-changer! #GTA6 #Gaming #Megalodon",
+        "title": "GTA 6 Megalodon REVEAL! #Shorts #GTA6",
+        "source_views": 803338,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T08:45:46.637247+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -7680,18 +7686,20 @@
       "creator": "mandersnatch",
       "event_category": "LIVE_STREAM_REACTION",
       "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 HYPE VS MY REALITY?",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "I JUST BOUGHT GTA 6... WILL IT CRASH?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
-        "caption": "Just played GTA 6 for the first time and I'm SHOOK! What's your take on the game? DM me your thoughts! Let's get the conversation started!",
-        "title": "GTA 6 First Impressions #Shorts #GTA6",
-        "source_views": 91749,
+        "caption": "I've never played GTA before, but I just bought GTA 6. Does it live up to the hype?! I'm about to find out! Share your thoughts in the comments below! #Gaming #GTA6",
+        "title": "GTA 6 First Impression #Shorts #GTA6",
+        "source_views": 91908,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T09:00:42.227140+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -8701,6 +8709,27 @@
         "_processing_started_at": "2026-12-25T11:30:33.990773+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "Lucia's release day got WILD 😎 GTA6 (PART 4)",
+      "creator": "MagicMagyTV and 2 more",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=6NLUjVDDTA0",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WHAT JUST HAPPENED IN GTA6?!",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched Lucia's release day stream and I'm SHOOK! What do you think about the new update? Share your thoughts in the comments below! #GTA6 #GamingCommunity #LuciaGTA6",
+        "title": "GTA6 Release Day Chaos! #Shorts #GTA6",
+        "source_views": 12813,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T09:04:28.892040+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -11300,25 +11329,6 @@
       }
     },
     {
-      "headline": "VTuber Reacts to Vanoss Crew GTA VI Best Livestream Moments",
-      "creator": "Milkkyyzz",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=2h0Zq5gZUiU",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "IS VANoss Crew REACTING TO GTA6?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the craziest GTA6 livestream with Vanoss Crew! Their reactions had me DYING What's your take on GTA6? Share your thoughts in the comments below!",
-        "title": "GTA6 Livestream REACTION! #Shorts #GTA6",
-        "source_views": 4842,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Valkyrae plays GTA VI (Part 1)",
       "creator": "Valkyrae2",
       "event_category": "LIVE_STREAM_REACTION",
@@ -12037,28 +12047,6 @@
       }
     },
     {
-      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
-      "creator": "Live Speedy and IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "IS SHOWSPEED FINISH GTA 6?",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just watched iShowSpeed finish GTA 6! What's your take on the ending? Should Rockstar Games have done something else? #GTA6Theories #GamingReactions #iShowSpeedGTA",
-        "title": "iShowSpeed GTA 6 Gameplay #Shorts #GTA6",
-        "source_views": 1769968,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T08:26:10.355684+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -12503,6 +12491,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-15T20:13:20.106200+00:00",
         "media_id": "18122744281802465"
+      }
+    },
+    {
+      "headline": "🔴 GTA 6 LIVE 🔥 Lucia & Jason's Story Continues! | ROAD TO 10K SUBS",
+      "creator": "Glitch Girl Muskan",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=sE0mX0YFfY0",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "WHAT'S NEXT FOR LUCIA?!?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "OMG, I just saw the craziest thing in GTA 6! Lucia's making a huge choice... but will Jason approve? Share your thoughts in the comments! DM me if you think I'm wrong!",
+        "title": "GTA 6: Lucia's Big Decision! #Shorts #GTA6",
+        "source_views": 339,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T09:07:51.232097+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
