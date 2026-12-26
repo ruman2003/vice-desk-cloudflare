@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 309.38,
+  "credits": 307.16,
   "max_credits": 500.0,
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-26T02:14:19.558864+00:00",
+  "last_checkpoint_utc": "2026-12-26T03:18:14.011589+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -74,5 +74,5 @@
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": []
   },
-  "last_insights_fetch_utc": "2026-12-26T00:47:00.719856+00:00"
+  "last_insights_fetch_utc": "2026-12-26T03:18:11.262216+00:00"
 }
