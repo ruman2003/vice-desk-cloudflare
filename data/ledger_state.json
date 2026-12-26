@@ -1793,8 +1793,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T21:16:47.890605+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-26T21:47:46.063815+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -2765,13 +2765,13 @@
       "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
       "stream_timestamp_offset": "00:01:21",
       "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHO IN GTA 6?",
+      "viral_hook": "WHO DUMPED WHOM IN GTA6?",
       "priority": 64,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched Jason DUMP Lucia in GTA 6... but then Lucia DUMPED Jason back! What would YOU do in this situation? Share your thoughts in the comments below!",
-        "title": "GTA 6 - Jason vs Lucia Ending Scene #Shorts #GTA6",
-        "source_views": 281455,
+        "caption": "Just watched the GTA 6 Jason vs Lucia ending scene and I'm still reeling from the twist! Who do you think deserved to be dumped? Share your thoughts in the comments below! DM me your reactions and let's get the debate started!",
+        "title": "GTA 6 Jason vs Lucia ENDING SCENE #Shorts #GTA6",
+        "source_views": 281479,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65
@@ -4128,6 +4128,25 @@
       }
     },
     {
+      "headline": "GTA 6 Is My First Ever GTA Game... 🔥",
+      "creator": "hanner VODs",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=64OJF8Eqrb8",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "I'M PLAYING GTA 6 FOR THE FIRST TIME!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just started playing GTA 6 and I'm already hooked! What's the best part of the game so far? Share your thoughts in the comments below! #GTA6 #GamingCommunity #GamerReactions",
+        "title": "GTA 6 NEWBIE REACTS! #Shorts #GTA6",
+        "source_views": 126936,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 Is The Worst...",
       "creator": "MeatCanyon",
       "event_category": "LIVE_STREAM_REACTION",
@@ -4136,7 +4155,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 BETRAYAL REVEALED NOW?",
       "priority": 88,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched the latest GTA 6 stream and I'm SHOOK! MeatCanyon's take on the new game is REAL. Agree or disagree? DM me your thoughts!",
         "title": "GTA 6 Worst Features #Shorts #GTA6",
@@ -4144,30 +4163,9 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T13:16:46.097421+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-26T21:45:04.865177+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Is The Worst...",
-      "creator": "MeatCanyon",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=ub7aZWE94Cs",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6 A DISASTER?",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 and I'm SHOOK! Is this the worst game in the series? Share your thoughts in the comments below! DM me if you agree or disagree! #Gaming #GTA6Controversy #GamerReactions",
-        "title": "GTA 6 Worst Game Ever? #Shorts #GTA6",
-        "source_views": 7380900,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T21:31:37.601798+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -4466,6 +4464,25 @@
       }
     },
     {
+      "headline": "GTA 6 MADE ME LOVE MEN!!!!!!!! | Day 1 :3",
+      "creator": "ARUUU",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=P2m0v38WgH0",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WHAT'S IN THE NEW GTA 6 UPDATE?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just spent 10 hours playing GTA 6 and I'm OBSESSED! Who else is loving the new romance options? I'm loving the new character development! Thoughts? DM me if you're a fellow gamer! #GTA6Romance #GamingCommunity",
+        "title": "GTA 6 LOVE STORY #Shorts #GTA6",
+        "source_views": 126461,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 MARATHON | Official Trailer",
       "creator": "Kai Cenat Live",
       "event_category": "LIVE_STREAM_REACTION",
@@ -4571,6 +4588,27 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "GTA 6 LEAKED? IS IT TRUE? 🤯",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay features? Let's discuss in the comments below! #GTA6 #Gaming #Mythpat",
+        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
+        "source_views": 4338548,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T22:00:15.436321+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -5230,14 +5268,16 @@
       "section_range": "*00:08:31-00:09:36",
       "viral_hook": "IS ASMONGOLD RIGHT ABOUT GTA 6?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Asmongold and xQc are SPILLING THE TEA on GTA 6! 'Is it worth the hype?' Let me know in the comments below and I'll share my thoughts in the next video! #Gaming #GTA6",
         "title": "GTA 6 Overhyped? xQc & Asmongold React! #Shorts #GTA6",
         "source_views": 85380,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T21:42:30.232698+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -5249,7 +5289,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -5258,7 +5298,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-26T21:20:28.088849+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -5534,8 +5575,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T21:27:39.691079+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-26T21:51:36.755443+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -5580,25 +5621,6 @@
         "_processing_started_at": "2026-12-03T03:42:46.161540+00:00",
         "media_id": "18390159049234038",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
-      "creator": "Champs Network",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
-      "stream_timestamp_offset": "00:07:02",
-      "section_range": "*00:07:02-00:08:07",
-      "viral_hook": "WHAT'S INSIDE THE BIGGEST BANK?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, you won't believe what's inside! Who else is trying to rob this bank with Jason and Lucia? Share your best heist strategies in the comments below! #GTA6Heist #GamingCommunity",
-        "title": "GTA 6 Bank Heist! #Shorts #GTA6",
-        "source_views": 300678,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -7115,8 +7137,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T21:13:04.384621+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-26T21:55:21.637697+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -7634,6 +7656,25 @@
       }
     },
     {
+      "headline": "I Tried GTA 6 Stunts",
+      "creator": "Hazardous",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=lmqgksLErYA",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "IS GTA 6 TOO DANGEROUS?",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just tried out some crazy stunts in GTA 6 and I'm SHOOK! What's the craziest stunt you've done in the game? Share your experiences in the comments below!",
+        "title": "GTA 6 STUNTS I TRIED!",
+        "source_views": 1037525,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I Tried Insane GTA 6 Stunt Jump Challenges #2",
       "creator": "Hazardous",
       "event_category": "VEHICLE_PHYSICS",
@@ -7832,7 +7873,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 A GAME CHANGER?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it worth the hype? Let me know in the comments below and we can discuss! #Gaming #GTA6",
         "title": "GTA 6 Review - Does it Live Up? #Shorts #GTA6",
@@ -7844,25 +7885,6 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 WORTH THE WAIT?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just dropped into the world of GTA 6 and I'm SHOOK! Is this the game of the year or is it just hype? Let me know in the comments below! Share your thoughts with me via DM!",
-        "title": "GTA 6 Review - Does it Live Up? #Shorts #GTA6",
-        "source_views": 106590,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -11685,6 +11707,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-14T23:43:01.940285+00:00",
         "media_id": "18131149513913592"
+      }
+    },
+    {
+      "headline": "WOKE GTA 6 is BROKEN GARBAGE, says FANS...‼️😭 - Asmongold, xQc on GTA 6 Gameplay Review PS5 & Xbox",
+      "creator": "SKizzle",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=ImTp7RbbemA",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "GTA 6 Gameplay REVEALS SHOCKING TRUTH!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Asmongold & xQc are SHOOK by GTA 6's gameplay! What do you think? Share your thoughts in the comments below! #GTA6Review #GamingReactions",
+        "title": "Asmongold & xQc GTA 6 Review #Shorts #GTA6",
+        "source_views": 246218,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
