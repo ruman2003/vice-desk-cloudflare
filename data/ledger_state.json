@@ -1301,6 +1301,25 @@
       }
     },
     {
+      "headline": "CarryMinati GTA 6 CarryIsLive GTA VI Shocking Moment GTA 6 #GTA6 #GTAVI #CarryMinati #CarryIsLive",
+      "creator": "AA gaming",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=jHwUkmut2yQ",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "KABHI KABHI GTA 6 MEIN",
+      "priority": 74,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Bhai logon ne kya keh diya GTA 6 mein? DM mein batao ki aapko kaisa lagta hai. Share aur comment kijiye, humein batao ki aapko kaisa lagta hai. #GTA6 #CarryMinati #Gaming",
+        "title": "GTA 6 SHOCKING MOMENT #Shorts #GTA6",
+        "source_views": 0,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "CarryMinati Plays GTA 6 for the FIRST TIME! 😂🔥 | CarryisLive GTA VI Gameplay",
       "creator": "Naruto",
       "event_category": "CARRY_VICE_CITY",
@@ -1534,6 +1553,27 @@
         "_processing_started_at": "2026-12-22T11:12:25.465017+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "DON'T CHOOSE The WRONG WATERSLIDE in GTA 5 RP..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=GnhhYcVRXYc",
+      "stream_timestamp_offset": "00:03:52",
+      "section_range": "*00:03:52-00:04:57",
+      "viral_hook": "IS THIS THE WORST CHOICE EVER?",
+      "priority": 94,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched my friend pick the wrong waterslide in GTA 5 RP and it was a GAME CHANGER Who else has made a similar mistake? Share your worst gaming moments in the comments below! #GTA5RP #GamingFail #RPGaming",
+        "title": "DON'T CHOOSE WRONG WATERSLIDE! #Shorts #GTA6",
+        "source_views": 10434351,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T10:13:38.478771+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -2713,6 +2753,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "18164448802507825"
+      }
+    },
+    {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "GTA 6's SHOCKING Love Triangle!",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I just witnessed the most dramatic love triangle in GTA 6 history! Who did Lucia choose? Share your thoughts in the comments below! Let's discuss in the DMs too!",
+        "title": "GTA 6 Jason vs Lucia Ending Scene #Shorts #GTA6",
+        "source_views": 281068,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3959,27 +4018,6 @@
       }
     },
     {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:07:56",
-      "section_range": "*00:07:56-00:09:01",
-      "viral_hook": "WHAT HAPPENS WHEN YOU GO ROGUE?",
-      "priority": 76,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just witnessed the craziest police chase in GTA 6 and I'm SHOOK! Who else thinks this wanted system is INSANE? Share your thoughts in the comments below!",
-        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
-        "source_views": 1484559,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T08:41:40.289031+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "GTA 6 How to Steal a Military Jet and Escape 5 Star Police Chase",
       "creator": "VikanGaming",
       "event_category": "5_STAR_POLICE",
@@ -4106,6 +4144,27 @@
         "_processing_started_at": "2026-12-25T08:07:25.819302+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Is The Worst...",
+      "creator": "MeatCanyon",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=ub7aZWE94Cs",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "GTA 6's BIGGEST Disappointment?",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 gameplay and I'm SHOOK. The story looks so bland and the graphics are just...meh. What do you guys think? Share your thoughts in the comments below and let's get a discussion going! #GTA6Review #GamingCommunity",
+        "title": "GTA 6 Review - Is It Worth It? #Shorts #GTA6",
+        "source_views": 7370943,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T10:17:56.165753+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -4550,8 +4609,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T08:37:57.357368+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-26T09:57:59.579872+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -7078,8 +7137,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T08:45:46.637247+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-26T10:01:52.119173+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -7667,7 +7726,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 A GAME CHANGER?",
       "priority": 75,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it worth the hype? Let me know in the comments below and we can discuss! #Gaming #GTA6",
         "title": "GTA 6 Review - Does it Live Up? #Shorts #GTA6",
@@ -7675,8 +7734,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T08:17:56.057028+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-26T10:06:37.122295+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -7688,18 +7747,16 @@
       "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
       "stream_timestamp_offset": "00:30:00",
       "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "I JUST BOUGHT GTA 6... WILL IT CRASH?",
+      "viral_hook": "IS GTA 6 A DISAPPOINTMENT?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "I've never played GTA before, but I just bought GTA 6. Does it live up to the hype?! I'm about to find out! Share your thoughts in the comments below! #Gaming #GTA6",
-        "title": "GTA 6 First Impression #Shorts #GTA6",
-        "source_views": 91908,
+        "caption": "Just dropped into GTA 6 and I'm SHOOK. Has Rockstar outdone themselves? Share your thoughts in the comments! Let's get the debate started! #GamingReactions #GTA6Debate",
+        "title": "GTA 6 FIRST IMPRESSIONS #Shorts #GTA6",
+        "source_views": 93405,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T09:00:42.227140+00:00",
-        "_consecutive_failures": 1
+        "duration_sec": 65
       }
     },
     {
@@ -8728,8 +8785,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T09:04:28.892040+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-26T10:08:43.469658+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -11103,6 +11160,25 @@
       }
     },
     {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:39",
+      "section_range": "*00:02:39-00:03:44",
+      "viral_hook": "IS SHOWSPEED GOING CRAZY AGAIN?!",
+      "priority": 86,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, I just witnessed the CRAZIEST moment in GTA 6! IShowSpeed is at it again! Who else thinks he's the most entertaining streamer out there? Share your thoughts in the comments below! #GamingCommunity #GTA6FunnyMoments #IShowSpeed",
+        "title": "GTA 6 IShowSpeed Moments #Shorts #GTA6",
+        "source_views": 3224084,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -12490,27 +12566,7 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-15T20:13:20.106200+00:00",
-        "media_id": "18122744281802465"
-      }
-    },
-    {
-      "headline": "🔴 GTA 6 LIVE 🔥 Lucia & Jason's Story Continues! | ROAD TO 10K SUBS",
-      "creator": "Glitch Girl Muskan",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=sE0mX0YFfY0",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "WHAT'S NEXT FOR LUCIA?!?",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "OMG, I just saw the craziest thing in GTA 6! Lucia's making a huge choice... but will Jason approve? Share your thoughts in the comments! DM me if you think I'm wrong!",
-        "title": "GTA 6: Lucia's Big Decision! #Shorts #GTA6",
-        "source_views": 339,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T09:07:51.232097+00:00",
+        "media_id": "18122744281802465",
         "_consecutive_failures": 1
       }
     },
