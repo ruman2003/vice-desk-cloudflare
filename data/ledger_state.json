@@ -1545,7 +1545,7 @@
       "section_range": "*00:03:52-00:04:57",
       "viral_hook": "IS THIS THE WORST CHOICE EVER?",
       "priority": 94,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched my friend pick the wrong waterslide in GTA 5 RP and it was a GAME CHANGER Who else has made a similar mistake? Share your worst gaming moments in the comments below! #GTA5RP #GamingFail #RPGaming",
         "title": "DON'T CHOOSE WRONG WATERSLIDE! #Shorts #GTA6",
@@ -1554,7 +1554,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-26T13:12:33.371816+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -1837,6 +1838,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-15T17:26:22.610794+00:00",
         "media_id": "18135080068864317"
+      }
+    },
+    {
+      "headline": "Exploring The SCARIEST GTA 6 Locations in REAL LIFE..",
+      "creator": "Caylus   and YouTube",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=DeaQvS6B8Is",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "ARE THESE LOCATIONS REAL?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just found out the REAL LIFE locations that inspired some of the SCARIEST GTA 6 areas! Share your thoughts in the comments below! Are these locations even scarier in real life? Let me know in the DMs!",
+        "title": "GTA 6 REAL LIFE LOCATIONS #Shorts #GTA6",
+        "source_views": 562892,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -2734,6 +2754,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "18164448802507825"
+      }
+    },
+    {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "WHICH ROMANCE ENDS IN TRAGEDY?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the ending scene and I'm still reeling! Who do you think made the right choice? Share your thoughts in the comments below! #GTA6Story #GamingDebates",
+        "title": "GTA 6 - Jason vs Lucia #Shorts #GTA6",
+        "source_views": 281180,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3677,25 +3716,6 @@
       }
     },
     {
-      "headline": "GTA 6 FAILS - #16 (GTA 6 Funny Moments)",
-      "creator": "Red Arcade",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=_1eW62vPlqQ",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "IS GTA 6 CRASHING EVERY TIME?",
-      "priority": 68,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got DESTROYED in GTA 6! I'm starting to think the game is more glitchy than fun. Share your worst GTA 6 fails in the comments below! #GTA6Glitches #GamingFails #RedArcade",
-        "title": "GTA 6 FAILS - #16 #Shorts #GTA6",
-        "source_views": 729451,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 FAILS - #8 (GTA 6 Funny Moments)",
       "creator": "Red Arcade",
       "event_category": "VEHICLE_PHYSICS",
@@ -4114,7 +4134,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 BETRAYAL REVEALED NOW?",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched the latest GTA 6 stream and I'm SHOOK! MeatCanyon's take on the new game is REAL. Agree or disagree? DM me your thoughts!",
         "title": "GTA 6 Worst Features #Shorts #GTA6",
@@ -4537,18 +4557,16 @@
       "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
       "stream_timestamp_offset": "00:05:40",
       "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 LEAKED? IS IT TRUE?!",
+      "viral_hook": "GTA 6 LEAKED?! WATCH THIS!",
       "priority": 80,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Mythpat here, just watched the GTA 6 trailer and I'm SHOOK! What do you guys think about the new game? DM me your theories! Is this the best GTA game yet? Let's discuss in the comments!",
-        "title": "GTA6 Gameplay Trailer REACTION! #Shorts #GTA6",
-        "source_views": 4337862,
+        "caption": "I'm SHOOK after watching the GTA 6 trailer! What do you think about the new gameplay features? Share your thoughts in the comments below!",
+        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
+        "source_views": 4337923,
         "is_live": false,
         "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T13:29:03.164416+00:00",
-        "_consecutive_failures": 1
+        "duration_sec": 65
       }
     },
     {
@@ -4919,6 +4937,25 @@
         "_processing_started_at": "2026-12-02T20:13:17.033787+00:00",
         "media_id": "18123577715102161",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 WTF and Funny Moments! #11",
+      "creator": "Zynxize",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=by4ZqU_aQo4",
+      "stream_timestamp_offset": "00:06:55",
+      "section_range": "*00:06:55-00:08:00",
+      "viral_hook": "GTA 6 LEAKED? WHAT'S HAPPENING?",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG, you won't believe what's happening in GTA 6! Share your theories in the comments below! What do you think about the latest leaks? Let's discuss!",
+        "title": "GTA 6 Funny Moments! #11 #Shorts #GTA6",
+        "source_views": 228702,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -7717,8 +7754,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T13:19:20.502751+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-26T13:42:39.722354+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -7730,13 +7767,13 @@
       "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 A GAME CHANGER?",
+      "viral_hook": "IS GTA 6 TOO MUCH TO HANDLE?",
       "priority": 75,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just played GTA 6 for the first time! The graphics are insane but is it more than just a pretty face? Share your thoughts in the comments below! Let's get the debate going! #GamingDebate #GTA6Reactions #GamerReactions",
-        "title": "GTA 6: Does it Live Up? #Shorts #GTA6",
-        "source_views": 96416,
+        "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it living up to the hype? Let me know in the comments below! Also, DM me your thoughts on GTA 6 and I'll share them in my next video!",
+        "title": "GTA 6 Hype Check! #Shorts #GTA6",
+        "source_views": 97140,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65
@@ -8768,8 +8805,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T13:23:36.987833+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-26T13:58:28.947514+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -11674,6 +11711,27 @@
       }
     },
     {
+      "headline": "We need to talk about GTA 6",
+      "creator": "Asmongold TV  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=NMFn6IjThPk",
+      "stream_timestamp_offset": "00:09:29",
+      "section_range": "*00:09:29-00:10:34",
+      "viral_hook": "GTA 6 TEASED BUT WHEN?",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Asmongold just dropped a bombshell about GTA 6! What do you think is real and what's just hype? Share your thoughts in the comments below and let's get the debate started! #GamingCommunity #GTA6Rumors",
+        "title": "GTA 6 TEASED! #Shorts #GTA6",
+        "source_views": 2667036,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-26T14:07:55.751186+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "We waited over 10 YEARS for this.. | GTA 6: Extended Look | LIVE REACTION",
       "creator": "Jorhdys",
       "event_category": "LIVE_STREAM_REACTION",
@@ -12084,28 +12142,6 @@
         "media_id": "18475359493141678",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
-      "creator": "Live Speedy and IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "ISHOWSPEED GTA 6 SHOCKING MOMENT!",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "What's the craziest thing iShowSpeed does in GTA 6? Share your thoughts in the comments! DM me if you think he's going crazy!",
-        "title": "iShowSpeed Plays GTA 6 #Shorts #GTA6",
-        "source_views": 1770987,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T13:27:36.546005+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
