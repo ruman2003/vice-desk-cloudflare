@@ -3132,7 +3132,7 @@
       "section_range": "*00:06:35-00:07:40",
       "viral_hook": "CAN I SURVIVE THE CHASE?",
       "priority": 62,
-      "status": "PUBLISHED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just got my butt kicked by a cop car... again. How do you guys handle 6-star wanted levels? Share your tips in the comments below! #GTA6 #Gaming #WantedLevel",
         "title": "GTA6 6 Star Wanted Level ESCAPE!",
@@ -3144,27 +3144,6 @@
         "media_id": "18112480682206943",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 - Using The Fastest Car in the Game to Escape a 6 Star Wanted Level Chase",
-      "creator": "IsuckAtDriving",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 62,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 159252,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T23:22:29.535664+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -4184,8 +4163,8 @@
         "is_live": true,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T23:19:28.376728+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-25T23:42:18.528331+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -7246,8 +7225,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T23:16:51.194460+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-26T00:00:03.477206+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -9105,8 +9084,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T23:14:41.116233+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-25T23:57:57.413409+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -12439,8 +12418,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-25T23:12:34.610632+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-25T23:45:09.848684+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
