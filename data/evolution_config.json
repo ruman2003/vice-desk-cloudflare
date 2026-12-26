@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 48,
+  "clip_duration_target_sec": 42,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 5000,
@@ -179,11 +179,6 @@
   "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
   "adaptation_history": [
     {
-      "timestamp_utc": "2026-12-25T08:07:25.790615+00:00",
-      "reason": "Based on the given insights, we can infer that the most effective hooks are those that create a sense of curiosity or surprise. We will adjust the clip duration",
-      "changed": {}
-    },
-    {
       "timestamp_utc": "2026-12-25T09:40:51.341085+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
       "changed": {
@@ -323,6 +318,16 @@
         "zoom_factor": {
           "from": 1.21,
           "to": 1.22
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-26T08:12:59.047221+00:00",
+      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 48,
+          "to": 42
         }
       }
     }
