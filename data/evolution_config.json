@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 36,
-  "hook_style_preset": "neon_cyan",
+  "hook_style_preset": "neon_green",
   "hook_font_size": 54,
   "hook_duration_ms": 5500,
   "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hot_take_debate",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -177,26 +177,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "steady_state_check",
+  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-26T02:14:20.996809+00:00",
-      "reason": "To maximize views, watch time, shares, likes & followers, we'll increase the clip duration to 60 seconds, hook duration to 5 seconds, and zoom factor to 1.18. W",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 45,
-          "to": 60
-        },
-        "hook_duration_ms": {
-          "from": 4500,
-          "to": 5000
-        },
-        "zoom_factor": {
-          "from": 1.15,
-          "to": 1.18
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-26T03:18:15.461762+00:00",
       "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
@@ -326,6 +308,20 @@
       "timestamp_utc": "2026-12-26T21:13:04.378596+00:00",
       "reason": "steady_state_check",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:12:56.556551+00:00",
+      "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "neon_green"
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hot_take_debate"
+        }
+      }
     }
   ]
 }
