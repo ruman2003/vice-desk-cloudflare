@@ -5333,27 +5333,7 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T20:43:06.907091+00:00",
-        "media_id": "18117847124617447"
-      }
-    },
-    {
-      "headline": "GTA 6 just broke the entire internet..",
-      "creator": "Asmongold Clips",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=YQsxP_YEFTQ",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "GTA 6 BROKE THE INTERNET",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "I genuinely didn't think the internet could handle this drop. Are you convinced this is real or just a massive leak? Drop a 🚗 if you're pre-ordering or 💀 if you think it's fake. #GTA6 #RockstarGames #GamingNews #GamerLife #Shorts",
-        "title": "GTA 6 Just Broke The Internet? 😱 #Shorts #GTA6",
-        "source_views": 4519766,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T08:00:17.949075+00:00",
+        "media_id": "18117847124617447",
         "_consecutive_failures": 1
       }
     },
@@ -7358,7 +7338,7 @@
       "section_range": "*00:06:14-00:07:19",
       "viral_hook": "CAN I PLAY GTA 6?",
       "priority": 84,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just got a death sentence! Can I squeeze in some GTA 6 gaming before I go? DM me if you think I'm crazy for trying or if you'd do the same! #GamingTillTheEnd #GTA6",
         "title": "1 Hour Left to Live #GTA6 #Shorts",
@@ -7366,30 +7346,9 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-24T20:42:49.538287+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-27T08:42:51.585914+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "I Only Have 1 Hour Left To Live...Can I Play GTA 6?",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=9fdsRKdJBr0",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "1 HOUR LEFT. CAN I?",
-      "priority": 84,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "The tension is real. Would you risk your life for one last session? Drop a 🎮 if you'd play or 💀 if you'd log off. #GTA6 #Mythpat #Gaming #Shorts",
-        "title": "Mythpat's Final GTA 6 Hour #Shorts #GTA6",
-        "source_views": 7321974,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T08:09:25.250495+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -12486,27 +12445,6 @@
       }
     },
     {
-      "headline": "iShowSpeed's First Time Playing GTA 6!",
-      "creator": "SpeedUniverse",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
-      "stream_timestamp_offset": "00:02:30",
-      "section_range": "*00:02:30-00:03:35",
-      "viral_hook": "SPEED BREAKS GTA 6",
-      "priority": 86,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Bro literally screamed at the first car spawn 🚗💨 Is this the best moment of the whole stream? Tell me in the comments if you want the full clip. Tag a friend who needs to see this. #iShowSpeed #GTA6 #Gaming #Viral #SpeedUniverse",
-        "title": "iShowSpeed's First GTA 6 Reaction! #Shorts #GTA6",
-        "source_views": 2517324,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T08:03:29.086288+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "most players never wait long enough to see this.. #gta6 #gtavi #gaming #gtaonline #gta #gta6clips",
       "creator": "ItsAFtv",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -12934,27 +12872,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:47:25.266929+00:00",
         "media_id": "18084586898356404",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "🔴FIRST TO MAKE $1 MILLION IN GTA 6 WINS! ft. Kai Cenat 💰",
-      "creator": "IShowSpeed",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=91c96JtcIFg",
-      "stream_timestamp_offset": "00:14:00",
-      "section_range": "*00:14:00-00:15:05",
-      "viral_hook": "SPEED BEATS KAI CENAT?",
-      "priority": 90,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "The tension was unreal when Speed pulled off that insane heist. Who do you think actually deserves the million? Drop your pick in the comments! 👇🔥 #GTA6 #IShowSpeed #KaiCenat #GamingClash",
-        "title": "Speed vs Kai: $1M GTA 6 Challenge #Shorts #GTA6",
-        "source_views": 6890544,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T08:07:18.953176+00:00",
         "_consecutive_failures": 1
       }
     },
