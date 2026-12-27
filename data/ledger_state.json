@@ -665,15 +665,17 @@
       "stream_timestamp_offset": "00:00:30",
       "section_range": "*00:00:30-00:01:35",
       "viral_hook": "WHO KILLED THE SENATOR?!",
-      "priority": 75,
-      "status": "SCHEDULED",
+      "priority": 76,
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Asmongold's reaction to the shocking murder in GTA RP is priceless! 'Was it a setup?' Share your theories in the comments below! #GTA6 #GTA_RP #Asmongold",
         "title": "Asmongold REACTS to GTA6 Murder #Shorts #GTA6",
         "source_views": 374883,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-27T20:32:35.425551+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -685,14 +687,16 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS ASMONGOLD'S GTA6 PREDICTION TRUE?",
       "priority": 88,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched Asmongold's latest video and I'm SHOOK! What do you guys think about his GTA6 prediction? Share your thoughts in the comments below! DM me if you think he's right or wrong! #GamingDebates #GTA6Theories",
         "title": "GTA6: Asmongold's Shocking Prediction! #Shorts #GTA6",
         "source_views": 1069644,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-27T20:20:41.309896+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -983,7 +987,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6's STORYLINE A DISASTER?",
       "priority": 76,
-      "status": "PUBLISHED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched Caylus' epic GTA 6 myth-busting video and I'm SHOOK! What do you guys think about his claims? Share your thoughts in the comments below!",
         "title": "GTA 6 Myths BUSTED! #Shorts #GTA6",
@@ -993,27 +997,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-08T04:12:34.764376+00:00",
         "media_id": "18113689798942132",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "Busting 33 MYTHS In GTA 6!",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=wWXs9eKfllg",
-      "stream_timestamp_offset": "00:07:57",
-      "section_range": "*00:07:57-00:09:02",
-      "viral_hook": "IS GTA 6'S STORYLINE A COPYCAT?",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "OMG, I just busted 33 of the craziest GTA 6 myths! Share your thoughts in the comments below! DM me if you think I got any wrong! #GamingCommunity #GTA6Theories",
-        "title": "GTA 6 Myth-Busting! #Shorts #GTA6",
-        "source_views": 3574567,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T19:53:32.257994+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -7946,25 +7929,6 @@
       }
     },
     {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "IS GTA 6 A GAME CHANGER?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched mandersnatch's reaction to GTA 6! Still not sure if it's worth the hype... What do you guys think? Share your thoughts in the comments!",
-        "title": "GTA 6 First Impressions! #Shorts #GTA6",
-        "source_views": 129332,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "ISHOWSPEED DESTROYS YOUTUBE?! 😱 GTA 6 STREAM HITS 65 MILLION VIEWS AS THE WORLD GOES CRAZY!",
       "creator": "LeeJoker",
       "event_category": "SPEED_STREAM_HIGHLIGHT",
@@ -11160,14 +11124,16 @@
       "section_range": "*00:05:08-00:06:13",
       "viral_hook": "IS THIS GTA6 WORST FEATURE?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just got to the 6 star wanted level in GTA6 and I'm SHOOK. Is this the worst feature in the game? DM me your thoughts and let's get the debate started! #GTA6 #GamingDisappointment #RockstarGames",
         "title": "GTA6 6 Star Wanted Level FAIL #Shorts #GTA6",
         "source_views": 50654,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-27T20:34:45.405313+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
