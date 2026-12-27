@@ -4126,8 +4126,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T01:54:31.684123+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-27T02:55:05.075201+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -4139,7 +4139,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 BETRAYAL REVEALED NOW?",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched the latest GTA 6 stream and I'm SHOOK! MeatCanyon's take on the new game is REAL. Agree or disagree? DM me your thoughts!",
         "title": "GTA 6 Worst Features #Shorts #GTA6",
@@ -5220,8 +5220,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T01:57:59.321891+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-27T03:06:33.431201+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -7082,8 +7082,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T22:40:26.181777+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-27T03:10:54.631133+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -11652,8 +11652,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T02:11:15.826524+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-27T03:08:43.394303+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
