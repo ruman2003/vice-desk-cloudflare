@@ -176,34 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-26T14:47:10.533909+00:00",
-      "reason": "Adjusting clip duration to 42 seconds to optimize watch time, hook style to viral_gold for higher engagement, and hook duration to 5500ms to create a sense of c",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 36,
-          "to": 42
-        },
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "viral_gold"
-        },
-        "hook_duration_ms": {
-          "from": 5000,
-          "to": 5500
-        },
-        "zoom_factor": {
-          "from": 1.22,
-          "to": 1.18
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-26T15:51:44.123458+00:00",
       "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
@@ -312,6 +286,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-27T12:22:23.499952+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }
