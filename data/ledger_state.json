@@ -4126,8 +4126,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T02:55:05.075201+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-27T03:54:33.904534+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -5212,7 +5212,7 @@
       "section_range": "*00:08:31-00:09:36",
       "viral_hook": "IS ASMONGOLD RIGHT ABOUT GTA 6?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Asmongold and xQc are SPILLING THE TEA on GTA 6! 'Is it worth the hype?' Let me know in the comments below and I'll share my thoughts in the next video! #Gaming #GTA6",
         "title": "GTA 6 Overhyped? xQc & Asmongold React! #Shorts #GTA6",
@@ -5221,7 +5221,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-27T03:06:33.431201+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -7082,8 +7083,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T03:10:54.631133+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-27T04:24:14.306728+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -11652,8 +11653,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T03:08:43.394303+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-27T04:12:25.499224+00:00",
+        "_consecutive_failures": 5
       }
     },
     {

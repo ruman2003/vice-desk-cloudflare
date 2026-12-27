@@ -160,9 +160,8 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
-    "Caylus   GTA 6 gameplay reaction",
     "Asmongold TV   GTA 6 gameplay reaction",
-    "SKizzle GTA 6 gameplay reaction"
+    "Caylus   GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#gta6",
@@ -177,18 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "steady_state_check",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-26T08:12:59.047221+00:00",
-      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 48,
-          "to": 42
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-26T08:37:57.348574+00:00",
       "reason": "steady_state_check",
@@ -313,6 +302,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-27T03:54:33.896630+00:00",
+      "reason": "steady_state_check",
+      "changed": {}
     }
   ]
 }
