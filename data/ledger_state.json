@@ -959,27 +959,6 @@
       }
     },
     {
-      "headline": "Busting 33 MYTHS In GTA 6!",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=wWXs9eKfllg",
-      "stream_timestamp_offset": "00:07:57",
-      "section_range": "*00:07:57-00:09:02",
-      "viral_hook": "IS GTA 6 BASED ON REAL LIFE?",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "OMG, I just watched Caylus bust 33 GTA 6 myths and I'm SHOOK! What do you think about the new game? Share your thoughts in the comments below or DM me! #GTA6Theories #GamingCommunity",
-        "title": "GTA 6 Myths Busted! #Shorts #GTA6",
-        "source_views": 3567506,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T12:31:42.594677+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "Busting 34 MYTHS in GTA 6",
       "creator": "Caylus  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -1233,26 +1212,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T22:42:27.652911+00:00",
         "media_id": "18080064059774743"
-      }
-    },
-    {
-      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
-      "stream_timestamp_offset": "00:05:53",
-      "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "I SURVIVED 6 STARS IN GTA 6?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just played the craziest 6-star challenge in GTA 6 and I'm SHAKEN! Who else thinks this is the most insane mode ever? Share your own 6-star experiences in the comments below! #GTA6Challenge #GamingCommunity",
-        "title": "GTA 6 6 STAR CHALLENGE! #Shorts #GTA6",
-        "source_views": 1314061,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T12:33:33.761187+00:00"
       }
     },
     {
@@ -2807,13 +2766,13 @@
       "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
       "stream_timestamp_offset": "00:01:21",
       "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHOM IN GTA 6?",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 64,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched the ending scene and I'm SHOOK! Lucia or Jason who got DUMPED? Share your thoughts in the comments below! DM me your reactions too! #GTA6 #GamingDebates #GamerReactions",
-        "title": "GTA 6 - Jason vs Lucia DUMPED!",
-        "source_views": 281984,
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 281970,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65
@@ -4067,20 +4026,18 @@
       "creator": "Camodo Gaming",
       "event_category": "5_STAR_POLICE",
       "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6'S WANTED SYSTEM TOO HARSH?",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "COPS NEVER STOP CHASING YOU",
       "priority": 76,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just got my hands on GTA 6 and I'm SHOOK by the new police wanted system! What do you guys think? Is it too harsh or just right? Share your thoughts in the comments below! #GTA6Police #GamingReactions",
-        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
-        "source_views": 1486970,
+        "caption": "This wanted system is actually terrifying. The persistence is unreal. Do you think Rockstar nerfed this for the final release? Tell me in the comments. #GTA6 #Gaming #RockstarGames #GamerLife",
+        "title": "GTA 6 Police System Is Broken? #Shorts #GTA6",
+        "source_views": 1487005,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T12:33:33.763430+00:00",
-        "_consecutive_failures": 1
+        "duration_sec": 65
       }
     },
     {
@@ -5006,6 +4963,25 @@
         "_processing_started_at": "2026-11-26T16:42:38.950735+00:00",
         "media_id": "18140619340640131",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 WTF and Funny Moments! #1",
+      "creator": "Zynxize",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=IO9NlaC1yGw",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "GTA 6 BROKE REALITY",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I’ve never seen physics like this before, my brain is buffering. Did you catch the glitch at the end? Tag someone who needs to see this chaos. #GTA6 #GTA6Leaks #GamingShorts #GamerLife",
+        "title": "GTA 6 Glitch That Makes No Sense #Shorts #GTA6",
+        "source_views": 1437509,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -6530,8 +6506,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T12:22:23.686775+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-27T12:42:28.633135+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -7440,7 +7416,7 @@
       "section_range": "*00:06:14-00:07:19",
       "viral_hook": "CAN I PLAY GTA 6?",
       "priority": 84,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just got a death sentence! Can I squeeze in some GTA 6 gaming before I go? DM me if you think I'm crazy for trying or if you'd do the same! #GamingTillTheEnd #GTA6",
         "title": "1 Hour Left to Live #GTA6 #Shorts",
@@ -7960,29 +7936,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T12:28:51.384784+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-27T12:54:11.894000+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 WORTH THE WAIT?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I've never played GTA before, but I'm diving into GTA 6 with zero experience. Is it worth the hype? Share your thoughts in the comments below! Let's get the debate going! #GTA6 #GamingReactions #NewGTA",
-        "title": "GTA 6: Does it Live Up? #Shorts #GTA6",
-        "source_views": 123139,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -9506,25 +9463,6 @@
       }
     },
     {
-      "headline": "NickEh30's MOST EVIL GTA 6 Moments!",
-      "creator": "CouRage Reacts",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=L1zNv131D4Y",
-      "stream_timestamp_offset": "00:06:58",
-      "section_range": "*00:06:58-00:08:03",
-      "viral_hook": "IS NICKEH30'S REPUTATION RUINED?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched NickEh30's most evil GTA 6 moments and I'm SHOOK! What do you think, guys? Should he be banned from GTA? Let me know in the comments!",
-        "title": "GTA 6 EVIL MOMENTS REVEALED! #Shorts #GTA6",
-        "source_views": 362437,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Now we know WHO killed gaming..",
       "creator": "Asmongold TV  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -10021,6 +9959,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T09:12:43.268113+00:00",
         "media_id": "18027692993706458"
+      }
+    },
+    {
+      "headline": "Robbing MEGA MANSIONS for RARE CARS! (GTA 6)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=B40H6s39-1o",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "HE STOLE THE GOLDEN LAMBORGHINI",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I literally can't believe this car actually spawns in the mansion vault... 😱 Would you risk the heat for this ride? Drop a 🏎️ if you'd steal it or 💀 if you'd run. #GTA6 #GTA6Shorts #GamingClips #GamerLife #CyberpunkStyle",
+        "title": "Robbing MEGA MANSIONS for RARE CARS! (GTA 6) #Shorts #GTA6",
+        "source_views": 1244142,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -10863,8 +10820,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T12:24:29.972320+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-27T12:56:21.878058+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -11359,6 +11316,27 @@
         "_processing_started_at": "2026-12-24T14:47:14.344662+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "This game is FRIED..",
+      "creator": "Asmongold TV  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=l0EeUOCxnwU",
+      "stream_timestamp_offset": "00:07:30",
+      "section_range": "*00:07:30-00:08:35",
+      "viral_hook": "GTA 6 IS BROKEN?!",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "The server lag is real 😭 Has anyone else seen this? Drop your worst GTA 6 bug below 👇 #GTA6 #RockstarGames #GamingCommunity #Asmongold #Shorts",
+        "title": "Asmongold Reacts to GTA 6 Chaos #Shorts #GTA6",
+        "source_views": 1624316,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-27T13:08:45.495594+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -12732,6 +12710,25 @@
         "_processing_started_at": "2026-12-21T17:12:30.023437+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "we played GTA 6 with HANDS Tied 🤯 Impossible Challenge",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=5CeWvMXpJHw",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "HANDS TIED IN GTA 6",
+      "priority": 80,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "My brain cannot process how we survived this without hands 😭 Who could actually beat this? Drop a 🤯 if you think you can, or tag a friend who needs to try this challenge! #GTA6 #Gaming #Mythpat #Challenge",
+        "title": "We Played GTA 6 With Hands Tied! 🤯 #Shorts #GTA6",
+        "source_views": 1374184,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
