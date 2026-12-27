@@ -1215,6 +1215,26 @@
       }
     },
     {
+      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
+      "stream_timestamp_offset": "00:05:53",
+      "section_range": "*00:05:53-00:06:58",
+      "viral_hook": "CAN I GET 6 STARS IN ONE GO?",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched Caylus attempt to get 6 stars in one go... Mind blown! Can he do it again? Share your thoughts in the comments below! #GTA6 #GamingChallenge #Caylus",
+        "title": "GTA 6 6 Star Challenge #Shorts #GTA6",
+        "source_views": 1314295,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-27T14:54:48.363684+00:00"
+      }
+    },
+    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -4580,6 +4600,27 @@
       }
     },
     {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "GTA 6 LEAKS ARE REAL NOW?",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the GTA 6 trailer leak and I'm SHOOK! What do you guys think about the new setting? Share your thoughts in the comments below! @Mythpat @MythPlays",
+        "title": "GTA 6 Gameplay Trailer LEAKED! #Shorts #GTA6",
+        "source_views": 4339655,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-27T14:56:55.690704+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -6449,8 +6490,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T13:59:33.932958+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-27T14:49:45.135996+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -6944,6 +6985,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-12T20:12:54.039409+00:00",
         "media_id": "18185009602452554",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "I Broke EVERY LAW in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=zj5Jvmc-kvA",
+      "stream_timestamp_offset": "00:10:16",
+      "section_range": "*00:10:16-00:11:21",
+      "viral_hook": "IS GTA 6 TOO REALISTIC?",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "OMG, you guys, I just broke every law in #GTA6! What's the most insane thing you've done in the game? Share your craziest moments in the comments below! @RockstarGames, are you listening?",
+        "title": "GTA 6 Chaos Ensues! #Shorts #GTA6",
+        "source_views": 1242096,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-27T14:54:48.625689+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -7871,7 +7933,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 A GAME CHANGER?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it worth the hype? Let me know in the comments below and we can discuss! #Gaming #GTA6",
         "title": "GTA 6 Review - Does it Live Up? #Shorts #GTA6",
@@ -7883,6 +7945,25 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
+      "creator": "mandersnatch",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WILL GTA 6 CRASH & BURN?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just played GTA 6 for the first time... thoughts? DM me your reactions! I'm still trying to wrap my head around the new features. Thoughts on the new storyline? Let's discuss! #GamingCommunity #GTA6Reactions #GamerLife",
+        "title": "GTA 6: Does it Live Up? #Shorts #GTA6",
+        "source_views": 124875,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -8003,6 +8084,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T16:42:35.925630+00:00",
         "media_id": "18349870903258006",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "IShowSpeed BREAKS DOWN During GTA 6's Ending 💔",
+      "creator": "NoahSensei",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=4gLSdUl6I0k",
+      "stream_timestamp_offset": "00:07:28",
+      "section_range": "*00:07:28-00:08:33",
+      "viral_hook": "GTA 6'S ENDING LEAVES HIM SPEECHLESS",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Gamer reactions are real! 'IShowSpeed BREAKS DOWN During GTA 6's Ending' - what did you think of the ending? Share your thoughts in the comments below!",
+        "title": "IShowSpeed GTA 6 Breakdown #Shorts #GTA6",
+        "source_views": 428659,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-27T15:00:17.720613+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -9406,6 +9508,25 @@
       }
     },
     {
+      "headline": "NickEh30's MOST EVIL GTA 6 Moments!",
+      "creator": "CouRage Reacts",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=L1zNv131D4Y",
+      "stream_timestamp_offset": "00:06:58",
+      "section_range": "*00:06:58-00:08:03",
+      "viral_hook": "IS NICKEH30'S SOUL CURSED?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched NickEh30's most evil moments in GTA 6 and I'm SHOOK. What's the most evil thing you've ever done in a game? Share your thoughts in the comments below! @NickEh30, are you a villain at heart?",
+        "title": "NickEh30's CRAZIEST GTA 6 Moments! #Shorts #GTA6",
+        "source_views": 362730,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Now we know WHO killed gaming..",
       "creator": "Asmongold TV  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -10744,8 +10865,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T14:13:31.220227+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-27T14:51:54.975995+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -11237,8 +11358,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T13:57:27.364720+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-27T14:47:38.306417+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
