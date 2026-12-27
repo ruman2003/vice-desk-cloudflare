@@ -164,25 +164,20 @@
     "Caylus   GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
-    "#gta6",
-    "#gta5",
     "#fortnite",
     "#typicalgamer",
     "#carryminati",
-    "#modiji"
+    "#modiji",
+    "#internet",
+    "#gta6"
   ],
   "preferred_posting_hours_utc": [
     21,
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-26T18:08:12.445340+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-26T20:12:29.794589+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
@@ -291,6 +286,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-27T17:14:15.050671+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }

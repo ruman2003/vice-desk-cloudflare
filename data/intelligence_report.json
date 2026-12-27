@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T10:13:19.824460+00:00",
+  "generated_at_utc": "2026-12-27T17:14:15.051763+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 283.33,
+    "credits": 277.05,
     "tier": "HUNGRY",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,7 +18,7 @@
     "available": true,
     "account": {
       "followers_count": 9,
-      "reach_day": 4,
+      "reach_day": 5,
       "profile_views_day": 0,
       "accounts_engaged_day": 0,
       "total_interactions_day": 0,
@@ -157,19 +157,19 @@
     ],
     "niche_posts_analyzed": 8,
     "top_hooks": [
-      "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "The RAREST token in Fortnite! #typicalgamer #fortnite",
       "Bas Jitendra ji jitna confidence mangta hai life mein",
       "Our biggest announcement ever… #fortnite #typicalgamer",
-      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati"
+      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
+      "YouTuber Lafda Simulator bana diya🤣 Aap bhi banao aur Miami Jao"
     ],
     "top_hashtags": [
-      "#gta6",
-      "#gta5",
       "#fortnite",
       "#typicalgamer",
       "#carryminati",
-      "#modiji"
+      "#modiji",
+      "#internet",
+      "#gta6"
     ],
     "winning_cta_traits": {
       "share": 0,
@@ -177,27 +177,14 @@
       "save": 0,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 40.62,
+    "avg_engagement_per_1k_followers": 25.36,
     "top_examples": [
-      {
-        "handle": "mythpat",
-        "media_product_type": "REELS",
-        "likes": 429673,
-        "comments": 1437,
-        "eng_per_1k": 129.58,
-        "lead": "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
-        "hashtags": [
-          "#gta5",
-          "#gta6"
-        ],
-        "permalink": "https://www.instagram.com/reel/Df2XGnYBwDF/"
-      },
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 86530,
+        "likes": 86610,
         "comments": 874,
-        "eng_per_1k": 84.84,
+        "eng_per_1k": 84.92,
         "lead": "The RAREST token in Fortnite! #typicalgamer #fortnite",
         "hashtags": [
           "#typicalgamer",
@@ -208,9 +195,9 @@
       {
         "handle": "carryminati",
         "media_product_type": "REELS",
-        "likes": 986513,
-        "comments": 5023,
-        "eng_per_1k": 54.69,
+        "likes": 989876,
+        "comments": 5041,
+        "eng_per_1k": 54.89,
         "lead": "Bas Jitendra ji jitna confidence mangta hai life mein",
         "hashtags": [
           "#carryminati",
@@ -222,9 +209,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 25651,
+        "likes": 25803,
         "comments": 311,
-        "eng_per_1k": 25.3,
+        "eng_per_1k": 25.44,
         "lead": "Our biggest announcement ever… #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -235,7 +222,7 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 399213,
+        "likes": 399203,
         "comments": 1218,
         "eng_per_1k": 19.13,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -244,6 +231,21 @@
           "#carryminati"
         ],
         "permalink": "https://www.instagram.com/p/Df7An-MEtzh/"
+      },
+      {
+        "handle": "mythpat",
+        "media_product_type": "REELS",
+        "likes": 22860,
+        "comments": 203,
+        "eng_per_1k": 7.0,
+        "lead": "YouTuber Lafda Simulator bana diya🤣 Aap bhi banao aur Miami Jao",
+        "hashtags": [
+          "#minivlog",
+          "#gaming",
+          "#tech",
+          "#ai"
+        ],
+        "permalink": "https://www.instagram.com/reel/DhdFqmSOug3/"
       }
     ]
   },
@@ -262,15 +264,15 @@
       "So I Played GTA 6..",
       "GTA 6 has everyone fighting..",
       "Bro thought this was in GTA 6..",
-      "I Broke EVERY LAW in GTA 6..",
-      "GTA 6 is OUT OF CONTROL.."
+      "We need to talk about GTA 6",
+      "Can You SURVIVE 6 Stars in GTA 6.."
     ],
     "top_videos": [
       {
         "id": "oyHFwPNd_c4",
         "title": "So I Played GTA 6..",
         "uploader": "Asmongold TV  ",
-        "views": 3952598,
+        "views": 3953138,
         "likes": 0,
         "duration": 32186,
         "like_ratio_pct": 0.0,
@@ -280,7 +282,7 @@
         "id": "GFynyp0hHfE",
         "title": "GTA 6 has everyone fighting..",
         "uploader": "Asmongold TV  ",
-        "views": 3018172,
+        "views": 3018223,
         "likes": 0,
         "duration": 2575,
         "like_ratio_pct": 0.0,
@@ -290,58 +292,56 @@
         "id": "t1oaqWOv-Wk",
         "title": "Bro thought this was in GTA 6..",
         "uploader": "Asmongold TV  ",
-        "views": 2748801,
+        "views": 2749725,
         "likes": 0,
         "duration": 1160,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=t1oaqWOv-Wk"
       },
       {
-        "id": "zj5Jvmc-kvA",
-        "title": "I Broke EVERY LAW in GTA 6..",
-        "uploader": "Caylus  ",
-        "views": 1239488,
-        "likes": 0,
-        "duration": 1850,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=zj5Jvmc-kvA"
-      },
-      {
-        "id": "2XsCQhNqs0w",
-        "title": "GTA 6 is OUT OF CONTROL..",
+        "id": "NMFn6IjThPk",
+        "title": "We need to talk about GTA 6",
         "uploader": "Asmongold TV  ",
-        "views": 1082548,
+        "views": 2668006,
         "likes": 0,
-        "duration": 21332,
+        "duration": 1707,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=2XsCQhNqs0w"
+        "url": "https://www.youtube.com/watch?v=NMFn6IjThPk"
       },
       {
-        "id": "24RGKyK2PZM",
-        "title": "GTA 6 vs GTA 5 Ultimate Comparison",
+        "id": "mVogLxIVGfw",
+        "title": "Can You SURVIVE 6 Stars in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1036451,
+        "views": 1314527,
         "likes": 0,
-        "duration": 1600,
+        "duration": 1060,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=24RGKyK2PZM"
+        "url": "https://www.youtube.com/watch?v=mVogLxIVGfw"
+      },
+      {
+        "id": "L_qau8jqVdU",
+        "title": "I Became a HITMAN in GTA 6..",
+        "uploader": "Caylus  ",
+        "views": 1082232,
+        "likes": 0,
+        "duration": 1307,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=L_qau8jqVdU"
       }
     ]
   },
   "evolution": {
     "clip_duration_target_sec": 36,
-    "hook_style_preset": "neon_green",
-    "caption_tone": "hot_take_debate",
+    "hook_style_preset": "viral_gold",
+    "caption_tone": "hinglish_story_curiosity",
     "zoom_factor": 1.21,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
-    "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+    "last_mutation_reason": "boost_GTAlert",
     "applied_mutations": {
       "winning_hooks": [
         "Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh"
       ],
-      "hook_style_preset": "neon_green",
-      "caption_tone": "hot_take_debate",
       "creator_boosts_delta": {
         "GTAlert": 2
       },
@@ -350,12 +350,12 @@
         "Caylus   GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
-        "#gta6",
-        "#gta5",
         "#fortnite",
         "#typicalgamer",
         "#carryminati",
-        "#modiji"
+        "#modiji",
+        "#internet",
+        "#gta6"
       ],
       "preferred_posting_hours_utc": [
         21,
@@ -368,14 +368,13 @@
       "Caylus   GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
-      "#gta6",
-      "#gta5",
-      "#typicalgamer"
+      "#typicalgamer",
+      "#gta6"
     ]
   },
   "lessons": [
     "Best Own Reel: 'Yo fam, when Jimmy De Santa popped up in the stream I legit went 🤯😂 Wh' (137 views, 0 likes, 0 shares, avg_watch=12.93s).",
-    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 40.62 eng/1k followers; top tags=#gta6, #gta5, #fortnite, #typicalgamer.",
+    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 25.36 eng/1k followers; top tags=#fortnite, #typicalgamer, #carryminati, #modiji.",
     "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Asmongold TV  , Caylus  , avg short length=48s."
   ]
 }

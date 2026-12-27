@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 279.18,
+  "credits": 277.05,
   "max_credits": 500.0,
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-27T16:12:46.378041+00:00",
+  "last_checkpoint_utc": "2026-12-27T17:14:14.506356+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,21 +51,21 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-27T10:13:09.536651+00:00",
+  "last_niche_analysis_utc": "2026-12-27T17:14:05.827833+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
-      "i am gonna miss this…Michael, Franklin, Trevor aka ned_luke , solo118 and ogg_steven THANK",
       "The RAREST token in Fortnite! #typicalgamer #fortnite",
       "Bas Jitendra ji jitna confidence mangta hai life mein",
-      "Our biggest announcement ever… #fortnite #typicalgamer"
+      "Our biggest announcement ever… #fortnite #typicalgamer",
+      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati"
     ],
     "ig_niche_hashtags": [
-      "#gta6",
-      "#gta5",
       "#fortnite",
       "#typicalgamer",
       "#carryminati",
-      "#modiji"
+      "#modiji",
+      "#internet",
+      "#gta6"
     ],
     "yt_top_creators": [
       "Asmongold TV  ",
@@ -78,5 +78,5 @@
       22
     ]
   },
-  "last_insights_fetch_utc": "2026-12-27T14:47:35.151160+00:00"
+  "last_insights_fetch_utc": "2026-12-27T17:14:05.827833+00:00"
 }
