@@ -674,8 +674,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T20:32:35.425551+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-27T21:28:03.124438+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -695,8 +695,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T20:20:41.309896+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-27T21:25:52.121205+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -987,7 +987,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6's STORYLINE A DISASTER?",
       "priority": 76,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just watched Caylus' epic GTA 6 myth-busting video and I'm SHOOK! What do you guys think about his claims? Share your thoughts in the comments below!",
         "title": "GTA 6 Myths BUSTED! #Shorts #GTA6",
@@ -6483,7 +6483,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "GTA6 ENDING TEASED AT GAME AWARDS?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just witnessed the most EPIC ending tease in GTA6 history! What do you guys think it means? Share your theories in the comments below! Let's get the debate started!",
         "title": "GTA6 DAY 17 ENDING REACTION #Shorts #GTA6",
@@ -7914,7 +7914,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 A GAME CHANGER?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it worth the hype? Let me know in the comments below and we can discuss! #Gaming #GTA6",
         "title": "GTA 6 Review - Does it Live Up? #Shorts #GTA6",
@@ -9255,8 +9255,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-27T19:42:55.563087+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-27T21:45:58.069265+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
