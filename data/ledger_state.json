@@ -1259,26 +1259,6 @@
       }
     },
     {
-      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
-      "stream_timestamp_offset": "00:05:53",
-      "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "6 STARS IN 1 TRY? IMPOSSIBLE!",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just played the craziest 6 star challenge in GTA 6! I got lucky or what? Share your reactions in the comments below! I want to know if you think I'm crazy for trying this! #GTA6 #Gaming #ChallengeAccepted",
-        "title": "GTA 6 6 STAR CHALLENGE! #Shorts #GTA6",
-        "source_views": 1317044,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T18:24:47.282289+00:00"
-      }
-    },
-    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -6579,8 +6559,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T18:15:43.613279+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-28T19:12:56.196468+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -7137,8 +7117,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T18:24:47.820966+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-28T19:27:02.419838+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -8053,31 +8033,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T18:19:40.892445+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-28T19:31:08.837732+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 CRUSHES MY EXPECTATIONS?!",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 for the first time and I'm SHOOK! Can it live up to the hype? Share your thoughts in the comments below! #GamingReactions #GTA6",
-        "title": "GTA 6 First Impression #Shorts #GTA6",
-        "source_views": 143979,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T18:40:02.128008+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -9621,27 +9580,6 @@
         "media_id": "17977560573158278",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "NickEh30's MOST EVIL GTA 6 Moments!",
-      "creator": "CouRage Reacts",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=L1zNv131D4Y",
-      "stream_timestamp_offset": "00:06:58",
-      "section_range": "*00:06:58-00:08:03",
-      "viral_hook": "WHAT'S NICKEHN30'S WORST SIN?",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Reacting to NickEh30's CRAZIEST GTA 6 moments! What's the WORST thing he's done? Share your thoughts in the comments below! And if you think I'm being too harsh, DM me! #GTA6 #GamingReactions #NickEh30",
-        "title": "GTA 6 NickEh30's EVIL Moments! #Shorts #GTA6",
-        "source_views": 366930,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T18:30:42.686299+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -12186,8 +12124,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T18:34:25.553963+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-28T19:35:24.654079+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
