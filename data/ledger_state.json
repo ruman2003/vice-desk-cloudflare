@@ -7650,8 +7650,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T13:30:20.697232+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-28T14:30:27.566815+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -8011,8 +8011,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T13:42:09.068821+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-28T14:48:22.751331+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -11484,8 +11484,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T13:12:28.920327+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-28T14:28:21.174504+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
