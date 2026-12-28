@@ -1516,6 +1516,25 @@
       }
     },
     {
+      "headline": "Caylus Reacts to GTA 6 Trailer 2!",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=wh6YNj2Uoug",
+      "stream_timestamp_offset": "00:00:30",
+      "section_range": "*00:00:30-00:01:35",
+      "viral_hook": "WHAT'S IN THE NEW GTA 6 TRAILER?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you think is the most exciting part? Share your thoughts in the comments below! Let's get the debate started!",
+        "title": "GTA 6 TRAILER 2 REACTION! #Shorts #GTA6",
+        "source_views": 346331,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Cinna Reacts to GTA 6 Official Trailer..",
       "creator": "Cinna LIVE",
       "event_category": "LIVE_STREAM_REACTION",
@@ -2870,6 +2889,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "WHICH SIDE WILL JASON CHOOSE?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the GTA 6 ending scene and I'm SHOOK! Lucia or Jason, who would you choose? Share your thoughts in the comments below and let's get the debate going! #GTA6 #GamingDebate #LuciaVsJason",
+        "title": "GTA 6 Ending Scene REACTION! #Shorts #GTA6",
+        "source_views": 283295,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -4110,6 +4148,27 @@
         "media_id": "18114477101257793",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA 6 TOO REALISTIC?",
+      "priority": 76,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just witnessed the most insane police chase in GTA 6 and I'm SHAKEN. What's the most realistic wanted system you've seen in a game? Share your thoughts in the comments below!",
+        "title": "GTA 6 Police Wanted System REACT!",
+        "source_views": 1490727,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-28T22:07:39.550930+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -6559,8 +6618,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T19:12:56.196468+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-28T21:49:28.403013+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
@@ -7117,8 +7176,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T19:27:02.419838+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-28T21:53:38.839146+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -8033,8 +8092,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T19:31:08.837732+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-28T21:58:11.064890+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -8157,6 +8216,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T16:42:35.925630+00:00",
         "media_id": "18349870903258006",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "IShowSpeed BREAKS DOWN During GTA 6's Ending 💔",
+      "creator": "NoahSensei",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=4gLSdUl6I0k",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "WHAT DID HE JUST SAY?!?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "IShowspeed's reaction to GTA6's ending is EVERYTHING! What do you think about the game's final moments? Share your thoughts in the comments below! #GamingCommunity #GTA6Reactions #IShowspeed",
+        "title": "IShowspeed GTA6 Ending Breakdown #Shorts #GTA6",
+        "source_views": 431342,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-28T22:11:41.427651+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -9687,6 +9767,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-14T08:12:51.521774+00:00",
         "media_id": "18077192915788995"
+      }
+    },
+    {
+      "headline": "PRATICE FOR GTA VI RACES",
+      "creator": "CarryisLive",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=swPEiFy1YgM",
+      "stream_timestamp_offset": "00:05:55",
+      "section_range": "*00:05:55-00:07:00",
+      "viral_hook": "IS GTA VI'S NEW RACING MODE FAIR?",
+      "priority": 74,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got my hands on the new racing mode in GTA 6 and I'm still trying to wrap my head around it. Is it fair to the pros or is it just a cash grab? Share your thoughts in the comments below and let's get the debate started! #GTA6Racing #GamingDebate",
+        "title": "GTA 6 Racing Practice #Shorts #GTA6",
+        "source_views": 622154,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
       }
     },
     {
@@ -12086,6 +12185,25 @@
       }
     },
     {
+      "headline": "We Visited Rockstar! GTA 6 Extended Look Live Reaction - Kinda Funny Gamescast",
+      "creator": "Kinda Funny Games",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=Nd81Md-kByI",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "GTA 6 SECRET LEAKED?!?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got back from our secret visit to Rockstar Games! What do you think about the new GTA 6 look? Share your thoughts in the comments below! DM us if you think we missed something!",
+        "title": "GTA 6 Extended Look REACTION! #Shorts #GTA6",
+        "source_views": 279597,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "We Waited 13 Years for THIS?! | GTA 6 Reaction",
       "creator": "Nuka Kitten",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -12124,8 +12242,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T19:35:24.654079+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-28T22:02:37.603945+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
