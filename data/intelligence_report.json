@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T05:54:23.219643+00:00",
+  "generated_at_utc": "2026-12-28T12:12:40.818322+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 266.75,
+    "credits": 261.46,
     "tier": "HUNGRY",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,7 +18,7 @@
     "available": false,
     "account": {
       "followers_count": 0,
-      "reach_day": 8,
+      "reach_day": 6,
       "profile_views_day": 0,
       "accounts_engaged_day": 0,
       "total_interactions_day": 0,
@@ -62,14 +62,14 @@
       "save": 0,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 26.05,
+    "avg_engagement_per_1k_followers": 26.38,
     "top_examples": [
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 86775,
-        "comments": 876,
-        "eng_per_1k": 85.07,
+        "likes": 86832,
+        "comments": 879,
+        "eng_per_1k": 85.12,
         "lead": "The RAREST token in Fortnite! #typicalgamer #fortnite",
         "hashtags": [
           "#typicalgamer",
@@ -80,9 +80,9 @@
       {
         "handle": "carryminati",
         "media_product_type": "REELS",
-        "likes": 993230,
-        "comments": 5063,
-        "eng_per_1k": 55.07,
+        "likes": 994790,
+        "comments": 5070,
+        "eng_per_1k": 55.17,
         "lead": "Bas Jitendra ji jitna confidence mangta hai life mein",
         "hashtags": [
           "#carryminati",
@@ -94,9 +94,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 26064,
-        "comments": 314,
-        "eng_per_1k": 25.7,
+        "likes": 26139,
+        "comments": 316,
+        "eng_per_1k": 25.77,
         "lead": "Our biggest announcement ever… #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -107,7 +107,7 @@
       {
         "handle": "carryminati",
         "media_product_type": "FEED",
-        "likes": 399186,
+        "likes": 399162,
         "comments": 1219,
         "eng_per_1k": 19.13,
         "lead": "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati",
@@ -120,9 +120,9 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 39094,
-        "comments": 246,
-        "eng_per_1k": 11.89,
+        "likes": 47026,
+        "comments": 266,
+        "eng_per_1k": 14.28,
         "lead": "YouTuber Lafda Simulator bana diya🤣 Aap bhi banao aur Miami Jao",
         "hashtags": [
           "#minivlog",
@@ -149,15 +149,15 @@
       "So I Played GTA 6..",
       "GTA 6 has everyone fighting..",
       "Bro thought this was in GTA 6..",
-      "I followed an NPC in GTA 6 for 24 Hours..",
-      "Can You SURVIVE 6 Stars in GTA 6.."
+      "Can You SURVIVE 6 Stars in GTA 6..",
+      "I Became a HITMAN in GTA 6.."
     ],
     "top_videos": [
       {
         "id": "oyHFwPNd_c4",
         "title": "So I Played GTA 6..",
         "uploader": "Asmongold TV  ",
-        "views": 3954502,
+        "views": 3955027,
         "likes": 0,
         "duration": 32186,
         "like_ratio_pct": 0.0,
@@ -167,7 +167,7 @@
         "id": "GFynyp0hHfE",
         "title": "GTA 6 has everyone fighting..",
         "uploader": "Asmongold TV  ",
-        "views": 3018342,
+        "views": 3018400,
         "likes": 0,
         "duration": 2575,
         "like_ratio_pct": 0.0,
@@ -177,37 +177,37 @@
         "id": "t1oaqWOv-Wk",
         "title": "Bro thought this was in GTA 6..",
         "uploader": "Asmongold TV  ",
-        "views": 2752152,
+        "views": 2752784,
         "likes": 0,
         "duration": 1160,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=t1oaqWOv-Wk"
       },
       {
-        "id": "vpv4xpjEsrI",
-        "title": "I followed an NPC in GTA 6 for 24 Hours..",
-        "uploader": "Caylus  ",
-        "views": 2055208,
-        "likes": 0,
-        "duration": 1110,
-        "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=vpv4xpjEsrI"
-      },
-      {
         "id": "mVogLxIVGfw",
         "title": "Can You SURVIVE 6 Stars in GTA 6..",
         "uploader": "Caylus  ",
-        "views": 1315839,
+        "views": 1316397,
         "likes": 0,
         "duration": 1060,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=mVogLxIVGfw"
       },
       {
+        "id": "L_qau8jqVdU",
+        "title": "I Became a HITMAN in GTA 6..",
+        "uploader": "Caylus  ",
+        "views": 1095555,
+        "likes": 0,
+        "duration": 1307,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=L_qau8jqVdU"
+      },
+      {
         "id": "2XsCQhNqs0w",
         "title": "GTA 6 is OUT OF CONTROL..",
         "uploader": "Asmongold TV  ",
-        "views": 1083972,
+        "views": 1084368,
         "likes": 0,
         "duration": 21332,
         "like_ratio_pct": 0.0,
@@ -217,15 +217,15 @@
   },
   "evolution": {
     "clip_duration_target_sec": 36,
-    "hook_style_preset": "neon_cyan",
-    "caption_tone": "duo_share_banter",
+    "hook_style_preset": "viral_gold",
+    "caption_tone": "hinglish_story_curiosity",
     "zoom_factor": 1.21,
     "top_facecam_pct": 0.3,
     "subtitles_mode": "verified_lip_sync_only",
     "last_mutation_reason": "rotate_hook_preset_and_tone",
     "applied_mutations": {
-      "hook_style_preset": "neon_cyan",
-      "caption_tone": "duo_share_banter",
+      "hook_style_preset": "viral_gold",
+      "caption_tone": "hinglish_story_curiosity",
       "learned_search_queries": [
         "Asmongold TV   GTA 6 gameplay reaction",
         "Caylus   GTA 6 gameplay reaction"
@@ -249,7 +249,7 @@
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 26.05 eng/1k followers; top tags=#fortnite, #typicalgamer, #carryminati, #modiji.",
+    "Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 26.38 eng/1k followers; top tags=#fortnite, #typicalgamer, #carryminati, #modiji.",
     "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Asmongold TV  , Caylus  , avg short length=48s."
   ]
 }
