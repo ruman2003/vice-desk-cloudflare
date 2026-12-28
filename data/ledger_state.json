@@ -1776,8 +1776,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T09:35:33.517522+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-28T11:19:44.714859+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -2875,17 +2875,16 @@
       "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
       "stream_timestamp_offset": "00:01:21",
       "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHO IN GTA 6?",
+      "viral_hook": "WHO DUMPED WHO IN GTA6?",
       "priority": 64,
-      "status": "SKIPPED_DEDUP",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Lucia or Jason, who got DUMPED?! Share your thoughts in the comments! I've got a DM from @GTA6Gamer, saying 'Jason made a huge mistake!' What do you think? Is he right or wrong? Let's discuss!",
-        "title": "GTA 6 Lucia vs Jason ENDING SCENE #Shorts #GTA6",
-        "source_views": 282906,
+        "caption": "Just watched the craziest ending in #GTA6! Jason or Lucia got dumped? Share your thoughts in the comments below! I'm still reeling from that plot twist... What do you think happened? #GTA6Theories #GamingCommunity",
+        "title": "GTA6 Jason vs Lucia DUMPING SCENE!",
+        "source_views": 282976,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T09:46:45.169208+00:00"
+        "duration_sec": 65
       }
     },
     {
@@ -3340,6 +3339,25 @@
         "media_id": "18112480682206943",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 - Using The Fastest Car in the Game to Escape a 6 Star Wanted Level Chase",
+      "creator": "IsuckAtDriving",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "CAN I ESCAPE 6 STARS?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got taken down by 6 stars and I thought I was done for... BUT I managed to escape in the fastest car in the game! Share your thoughts in the comments below! #GTA6 #Gaming #WantedLevel",
+        "title": "GTA 6 6 Star Wanted Level Chase!",
+        "source_views": 167095,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3807,6 +3825,27 @@
       }
     },
     {
+      "headline": "GTA 6 FAILS - #14 (GTA 6 Funny Moments)",
+      "creator": "Red Arcade",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=VTUtRWKGvqM",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "GTA 6 Fails Will SHOCK You!",
+      "priority": 68,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the craziest fail in GTA 6! Did Red Arcade intentionally make this happen or is it just a glitch? Share your thoughts in the comments below!",
+        "title": "GTA 6 Funny Moments #14 #Shorts #GTA6",
+        "source_views": 560502,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-28T11:28:29.380950+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 FAILS - #16 (GTA 6 Funny Moments)",
       "creator": "Red Arcade",
       "event_category": "VEHICLE_PHYSICS",
@@ -4129,25 +4168,6 @@
         "media_id": "18114477101257793",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6 TOO REALISTIC?",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my hands on GTA 6 and I'm SHOOK by the new police wanted system! You guys think it's too realistic? Share your thoughts in the comments below! #GTA6Police #Gaming",
-        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
-        "source_views": 1489480,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -4725,46 +4745,6 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "WHAT'S NEXT FOR NICO BELLICOSA? 🤔",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Mythpat's reaction to GTA 6 gameplay trailer! What do you think about the new setting? Share your thoughts in the comments below! Let's discuss in the DMs! #GamingCommunity #GTA6Reveal",
-        "title": "#GTA6 #Shorts Gameplay Leaks",
-        "source_views": 4340698,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T09:44:18.850381+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay mechanics? Share your thoughts in the comments below!",
-        "title": "GTA 6 Gameplay Trailer REVEALED! #Shorts #GTA6",
-        "source_views": 4340714,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -6637,29 +6617,9 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T09:38:36.278190+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-28T11:21:54.836590+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "Grand Theft Auto 6 Day 17 (ENDING) | GAME AWARDS LIVE REACTION",
-      "creator": "Fuzhpuzy Vods",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=5kWPpuNydC0",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 GAME AWARDS SHOCKER?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I'm still reeling from the ending! What did you guys think? Share your theories in the comments below! Was it a good conclusion to the story? Let's discuss! #GTA6Reactions #GameAwards2023",
-        "title": "GTA 6 ENDING REACTION! #Shorts #GTA6",
-        "source_views": 6804,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T09:46:45.168080+00:00"
       }
     },
     {
@@ -8088,8 +8048,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T09:41:02.855049+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-28T11:24:04.769805+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -8101,17 +8061,17 @@
       "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "I JUST BOUGHT GTA 6 FOR THE FIRST TIME!",
+      "viral_hook": "IS GTA 6 WORTH THE WAIT?!",
       "priority": 75,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it living up to the hype? Share your thoughts! DM me your favorite GTA moments!",
-        "title": "GTA 6: Does it Live Up? #Shorts #GTA6",
-        "source_views": 140251,
+        "caption": "I've never played a GTA game before, but I dove headfirst into GTA 6. My reactions are REAL! Who else is hyped for this game? Let me know in the comments below!",
+        "title": "GTA 6 HYPE? Does it Deliver?! #Shorts #GTA6",
+        "source_views": 140879,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T09:46:45.166784+00:00"
+        "_processing_started_at": "2026-12-28T11:28:29.379393+00:00"
       }
     },
     {
@@ -9655,6 +9615,27 @@
         "media_id": "17977560573158278",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "NickEh30's MOST EVIL GTA 6 Moments!",
+      "creator": "CouRage Reacts",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=L1zNv131D4Y",
+      "stream_timestamp_offset": "00:06:58",
+      "section_range": "*00:06:58-00:08:03",
+      "viral_hook": "WHAT'S NICKEHH30 HIDING IN GTA6?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "CouRage Reacts to NickEh30's CRAZIEST GTA 6 moments! What do you think he's hiding? Share your thoughts in the comments below!",
+        "title": "NickEh30's GTA 6 Moments! #Shorts #GTA6",
+        "source_views": 365957,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-28T11:26:38.015515+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -11559,7 +11540,7 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T09:31:24.850587+00:00",
+        "_processing_started_at": "2026-12-28T11:17:37.786522+00:00",
         "_consecutive_failures": 2,
         "_perm_failed": true
       }
@@ -11571,18 +11552,17 @@
       "stream_url": "https://www.youtube.com/watch?v=e6UWIv--agc",
       "stream_timestamp_offset": "00:04:30",
       "section_range": "*00:04:30-00:05:35",
-      "viral_hook": "WHAT JUST HAPPENED IN GTA6?!",
+      "viral_hook": "IS HE THE NEXT ROCKSTAR ICON?",
       "priority": 88,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just witnessed the most insane moment in GTA6 and I'm SHOOK! Who else thinks this guy is a legend? Share your thoughts in the comments below! #GTA6Reactions #GamingCommunity",
-        "title": "Asmongold Reacts to GTA6 Legend! #Shorts #GTA6",
-        "source_views": 3111687,
+        "caption": "Asmongold TV reacts to this insane GTA 6 leak! Who else thinks this guy has what it takes to be a Rockstar icon? Share your thoughts in the comments below! #GamingCommunity #GTA6Leak #AsmongoldTV",
+        "title": "GTA 6 LEAK: THIS GUY IS INSANE! #Shorts #GTA6",
+        "source_views": 3111732,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T09:47:31.497459+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-28T11:26:38.013812+00:00"
       }
     },
     {
