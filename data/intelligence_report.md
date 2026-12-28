@@ -1,17 +1,17 @@
 # ViceDesk Self-Healing & Self-Learning Intelligence Report
 
-- **Generated (UTC):** `2026-12-27T23:33:01.866513+00:00`
+- **Generated (UTC):** `2026-12-28T05:54:23.219643+00:00`
 - **Niche Scope:** GTA 6 / Gaming Creator Reactions & Clips
 - **Platform Health:** `HEALTHY`
-- **Survival Engine:** Gen `#1` | `271.92/500.0` Credits (`HUNGRY`) | Strategy: `curiosity_gap_share` | Deaths: `0`
+- **Survival Engine:** Gen `#1` | `266.75/500.0` Credits (`HUNGRY`) | Strategy: `curiosity_gap_share` | Deaths: `0`
 
 ## Key Cross-Platform Learnings
-- Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 25.75 eng/1k followers; top tags=#fortnite, #typicalgamer, #carryminati, #modiji.
+- Niche IG Benchmark (8 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 26.05 eng/1k followers; top tags=#fortnite, #typicalgamer, #carryminati, #modiji.
 - YouTube Niche Benchmark (10 GTA 6 videos): top creators=Asmongold TV  , Caylus  , avg short length=48s.
 
 ## Self-Tuned Pipeline Parameters (`data/evolution_config.json`)
 - Clip Target Duration: `36s`
-- Hook Preset / Tone: `neon_green` / `hot_take_debate`
+- Hook Preset / Tone: `neon_cyan` / `duo_share_banter`
 - Split Ratio / Zoom: `30/70` (`top_facecam_pct=0.3`) / `1.21x`
 - Subtitles Gate: `verified_lip_sync_only`
 - Mutation Reason: `rotate_hook_preset_and_tone`
