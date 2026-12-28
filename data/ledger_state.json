@@ -3324,25 +3324,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Using The Fastest Car in the Game to Escape a 6 Star Wanted Level Chase",
-      "creator": "IsuckAtDriving",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "CAN I SURVIVE THIS CHAOS?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got my 6 star wanted level and I'm trying to escape in the fastest car in the game! What's your strategy for staying alive in GTA6? Share your tips in the comments below!",
-        "title": "GTA6 6 Star Wanted Level ESCAPE!",
-        "source_views": 167511,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Who Should You Let In The Club? (EVERY OUTCOME + WHAT HAPPENS) | Best VIP To Choose",
       "creator": "Luh Haiti",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -4706,27 +4687,6 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 LEAKED BUT WAIT!",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "MY. GOD. I think I just saw the most insane thing in the new GTA 6 trailer! Share your thoughts with me in the comments below! #GTA6Leak #GamingCommunity",
-        "title": "GTA 6 Gameplay Trailer #Shorts #GTA6",
-        "source_views": 4341414,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T16:19:22.920288+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -6591,7 +6551,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "GTA6 ENDING TEASED AT GAME AWARDS?",
       "priority": 75,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just witnessed the most EPIC ending tease in GTA6 history! What do you guys think it means? Share your theories in the comments below! Let's get the debate started!",
         "title": "GTA6 DAY 17 ENDING REACTION #Shorts #GTA6",
@@ -6599,30 +6559,9 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T11:21:54.836590+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-28T16:42:43.774542+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "Grand Theft Auto 6 Day 17 (ENDING) | GAME AWARDS LIVE REACTION",
-      "creator": "Fuzhpuzy Vods",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=5kWPpuNydC0",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA6 GAME AWARDS ENDING REVEAL?",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "What just happened?! Fuzhpuzy Vods shares his mind-blowing reaction to the latest GTA6 gameplay and ending! Share your thoughts in the comments below! #GamingCommunity #GTA6Reveal #GTA6Ending",
-        "title": "GTA6 DAY 17 ENDING REACTION #Shorts #GTA6",
-        "source_views": 7769,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T16:23:43.683136+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -7703,7 +7642,7 @@
       "section_range": "*00:03:59-00:05:04",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -7712,7 +7651,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-28T16:12:49.486642+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -8072,30 +8012,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T16:14:57.018885+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-28T16:44:52.070154+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 TOO BIG TO HANDLE?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 for the first time and I'm SHOOK! But does it live up to the hype? Share your thoughts in the comments below! #Gaming #GTA6",
-        "title": "GTA 6: Does it Live Up? #Shorts #GTA6",
-        "source_views": 142748,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T16:23:43.681935+00:00"
       }
     },
     {
@@ -9639,27 +9559,6 @@
         "media_id": "17977560573158278",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "NickEh30's MOST EVIL GTA 6 Moments!",
-      "creator": "CouRage Reacts",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=L1zNv131D4Y",
-      "stream_timestamp_offset": "00:06:58",
-      "section_range": "*00:06:58-00:08:03",
-      "viral_hook": "IS NICKEH30'S REPUTATION RUINED?",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "I just watched NickEh30's most EVIL moments in GTA 6 and I'm SHOOK! Share your thoughts in the comments below! Is NickEh30 done for or can he bounce back? #GTA6 #Gaming",
-        "title": "NickEh30's GTA 6 EPIC Fail! #Shorts #GTA6",
-        "source_views": 366583,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T16:21:33.618656+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -12620,28 +12519,6 @@
         "media_id": "18475359493141678",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
-      "creator": "Live Speedy and IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "ISHOWSPEED FINALLY PLAYS GTA 6!",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just watched the entire GTA 6 game with @LiveSpeedy! What do you think about the new storyline? Share your thoughts in the comments below!",
-        "title": "GTA 6 Gameplay #Shorts #GTA6",
-        "source_views": 1781115,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T16:17:55.675182+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
