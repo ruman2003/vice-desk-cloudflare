@@ -176,13 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-27T00:15:41.634560+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-27T02:55:05.064640+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
@@ -291,6 +286,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-28T00:36:05.424054+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }
