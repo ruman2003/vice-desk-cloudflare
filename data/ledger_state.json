@@ -1259,26 +1259,6 @@
       }
     },
     {
-      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
-      "stream_timestamp_offset": "00:05:53",
-      "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "6 STAR CHAOS IS COMING...?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just when I thought I was getting good... 6 stars in GTA 6 is a whole different beast! What's your take on this new challenge? Share your thoughts and let's get the debate going in the comments below! #GTA6Survival #GamingCommunity",
-        "title": "GTA 6 6 STAR SURVIVAL CHALLENGE #Shorts #GTA6",
-        "source_views": 1316467,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T12:54:20.639008+00:00"
-      }
-    },
-    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -4710,27 +4690,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 Gameplay LEAKED ALREADY?!?",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 gameplay trailer and I'm SHOOK! What do you guys think about the new features? Share your thoughts in the comments below and let's get a discussion going! #GTA6Gaming #GamingCommunity",
-        "title": "#GTA6 #Shorts Gameplay Trailer REACT",
-        "source_views": 4341068,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T12:54:21.181578+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -7503,25 +7462,6 @@
       }
     },
     {
-      "headline": "I Lost Everything 💔",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=5IzJZJafIR8",
-      "stream_timestamp_offset": "00:10:29",
-      "section_range": "*00:10:29-00:11:34",
-      "viral_hook": "WHAT HAPPENED IN 1 HOUR?",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched Mythpat's 1 hour GTA 6 playthrough and I'm SHOOK. Did he intentionally do that or was it a glitch? Share your thoughts in the comments!",
-        "title": "GTA 6 EPIC FAIL #Shorts #GTA6",
-        "source_views": 1651547,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "I Only Have 1 Hour Left To Live...Can I Play GTA 6?",
       "creator": "Mythpat",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -7710,8 +7650,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T12:42:43.313855+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-28T13:30:20.697232+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -8071,29 +8011,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T12:49:12.043645+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-28T13:42:09.068821+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 WORTH THE WAIT?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 for the first time... I'm SHOOK! What's your take on the new game? DM me your thoughts! Is it worth the hype? Let me know in the comments! #Gaming #GTA6",
-        "title": "GTA 6 Impressions! #Shorts #GTA6",
-        "source_views": 141409,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -11533,7 +11454,7 @@
       "section_range": "*00:00:45-00:01:50",
       "viral_hook": "GTA6 LEAKED IN 2024?",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Bro really said 'trust me' and then dropped this. 🤯 Is this the new gameplay or a fan mod? Let me know in the comments! 👇 #GTA6 #Gaming #Asmongold #GamerLife #Shorts",
         "title": "This GTA6 clip is INSANE #Shorts #GTA6",
@@ -11563,8 +11484,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T12:47:02.084063+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-28T13:12:28.920327+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -11587,26 +11508,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18226102192353179"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED'S CRAZIEST GTA MOMENT!",
-      "priority": 86,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched IShowSpeed's insane GTA 6 gameplay and I'm SHOOK! Who else thinks he's the king of GTA? Share your thoughts in the comments below!",
-        "title": "GTA 6 Funny Moments! #Shorts #GTA6",
-        "source_views": 3245243,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T12:54:21.178585+00:00"
       }
     },
     {
