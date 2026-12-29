@@ -160,9 +160,9 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
-    "Asmongold Clips GTA 6 gameplay reaction",
     "Asmongold TV   GTA 6 gameplay reaction",
-    "Caylus   GTA 6 gameplay reaction"
+    "Asmongold Clips GTA 6 gameplay reaction",
+    "Asmongold Clips and Asmongold TV   GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#fortnite",
@@ -177,13 +177,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-28T18:15:43.605706+00:00",
-      "reason": "steady_state_check",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-28T19:12:56.189242+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
@@ -322,6 +317,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-29T20:29:20.689848+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }

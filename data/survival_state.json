@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 235.41,
+  "credits": 232.75,
   "max_credits": 500.0,
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-29T19:12:47.255894+00:00",
+  "last_checkpoint_utc": "2026-12-29T20:29:20.161296+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-29T14:12:31.826252+00:00",
+  "last_niche_analysis_utc": "2026-12-29T20:29:13.666022+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "The RAREST token in Fortnite! #typicalgamer #fortnite",
@@ -68,12 +68,16 @@
       "#minivlog"
     ],
     "yt_top_creators": [
-      "Asmongold Clips",
       "Asmongold TV  ",
-      "Caylus  "
+      "Asmongold Clips",
+      "Asmongold Clips and Asmongold TV  "
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": []
+    "own_peak_hours_utc": [
+      21,
+      20,
+      22
+    ]
   },
-  "last_insights_fetch_utc": "2026-12-29T18:23:13.186688+00:00"
+  "last_insights_fetch_utc": "2026-12-29T20:29:13.666022+00:00"
 }
