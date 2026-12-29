@@ -195,6 +195,25 @@
       }
     },
     {
+      "headline": "1 in 1,000,000 GTA 6 Moments!",
+      "creator": "Zynxize",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=cLYxY7sR_2o",
+      "stream_timestamp_offset": "00:06:49",
+      "section_range": "*00:06:49-00:07:54",
+      "viral_hook": "GTA 6 SECRET LEAKED HERE?",
+      "priority": 68,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed the craziest thing in GTA 6! What do you think about this new mechanic? Share your thoughts in the comments below! Let's discuss!",
+        "title": "GTA 6 LEAK ALERT! #Shorts #GTA6",
+        "source_views": 21089,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "10 IShowSpeed GTA VI Moments That Went Sideways",
       "creator": "Vice City Highlights",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -4690,6 +4709,27 @@
       }
     },
     {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "IS GTA 6 A GAMING DISASTER?",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay? Share your thoughts in the comments below! And if you're as excited as I am, let's get this hype train rolling! #GamingCommunity #GTA6Reveal",
+        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
+        "source_views": 4341883,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T05:03:53.987447+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -6559,8 +6599,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T03:48:38.162857+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-29T04:43:50.848407+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
@@ -6818,8 +6858,8 @@
         "is_live": true,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T03:45:46.697326+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-29T04:43:00.012810+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -7066,7 +7106,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT'S THE LATEST GTA 6 CRIME?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "OMG, you won't believe what I just did in GTA 6! Share your worst gaming moments in the comments below! #GTA6Gaming #GamingReactions #GTA6Controversy",
         "title": "I Broke EVERY LAW in GTA 6... #Shorts #GTA6",
@@ -7592,6 +7632,25 @@
       }
     },
     {
+      "headline": "I Pushed GTA 6's Police System to Its LIMIT… How Good Is It REALLY??",
+      "creator": "L321",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MiWiwrvpEaY",
+      "stream_timestamp_offset": "00:05:28",
+      "section_range": "*00:05:28-00:06:33",
+      "viral_hook": "CAN GTA 6'S POLICE CHASE KILL ME?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed the craziest police chase in #GTA6 history! Did I just get away scot-free or was it a glitch? DM me your thoughts and let's debate! #GamingReactions #GTA6Police",
+        "title": "GTA 6 Police System Limit Test #Shorts #GTA6",
+        "source_views": 241927,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I Raced Kai Cenat To $1,000,000 In GTA 6..",
       "creator": "Live Speedy",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -8055,8 +8114,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-28T23:14:36.338038+00:00",
-        "_consecutive_failures": 1,
+        "_processing_started_at": "2026-12-29T04:47:36.965865+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
