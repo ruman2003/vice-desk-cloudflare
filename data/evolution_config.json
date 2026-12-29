@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 42,
+  "clip_duration_target_sec": 36,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 4500,
-  "zoom_factor": 1.18,
+  "zoom_factor": 1.21,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
   "caption_tone": "hinglish_story_curiosity",
@@ -179,11 +179,6 @@
   "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
   "adaptation_history": [
     {
-      "timestamp_utc": "2026-12-28T04:42:38.775326+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
-    {
       "timestamp_utc": "2026-12-28T05:54:23.218068+00:00",
       "reason": "rotate_hook_preset_and_tone",
       "changed": {
@@ -310,6 +305,20 @@
         "zoom_factor": {
           "from": 1.15,
           "to": 1.18
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-29T02:21:25.014609+00:00",
+      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 42,
+          "to": 36
+        },
+        "zoom_factor": {
+          "from": 1.18,
+          "to": 1.21
         }
       }
     }
