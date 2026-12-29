@@ -2876,16 +2876,17 @@
       "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
       "stream_timestamp_offset": "00:01:21",
       "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHOM IN GTA6?!",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "Just watched the latest GTA6 leak and I'm still reeling from the twist! Who do you think got dumped? Share your thoughts in the comments below! Lucia or Jason? Let's get the debate going!",
-        "title": "GTA6 Ending Scene SHOCKER! #Shorts #GTA6",
-        "source_views": 284265,
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 284258,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T21:51:21.492449+00:00"
       }
     },
     {
@@ -5727,6 +5728,27 @@
       }
     },
     {
+      "headline": "GTA 6 – CRAZY 5-Star Police Chase & Rampage at Vice Ocean Beach!",
+      "creator": "Champs Network",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=8-DRGbQ1IXc",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "POLICE CANNOT STOP HIM",
+      "priority": 82,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "The police literally gave up on this one 😭🚔 Who else thinks this is the most chaotic moment yet? Drop a 🚓 if you'd survive this chase! #GTA6 #ViceCity #Gaming #GTA6Leaks #GamerLife",
+        "title": "GTA 6 5-Star Rampage in Vice City #Shorts #GTA6",
+        "source_views": 8033941,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T21:45:29.994881+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 – CRAZY 6-Star Police Chase & Rampage at Vice Ocean Beach & Military Base!",
       "creator": "GameV",
       "event_category": "5_STAR_POLICE",
@@ -6382,7 +6404,7 @@
       "section_range": "*00:00:45-00:01:50",
       "viral_hook": "ARE THEY GOING TO CATCH ME?",
       "priority": 62,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just got 6 STAR WANTED in GTA Vice City! Is it game over for me? DM me your thoughts! Should I keep playing or try a new game? #GTA6 #GamingCommunity #GTA",
         "title": "GTA Vice City 6 STAR WANTED! #Shorts #GTA6",
@@ -6391,7 +6413,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-29T21:27:19.513099+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -6690,6 +6713,27 @@
         "_processing_started_at": "2026-12-29T08:13:29.254821+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "Grand Theft Auto 6 Day 17 (ENDING) | GAME AWARDS LIVE REACTION",
+      "creator": "Fuzhpuzy Vods",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=5kWPpuNydC0",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 9892,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T21:48:40.543004+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -8184,7 +8228,7 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T21:24:21.579002+00:00",
+        "_processing_started_at": "2026-12-29T21:42:54.956203+00:00",
         "_consecutive_failures": 2,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
@@ -8197,18 +8241,17 @@
       "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "WILL GTA 6 CRUSH MY EXPECTATIONS?",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "I've never played GTA before, so I'm diving into GTA 6 with NO idea what to expect! What do you think about the new game? Share your thoughts in the comments or DM me! #Gaming #GTA6",
-        "title": "GTA 6 First Playthrough #Shorts #GTA6",
-        "source_views": 157201,
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 157368,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T21:36:58.209542+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-29T21:48:40.541665+00:00"
       }
     },
     {
@@ -9778,27 +9821,6 @@
       }
     },
     {
-      "headline": "NickEh30's MOST EVIL GTA 6 Moments!",
-      "creator": "CouRage Reacts",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=L1zNv131D4Y",
-      "stream_timestamp_offset": "00:06:58",
-      "section_range": "*00:06:58-00:08:03",
-      "viral_hook": "WHAT'S NICKEH30 HIDING?",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched NickEh30's latest GTA 6 playthrough and I'm FREAKING OUT! What's he hiding from the community? Share your thoughts in the comments below! DM me your theories! #GamingCommunity #GTA6",
-        "title": "NickEh30's GTA 6 SHOCKER! #Shorts #GTA6",
-        "source_views": 371292,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T21:34:27.958324+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "Now we know WHO killed gaming..",
       "creator": "Asmongold TV  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -10976,27 +10998,6 @@
       }
     },
     {
-      "headline": "THE BOYS GTA 6 - LIVE",
-      "creator": "The Boys Gaming",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=yb1sV-lDWsU",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "WHAT'S IN THE NEW GTA 6?",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just got my hands on the new GTA 6 gameplay and I'm SHOOK! What do you guys think about the new map? Share your thoughts in the comments below! Let's get a debate going in the DMs!",
-        "title": "GTA 6 LEAKS - The Boys React! #Shorts #GTA6",
-        "source_views": 892433,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T21:32:20.434720+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "THE COOK CHALLENGE WITH CHEF RAMSAY | Platabush Animation",
       "creator": "PlataBush",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -11422,27 +11423,7 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T09:31:19.776693+00:00",
-        "media_id": "18031972256698327"
-      }
-    },
-    {
-      "headline": "The GTA 6 backlash is getting out of hand..",
-      "creator": "Asmongold TV  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=4RqYHJmmmuw",
-      "stream_timestamp_offset": "00:05:56",
-      "section_range": "*00:05:56-00:07:01",
-      "viral_hook": "GTA 6 Leak Fallout EXPOSED?",
-      "priority": 94,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched Asmongold's latest rant about GTA 6 and I'm shook. What do you guys think about the backlash? Share your thoughts in the comments below!",
-        "title": "GTA 6 LEAK BACKLASH #Shorts #GTA6",
-        "source_views": 5412874,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T21:30:22.793236+00:00",
+        "media_id": "18031972256698327",
         "_consecutive_failures": 1
       }
     },
