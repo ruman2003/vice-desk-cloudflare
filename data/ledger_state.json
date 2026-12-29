@@ -1259,26 +1259,6 @@
       }
     },
     {
-      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
-      "creator": "Caylus  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
-      "stream_timestamp_offset": "00:05:53",
-      "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "IS 6 STARS EVEN POSSIBLE?",
-      "priority": 88,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "OMG, I just got 5 stars on my first try, but 6 stars is a whole different story! Can I really do it? DM me if you think I can pull it off! #GamingCommunity #GTA6Survival",
-        "title": "GTA 6 6 Star Survival Challenge! #Shorts #GTA6",
-        "source_views": 1318298,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T08:51:19.480414+00:00"
-      }
-    },
-    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -2890,26 +2870,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPS WHO IN GTA6?",
-      "priority": 64,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "That ending scene in GTA6 had me SHOOK! Lucia or Jason, who do you think dumped who first? Share your thoughts in the comments below! DM me if you think I'm wrong! #GTA6Theories #GamingDebates",
-        "title": "GTA6 Lucia Drama! #Shorts #GTA6",
-        "source_views": 283874,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T08:59:05.611171+00:00"
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -4470,8 +4430,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T08:59:51.826310+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-29T11:51:41.024804+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -4748,27 +4708,6 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 TRAILER REVEALS SHOCKING SECRET!",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm speechless! What do you guys think about the new gameplay mechanics? Share your thoughts in the comments below! #GTA6Gameplay #GamingCommunity",
-        "title": "GTA 6 Gameplay Trailer LEAKED! #Shorts #GTA6",
-        "source_views": 4342135,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T08:51:19.733774+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -6205,7 +6144,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "WHAT'S IN STORE FOR LIBERTY CITY?",
       "priority": 75,
-      "status": "PUBLISHED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "OMG, you guys! We just got our hands on the Netflix exclusive first look at GTA VI! We're SHOOK! What do you think about the new map and characters? Let me know in the comments below! DM us your theories and we might feature you in our next video!",
         "title": "GTA VI - Netflix First Look! #Shorts #GTA6",
@@ -6215,26 +6154,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-15T16:13:05.099882+00:00",
         "media_id": "17883022608633426"
-      }
-    },
-    {
-      "headline": "GTA VI - Netflix First Look! - Group Reaction!!",
-      "creator": "The Normies",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=bcWemwMLhmM",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS NETFLIX'S GTA VI REAL?",
-      "priority": 75,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just got my hands on the Netflix first look at GTA VI! I'm SHAKING with excitement! What do you guys think about the new gameplay? DM me your thoughts and let's get the debate started! #GamingCommunity #GTA6Reactions #NetflixOriginals",
-        "title": "GTA VI Netflix Leaks #Shorts #GTA6",
-        "source_views": 620272,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T08:59:51.823391+00:00"
       }
     },
     {
@@ -8158,31 +8077,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T08:45:27.109012+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-29T11:54:44.262956+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "GTA 6 HYPED OR A LETDOWN?",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it worth the hype? Let me know in the comments below! DM me your thoughts on the new game!",
-        "title": "GTA 6 REACT: Does it Live Up? #Shorts #GTA6",
-        "source_views": 152156,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T08:55:05.720280+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -11725,26 +11623,6 @@
       }
     },
     {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED'S CRAZIEST GTA6 MOMENTS!",
-      "priority": 86,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "OMG, you won't believe what Ishowspeed did in GTA 6! Share your reactions in the comments below and let's get a debate going! What's the funniest moment you've seen so far? #GTA6 #Ishowspeed #Gaming",
-        "title": "ISHOWSPEED's GTA 6 Funniest Moments #Shorts #GTA6",
-        "source_views": 3253308,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T08:51:19.730537+00:00"
-      }
-    },
-    {
       "headline": "Top 36 FUNNIEST Nick Eh 30 GTA 6 Moments😂",
       "creator": "Jameson_Gaming",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -12358,8 +12236,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T08:42:32.894844+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-29T11:48:50.292940+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
