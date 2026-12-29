@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 247.54,
+  "credits": 244.18,
   "max_credits": 500.0,
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-29T05:56:46.199728+00:00",
+  "last_checkpoint_utc": "2026-12-29T07:33:35.407993+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-29T00:16:39.322196+00:00",
+  "last_niche_analysis_utc": "2026-12-29T07:33:28.735530+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "The RAREST token in Fortnite! #typicalgamer #fortnite",
@@ -78,5 +78,5 @@
       22
     ]
   },
-  "last_insights_fetch_utc": "2026-12-29T04:42:55.979433+00:00"
+  "last_insights_fetch_utc": "2026-12-29T07:33:28.735530+00:00"
 }
