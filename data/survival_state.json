@@ -5,7 +5,7 @@
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-29T13:12:50.177325+00:00",
+  "last_checkpoint_utc": "2026-12-29T14:12:36.187022+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,13 +51,13 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-29T07:33:28.735530+00:00",
+  "last_niche_analysis_utc": "2026-12-29T14:12:31.826252+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "The RAREST token in Fortnite! #typicalgamer #fortnite",
       "Bas Jitendra ji jitna confidence mangta hai life mein",
       "Our biggest announcement ever… #fortnite #typicalgamer",
-      "Modi ji bhee kar rahe hai, humara toh banta hai #gta6 #carryminati"
+      "YouTuber Lafda Simulator bana diya🤣 Aap bhi banao aur Miami Jao"
     ],
     "ig_niche_hashtags": [
       "#fortnite",
@@ -65,18 +65,15 @@
       "#carryminati",
       "#modiji",
       "#internet",
-      "#gta6"
+      "#minivlog"
     ],
     "yt_top_creators": [
+      "Asmongold Clips",
       "Asmongold TV  ",
       "Caylus  "
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": [
-      21,
-      20,
-      22
-    ]
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-29T12:44:42.385341+00:00"
 }

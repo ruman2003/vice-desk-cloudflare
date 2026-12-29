@@ -2751,7 +2751,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "YOU WON'T BELIEVE THE CHAOS!",
       "priority": 62,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just witnessed the craziest 5-star police chase in GTA 6 and I'm still shaking! Who else has managed to get away with a rocket launcher? Share your own crazy GTA 6 moments in the comments below! #GTA6 #GamingCommunity",
         "title": "GTA 6 5-Star Police Chase! #Shorts #GTA6",
@@ -2867,6 +2867,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "18164448802507825"
+      }
+    },
+    {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "WHO DUMPED WHOM IN GTA6?",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed the craziest twist in GTA6! Who do you think got dumped? Share your thoughts in the comments! @AFGuidesHD",
+        "title": "GTA6 Jason vs Lucia Ending #Shorts #GTA6",
+        "source_views": 283986,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3309,7 +3328,7 @@
       "section_range": "*00:06:35-00:07:40",
       "viral_hook": "CAN I SURVIVE THE CHASE?",
       "priority": 62,
-      "status": "FAILED",
+      "status": "PUBLISHED",
       "metadata_json": {
         "caption": "Just got my butt kicked by a cop car... again. How do you guys handle 6-star wanted levels? Share your tips in the comments below! #GTA6 #Gaming #WantedLevel",
         "title": "GTA6 6 Star Wanted Level ESCAPE!",
@@ -3447,8 +3466,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T12:51:52.164104+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-29T14:16:54.055566+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -3470,6 +3489,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-06T07:42:29.619062+00:00",
         "media_id": "18345010294259902"
+      }
+    },
+    {
+      "headline": "GTA 6 Chapter 1 Finale | 11 Streamers, One Wild Mission",
+      "creator": "ClipsByNoon",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=CS5-YD8HMt0",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6'S FINALE TOO CRAZY?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the most insane GTA 6 finale with 11 streamers! What do you think about the wild mission? 'Thoughts?' Share your reactions in the comments below!",
+        "title": "GTA 6 Chapter 1 Finale #Shorts #GTA6",
+        "source_views": 2538,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -4134,6 +4172,27 @@
       }
     },
     {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "IS GTA 6 TOO REALISTIC?",
+      "priority": 76,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just played the new GTA 6 and I'm SHOOK! The police wanted system is on a whole different level! I've been playing for hours and I still can't get enough. What's your take on it? Share your thoughts in the comments below! #GTA6 #GamingReactions #WantedSystem",
+        "title": "GTA 6 Police Wanted System REACT!",
+        "source_views": 1492663,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T14:22:06.028623+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 How to Steal a Military Jet and Escape 5 Star Police Chase",
       "creator": "VikanGaming",
       "event_category": "5_STAR_POLICE",
@@ -4390,6 +4449,25 @@
       }
     },
     {
+      "headline": "GTA 6 LIVE IN CHAPTER 4 - EPISODE 28🦩🌴",
+      "creator": "EmMazing",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=-IzAylQAnjE",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6's EPISODE 28 A LETDOWN?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just played EP 28 and I'm still trying to process what happened! Was it a letdown or did I just miss something? Share your thoughts in the comments below! #GTA6Community #GamingReactions",
+        "title": "GTA 6 EP 28 REACTION! #Shorts #GTA6",
+        "source_views": 2298,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 LIVE on PS5 | An IShowSpeed Tribute | Full Game Marathon Part 3 #iShowSpeed #tribute #marathon",
       "creator": "UXoen ",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -4451,8 +4529,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T13:14:58.135508+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-29T14:12:36.875371+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -4729,6 +4807,27 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "IS THIS GTA 6 LEAK REAL? 🤯",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new gameplay mechanics? Share your thoughts in the comments below and let's get a debate going! #GamingCommunity #GTA6Leak",
+        "title": "#GTA6 #Shorts",
+        "source_views": 4342720,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T14:19:59.449575+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -8098,8 +8197,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T13:17:23.426519+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-29T14:14:43.795637+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -10848,6 +10947,27 @@
       }
     },
     {
+      "headline": "THE BOYS GTA 6 - LIVE",
+      "creator": "The Boys Gaming",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=yb1sV-lDWsU",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "IS GTA 6 FINALLY REVEALED?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just got my hands on some crazy GTA 6 leaks! What do you guys think is real and what's just hype? Share your thoughts in the comments below!",
+        "title": "GTA 6 LEAKS! #Shorts #GTA6",
+        "source_views": 892173,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T14:24:18.189218+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "THE COOK CHALLENGE WITH CHEF RAMSAY | Platabush Animation",
       "creator": "PlataBush",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -12249,7 +12369,7 @@
       "section_range": "*00:05:00-00:06:05",
       "viral_hook": "GTA 6 IS BROKEN",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "The streamer is SHOOK. 🤯 Have you seen this yet? Tell me your theory in the comments! 👇 #GTA6 #Asmongold #Gaming #Rockstar #Shorts",
         "title": "Asmongold Reacts to GTA 6 Chaos #Shorts #GTA6",
