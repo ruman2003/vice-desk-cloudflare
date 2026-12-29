@@ -1259,6 +1259,26 @@
       }
     },
     {
+      "headline": "Can You SURVIVE 6 Stars in GTA 6..",
+      "creator": "Caylus  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=mVogLxIVGfw",
+      "stream_timestamp_offset": "00:05:53",
+      "section_range": "*00:05:53-00:06:58",
+      "viral_hook": "IS GTA 6'S 6 STAR CHALLENGE",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "OMG I just got destroyed by this 6 star challenge in GTA 6! Who else is up for the challenge? Share your worst 6 star fails in the comments below! #GTA6 #GamingFails #SurvivalGTA",
+        "title": "GTA 6 6 Star Challenge",
+        "source_views": 1317636,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T00:17:34.322543+00:00"
+      }
+    },
+    {
       "headline": "Can You Survive 5 Stars? | GTA 6: First Time Military Chase",
       "creator": "Biscotti",
       "event_category": "5_STAR_POLICE",
@@ -2765,6 +2785,27 @@
       }
     },
     {
+      "headline": "GTA 6 - Greatest 5-Star Police Chase w/ Rocket Launcher",
+      "creator": "Truffle",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=0yfjLEyq1Yg",
+      "stream_timestamp_offset": "00:06:57",
+      "section_range": "*00:06:57-00:08:02",
+      "viral_hook": "ROCKET LAUNCHER TAKEDOWN IMMINENT!",
+      "priority": 62,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just witnessed the CRAZIEST 5-star police chase in GTA 6 history! I'm SHAKING. Did I just witness a game-changing moment? Share your thoughts in the comments below! #GTA6 #GamingReactions #RockstarGames",
+        "title": "GTA 6 5-Star Chaos! #Shorts #GTA6",
+        "source_views": 116892,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T00:29:05.314975+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "GTA 6 - How Long Can a R32 GT-R Survive in a 6 Star Wanted Level Chase?",
       "creator": "IsuckAtDriving",
       "event_category": "5_STAR_POLICE",
@@ -2867,6 +2908,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "18164448802507825"
+      }
+    },
+    {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "WHICH LUCIA WILL HE CHOOSE?",
+      "priority": 64,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "OMG, what's going on in GTA 6?! Who did Jason choose?! Share your thoughts in the comments below! I think Lucia should've been more upfront with him... What do you think? Share your reactions and let's get the conversation started!",
+        "title": "GTA 6 Lucia Drama #Shorts #GTA6",
+        "source_views": 283457,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T00:29:04.839801+00:00"
       }
     },
     {
@@ -6565,6 +6626,27 @@
       }
     },
     {
+      "headline": "Grand Theft Auto 6 Day 17 (ENDING) | GAME AWARDS LIVE REACTION",
+      "creator": "Fuzhpuzy Vods",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=5kWPpuNydC0",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 GAME AWARDS SHOCKER!",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the live Game Awards and I'm still reeling from the GTA 6 news! What do you guys think about the new gameplay mechanics? Share your thoughts in the comments below and let's get a debate going! #GTA6Reveal #GamerReaction #GameAwards",
+        "title": "GTA6 DAY 17 ENDING REACTION! #Shorts #GTA6",
+        "source_views": 8733,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T00:22:28.872678+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "Grand Theft Auto V #1 | Joe Bartolozzi",
       "creator": "Joe Bart VODs",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -7109,7 +7191,7 @@
       "section_range": "*00:06:47-00:07:52",
       "viral_hook": "GTA 6 MYTH-BUSTING EXPOSED!",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched @Caylus bust 53 GTA 6 myths! What do you think about the new game? Share your thoughts and let's get a debate going in the comments below! #GTA6Theories #GamingCommunity",
         "title": "53 GTA 6 Myths Debunked! #Shorts #GTA6",
@@ -7118,7 +7200,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-28T23:12:28.500166+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -8025,7 +8108,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 A GAME CHANGER?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it worth the hype? Let me know in the comments below and we can discuss! #Gaming #GTA6",
         "title": "GTA 6 Review - Does it Live Up? #Shorts #GTA6",
@@ -8425,6 +8508,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-13T21:15:04.381119+00:00",
         "media_id": "18103597862409521"
+      }
+    },
+    {
+      "headline": "IShowSpeed's Most Unpredictable GTA 6 Moments: From a Tiny Rock to a Tiger",
+      "creator": "Leonida Daily",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=J1szQWGltLM",
+      "stream_timestamp_offset": "00:02:04",
+      "section_range": "*00:02:04-00:03:09",
+      "viral_hook": "IS THIS GTA 6 MOMENT FAKE?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched IShowSpeed's most unpredictable GTA 6 moments and I'm SHOOK! Was that a tiny rock or a tiger? Share your thoughts in the comments below! DM me if you think it was a tiger!",
+        "title": "GTA 6 EPIC FAILS #Shorts #GTA6",
+        "source_views": 141,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T00:36:29.640741+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -10189,6 +10293,27 @@
       }
     },
     {
+      "headline": "STARTING GTA 6! (Grand Theft Auto VI Part #1)",
+      "creator": "MM7Games",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=tIccTgnjTIc",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 A DISAPPOINTMENT?",
+      "priority": 84,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "OMG, just started playing GTA 6 and I'm shocked! Is it living up to the hype? Share your thoughts in the comments below! #GTA6Reveal #GamingCommunity #GrandTheftAuto",
+        "title": "GTA 6 REACTION! #Shorts #GTA6",
+        "source_views": 1360027,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T00:34:23.400146+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "So I Played GTA 6..",
       "creator": "Asmongold TV  ",
       "event_category": "LIVE_STREAM_REACTION",
@@ -10971,6 +11096,27 @@
       }
     },
     {
+      "headline": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
+      "creator": "Typical Gamer",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=s383rL0WgV0",
+      "stream_timestamp_offset": "00:07:06",
+      "section_range": "*00:07:06-00:08:11",
+      "viral_hook": "WHAT'S INSIDE THE CRUISE SHIP?",
+      "priority": 76,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just got my hands on the new GTA 6 cruise ship and I'm SHOOK! What's the deal with the secret rooms? Share your theories in the comments below! #GTA6Theories #GamingCommunity",
+        "title": "GTA 6 Cruise Ship Exploration #Shorts #GTA6",
+        "source_views": 1351915,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T00:17:35.029180+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "Testing Everything In GTA 6",
       "creator": "LazarBeam",
       "event_category": "VEHICLE_PHYSICS",
@@ -11530,6 +11676,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18226102192353179"
+      }
+    },
+    {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:39",
+      "section_range": "*00:02:39-00:03:44",
+      "viral_hook": "ISHOWSPEED GTA 6 EPIC FAILS REVEALED!",
+      "priority": 86,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Just watched the 15th minute of IShowSpeed's GTA 6 gameplay and I'm DYING!!! What's the funniest part for you guys? Share your favorite moments in the comments below!",
+        "title": "ISHOWSPEED GTA 6 Funniest Moments! #Shorts #GTA6",
+        "source_views": 3250327,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T00:34:22.811583+00:00"
       }
     },
     {
@@ -12116,7 +12282,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS GTA 6'S DEATH SYSTEM REALISTIC?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched the most EPIC ways to die in GTA 6! Who else thinks the death system is a bit TOO realistic? Share your thoughts in the comments below! #GamingCommunity #GTA6",
         "title": "GTA 6's CRAZIEST Deaths! #Shorts #GTA6",
@@ -12125,7 +12291,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-28T23:26:11.196382+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -12322,6 +12489,27 @@
         "_processing_started_at": "2026-12-21T05:17:34.803326+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "Why GTA 6's Jason & Lucia Actors Have Been So Quiet",
+      "creator": "Reacting",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=1JUGwc9EweU",
+      "stream_timestamp_offset": "00:01:02",
+      "section_range": "*00:01:02-00:02:07",
+      "viral_hook": "WHAT'S GOING ON WITH JASON?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the latest GTA 6 trailer and I'm still wondering who's playing Jason and Lucia. Anyone else thinking the same? DM me your theories and let's discuss! #GamingCommunity #GTA6Theories",
+        "title": "GTA 6 Actors MIA #Shorts #GTA6",
+        "source_views": 3751,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-29T00:26:38.083106+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
