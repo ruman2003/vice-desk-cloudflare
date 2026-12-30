@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 42,
-  "hook_style_preset": "neon_green",
+  "clip_duration_target_sec": 45,
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
-  "hook_duration_ms": 5000,
-  "zoom_factor": 1.15,
+  "hook_duration_ms": 5500,
+  "zoom_factor": 1.18,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -13,
+    "Mythpat and MythPlays": -11,
     "Zynxize": 8,
     "Live Speedy": -14,
     "SpeedUniverse": -4,
@@ -175,13 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "Adjusting clip duration to 42 seconds to increase watch time, hook style to neon_green to grab attention, and hook duration to 5000ms to maintain curiosity. Zoo",
+  "last_mutation_reason": "Adjusting clip duration to 45 seconds to increase watch time. Switching to viral_gold hook style preset to boost engagement. Increasing hook duration to 5500ms ",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-29T20:29:20.689848+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-29T22:42:48.431080+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
@@ -300,6 +295,32 @@
         "caption_tone": {
           "from": "hinglish_story_curiosity",
           "to": "duo_share_banter"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T20:30:03.744364+00:00",
+      "reason": "Adjusting clip duration to 45 seconds to increase watch time. Switching to viral_gold hook style preset to boost engagement. Increasing hook duration to 5500ms ",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 42,
+          "to": 45
+        },
+        "hook_style_preset": {
+          "from": "neon_green",
+          "to": "viral_gold"
+        },
+        "hook_duration_ms": {
+          "from": 5000,
+          "to": 5500
+        },
+        "zoom_factor": {
+          "from": 1.15,
+          "to": 1.18
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hinglish_story_curiosity"
         }
       }
     }
