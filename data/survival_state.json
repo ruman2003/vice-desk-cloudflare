@@ -5,7 +5,7 @@
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-30T02:12:29.642761+00:00",
+  "last_checkpoint_utc": "2026-12-30T02:42:26.030585+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-29T20:29:13.666022+00:00",
+  "last_niche_analysis_utc": "2026-12-30T02:42:22.008894+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "The RAREST token in Fortnite! #typicalgamer #fortnite",
@@ -69,15 +69,10 @@
     ],
     "yt_top_creators": [
       "Asmongold TV  ",
-      "Asmongold Clips",
-      "Asmongold Clips and Asmongold TV  "
+      "Asmongold Clips"
     ],
-    "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": [
-      21,
-      20,
-      22
-    ]
+    "yt_recommended_short_sec": 34,
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-30T00:42:56.002710+00:00"
 }
