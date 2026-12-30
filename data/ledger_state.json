@@ -108,25 +108,6 @@
       }
     },
     {
-      "headline": "(GTA 6) 6 Star Wanted Level! INSANE Police Chase & CHAOS in Vice City [PS5 PRO] 4K 60FPS",
-      "creator": "NextGenPlayz",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=7AuuyNkhVSo",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "POLICE CAN'T CATCH HIM",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "The traffic cops literally shattered 💀 Who's winning this chase? Drop a 🚓 if you'd survive this! #GTA6 #RockstarGames #Gaming #PS5Pro #ViceCity",
-        "title": "GTA 6 6-Star Chaos! #Shorts #GTA6",
-        "source_views": 2830582,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "(PS5 Pro) 5-Star Military Police Chase 🪖 Grand Theft Auto VI Gameplay",
       "creator": "Aguacate Gaming 2",
       "event_category": "5_STAR_POLICE",
@@ -693,8 +674,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T07:42:34.032094+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-30T08:19:14.474326+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -758,8 +739,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T07:44:26.751854+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-30T08:20:35.460824+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -2950,25 +2931,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "18164448802507825"
-      }
-    },
-    {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 284708,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -5603,7 +5565,7 @@
       "section_range": "*00:02:00-00:03:05",
       "viral_hook": "GTA 6 EXPOSED THEM ALL",
       "priority": 88,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Asmongold caught them red-handed in GTA 6 😱 Who else saw this? Drop a 🚨 if you're shocked! #GTA6 #Asmongold #GamingClips #GamerReaction #Shorts",
         "title": "GTA 6 Just Exposed Everyone #GTA6 #Shorts",
@@ -5611,30 +5573,9 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-29T18:42:37.474662+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-30T08:12:18.845600+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 is exposing ALL of them..",
-      "creator": "Asmongold Clips and Asmongold TV  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=rR-VFGuL_GA",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "GTA 6 EXPOSED EVERYONE",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "He didn't hold back at all. 😭 Who else is calling this out? Drop a 🚨 if you agree or tell me why I'm wrong below. 👇 #GTA6 #Asmongold #GamingNews #StreamersExposed",
-        "title": "GTA 6 Exposes ALL Streamers #Shorts #GTA6",
-        "source_views": 3383996,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T07:51:08.037043+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -8290,8 +8231,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T07:47:07.869521+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-30T08:23:11.492791+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -10420,8 +10361,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T07:54:07.053198+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-30T08:14:24.832035+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -11845,7 +11786,7 @@
       "section_range": "*00:00:45-00:01:50",
       "viral_hook": "GTA6 LEAKED IN 2024?",
       "priority": 88,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Bro really said 'trust me' and then dropped this. 🤯 Is this the new gameplay or a fan mod? Let me know in the comments! 👇 #GTA6 #Gaming #Asmongold #GamerLife #Shorts",
         "title": "This GTA6 clip is INSANE #Shorts #GTA6",
@@ -11853,30 +11794,9 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T02:42:26.815261+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-30T08:16:28.777273+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "This guy is a f***ing legend..",
-      "creator": "Asmongold TV  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=e6UWIv--agc",
-      "stream_timestamp_offset": "00:04:30",
-      "section_range": "*00:04:30-00:05:35",
-      "viral_hook": "HE BROKE THE GAME",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "I’m not even joking, this is the most chaotic thing I’ve seen in the beta. 😱 Would you try this or is it too broken? Let me know in the comments! 👇 #GTA6 #Asmongold #GamingClips #VideoGames #GamerLife",
-        "title": "Asmongold reacts to this insane GTA6 glitch #Shorts #GTA6",
-        "source_views": 3112206,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T07:56:33.499858+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -13166,25 +13086,6 @@
         "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
         "media_id": "17974344132191434",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "iShowSpeed's First Time Playing GTA 6!",
-      "creator": "SpeedUniverse",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "SPEED BREAKS GTA 6 IMMEDIATELY",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "He literally screamed at the loading screen 😭🎮 Who do you think is the best streamer to play GTA 6? Drop your answer below! 👇 #GTA6 #iShowSpeed #Gaming #Viral #GamerLife",
-        "title": "iShowSpeed vs GTA 6: Total Chaos! #Shorts #GTA6",
-        "source_views": 2558899,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
