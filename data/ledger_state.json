@@ -674,8 +674,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T13:06:34.406152+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-30T13:56:09.651427+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -4218,27 +4218,6 @@
         "media_id": "18114477101257793",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS GTA 6 FINALLY PERFECT?",
-      "priority": 76,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "OMG, you guys! The new police wanted system in GTA 6 is insane! I've been waiting for this for so long! What do you think about it? Share your thoughts in the comments below! Let's get the debate started! #GTA6 #Gaming #NewGameAlert",
-        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
-        "source_views": 1495199,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T13:15:50.650968+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -8259,25 +8238,6 @@
       }
     },
     {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "I'M PLAYING GTA FOR THE 1ST TIME!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just dropped into Liberty City and I'm SHOOK. What's your take on GTA 6? DM me your thoughts! #GamingCommunity #GTA6Reactions #Mandersnatch",
-        "title": "GTA 6: Does it Live Up? #Shorts #GTA6",
-        "source_views": 164481,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "ISHOWSPEED DESTROYS YOUTUBE?! 😱 GTA 6 STREAM HITS 65 MILLION VIEWS AS THE WORLD GOES CRAZY!",
       "creator": "LeeJoker",
       "event_category": "SPEED_STREAM_HIGHLIGHT",
@@ -8865,14 +8825,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS GTA 6 A DISASTER?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think? Should Rockstar Games have done something different? Let me know in the comments or DM me your thoughts! #GamingCommunity #GTA6Reactions",
         "title": "GTA 6 FLEEKAZOID REACTION #Shorts #GTA6",
         "source_views": 14878,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-30T13:42:29.572654+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -11854,8 +11816,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T13:03:39.242380+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-30T13:44:37.620469+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
@@ -12977,28 +12939,6 @@
         "media_id": "18475359493141678",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
-      "creator": "Live Speedy and IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "ISHOWSPEED FINALLY PLAYS GTA6?!",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just watched iShowSpeed play GTA 6 for the first time What's your take on the game? DM me your thoughts! #GTA6 #GamingCommunity #iShowSpeed",
-        "title": "iShowSpeed Plays GTA 6 #Shorts #GTA6",
-        "source_views": 1790597,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T13:14:23.956220+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
