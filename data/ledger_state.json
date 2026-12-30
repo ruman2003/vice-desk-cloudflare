@@ -2959,25 +2959,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHAT JUST HAPPENED IN GTA 6?!",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just witnessed the craziest ending in GTA 6! Who did it right, Jason or Lucia? Share your thoughts in the comments! @AFGuidesHD",
-        "title": "GTA 6 Ending Scene REACTION! #Shorts #GTA6",
-        "source_views": 285391,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -4296,7 +4277,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 POLICE CHASE IS OUT OF CONTROL 🚨💥🔥",
       "priority": 76,
-      "status": "PUBLISHED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "You won't believe what happens when you get a 6-star wanted level! 🤯 Police swarms, roadblocks, and more! 😱",
         "title": "GTA 6's CRAZY Police Wanted System! #Shorts #GTA6",
@@ -4308,28 +4289,6 @@
         "media_id": "18114477101257793",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
-      "creator": "Camodo Gaming",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
-      "stream_timestamp_offset": "00:07:56",
-      "section_range": "*00:07:56-00:09:01",
-      "viral_hook": "IS GTA 6'S WANTED SYSTEM FAKE?",
-      "priority": 76,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Just played GTA 6 and I'm SHOOK! The new police wanted system is insane! What do you guys think? Is it too realistic? Share your thoughts in the comments below!",
-        "title": "GTA 6 Police Wanted System REVEALED! #Shorts #GTA6",
-        "source_views": 1496251,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T22:33:51.610867+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -6195,14 +6154,16 @@
       "section_range": "*00:04:21-00:05:26",
       "viral_hook": "GTA 6's CRAZY New First Person!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched the new GTA 6 gameplay and I'm SHAKING! What do you think about the new first person perspective? Should Rockstar have stuck with the original? Share your thoughts in the comments below!",
         "title": "GTA 6 First Person Gameplay! #Shorts #GTA6",
         "source_views": 102432,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-30T22:58:04.437467+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -8416,25 +8377,6 @@
       }
     },
     {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 THE GAME OF CENTURY?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it really worth the hype? Let me know in the comments below! DM me your thoughts on the game! #GTA6Review #GamingCommunity",
-        "title": "GTA 6 Review: Does it Live Up?! #Shorts #GTA6",
-        "source_views": 167634,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "ISHOWSPEED DESTROYS YOUTUBE?! 😱 GTA 6 STREAM HITS 65 MILLION VIEWS AS THE WORLD GOES CRAZY!",
       "creator": "LeeJoker",
       "event_category": "SPEED_STREAM_HIGHLIGHT",
@@ -10020,25 +9962,6 @@
         "media_id": "17977560573158278",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "NickEh30's MOST EVIL GTA 6 Moments!",
-      "creator": "CouRage Reacts",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=L1zNv131D4Y",
-      "stream_timestamp_offset": "00:06:58",
-      "section_range": "*00:06:58-00:08:03",
-      "viral_hook": "WHAT NICKEHCHEATED THE COMMUNITY?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "CouRage Reacts to NickEh30's CRAZY GTA 6 moments! Who else got HEATED?! Share your thoughts in the comments below! #Gaming #GTA6",
-        "title": "GTA 6 NickEh30's WORST Moments! #Shorts #GTA6",
-        "source_views": 375182,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -11830,14 +11753,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 LAUNCH DAY CHAOS UNLEASHED",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched BurntPeanut's first playthrough of GTA 6 and I'm DYING! What's the most epic fail you've seen so far? Share your thoughts in the comments below!",
         "title": "GTA 6 Funny Moments! #Shorts #GTA6",
         "source_views": 325449,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-30T23:25:33.290661+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
