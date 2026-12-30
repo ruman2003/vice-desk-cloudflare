@@ -1953,27 +1953,6 @@
       }
     },
     {
-      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
-      "stream_timestamp_offset": "00:07:30",
-      "section_range": "*00:07:30-00:08:35",
-      "viral_hook": "GTA 6 SUPERCARS REVEALED?",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Kya ye sach mein GTA 6 ki supercars hain? 🤯 Full map explore karke dekha, dimaag ghoom gaya! Comment mein batao, inme se kaunsa car aapko chahiye? 🔥 #GTA6 #Mythpat #GamingIndia #Supercars #Rockstar",
-        "title": "GTA 6 Supercars & Map Leak #Shorts #GTA6",
-        "source_views": 3961916,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T02:54:10.330446+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "Exploring GTA 6’s Driving Mechanics",
       "creator": "Hazardous",
       "event_category": "VEHICLE_PHYSICS",
@@ -2921,14 +2900,15 @@
       "section_range": "*00:01:21-00:02:26",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 64,
-      "status": "SCHEDULED",
+      "status": "SKIPPED_DEDUP",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
         "source_views": 284538,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-30T03:26:10.216562+00:00"
       }
     },
     {
@@ -5424,27 +5404,6 @@
       }
     },
     {
-      "headline": "GTA 6 has everyone fighting..",
-      "creator": "Asmongold TV  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=GFynyp0hHfE",
-      "stream_timestamp_offset": "00:12:00",
-      "section_range": "*00:12:00-00:13:05",
-      "viral_hook": "GTA 6 CHAOS BREAKS",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Asmongold is losing it over this GTA 6 clip! 😱 Is this the new standard? Drop a 🔥 if you're ready for the chaos or 🧊 if you think it's overhyped. #GTA6 #Gaming #Asmongold #GTA6Leaks #GamerLife",
-        "title": "GTA 6 Fight Scene Goes Viral #Shorts #GTA6",
-        "source_views": 3018723,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T02:49:58.823185+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "GTA 6 has turned RIDICULOUS..",
       "creator": "Asmongold TV  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -6756,6 +6715,27 @@
         "_processing_started_at": "2026-12-30T02:16:36.398293+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "Grand Theft Auto 6 Day 17 (ENDING) | GAME AWARDS LIVE REACTION",
+      "creator": "Fuzhpuzy Vods",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=5kWPpuNydC0",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 10013,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-30T03:23:17.857626+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -8242,7 +8222,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 A GAME CHANGER?",
       "priority": 75,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it worth the hype? Let me know in the comments below and we can discuss! #Gaming #GTA6",
         "title": "GTA 6 Review - Does it Live Up? #Shorts #GTA6",
@@ -8250,8 +8230,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T00:51:20.592688+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2026-12-30T03:14:08.047059+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -8269,11 +8249,11 @@
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 160248,
+        "source_views": 160609,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T02:56:50.951563+00:00",
+        "_processing_started_at": "2026-12-30T03:21:23.117042+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -10450,28 +10430,6 @@
       }
     },
     {
-      "headline": "SMii7Y Plays GTA 6 For The First Time",
-      "creator": "SMii7Y and SMii7Yplays",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=eJKZKf0gL-s",
-      "stream_timestamp_offset": "00:07:00",
-      "section_range": "*00:07:00-00:08:05",
-      "viral_hook": "HE ACTUALLY DID THIS",
-      "priority": 84,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "I literally screamed when he found that spot 😭. Is this the best part of the game yet? Tell me in the comments 👇 #GTA6 #SMii7Y #Gaming #Shorts",
-        "title": "SMii7Y's First GTA 6 Reaction is INSANE #Shorts #GTA6",
-        "source_views": 3251466,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T02:52:43.791136+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "STARTING GTA 6! (Grand Theft Auto VI Part #1)",
       "creator": "MM7Games",
       "event_category": "LIVE_STREAM_REACTION",
@@ -11602,6 +11560,27 @@
       }
     },
     {
+      "headline": "The great purge has begun..",
+      "creator": "Asmongold Clips",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=Uf9rQi6NYCs",
+      "stream_timestamp_offset": "00:00:41",
+      "section_range": "*00:00:41-00:01:46",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 2921791,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-30T03:26:33.343773+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "These GTA 6 Streamer Moments Are TOO FUNNY",
       "creator": "GTA 6 Clips",
       "event_category": "LIVE_STREAM_REACTION",
@@ -11805,7 +11784,7 @@
       "section_range": "*00:00:45-00:01:50",
       "viral_hook": "GTA6 LEAKED IN 2024?",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Bro really said 'trust me' and then dropped this. 🤯 Is this the new gameplay or a fan mod? Let me know in the comments! 👇 #GTA6 #Gaming #Asmongold #GamerLife #Shorts",
         "title": "This GTA6 clip is INSANE #Shorts #GTA6",
@@ -11859,6 +11838,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18226102192353179"
+      }
+    },
+    {
+      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
+      "creator": "Jameson_Gaming",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
+      "stream_timestamp_offset": "00:02:39",
+      "section_range": "*00:02:39-00:03:44",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 86,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 3267615,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-30T03:17:32.313603+00:00"
       }
     },
     {
@@ -12234,8 +12233,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T02:46:44.565147+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-30T03:11:08.485598+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -12544,6 +12543,27 @@
         "media_id": "18119000558033517",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "Welcome to Vice City!  GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=LMbea5SozeM",
+      "stream_timestamp_offset": "00:12:00",
+      "section_range": "*00:12:00-00:13:05",
+      "viral_hook": "VICE CITY IS REAL?",
+      "priority": 84,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Bhai, yeh Vice City ka vibe next level hai! 🌴🔥 Kya yeh final version hai? Comment mein batao! 👇 #GTA6 #Mythpat #GamingClips #ViceCity",
+        "title": "GTA 6 Vice City LIVE! 😱 #Shorts #GTA6",
+        "source_views": 19331120,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-30T03:17:32.764288+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
