@@ -5,7 +5,7 @@
   "tier": "HUNGRY",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2026-12-30T21:12:22.121669+00:00",
+  "last_checkpoint_utc": "2026-12-30T22:13:12.297916+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2026-12-30T15:46:17.898516+00:00",
+  "last_niche_analysis_utc": "2026-12-30T22:13:08.996411+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "The RAREST token in Fortnite! #typicalgamer #fortnite",
@@ -68,14 +68,11 @@
       "#minivlog"
     ],
     "yt_top_creators": [
-      "Asmongold TV  "
+      "Asmongold TV  ",
+      "The Gator Tapes | GTA 6 Clips"
     ],
     "yt_recommended_short_sec": 0,
-    "own_peak_hours_utc": [
-      21,
-      20,
-      22
-    ]
+    "own_peak_hours_utc": []
   },
   "last_insights_fetch_utc": "2026-12-30T20:30:00.677966+00:00"
 }

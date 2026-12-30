@@ -160,7 +160,8 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
-    "Asmongold TV   GTA 6 gameplay reaction"
+    "Asmongold TV   GTA 6 gameplay reaction",
+    "The Gator Tapes | GTA 6 Clips GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#fortnite",
@@ -175,22 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "Adjusting clip duration to 45 seconds to increase watch time. Switching to viral_gold hook style preset to boost engagement. Increasing hook duration to 5500ms ",
+  "last_mutation_reason": "steady_state_check",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-29T22:42:48.431080+00:00",
-      "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-30T00:42:59.207813+00:00",
       "reason": "boost_GTAlert",
@@ -323,6 +310,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-30T22:13:12.948958+00:00",
+      "reason": "steady_state_check",
+      "changed": {}
     }
   ]
 }
