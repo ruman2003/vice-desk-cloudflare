@@ -160,8 +160,7 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
-    "Asmongold TV   GTA 6 gameplay reaction",
-    "Asmongold Clips GTA 6 gameplay reaction"
+    "Asmongold TV   GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#fortnite",
@@ -176,22 +175,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "boost_GTAlert",
+  "last_mutation_reason": "ai_adapted_gen_1",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-29T10:43:37.517804+00:00",
-      "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-29T12:44:44.817032+00:00",
       "reason": "boost_GTAlert",
@@ -290,6 +275,11 @@
     {
       "timestamp_utc": "2026-12-30T07:42:34.026605+00:00",
       "reason": "boost_GTAlert",
+      "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-30T09:42:32.411568+00:00",
+      "reason": "ai_adapted_gen_1",
       "changed": {}
     }
   ]
