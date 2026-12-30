@@ -1820,8 +1820,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T20:32:11.978375+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-30T21:19:16.464462+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -2958,26 +2958,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHICH ONE WILL SHE CHOOSE?",
-      "priority": 64,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "OMG, you guys! I just watched the new GTA 6 ending scene and I'm still reeling! Jason or Lucia, who did she choose?! Share your thoughts in the comments below! DM me if you think I'm crazy for shipping Jason and Lucia! #GTA6Theories #GamingDebates",
-        "title": "GTA 6 Ending Scene SHOCKER! #Shorts #GTA6",
-        "source_views": 285207,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T20:41:02.090093+00:00"
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -3417,7 +3397,7 @@
       "section_range": "*00:06:35-00:07:40",
       "viral_hook": "CAN I SURVIVE THE CHASE?",
       "priority": 62,
-      "status": "PUBLISHED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just got my butt kicked by a cop car... again. How do you guys handle 6-star wanted levels? Share your tips in the comments below! #GTA6 #Gaming #WantedLevel",
         "title": "GTA6 6 Star Wanted Level ESCAPE!",
@@ -3429,27 +3409,6 @@
         "media_id": "18112480682206943",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 - Using The Fastest Car in the Game to Escape a 6 Star Wanted Level Chase",
-      "creator": "IsuckAtDriving",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "CAN I SURVIVE THIS CHAOTIC CHASE?",
-      "priority": 62,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched the craziest 6 star wanted level chase in GTA 6 and I'm still trying to process what just happened! Who else is hyped for this game? Let me know in the comments below! And if you're as good as you think you are, DM me your fastest escape times!",
-        "title": "GTA 6 - 6 Star Wanted Level Escape #Shorts #GTA6",
-        "source_views": 172634,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T20:41:02.092878+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -4101,14 +4060,16 @@
       "section_range": "*00:04:35-00:05:40",
       "viral_hook": "WHAT'S HAPPENING IN LIBERTY CITY?!",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just witnessed the craziest 5-star chase in GTA 6 history! Military helicopters and an alligator?! Mind. Blown. What do you think happened here? Share your theories in the comments below!",
         "title": "GTA 6 Chase Gone WRONG! #Shorts #GTA6",
         "source_views": 110,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-30T21:12:22.128998+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -6610,27 +6571,7 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-05T06:13:03.782823+00:00",
-        "media_id": "18118445552127618"
-      }
-    },
-    {
-      "headline": "Gamers React to GTA 6 Map for the first Time Compilation! (PART 1)",
-      "creator": "Lobby Reactions",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=2QmLvAl6iyo",
-      "stream_timestamp_offset": "00:05:00",
-      "section_range": "*00:05:00-00:06:05",
-      "viral_hook": "GTA 6 MAP LEAK REVEALED NOW?",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Gamers react for the first time to the GTA 6 map leak! Who do you think is hiding in Vice City? Share your theories in the comments below!",
-        "title": "GTA 6 MAP LEAK REACTION! #Shorts #GTA6",
-        "source_views": 371254,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T20:39:10.351588+00:00",
+        "media_id": "18118445552127618",
         "_consecutive_failures": 1
       }
     },
@@ -6821,8 +6762,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T20:30:03.749396+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-30T21:31:00.092971+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -8032,14 +7973,16 @@
       "section_range": "*00:01:11-00:02:16",
       "viral_hook": "WHAT IF I GET CAUGHT?",
       "priority": 62,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just stole an army truck in GTA 6 and got 5 stars... but the cops are NOT happy! What's the highest wanted level you've achieved? DM me your craziest GTA moments! #GTA6Gaming #GamingChallenges",
         "title": "GTA 6 ARMY TRUCK Heist! #Shorts #GTA6",
         "source_views": 3,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-30T21:15:52.831872+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -8399,8 +8342,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T20:36:16.961019+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-30T21:33:43.431171+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
