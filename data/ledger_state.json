@@ -2787,25 +2787,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Greatest 5-Star Police Chase w/ Rocket Launcher",
-      "creator": "Truffle",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=0yfjLEyq1Yg",
-      "stream_timestamp_offset": "00:06:57",
-      "section_range": "*00:06:57-00:08:02",
-      "viral_hook": "GTA 6 POLICE CHASE DEBACLE!",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, I just got ROCKET LAUNCHED at me by the cops! Share your craziest GTA 6 moments in the comments below! #GTA6Gaming #RocketLauncher",
-        "title": "GTA 6 5-Star Chaos! #Shorts #GTA6",
-        "source_views": 117496,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - How Long Can a R32 GT-R Survive in a 6 Star Wanted Level Chase?",
       "creator": "IsuckAtDriving",
       "event_category": "5_STAR_POLICE",
@@ -3698,25 +3679,6 @@
         "_processing_started_at": "2026-12-06T18:12:44.286217+00:00",
         "media_id": "17918963088513314",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
-      "creator": "Animals Cartoon",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=dqUdzfXR8zA",
-      "stream_timestamp_offset": "00:02:07",
-      "section_range": "*00:02:07-00:03:12",
-      "viral_hook": "JASON'S FATE REVEALED YET?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I just watched the final scene of GTA 6 and I'm still reeling from the emotional ending. Who else thinks Jason made the right choice? Share your thoughts in the comments below! #GamingCommunity #GTA6Story",
-        "title": "GTA 6 Emotional Ending #Shorts #GTA6",
-        "source_views": 2,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -4838,25 +4800,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "GTA 6 TRAILER JUST LEAKED?!",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, you guys! I just saw the craziest GTA 6 trailer leak! What do you think is real and what's just a rumor? DM me your theories! #Gaming #GTA6",
-        "title": "GTA6 LEAKED? #Shorts #GTA6",
-        "source_views": 4343456,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -5156,27 +5099,7 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-13T09:47:58.875234+00:00",
-        "media_id": "18065148464587923"
-      }
-    },
-    {
-      "headline": "GTA 6 User Reviews Are Finally Out..",
-      "creator": "Asmongold Clips",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=NBV_oeNEaxw",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "GTA 6 REVIEWERS JUST SPILLED IT!",
-      "priority": 94,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Asmongold just got his hands on GTA 6 reviews and I'm SHOOK! 'Is it worth the hype?' Share your thoughts in the comments below! #GamingReviews #GTA6",
-        "title": "GTA 6 Reviews Are OUT NOW! #Shorts #GTA6",
-        "source_views": 5321833,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T01:36:33.068330+00:00",
+        "media_id": "18065148464587923",
         "_consecutive_failures": 1
       }
     },
@@ -6769,8 +6692,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T01:16:50.452673+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-30T02:16:36.398293+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
@@ -8270,6 +8193,25 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
+      "creator": "mandersnatch",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS GTA 6 A DISAPPOINTMENT?!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Gaming with @mandersnatch! Just played GTA 6 for the first time and I'm SHOOK! Does it live up to the hype? Share your thoughts in the comments below! DM me if you're a fellow GTA fan!",
+        "title": "GTA 6 First Impression #Shorts #GTA6",
+        "source_views": 160083,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -9839,6 +9781,27 @@
       }
     },
     {
+      "headline": "NickEh30's MOST EVIL GTA 6 Moments!",
+      "creator": "CouRage Reacts",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=L1zNv131D4Y",
+      "stream_timestamp_offset": "00:06:58",
+      "section_range": "*00:06:58-00:08:03",
+      "viral_hook": "GTA 6 VIDEOS LEAKED EARLY?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "OMG, you guys! I just saw the craziest GTA 6 leaks from NickEh30's stream! What do you think about the new gameplay? Share your thoughts in the comments below! DM me if you think I'm wrong about this! #GTA6Leaks #GamingCommunity",
+        "title": "NickEh30's GTA 6 LEAKS! #Shorts #GTA6",
+        "source_views": 372220,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-30T02:30:40.571047+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "Now we know WHO killed gaming..",
       "creator": "Asmongold TV  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -10570,8 +10533,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T01:20:33.748421+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-30T02:20:19.558738+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -11473,17 +11436,17 @@
       "stream_url": "https://www.youtube.com/watch?v=4RqYHJmmmuw",
       "stream_timestamp_offset": "00:05:56",
       "section_range": "*00:05:56-00:07:01",
-      "viral_hook": "GTA 6 LEAKS ALREADY SPREADING?",
+      "viral_hook": "IS GTA 6 OVERHYPED ALREADY?",
       "priority": 94,
       "status": "FAILED",
       "metadata_json": {
-        "caption": "Asmongold TV reacts to the growing backlash around GTA 6 leaks. What's the real issue here? Share your thoughts in the comments and let's get a discussion going! #GamingCommunity #GTA6Leak #GamerReactions",
-        "title": "GTA 6 Leaks Out of Control? #Shorts #GTA6",
-        "source_views": 5413049,
+        "caption": "Asmongold shares his honest thoughts on GTA 6. What do you think about the game's backlash? Share your thoughts in the comments or DM me your opinions!",
+        "title": "GTA 6 Backlash is Real? #Shorts #GTA6",
+        "source_views": 5413073,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T01:40:10.266695+00:00",
+        "_processing_started_at": "2026-12-30T02:28:11.223214+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -11806,8 +11769,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T01:12:36.837212+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-30T02:12:29.649888+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -13267,8 +13230,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-30T01:32:17.452882+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-30T02:24:01.940409+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
