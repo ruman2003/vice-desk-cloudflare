@@ -1699,14 +1699,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS DASHIE'S GTA MOMENT THE WORST?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched the funniest moments from Dashie's GTA gameplay and I'm DYING! Who else loves watching their favorite gamers mess up in games? Share your thoughts in the comments below! #GamingCommunity #GTA6Gaming",
         "title": "Dashie's GTA FAILS! #Shorts #GTA6",
         "source_views": 978,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-31T05:42:55.627100+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -3791,25 +3793,6 @@
       }
     },
     {
-      "headline": "GTA 6 Emotional Ending 💔 | Jason & Lucia Final Scene | GTA 6 Story Gameplay",
-      "creator": "Animals Cartoon",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=dqUdzfXR8zA",
-      "stream_timestamp_offset": "00:02:07",
-      "section_range": "*00:02:07-00:03:12",
-      "viral_hook": "GTA 6's SHOCKING Jason Twist!",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I just watched the GTA 6 Jason & Lucia ending and I'm still reeling! Who else thinks this twist changes everything? Share your theories in the comments below!",
-        "title": "GTA 6 Jason & Lucia ENDING #Shorts #GTA6",
-        "source_views": 2,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 Ending 1 Full Scene | Jason and Lucia Die | Emotional Ending",
       "creator": "Lucia Caminos live",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -4173,8 +4156,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T05:12:38.007078+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-31T05:45:02.100729+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -5717,7 +5700,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS GTA 6 TOO REALISTIC?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just played GTA 6 and I'm SHOOK! Is this the most realistic open-world game ever? What do you guys think? Share your thoughts in the comments below! DM me your favorite GTA 6 moment! #GTA6Gaming #GamingCommunity",
         "title": "GTA 6 Gameplay REACTIONS #Shorts #GTA6",
@@ -5726,7 +5709,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-31T05:14:46.349537+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -7807,8 +7791,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T05:18:59.777800+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-31T05:56:50.947114+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -8476,25 +8460,6 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 A DISAPPOINTMENT?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched mandersnatch's reaction to GTA 6 and I'm SHOOK! What do you guys think about the new game? Should I give it a try or stick to the classics? #GamingCommunity #GTA6Reactions",
-        "title": "GTA 6 HYPE vs REALITY #Shorts #GTA6",
-        "source_views": 169755,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -10087,25 +10052,6 @@
       }
     },
     {
-      "headline": "NickEh30's MOST EVIL GTA 6 Moments!",
-      "creator": "CouRage Reacts",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=L1zNv131D4Y",
-      "stream_timestamp_offset": "00:06:58",
-      "section_range": "*00:06:58-00:08:03",
-      "viral_hook": "GTA 6 EVIL MOMENT REVEALED!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "I just watched NickEh30's most EVIL moments in GTA 6 and I'm SHOOK! What do you think is the WORST thing he did? Share your thoughts in the comments below!",
-        "title": "NickEh30's GTA 6 EVIL Moments! #Shorts #GTA6",
-        "source_views": 376280,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Now we know WHO killed gaming..",
       "creator": "Asmongold TV  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -11489,8 +11435,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T05:23:02.178796+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-31T05:59:02.310699+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -11923,8 +11869,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T05:27:11.755300+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-31T06:01:12.735406+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
