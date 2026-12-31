@@ -1707,8 +1707,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T05:42:55.627100+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-31T07:58:54.377892+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -1845,6 +1845,27 @@
         "_consecutive_failures": 4,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "Doja Cat Plays GTA 6 💸💗",
+      "creator": "Doja Rexha",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=p3sjoqi4QRA",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "WHAT'S NEW IN GTA 6? 🤔",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just got my hands on GTA 6 and I'm SHOOK! What's the deal with the new city? DM me your theories! #GamingCommunity #GTA6Reactions #DojaCatGaming",
+        "title": "GTA 6 LEAKS? 🤯 #Shorts #GTA6",
+        "source_views": 78483,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-31T08:11:34.088025+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -2977,6 +2998,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "18164448802507825"
+      }
+    },
+    {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "GTA 6 ENDING SCENE LEAKED?",
+      "priority": 64,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "I just witnessed the craziest ending in GTA 6! Who do you think got dumped? Share your thoughts in the comments below and let's get the debate started! #GTA6Theories #GamingDebates",
+        "title": "GTA 6 Ending Scene Leaked #Shorts #GTA6",
+        "source_views": 285841,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-31T08:14:26.537178+00:00"
       }
     },
     {
@@ -4148,7 +4189,7 @@
       "section_range": "*00:02:12-00:03:17",
       "viral_hook": "IS GTA 6'S GATOR A DEATH SENTENCE?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just got my hands on GTA 6 and I'm already dying from laughter! Who else thinks the Gator is a game-changer? 'It's so cool!' - me 'You're gonna die' - my wallet #GTA6FunnyMoments #GamingReactions #GTA6Gator",
         "title": "GTA 6 Funny Moments: Gator Edition #Shorts #GTA6",
@@ -4157,7 +4198,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-31T05:45:02.100729+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -4952,6 +4994,27 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "IS GTA 6 LOST FOREVER?!?",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new storyline? DM me your thoughts and let's get a debate going! #GamingCommunity #GTA6Trailer #GTA6Gameplay",
+        "title": "#GTA6 #Shorts",
+        "source_views": 4345435,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-31T08:02:10.599588+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -7783,7 +7846,7 @@
       "section_range": "*00:02:12-00:03:17",
       "viral_hook": "IS THIS GATOR REAL OR FAKE?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just found the funniest gator in #GTA6 and I'm DYING! Is this a glitch or a new Easter egg? Share your theories in the comments below! #Gaming #GTA6Leaks",
         "title": "GTA 6's CRAZIEST Gator! #Shorts #GTA6",
@@ -7792,7 +7855,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-31T05:56:50.947114+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -8460,6 +8524,27 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
+      "creator": "mandersnatch",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "GTA 6 MIND-BLOWING OR DISAPPOINTING?!",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just dropped into GTA 6 and my mind is blown...but is it worth the hype?! Share your thoughts in the comments below! Let's discuss in the DMs too!",
+        "title": "GTA 6 Review #Shorts #GTA6",
+        "source_views": 170400,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-31T08:08:58.551979+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -10052,6 +10137,25 @@
       }
     },
     {
+      "headline": "NickEh30's MOST EVIL GTA 6 Moments!",
+      "creator": "CouRage Reacts",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=L1zNv131D4Y",
+      "stream_timestamp_offset": "00:06:58",
+      "section_range": "*00:06:58-00:08:03",
+      "viral_hook": "GTA 6's Darkest Secret Exposed!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I just watched NickEh30's most evil GTA 6 moments and I'm SHOOK! What's the most evil thing you've done in GTA? Share your worst moments in the comments below! #GTA6 #GamingReactions #CouRageReact",
+        "title": "NickEh30's EVIL GTA 6 Moments! #Shorts #GTA6",
+        "source_views": 376631,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Now we know WHO killed gaming..",
       "creator": "Asmongold TV  ",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -10113,6 +10217,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-06T22:12:37.188026+00:00",
         "media_id": "18184509505432145"
+      }
+    },
+    {
+      "headline": "PEANUT NEW BEST & FUNNIEST GTA 6 MOMENTS for 36 MINUTES",
+      "creator": "BurntPeanut Plus",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=0LcWbuUbRfI",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "GTA 6 LEAKS EXPOSED YET?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched 36 minutes of BurntPeanut Plus' new best and funniest GTA 6 moments and I'm SHOOK! What do you think about these leaks? DM me your thoughts!",
+        "title": "GTA 6 LEAKS EXPOSED #Shorts #GTA6",
+        "source_views": 623215,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -10811,6 +10934,25 @@
       }
     },
     {
+      "headline": "Speed Starts The Cartel Heist in GTA 6 and Everything Goes Wrong",
+      "creator": "Vice Snake",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=nfkAVmMzU5I",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "WITNESS THE CHAOS UNLEASHED IN GTA 6!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just when I thought I had this heist down, Vice Snake's speedrun in GTA 6 turned it into a disaster! Who else has experienced this kind of chaos in the game? Share your worst heist fails in the comments below!",
+        "title": "GTA 6 Speed Cartel Heist FAIL #Shorts #GTA6",
+        "source_views": 8831,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "SpeedUniverse Plays GTA 6! My Honest Reaction to This Insane Stealth Gameplay 😱",
       "creator": "best cliper",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -11427,7 +11569,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS DWAYNE'S REPUTATION AT RISK?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched @DwayneKyng's crazy GTA VI gameplay and I'm SHOOK! Was he too reckless or did he just get LUCKY? Share your thoughts in the comments below and let's get the debate started! #GamingCommunity #GTA6",
         "title": "GTA VI LIVESTREAM REACTION | #Shorts #GTA6",
@@ -11436,7 +11578,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-31T05:59:02.310699+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -11861,7 +12004,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "GTA 6 LAUNCH DAY CHAOS UNLEASHED",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched BurntPeanut's first playthrough of GTA 6 and I'm DYING! What's the most epic fail you've seen so far? Share your thoughts in the comments below!",
         "title": "GTA 6 Funny Moments! #Shorts #GTA6",
@@ -11870,7 +12013,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-31T06:01:12.735406+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -12466,6 +12610,27 @@
         "_processing_started_at": "2026-12-26T20:14:36.323282+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "WE GETTING OUT THIS DUMP!! LET'S HEAD TO VICE CITY!! [GTA 6] [#03] [LIVE]",
+      "creator": "DashieGames",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=YQ-jPo61nMI",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "WHAT LIES BEYOND THE CITY?",
+      "priority": 75,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Dashie's reaction is EVERYTHING! 'Is Vice City gonna be the best city?' Share your thoughts in the comments below! #GTA6 #ViceCity #GamingReactions",
+        "title": "GTA 6 Vice City Adventure #Shorts #GTA6",
+        "source_views": 657597,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-31T08:05:47.119390+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -13872,6 +14037,28 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-31T05:31:19.950401+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "🔴LIVE | GTA 6 | DAY 2 | VICE CITY | SUPER CARS/HYPER CARS | #1 GTA 6 DRIVER | #BUNGULATE",
+      "creator": "TheBurntPeanut",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=YylVwL4UIFU",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "WHAT'S NEXT FOR GTA 6?",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "OMG, what just happened in Vice City?! I need to know if you guys think I'm crazy for taking that hypercar jump! Share your thoughts in the comments below or DM me! #GTA6 #GamingReactions #ViceCity",
+        "title": "GTA 6 DAY 2 REACT",
+        "source_views": 3878421,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-31T08:15:20.217730+00:00",
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
