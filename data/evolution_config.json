@@ -176,34 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-30T20:30:03.744364+00:00",
-      "reason": "Adjusting clip duration to 45 seconds to increase watch time. Switching to viral_gold hook style preset to boost engagement. Increasing hook duration to 5500ms ",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 42,
-          "to": 45
-        },
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "hook_duration_ms": {
-          "from": 5000,
-          "to": 5500
-        },
-        "zoom_factor": {
-          "from": 1.15,
-          "to": 1.18
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-30T22:13:12.948958+00:00",
       "reason": "steady_state_check",
@@ -340,6 +314,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-31T19:45:53.266392+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }

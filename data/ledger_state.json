@@ -4964,7 +4964,7 @@
       "section_range": "*00:03:27-00:04:32",
       "viral_hook": "WHAT'S WRONG WITH GTA 6 NPCs?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Reacting to the WORST GTA 6 NPC moments with the community! What do you think is going on with these NPCs? Share your thoughts in the comments below!",
         "title": "GTA 6 NPC FAILS #Shorts #GTA6",
@@ -4973,7 +4973,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-31T18:46:06.144931+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -5451,8 +5452,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T18:49:32.390775+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-31T19:45:53.271420+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -6917,8 +6918,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T18:52:46.732329+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-31T19:48:37.538833+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -9171,8 +9172,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T18:42:34.100783+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-31T19:50:31.710824+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -9645,8 +9646,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T18:55:05.378295+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-31T19:53:15.043082+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -10851,8 +10852,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T18:58:11.835895+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-31T19:55:33.248742+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -11655,8 +11656,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T18:24:40.095761+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-31T19:59:26.493836+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
