@@ -1699,7 +1699,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "IS DASHIE'S GTA MOMENT THE WORST?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just watched the funniest moments from Dashie's GTA gameplay and I'm DYING! Who else loves watching their favorite gamers mess up in games? Share your thoughts in the comments below! #GamingCommunity #GTA6Gaming",
         "title": "Dashie's GTA FAILS! #Shorts #GTA6",
@@ -1708,7 +1708,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2026-12-31T11:50:44.641128+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -1841,8 +1842,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T11:53:11.345303+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-31T12:14:23.096929+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -2467,8 +2468,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T11:47:40.786338+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-31T12:12:16.843159+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -7110,8 +7111,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T11:42:22.282524+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-31T12:26:10.278300+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -8500,8 +8501,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T11:56:21.699084+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-31T12:28:20.747141+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -9857,8 +9858,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T11:44:32.972487+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-31T12:30:31.303939+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
