@@ -177,22 +177,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-30T15:46:24.183687+00:00",
-      "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_green",
-          "to": "viral_gold"
-        },
-        "caption_tone": {
-          "from": "hot_take_debate",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-30T18:16:55.632349+00:00",
       "reason": "Adjusting clip duration to 42 seconds to increase watch time, hook style to neon_green to grab attention, and hook duration to 5000ms to maintain curiosity. Zoo",
@@ -362,6 +348,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:49:24.580347+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }
