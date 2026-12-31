@@ -1707,8 +1707,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T11:19:45.839935+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-31T11:50:44.641128+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -1841,8 +1841,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T11:21:51.834329+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-31T11:53:11.345303+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -2467,8 +2467,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T11:36:01.329660+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-31T11:47:40.786338+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -2893,25 +2893,6 @@
         "_processing_started_at": "2026-12-04T01:12:43.119177+00:00",
         "media_id": "18121511411107587",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 - Greatest 5-Star Police Chase w/ Rocket Launcher",
-      "creator": "Truffle",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=0yfjLEyq1Yg",
-      "stream_timestamp_offset": "00:06:57",
-      "section_range": "*00:06:57-00:08:02",
-      "viral_hook": "WILL GTA 6 TOP THE CHASE?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, just witnessed the wildest police chase in GTA 6 history! Can't believe they're using a rocket launcher! What's your take on this new feature? Share your thoughts in the comments below!",
-        "title": "GTA 6's CRAZIEST Police Chase! #Shorts #GTA6",
-        "source_views": 118277,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -3471,25 +3452,6 @@
         "media_id": "18112480682206943",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 - Using The Fastest Car in the Game to Escape a 6 Star Wanted Level Chase",
-      "creator": "IsuckAtDriving",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "CAN I SURVIVE THE 6 STAR CHASE?",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got a 6 star wanted level and I'm using the fastest car in the game to try and escape! Can I make it out alive? DM me if you think I'll make it! #GTA6 #GamingCommunity #WantedLevel",
-        "title": "GTA 6 - 6 Star Wanted Level Escape! #Shorts #GTA6",
-        "source_views": 174370,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -7140,14 +7102,16 @@
       "section_range": "*00:04:34-00:05:39",
       "viral_hook": "WHEELCHAIR ESCAPE GOES HORRIBLY WRONG?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just watched the craziest escape attempt on a wheelchair in GTA 6! Was it genius or reckless? Share your thoughts in the comments below!",
         "title": "Greatest Escape on Wheelchair?! #Shorts #GTA6",
         "source_views": 153622,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-31T11:42:22.282524+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -8536,8 +8500,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T11:26:00.027337+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2026-12-31T11:56:21.699084+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -8661,25 +8625,6 @@
         "_processing_started_at": "2026-12-07T16:42:35.925630+00:00",
         "media_id": "18349870903258006",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "IShowSpeed BREAKS DOWN During GTA 6's Ending 💔",
-      "creator": "NoahSensei",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=4gLSdUl6I0k",
-      "stream_timestamp_offset": "00:07:28",
-      "section_range": "*00:07:28-00:08:33",
-      "viral_hook": "IS GTA 6'S ENDING TOO MUCH?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched IShowSpeed's breakdown of GTA 6's ending and I'm SHOOK. What did you think of the final scene? Share your thoughts in the comments below!",
-        "title": "ISHOWSPEED GTA 6 ENDING REACTION #Shorts #GTA6",
-        "source_views": 436328,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -9904,14 +9849,16 @@
       "section_range": "*00:02:46-00:03:51",
       "viral_hook": "IS NIKO BELLIC REALLY BACK?!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just when I thought I was out, Niko Bellic pulls me back in! Thoughts on this GTA VI bombshell? Share your theories in the comments below! #Gaming #GTA6",
         "title": "React to GTA VI Niko Bellic News! #Shorts #GTA6",
         "source_views": 62859,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-31T11:44:32.972487+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
