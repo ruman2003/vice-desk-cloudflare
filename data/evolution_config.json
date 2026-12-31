@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 39,
-  "hook_style_preset": "neon_cyan",
+  "clip_duration_target_sec": 45,
+  "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
-  "hook_duration_ms": 5500,
-  "zoom_factor": 1.21,
+  "hook_duration_ms": 6000,
+  "zoom_factor": 1.18,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hinglish_story_curiosity",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -24,7 +24,7 @@
     "Unknown Streamer": 4,
     "Skiff": -1,
     "Live Insaan": 4,
-    "Mythpat and MythPlays": -11,
+    "Mythpat and MythPlays": -8,
     "Zynxize": 8,
     "Live Speedy": -14,
     "SpeedUniverse": -4,
@@ -176,13 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "ai_adapted_gen_1",
+  "last_mutation_reason": "Based on the analysis of the best-performing reel, we're increasing the clip duration to 45 seconds to allow for more engaging content. The hook style is being ",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-30T03:11:08.480754+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-30T05:13:02.991196+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
@@ -323,6 +318,32 @@
       "timestamp_utc": "2026-12-31T01:03:20.108035+00:00",
       "reason": "ai_adapted_gen_1",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2026-12-31T04:00:00.729472+00:00",
+      "reason": "Based on the analysis of the best-performing reel, we're increasing the clip duration to 45 seconds to allow for more engaging content. The hook style is being ",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 39,
+          "to": 45
+        },
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "viral_gold"
+        },
+        "hook_duration_ms": {
+          "from": 5500,
+          "to": 6000
+        },
+        "zoom_factor": {
+          "from": 1.21,
+          "to": 1.18
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hinglish_story_curiosity"
+        }
+      }
     }
   ]
 }
