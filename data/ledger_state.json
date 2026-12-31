@@ -1834,7 +1834,7 @@
       "section_range": "*00:07:04-00:08:09",
       "viral_hook": "GTA 6 LEAKS EXPOSED SOON?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "OMG, you guys! I just got my hands on GTA 6 and I'm SHOOK! What do you think about the new map? Let me know in the comments below! I'll be sharing more of my reactions and gameplay in the coming days. #GamingCommunity #GTA6Leak",
         "title": "GTA 6 FIRST LOOK! #Shorts #GTA6",
@@ -2468,8 +2468,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T12:12:16.843159+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-31T13:12:57.049435+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -7111,8 +7111,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T12:26:10.278300+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-31T13:15:04.024290+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -8493,7 +8493,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 A GAME CHANGER?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it worth the hype? Let me know in the comments below and we can discuss! #Gaming #GTA6",
         "title": "GTA 6 Review - Does it Live Up? #Shorts #GTA6",
@@ -9858,8 +9858,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T12:30:31.303939+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-31T13:17:16.930418+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -10198,8 +10198,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T11:29:01.921206+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-31T13:19:28.349007+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -12574,8 +12574,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T11:31:46.680784+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-31T13:37:23.565872+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
