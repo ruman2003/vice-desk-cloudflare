@@ -2959,25 +2959,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHOM IN GTA 6?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the craziest ending in GTA 6! Who do you think dumped the other? Share your thoughts in the comments below! #GTA6 #GamingDebates #AFGuidesHD",
-        "title": "GTA 6 Jason vs Lucia DUMPING SCENE!",
-        "source_views": 285499,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -4146,14 +4127,16 @@
       "section_range": "*00:02:12-00:03:17",
       "viral_hook": "IS GTA 6'S GATOR A DEATH SENTENCE?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just got my hands on GTA 6 and I'm already dying from laughter! Who else thinks the Gator is a game-changer? 'It's so cool!' - me 'You're gonna die' - my wallet #GTA6FunnyMoments #GamingReactions #GTA6Gator",
         "title": "GTA 6 Funny Moments: Gator Edition #Shorts #GTA6",
         "source_views": 44876,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-31T01:42:39.103437+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -4475,8 +4458,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T01:03:20.114653+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2026-12-31T01:47:58.393224+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
@@ -5704,8 +5687,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T01:11:41.170483+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2026-12-31T02:05:53.560998+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -7777,14 +7760,16 @@
       "section_range": "*00:02:12-00:03:17",
       "viral_hook": "IS THIS GATOR REAL OR FAKE?",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just found the funniest gator in #GTA6 and I'm DYING! Is this a glitch or a new Easter egg? Share your theories in the comments below! #Gaming #GTA6Leaks",
         "title": "GTA 6's CRAZIEST Gator! #Shorts #GTA6",
         "source_views": 33782,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2026-12-31T01:45:50.480587+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -13200,28 +13185,6 @@
         "media_id": "18475359493141678",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
-      "creator": "Live Speedy and IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "ISHEWSPEED'S GTA 6 SECRET REVEAL?",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "OMG, is this the new GTA 6 storyline?! Live Speedy and IShowSpeed react to the full game! What do you think about the new graphics? DM me your thoughts and let's get a debate going! #GTA6Gameplay #GamingReactions",
-        "title": "GTA 6 Gameplay Reaction! #Shorts #GTA6",
-        "source_views": 1793269,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T01:10:14.545184+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
       }
     },
     {
