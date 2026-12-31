@@ -161,7 +161,8 @@
   ],
   "learned_search_queries": [
     "Asmongold TV   GTA 6 gameplay reaction",
-    "The Gator Tapes | GTA 6 Clips GTA 6 gameplay reaction"
+    "DashieGames GTA 6 gameplay reaction",
+    "BurntPeanut Plus GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#fortnite",
@@ -176,22 +177,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "Based on the analysis of the best-performing reel, we're increasing the clip duration to 45 seconds to allow for more engaging content. The hook style is being ",
+  "last_mutation_reason": "steady_state_check",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-30T05:13:02.991196+00:00",
-      "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
-      "changed": {
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-30T07:42:34.026605+00:00",
       "reason": "boost_GTAlert",
@@ -344,6 +331,11 @@
           "to": "hinglish_story_curiosity"
         }
       }
+    },
+    {
+      "timestamp_utc": "2026-12-31T04:43:14.450120+00:00",
+      "reason": "steady_state_check",
+      "changed": {}
     }
   ]
 }

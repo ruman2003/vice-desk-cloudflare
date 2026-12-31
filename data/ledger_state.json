@@ -4135,8 +4135,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T04:02:07.255524+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-31T04:45:20.993670+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -4458,8 +4458,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T04:00:00.736445+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2026-12-31T04:43:14.456585+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
@@ -5687,8 +5687,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T04:04:19.146842+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2026-12-31T04:47:31.908935+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -6204,8 +6204,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T04:06:14.456422+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2026-12-31T04:51:02.265840+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -7768,8 +7768,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T04:08:27.612807+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-31T04:54:17.172059+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -11412,8 +11412,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-31T04:10:22.315024+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2026-12-31T04:57:23.950183+00:00",
+        "_consecutive_failures": 3
       }
     },
     {

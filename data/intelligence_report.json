@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T22:13:12.950229+00:00",
+  "generated_at_utc": "2026-12-31T04:43:14.451047+00:00",
   "niche_scope": "GTA 6 / Gaming Creator Reactions & Clips",
   "publish_health": {
     "status": "HEALTHY",
@@ -9,7 +9,7 @@
   },
   "survival": {
     "generation": 1,
-    "credits": 217.57,
+    "credits": 211.61,
     "tier": "HUNGRY",
     "active_strategy": "curiosity_gap_share",
     "total_deaths": 0
@@ -18,7 +18,7 @@
     "available": false,
     "account": {
       "followers_count": 0,
-      "reach_day": 15,
+      "reach_day": 28,
       "profile_views_day": 0,
       "accounts_engaged_day": 0,
       "total_interactions_day": 0,
@@ -62,14 +62,14 @@
       "save": 0,
       "question": 0
     },
-    "avg_engagement_per_1k_followers": 33.42,
+    "avg_engagement_per_1k_followers": 33.48,
     "top_examples": [
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 87320,
+        "likes": 87345,
         "comments": 885,
-        "eng_per_1k": 85.63,
+        "eng_per_1k": 85.66,
         "lead": "The RAREST token in Fortnite! #typicalgamer #fortnite",
         "hashtags": [
           "#typicalgamer",
@@ -80,9 +80,9 @@
       {
         "handle": "carryminati",
         "media_product_type": "REELS",
-        "likes": 1006600,
-        "comments": 5182,
-        "eng_per_1k": 55.84,
+        "likes": 1006940,
+        "comments": 5185,
+        "eng_per_1k": 55.87,
         "lead": "Bas Jitendra ji jitna confidence mangta hai life mein",
         "hashtags": [
           "#carryminati",
@@ -94,9 +94,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 26786,
+        "likes": 26832,
         "comments": 320,
-        "eng_per_1k": 26.4,
+        "eng_per_1k": 26.45,
         "lead": "Our biggest announcement ever… #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -107,9 +107,9 @@
       {
         "handle": "mythpat",
         "media_product_type": "REELS",
-        "likes": 54584,
-        "comments": 346,
-        "eng_per_1k": 16.63,
+        "likes": 54826,
+        "comments": 350,
+        "eng_per_1k": 16.7,
         "lead": "YouTuber Lafda Simulator bana diya🤣 Aap bhi banao aur Miami Jao",
         "hashtags": [
           "#minivlog",
@@ -122,9 +122,9 @@
       {
         "handle": "typicalgamer",
         "media_product_type": "REELS",
-        "likes": 9248,
+        "likes": 9402,
         "comments": 102,
-        "eng_per_1k": 9.1,
+        "eng_per_1k": 9.23,
         "lead": "Mystery package from Fortnite! #fortnite #typicalgamer",
         "hashtags": [
           "#fortnite",
@@ -139,69 +139,82 @@
     "own_channel": {
       "available": false
     },
-    "videos_analyzed": 5,
+    "videos_analyzed": 10,
     "recommended_short_duration_sec": 0,
     "top_niche_creators": [
       "Asmongold TV  ",
-      "The Gator Tapes | GTA 6 Clips"
+      "DashieGames",
+      "BurntPeanut Plus",
+      "JoblessGarrett",
+      "OutlawGarry"
     ],
     "top_niche_titles": [
-      "GTA 6 has turned RIDICULOUS..",
-      "GTA 6 is not beating the allegations..",
-      "GTA 6 just took a turn..",
-      "GTA 6 is OUT OF CONTROL..",
-      "Asmongold: Best Moments in GTA 6 | First Reactions, Car Crashes & Police Shootouts"
+      "So I Played GTA 6..",
+      "GTA 6 has everyone fighting..",
+      "Bro thought this was in GTA 6..",
+      "IT'S ACTUALLY HERE!! PLAYING GTA 6 USING THE XBOX ALLIGATOR CONTROLLER!! [#01] [LIVE]",
+      "GTA 6 is OUT OF CONTROL.."
     ],
     "top_videos": [
       {
-        "id": "eQ0LhWrcuKQ",
-        "title": "GTA 6 has turned RIDICULOUS..",
+        "id": "oyHFwPNd_c4",
+        "title": "So I Played GTA 6..",
         "uploader": "Asmongold TV  ",
-        "views": 2464380,
+        "views": 3960503,
         "likes": 0,
-        "duration": 17286,
+        "duration": 32186,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=eQ0LhWrcuKQ"
+        "url": "https://www.youtube.com/watch?v=oyHFwPNd_c4"
       },
       {
-        "id": "tWLGN2nj3ec",
-        "title": "GTA 6 is not beating the allegations..",
+        "id": "GFynyp0hHfE",
+        "title": "GTA 6 has everyone fighting..",
         "uploader": "Asmongold TV  ",
-        "views": 1310622,
+        "views": 3018891,
         "likes": 0,
-        "duration": 20780,
+        "duration": 2575,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=tWLGN2nj3ec"
+        "url": "https://www.youtube.com/watch?v=GFynyp0hHfE"
       },
       {
-        "id": "7Guz4LGG4_Q",
-        "title": "GTA 6 just took a turn..",
+        "id": "t1oaqWOv-Wk",
+        "title": "Bro thought this was in GTA 6..",
         "uploader": "Asmongold TV  ",
-        "views": 1137536,
+        "views": 2761030,
         "likes": 0,
-        "duration": 17110,
+        "duration": 1160,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=7Guz4LGG4_Q"
+        "url": "https://www.youtube.com/watch?v=t1oaqWOv-Wk"
+      },
+      {
+        "id": "oY6WoNCB_f4",
+        "title": "IT'S ACTUALLY HERE!! PLAYING GTA 6 USING THE XBOX ALLIGATOR CONTROLLER!! [#01] [LIVE]",
+        "uploader": "DashieGames",
+        "views": 1998547,
+        "likes": 0,
+        "duration": 31245,
+        "like_ratio_pct": 0.0,
+        "url": "https://www.youtube.com/watch?v=oY6WoNCB_f4"
       },
       {
         "id": "2XsCQhNqs0w",
         "title": "GTA 6 is OUT OF CONTROL..",
         "uploader": "Asmongold TV  ",
-        "views": 1087475,
+        "views": 1087775,
         "likes": 0,
         "duration": 21332,
         "like_ratio_pct": 0.0,
         "url": "https://www.youtube.com/watch?v=2XsCQhNqs0w"
       },
       {
-        "id": "rTCj4VT-7wY",
-        "title": "Asmongold: Best Moments in GTA 6 | First Reactions, Car Crashes & Police Shootouts",
-        "uploader": "The Gator Tapes | GTA 6 Clips",
-        "views": 9,
+        "id": "cat24Pzh-pI",
+        "title": "So I Beat GTA 6..",
+        "uploader": "Asmongold TV  ",
+        "views": 890251,
         "likes": 0,
-        "duration": 1069,
+        "duration": 47618,
         "like_ratio_pct": 0.0,
-        "url": "https://www.youtube.com/watch?v=rTCj4VT-7wY"
+        "url": "https://www.youtube.com/watch?v=cat24Pzh-pI"
       }
     ]
   },
@@ -216,7 +229,8 @@
     "applied_mutations": {
       "learned_search_queries": [
         "Asmongold TV   GTA 6 gameplay reaction",
-        "The Gator Tapes | GTA 6 Clips GTA 6 gameplay reaction"
+        "DashieGames GTA 6 gameplay reaction",
+        "BurntPeanut Plus GTA 6 gameplay reaction"
       ],
       "learned_hashtags": [
         "#fortnite",
@@ -229,14 +243,15 @@
     },
     "suggested_search_queries": [
       "Asmongold TV   GTA 6 gameplay reaction",
-      "The Gator Tapes | GTA 6 Clips GTA 6 gameplay reaction"
+      "DashieGames GTA 6 gameplay reaction",
+      "BurntPeanut Plus GTA 6 gameplay reaction"
     ],
     "learned_hashtags": [
       "#typicalgamer"
     ]
   },
   "lessons": [
-    "Niche IG Benchmark (6 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 33.42 eng/1k followers; top tags=#fortnite, #typicalgamer, #carryminati, #modiji.",
-    "YouTube Niche Benchmark (5 GTA 6 videos): top creators=Asmongold TV  , The Gator Tapes | GTA 6 Clips, avg short length=48s."
+    "Niche IG Benchmark (6 reels across ishowspeed, carryminati, mythpat, typicalgamer): avg 33.48 eng/1k followers; top tags=#fortnite, #typicalgamer, #carryminati, #modiji.",
+    "YouTube Niche Benchmark (10 GTA 6 videos): top creators=Asmongold TV  , DashieGames, BurntPeanut Plus, avg short length=48s."
   ]
 }
