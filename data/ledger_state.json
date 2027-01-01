@@ -108,6 +108,27 @@
       }
     },
     {
+      "headline": "(GTA 6) 6 Star Wanted Level! INSANE Police Chase & CHAOS in Vice City [PS5 PRO] 4K 60FPS",
+      "creator": "NextGenPlayz",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=7AuuyNkhVSo",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "THEY CANNOT CATCH ME",
+      "priority": 76,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "The police literally gave up on this one 😭💀 Who else thinks this AI is too smart? Drop a '🚨' if you'd survive this chase or '🏃' if you're already hiding. #GTA6 #ViceCity #Gaming #Shorts #NextGenPlayz",
+        "title": "6 Star Wanted Chaos in Vice City! #Shorts #GTA6",
+        "source_views": 2841345,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-01T10:23:23.935965+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "(PS5 Pro) 5-Star Military Police Chase 🪖 Grand Theft Auto VI Gameplay",
       "creator": "Aguacate Gaming 2",
       "event_category": "5_STAR_POLICE",
@@ -332,7 +353,7 @@
       "section_range": "*00:04:08-00:05:13",
       "viral_hook": "GTA 6 HIDDEN GAME MODE EXPOSED?",
       "priority": 76,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "I just watched the 25 Things Rockstar Didn't Think Anyone Would Try video and I'm SHOOK! What's the craziest thing you'd do in GTA 6? Share your thoughts in the comments below!",
         "title": "25 Things Rockstar Didn't Think #GTA6 #Shorts",
@@ -341,7 +362,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2027-01-01T09:29:05.515997+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -998,8 +1020,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T09:21:49.359224+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2027-01-01T10:13:04.837662+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -3052,13 +3074,13 @@
       "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
       "stream_timestamp_offset": "00:01:21",
       "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPS WHO IN GTA 6?",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 64,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched the new GTA 6 ending scene and I'm still trying to process what just happened. Who do you think got dumped? Share your thoughts in the comments below! @AFGuidesHD #GTA6Story #GamingReactions",
-        "title": "GTA 6 Jason vs Lucia Ending Scene #Shorts #GTA6",
-        "source_views": 286676,
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 286738,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65
@@ -5063,27 +5085,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:01:00",
-      "section_range": "*00:01:00-00:02:05",
-      "viral_hook": "WHAT'S GOING ON IN GTA 6?!",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new storyline? Share your theories in the comments below! #Gaming #GTA6Theories",
-        "title": "#GTA6 #Shorts",
-        "source_views": 4347256,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T09:33:00.456199+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -7016,7 +7017,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -7024,31 +7025,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T07:20:37.121621+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2027-01-01T10:15:12.152641+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "Girlfriends Secretly Watch Their Boyfriends Play GTA 6",
-      "creator": "REACT",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=g21oqfMOImY",
-      "stream_timestamp_offset": "00:09:01",
-      "section_range": "*00:09:01-00:10:06",
-      "viral_hook": "BOYFRIEND'S SECRET GTA 6 HABIT",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just found out my boyfriend's been playing GTA 6 for 12 hours straight Anyone else's partner a gaming addict? Share your gaming partner's craziest habits! #GamingRelationships #GTA6",
-        "title": "GTA 6: BF's Secret Habit #Shorts #GTA6",
-        "source_views": 226638,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T09:38:35.273029+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -8687,13 +8667,13 @@
       "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
       "stream_timestamp_offset": "00:15:00",
       "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 A GAMING DISASTER?",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just dropped into GTA 6 for the first time... and I'm SHOOK! Is this game a masterpiece or a mess? DM me your thoughts and let's get the debate going! #GamingReactions #GTA6",
-        "title": "GTA 6: Does it Live Up? #Shorts #GTA6",
-        "source_views": 175859,
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 175948,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65
@@ -8817,27 +8797,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-07T16:42:35.925630+00:00",
         "media_id": "18349870903258006",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "IShowSpeed BREAKS DOWN During GTA 6's Ending 💔",
-      "creator": "NoahSensei",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=4gLSdUl6I0k",
-      "stream_timestamp_offset": "00:07:28",
-      "section_range": "*00:07:28-00:08:33",
-      "viral_hook": "IS IShowSpeed's Collapse FAKE OR REAL?",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "NOAHSENSEI Reacts: IShowSpeed's shocking breakdown during GTA 6's epic finale! Is this a scripted drama or the real deal? Share your thoughts in the comments! #GamingReactions #GTA6Controversy",
-        "title": "IShS Breaks Down During GTA6? #Shorts #GTA6",
-        "source_views": 437938,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T09:35:44.086890+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -9173,25 +9132,6 @@
       }
     },
     {
-      "headline": "IShowSpeed's TOP 30 Moments Playing GTA 6 (Full Game)",
-      "creator": "RankWasted",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=u2TnuLJZb20",
-      "stream_timestamp_offset": "00:06:00",
-      "section_range": "*00:06:00-00:07:05",
-      "viral_hook": "IS SHOWSPEED'S SECRET WEAKNESS?",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched IShowSpeed's TOP 30 Moments in GTA 6 and I'm SHOOK! He got so far, but can he actually WIN? Share your thoughts in the comments below!",
-        "title": "IS SHOWSPEED BEATABLE? #GTA6 #Shorts",
-        "source_views": 1478,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "IShowSpeed’s TOP 10 FUNNIEST GTA 6 Moments 😂😭 (I CAN’T STOP LAUGHING!)",
       "creator": "THE FUN TROPHY ",
       "event_category": "SPEED_STREAM_HIGHLIGHT",
@@ -9230,6 +9170,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-09T00:44:19.524056+00:00",
         "media_id": "18461705191120215",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "IT'S ACTUALLY HERE!! PLAYING GTA 6 USING THE XBOX ALLIGATOR CONTROLLER!! [#01] [LIVE]",
+      "creator": "DashieGames",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=oY6WoNCB_f4",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "XBOX CONTROLLER ON PC??",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Wait for the drift... 🤯 Is this the end of the PC mouse era? Tell me I'm not dreaming 👇 #GTA6 #GamingCommunity #DashieGames",
+        "title": "GTA 6 With Xbox Controller? 🎮 #Shorts #GTA6",
+        "source_views": 2004499,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-01T10:19:43.526296+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -12557,7 +12518,7 @@
       "section_range": "*00:00:45-00:01:50",
       "viral_hook": "GTA6 LEAKED IN 2024?",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Bro really said 'trust me' and then dropped this. 🤯 Is this the new gameplay or a fan mod? Let me know in the comments! 👇 #GTA6 #Gaming #Asmongold #GamerLife #Shorts",
         "title": "This GTA6 clip is INSANE #Shorts #GTA6",
@@ -13734,6 +13695,28 @@
       }
     },
     {
+      "headline": "iShowSpeed Plays GTA 6 *FULL GAME*",
+      "creator": "Live Speedy and IShowSpeed",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=M2qGeO7OvHM",
+      "stream_timestamp_offset": "00:07:00",
+      "section_range": "*00:07:00-00:08:05",
+      "viral_hook": "SPEED BREAKS GTA 6",
+      "priority": 88,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "He literally screamed at the screen here 💀 Who's playing this first? Tag your duo below 👇 #GTA6 #iShowSpeed #Gaming #Viral",
+        "title": "iShowSpeed vs GTA 6 Chaos #Shorts #GTA6",
+        "source_views": 1798913,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-01T10:21:53.762481+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
+      }
+    },
+    {
       "headline": "iShowSpeed Reacts To GTA 6 - Official Launch Trailer",
       "creator": "Live Speedy",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -13899,6 +13882,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
         "media_id": "17974344132191434",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "iShowSpeed's First Time Playing GTA 6!",
+      "creator": "SpeedUniverse",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "SPEED LOSES IT IN VICE",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "He actually screamed when the police spawned! 🚔💀 Who's doing better in GTA 6, Speed or You? Drop your best moment in the comments! 👇 #GTA6 #iShowSpeed #Gaming #SpeedUniverse #ViralGaming",
+        "title": "iShowSpeed Breaks GTA 6? 😱 #Shorts #GTA6",
+        "source_views": 2585575,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-01T10:17:36.379357+00:00",
         "_consecutive_failures": 1
       }
     },
