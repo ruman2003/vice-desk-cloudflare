@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 181.21,
+  "credits": 180.17,
   "max_credits": 500.0,
   "tier": "CRITICAL",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2027-01-01T21:42:29.990891+00:00",
+  "last_checkpoint_utc": "2027-01-01T22:12:34.426087+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -78,5 +78,5 @@
       22
     ]
   },
-  "last_insights_fetch_utc": "2027-01-01T19:43:37.410990+00:00"
+  "last_insights_fetch_utc": "2027-01-01T22:12:31.535392+00:00"
 }
