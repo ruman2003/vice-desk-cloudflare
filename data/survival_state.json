@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 182.93,
+  "credits": 181.21,
   "max_credits": 500.0,
   "tier": "CRITICAL",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2027-01-01T18:54:07.358292+00:00",
+  "last_checkpoint_utc": "2027-01-01T19:43:43.367727+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2027-01-01T13:42:20.891165+00:00",
+  "last_niche_analysis_utc": "2027-01-01T19:43:37.410990+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "The RAREST token in Fortnite! #typicalgamer #fortnite",
@@ -68,13 +68,15 @@
       "#minivlog"
     ],
     "yt_top_creators": [
-      "DashieGames",
       "Asmongold TV  ",
-      "Asmongold Clips",
-      "SaneTBD"
+      "DashieGames"
     ],
-    "yt_recommended_short_sec": 58,
-    "own_peak_hours_utc": []
+    "yt_recommended_short_sec": 0,
+    "own_peak_hours_utc": [
+      21,
+      20,
+      22
+    ]
   },
-  "last_insights_fetch_utc": "2027-01-01T17:15:00.414796+00:00"
+  "last_insights_fetch_utc": "2027-01-01T19:43:37.410990+00:00"
 }

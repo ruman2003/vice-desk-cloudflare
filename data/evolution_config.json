@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "clip_duration_target_sec": 38,
+  "clip_duration_target_sec": 34,
   "hook_style_preset": "viral_gold",
   "hook_font_size": 54,
   "hook_duration_ms": 4500,
@@ -160,9 +160,8 @@
     "clipped by vicedesk"
   ],
   "learned_search_queries": [
-    "DashieGames GTA 6 gameplay reaction",
     "Asmongold TV   GTA 6 gameplay reaction",
-    "Asmongold Clips GTA 6 gameplay reaction"
+    "DashieGames GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#typicalgamer",
@@ -179,11 +178,6 @@
   ],
   "last_mutation_reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-31T19:45:53.266392+00:00",
-      "reason": "boost_GTAlert",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-31T23:00:38.181220+00:00",
       "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
@@ -316,6 +310,16 @@
         "zoom_factor": {
           "from": 1.21,
           "to": 1.22
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T19:43:43.967648+00:00",
+      "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
+      "changed": {
+        "clip_duration_target_sec": {
+          "from": 38,
+          "to": 34
         }
       }
     }
