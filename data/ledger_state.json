@@ -112,15 +112,15 @@
       "creator": "NextGenPlayz",
       "event_category": "5_STAR_POLICE",
       "stream_url": "https://www.youtube.com/watch?v=7AuuyNkhVSo",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "POLICE CANNOT STOP THIS",
+      "stream_timestamp_offset": "00:02:05",
+      "section_range": "*00:02:05-00:03:10",
+      "viral_hook": "6 STARS? NO WAY.",
       "priority": 76,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "The PS5 Pro handling in this 6-star chase is actually insane. 😱 Could you survive this in GTA 5? Drop a 🔥 if you're ready for Vice City or ❄️ if you're scared. #GTA6 #RockstarGames #ViceCity #GamingClips #NextGenPlayz",
-        "title": "GTA 6 6-Star Chaos! #Shorts #GTA6",
-        "source_views": 2841769,
+        "caption": "The traffic density in Vice City is actually insane 😱 Did you see that helicopter flip? 🚁 Who else is waiting for this drop? Drop a 🚔 if you're ready for the chaos! #GTA6 #NextGenPlayz #ViceCity #GamingClips #PS5Pro",
+        "title": "GTA 6 Police CHAOS! (PS5 PRO) #Shorts #GTA6",
+        "source_views": 2841846,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65
@@ -1010,7 +1010,7 @@
       "section_range": "*00:06:26-00:07:31",
       "viral_hook": "IS THIS GTA 6 LEAK REAL?",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just when we thought we knew what to expect from GTA 6, this gamer's reaction says otherwise! Share your thoughts in the comments below! What do you think is real and what's just a rumor? #GTA6 #GamingLeaks #AsmongoldTV",
         "title": "GTA 6 LEAK! You Won't Believe This!",
@@ -2102,25 +2102,6 @@
         "_processing_started_at": "2026-11-26T09:26:03.531810+00:00",
         "media_id": "18037138892879565",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
-      "creator": "Mythpat",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
-      "stream_timestamp_offset": "00:02:00",
-      "section_range": "*00:02:00-00:03:05",
-      "viral_hook": "GTA 6 MAP LEAKED?",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Bhai, yeh map dekh ke dil dhadak gaya! 🤯 Kya aapko bhi lagta hai ki yeh location real hai? Comments mein batao! 👇\n\n#GTA6 #Mythpat #GamingHindi #GTA6Leaks",
-        "title": "GTA 6 Full Map Reveal #Shorts #GTA6",
-        "source_views": 3966979,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -4114,25 +4095,6 @@
       }
     },
     {
-      "headline": "GTA 6 FAILS - #8 (GTA 6 Funny Moments)",
-      "creator": "Red Arcade",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=-qIhJhkv9TM",
-      "stream_timestamp_offset": "00:02:25",
-      "section_range": "*00:02:25-00:03:30",
-      "viral_hook": "HE DID NOT JUST DO THAT",
-      "priority": 76,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "The physics engine just took a walk of shame 🤡 Tag a friend who needs to see this disaster! Is this a bug or a feature? 👇 #GTAV #RockstarGames #GamingFails #Shorts",
-        "title": "GTA 6: This AI Fail Is Broken #Shorts #GTA6",
-        "source_views": 3112371,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 FUNNIEST MOMENTS EVER",
       "creator": "MythPlays",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -4456,6 +4418,25 @@
         "media_id": "18114477101257793",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:00:45",
+      "section_range": "*00:00:45-00:01:50",
+      "viral_hook": "POLICE WILL BREAK YOUR LEGS",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "The new wanted system is actually scary 😳🚔. Would you flee or try to talk your way out? Drop a '1' if you'd run or '2' if you'd fight. Share this with your duo! #GTA6 #GamingClips #Shorts #GamerLife #NextGen",
+        "title": "GTA 6 Police Are TOO Brutal? #Shorts #GTA6",
+        "source_views": 1500458,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -5102,25 +5083,6 @@
       }
     },
     {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "GTA 6 BROKE MY BRAIN",
-      "priority": 80,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Wait for the ending... 😱 Did you catch that detail? Drop a 🤯 if you're shook. Who's your favorite character so far? 👇 #GTA6 #GrandTheftAuto #Gaming #Mythpat #GamerLife",
-        "title": "GTA 6 Trailer: My Brain Exploded 🤯 #Shorts #GTA6",
-        "source_views": 4347582,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 OST - All Wanted Themes (Full Dynamic Score by Justice)",
       "creator": "MaestusC",
       "event_category": "5_STAR_POLICE",
@@ -5425,27 +5387,6 @@
       }
     },
     {
-      "headline": "GTA 6 User Reviews Are Finally Out..",
-      "creator": "Asmongold Clips",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=NBV_oeNEaxw",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "GTA 6 REVIEWS LEAKED",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Wait until you see the score... is this actually real? 👀 Drop a 🚀 if you're pre-ordering or 🚫 if you're skipping. Who's right? #GTA6 #RockstarGames #GamingNews #Shorts",
-        "title": "GTA 6 User Reviews Just Dropped #Shorts #GTA6",
-        "source_views": 5325158,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T13:00:00.565536+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "GTA 6 WTF & Funny Moments! #2",
       "creator": "Top Gaming Plays",
       "event_category": "VEHICLE_PHYSICS",
@@ -5488,6 +5429,25 @@
         "_processing_started_at": "2026-11-26T16:42:38.950735+00:00",
         "media_id": "18140619340640131",
         "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "GTA 6 WTF and Funny Moments! #1",
+      "creator": "Zynxize",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=IO9NlaC1yGw",
+      "stream_timestamp_offset": "00:02:25",
+      "section_range": "*00:02:25-00:03:30",
+      "viral_hook": "GTA 6 BROKE PHYSICS TODAY",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "I literally thought my game crashed 😭 Is this a bug or a feature? Tell me in the comments if you've seen this! 📩 DM me your best clip! #GTA6 #GTA6Leak #GamingMoments #GamerLife #Shorts",
+        "title": "GTA 6 Glitch Breaks Internet #Shorts #GTA6",
+        "source_views": 1440485,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -7082,8 +7042,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T12:46:45.971063+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2027-01-01T13:12:25.981085+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -9212,6 +9172,27 @@
       }
     },
     {
+      "headline": "IT'S ACTUALLY HERE!! PLAYING GTA 6 USING THE XBOX ALLIGATOR CONTROLLER!! [#01] [LIVE]",
+      "creator": "DashieGames",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=oY6WoNCB_f4",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "XBOX ALLIGATOR CONTROLLER IS REAL?",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Wait for the grip... is this the future of gaming or just a prank? 🤯 Tell me in the comments: Alligator or Pro Controller? 👇 #GTA6 #Xbox #Gaming #DashieGames #GamerLife",
+        "title": "GTA 6 On Xbox Alligator Controller? 🐊 #Shorts #GTA6",
+        "source_views": 2005045,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-01T13:23:40.733634+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "ITS GANG WARS TIME | NO PROMOTIONS",
       "creator": "CarryisLive",
       "event_category": "CARRY_VICE_CITY",
@@ -9861,6 +9842,25 @@
       }
     },
     {
+      "headline": "MILLION DOLLAR AIRPORT HEIST 🤑 | GTA VI",
+      "creator": "CarryisLive",
+      "event_category": "CARRY_VICE_CITY",
+      "stream_url": "https://www.youtube.com/watch?v=O6jY-HdOXos",
+      "stream_timestamp_offset": "00:12:25",
+      "section_range": "*00:12:25-00:13:30",
+      "viral_hook": "WAIT FOR THE PLANE CRASH",
+      "priority": 74,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Bro literally tried to hijack the jet and... 😭🔥 Would you have pulled the trigger or saved him? Drop your take below 👇 #GTA6 #Gaming #CarryisLive #Heist",
+        "title": "GTA 6 Airport Heist Gone WRONG? 😱 #Shorts #GTA6",
+        "source_views": 950896,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "MONOCHROME",
       "creator": "Markiplier",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -10391,8 +10391,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T12:50:03.057138+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2027-01-01T13:14:35.820518+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -10669,25 +10669,6 @@
       }
     },
     {
-      "headline": "REACTING TO THE NEW GTA 6 TRAILER! LIVE🔴",
-      "creator": "IShowSpeed",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=miGclAow9KI",
-      "stream_timestamp_offset": "00:00:45",
-      "section_range": "*00:00:45-00:01:50",
-      "viral_hook": "SPEED LOSES IT OVER THIS",
-      "priority": 88,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "He actually screamed at the car physics lol 😭💀 Would you buy pre-order on day one or wait for the review? Drop a 🏎️ if you're ready or 🛑 if you're skeptical. #GTA6 #IShowSpeed #Gaming #Reaction #Shorts",
-        "title": "IShowSpeed Reacts to GTA 6 Trailer #Shorts #GTA6",
-        "source_views": 4472979,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "REACTING to GTA 6 Proves Streamers Are Ruining Gaming",
       "creator": "xChaseMoney",
       "event_category": "LIVE_STREAM_REACTION",
@@ -10802,8 +10783,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T12:56:23.629403+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2027-01-01T13:16:45.773379+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -11664,8 +11645,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T12:53:27.156129+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2027-01-01T13:18:55.798166+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -13959,6 +13940,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
         "media_id": "17974344132191434",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "iShowSpeed's First Time Playing GTA 6!",
+      "creator": "SpeedUniverse",
+      "event_category": "SPEED_LIVE_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
+      "stream_timestamp_offset": "00:02:25",
+      "section_range": "*00:02:25-00:03:30",
+      "viral_hook": "SPEED BREAKS THE GAME",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "He literally screamed at the screen 😭 Who else thinks he's too chaotic for this world? Tag your duo who needs to see this! 👇 #GTA6 #iShowSpeed #GamingCommunity #StreamSnips",
+        "title": "iShowSpeed's GTA 6 First Time Chaos! #Shorts #GTA6",
+        "source_views": 2587049,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-01T13:21:34.370542+00:00",
         "_consecutive_failures": 1
       }
     },
