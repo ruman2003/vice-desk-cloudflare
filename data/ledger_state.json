@@ -3047,25 +3047,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "BRO WAS NOT READY 💀😭",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
-        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
-        "source_views": 286826,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -4580,14 +4561,16 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "ASMONGOLD'S GTA 6 SKATE SHOCKER!",
       "priority": 75,
-      "status": "SCHEDULED",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Asmongold's reaction to GTA 6 being a skate simulator is EVERYTHING! But is it a bug or a feature? Share your thoughts in the comments! What if this is the new direction for GTA? Let's get the conversation started! #GamingLeaks #GTA6Reactions",
         "title": "GTA 6 Leak REACTS! #Shorts #GTA6",
         "source_views": 583,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-01T15:12:31.013475+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -7030,25 +7013,6 @@
       }
     },
     {
-      "headline": "Girlfriends Secretly Watch Their Boyfriends Play GTA 6",
-      "creator": "REACT",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=g21oqfMOImY",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "BOYFRIEND'S SECRET GAMING SHOCK!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "When you think you're getting away with gaming all night... but your girlfriend has been watching...  DM me if you've ever been caught cheating in GTA 6! #GTA6Cheaters #GamingScandals #GamerLife",
-        "title": "GTA 6 Boyfriend Spotted Cheating #Shorts #GTA6",
-        "source_views": 230735,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Gor's \"Comments on GTA 6 are a Mess😭💔 by Unknown Giant\" REACTION",
       "creator": "Gor's Meme Reactions",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -8972,28 +8936,6 @@
       }
     },
     {
-      "headline": "IShowSpeed Reacts To The GTA 6 Extended Look..",
-      "creator": "Live Speedy",
-      "event_category": "SPEED_LIVE_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=-Ty0HRzrY4k",
-      "stream_timestamp_offset": "00:05:00",
-      "section_range": "*00:05:00-00:06:05",
-      "viral_hook": "WHAT'S NEW IN GTA 6?!",
-      "priority": 88,
-      "status": "FAILED_PERMANENT",
-      "metadata_json": {
-        "caption": "Gaming legends unite! IShowSpeed's reaction to the extended GTA 6 look has me shook! What do you think about the new features? Share your thoughts in the comments below! #GamingCommunity #GTA6Reactions #GTA6Leak",
-        "title": "ISHOWSPEED REACTS TO GTA 6 #Shorts #GTA6",
-        "source_views": 1805841,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T14:51:33.622125+00:00",
-        "_perm_failed": true,
-        "_fail_reason": "unplayable_source"
-      }
-    },
-    {
       "headline": "IShowSpeed Screaming During GTA 6 Final Heist Mission (24M View Stream)",
       "creator": "IShowSpeed",
       "event_category": "SPEED_FINAL_MISSION_24M",
@@ -9859,8 +9801,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T14:42:22.018868+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2027-01-01T15:42:10.408808+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -10407,7 +10349,7 @@
       "section_range": "*00:07:00-00:08:05",
       "viral_hook": "GAMING IS DEAD. HERE'S PROOF.",
       "priority": 88,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Asmongold just dropped the bomb on why gaming feels broken right now. Do you agree with his take or is he just being dramatic? Fight me in the comments! 👇 #Asmongold #GTA6Leak #GamingNews #GamerLife #Debate",
         "title": "Asmongold Exposes Who Killed Gaming #GTA6 #Shorts",
@@ -10415,30 +10357,9 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2026-12-26T00:51:17.055065+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2027-01-01T15:30:23.103829+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "Now we know WHO killed gaming..",
-      "creator": "Asmongold TV  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=Sclh9Vfupmc",
-      "stream_timestamp_offset": "00:05:53",
-      "section_range": "*00:05:53-00:06:58",
-      "viral_hook": "GAMING COMMUNITY IN SHOCK",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched the latest Asmongold TV stream and I'm MIND. BLOWN. Who do you think killed gaming? Share your thoughts in the comments below! #GamingCommunity #GTA6Leak #GamingScandal",
-        "title": "GTA 6 Leak EXPOSED! #Shorts #GTA6",
-        "source_views": 1700071,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T14:53:00.244703+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
