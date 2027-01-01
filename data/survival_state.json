@@ -5,7 +5,7 @@
   "tier": "CRITICAL",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2027-01-01T06:12:43.536263+00:00",
+  "last_checkpoint_utc": "2027-01-01T07:12:34.509084+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2027-01-01T00:12:50.442095+00:00",
+  "last_niche_analysis_utc": "2027-01-01T07:12:30.370104+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "The RAREST token in Fortnite! #typicalgamer #fortnite",
@@ -60,8 +60,8 @@
       "YouTuber Lafda Simulator bana diya🤣 Aap bhi banao aur Miami Jao"
     ],
     "ig_niche_hashtags": [
-      "#fortnite",
       "#typicalgamer",
+      "#fortnite",
       "#carryminati",
       "#modiji",
       "#internet",
