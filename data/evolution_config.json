@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 34,
-  "hook_style_preset": "neon_cyan",
+  "hook_style_preset": "neon_green",
   "hook_font_size": 54,
   "hook_duration_ms": 6000,
   "zoom_factor": 1.22,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hot_take_debate",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -176,13 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "steady_state_check",
+  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-31T01:03:20.108035+00:00",
-      "reason": "ai_adapted_gen_1",
-      "changed": {}
-    },
     {
       "timestamp_utc": "2026-12-31T04:00:00.729472+00:00",
       "reason": "Based on the analysis of the best-performing reel, we're increasing the clip duration to 45 seconds to allow for more engaging content. The hook style is being ",
@@ -311,6 +306,20 @@
       "timestamp_utc": "2027-01-01T00:12:55.862042+00:00",
       "reason": "steady_state_check",
       "changed": {}
+    },
+    {
+      "timestamp_utc": "2027-01-01T01:15:15.359938+00:00",
+      "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "neon_green"
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hot_take_debate"
+        }
+      }
     }
   ]
 }
