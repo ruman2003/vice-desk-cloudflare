@@ -176,34 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-31T04:00:00.729472+00:00",
-      "reason": "Based on the analysis of the best-performing reel, we're increasing the clip duration to 45 seconds to allow for more engaging content. The hook style is being ",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 39,
-          "to": 45
-        },
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "viral_gold"
-        },
-        "hook_duration_ms": {
-          "from": 5500,
-          "to": 6000
-        },
-        "zoom_factor": {
-          "from": 1.21,
-          "to": 1.18
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hinglish_story_curiosity"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-31T04:43:14.450120+00:00",
       "reason": "steady_state_check",
@@ -320,6 +294,11 @@
           "to": "hot_take_debate"
         }
       }
+    },
+    {
+      "timestamp_utc": "2027-01-01T03:59:18.265140+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }
