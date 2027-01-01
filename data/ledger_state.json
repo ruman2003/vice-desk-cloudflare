@@ -340,8 +340,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T05:52:14.074165+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2027-01-01T06:14:51.627565+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -1855,7 +1855,7 @@
       "section_range": "*00:07:04-00:08:09",
       "viral_hook": "GTA 6 LEAKS EXPOSED SOON?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "OMG, you guys! I just got my hands on GTA 6 and I'm SHOOK! What do you think about the new map? Let me know in the comments below! I'll be sharing more of my reactions and gameplay in the coming days. #GamingCommunity #GTA6Leak",
         "title": "GTA 6 FIRST LOOK! #Shorts #GTA6",
@@ -1867,25 +1867,6 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "Doja Cat Plays GTA 6 💸💗",
-      "creator": "Doja Rexha",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=p3sjoqi4QRA",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "DOJA CAT'S GTA 6 DEBUT! 😲",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, I'm actually playing GTA 6! What's your favorite Doja Cat song? Share in the comments below! 🤯 #GamingCommunity #GTA6Debut",
-        "title": "GTA 6 Gameplay Reaction! #Shorts #GTA6",
-        "source_views": 125182,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -5493,8 +5474,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T05:58:17.403742+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2027-01-01T06:16:47.013935+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -7002,8 +6983,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T06:05:32.760290+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2027-01-01T06:28:19.304944+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -12463,30 +12444,9 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T05:54:28.194130+00:00",
+        "_processing_started_at": "2027-01-01T06:12:44.523370+00:00",
         "_consecutive_failures": 2,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "This guy is a f***ing legend..",
-      "creator": "Asmongold TV  ",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=e6UWIv--agc",
-      "stream_timestamp_offset": "00:04:30",
-      "section_range": "*00:04:30-00:05:35",
-      "viral_hook": "WHAT'S HIS SECRET TO SUCCESS?",
-      "priority": 88,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched Asmongold's epic GTA 6 stream and I'm still reeling from the sheer genius of this guy's strategy! What's his secret to staying ahead of the game? Share your thoughts in the comments below!",
-        "title": "GTA 6 Streamer Reveals Genius Move! #Shorts #GTA6",
-        "source_views": 3112742,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T06:08:17.989990+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -12530,25 +12490,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T04:12:27.648027+00:00",
         "media_id": "18226102192353179"
-      }
-    },
-    {
-      "headline": "Top 10 FUNNIEST IShowSpeed GTA 6 Moments 😂",
-      "creator": "Jameson_Gaming",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=WRmFAdM9Y7o",
-      "stream_timestamp_offset": "00:02:39",
-      "section_range": "*00:02:39-00:03:44",
-      "viral_hook": "ISHOWSPEED GTA 6 SHOCKING MOMENT!",
-      "priority": 86,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "OMG, I'm dying over here! Who else thought that was gonna happen?! Share your thoughts in the comments below! What's the most epic moment you've seen in GTA 6 so far? #GTA6Gaming #IShowSpeedMoments",
-        "title": "ISHOWSPEED GTA 6 Funniest Moments #Shorts #GTA6",
-        "source_views": 3302746,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
@@ -13838,25 +13779,6 @@
         "_processing_started_at": "2026-11-26T16:12:30.040636+00:00",
         "media_id": "17974344132191434",
         "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "iShowSpeed's First Time Playing GTA 6!",
-      "creator": "SpeedUniverse",
-      "event_category": "SPEED_STREAM_HIGHLIGHT",
-      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "IS ISHOWSPEED READY FOR GTA6?",
-      "priority": 86,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "What do you think about iShowSpeed's first impressions of GTA 6? Share your thoughts in the comments below! DM me your favorite GTA 6 moments!",
-        "title": "GTA 6 REACT! #Shorts #GTA6",
-        "source_views": 2583819,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65
       }
     },
     {
