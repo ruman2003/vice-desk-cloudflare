@@ -3068,25 +3068,6 @@
       }
     },
     {
-      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
-      "creator": "AFGuidesHD",
-      "event_category": "EMOTIONAL_STORY_ENDING",
-      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
-      "stream_timestamp_offset": "00:01:21",
-      "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHO IN GTA 6?",
-      "priority": 64,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just watched the most SHOCKING ending scene in GTA 6! Who do you think dumped who? Share your thoughts in the comments below! #GamingDebates #GTA6Theories #LuciaVsJason",
-        "title": "GTA 6 Lucia vs Jason ENDING SCENE #Shorts #GTA6",
-        "source_views": 286908,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "GTA 6 - Jason Escapes with Rocco Ending (New Best Ending?)",
       "creator": "AFGuidesHD",
       "event_category": "EMOTIONAL_STORY_ENDING",
@@ -4609,8 +4590,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T18:22:09.712092+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2027-01-01T18:56:56.667534+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -5103,27 +5084,6 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
-      }
-    },
-    {
-      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
-      "creator": "Mythpat and MythPlays",
-      "event_category": "INDIAN_GAMER_GTA6",
-      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
-      "stream_timestamp_offset": "00:05:40",
-      "section_range": "*00:05:40-00:06:45",
-      "viral_hook": "WHAT'S GOING ON IN GTA 6?!",
-      "priority": 80,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new setting? Share your thoughts in the comments below and let's get a discussion going! #GamingCommunity #GTA6Reveal",
-        "title": "GTA 6 Gameplay Trailer #Shorts #GTA6",
-        "source_views": 4348055,
-        "is_live": false,
-        "has_facecam": true,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T18:30:08.277472+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -7074,25 +7034,6 @@
       }
     },
     {
-      "headline": "Girlfriends Secretly Watch Their Boyfriends Play GTA 6",
-      "creator": "REACT",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=g21oqfMOImY",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "BOYFRIEND'S SECRET GAMING SHOCKER",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just got a DM from a friend's girlfriend... she's been secretly watching his GTA 6 gameplay and caught him cheating! 'How could you?!' she says. What would you do in this situation? #GamingCommunity #GTA6Controversy #GamerProblems",
-        "title": "GTA 6 BF Spotted Cheating! #Shorts #GTA6",
-        "source_views": 233625,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "Gor's \"Comments on GTA 6 are a Mess😭💔 by Unknown Giant\" REACTION",
       "creator": "Gor's Meme Reactions",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -8719,25 +8660,6 @@
         "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:10:00",
-      "section_range": "*00:10:00-00:11:05",
-      "viral_hook": "IS GTA 6 TOO OVERHYPED?!",
-      "priority": 75,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just jumped into GTA 6 for the first time and I'm SHOOK! Is it living up to the hype? Let me know in the comments below! DM me your thoughts on the new game!",
-        "title": "GTA 6 HYPE vs REALITY #Shorts #GTA6",
-        "source_views": 177850,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
       }
     },
     {
@@ -10450,7 +10372,7 @@
       "section_range": "*00:07:00-00:08:05",
       "viral_hook": "GAMING IS DEAD. HERE'S PROOF.",
       "priority": 88,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Asmongold just dropped the bomb on why gaming feels broken right now. Do you agree with his take or is he just being dramatic? Fight me in the comments! 👇 #Asmongold #GTA6Leak #GamingNews #GamerLife #Debate",
         "title": "Asmongold Exposes Who Killed Gaming #GTA6 #Shorts",
@@ -13381,8 +13303,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T18:18:43.475493+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2027-01-01T18:54:07.364522+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
