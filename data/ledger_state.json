@@ -1390,6 +1390,25 @@
       }
     },
     {
+      "headline": "Can a TANK Make It To Vice City In GTA 6 ?",
+      "creator": "toaster",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=oYTEDBayOpQ",
+      "stream_timestamp_offset": "00:06:21",
+      "section_range": "*00:06:21-00:07:26",
+      "viral_hook": "CAN TANK TAKE VICE CITY?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG just watched Toaster's insane tank run in GTA 6! Can a tank really make it to Vice City? DM me your thoughts! #GamingCommunity #GTA6Gaming",
+        "title": "GTA 6 Tank Challenge #Shorts #GTA6",
+        "source_views": 512563,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Can a TANK Survive a 6 STAR Police Chase in GTA 6  PS 5 Pro 4k",
       "creator": "MrChaseMode",
       "event_category": "5_STAR_POLICE",
@@ -2942,6 +2961,25 @@
       }
     },
     {
+      "headline": "GTA 6 - Greatest 5-Star Police Chase w/ Rocket Launcher",
+      "creator": "Truffle",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=0yfjLEyq1Yg",
+      "stream_timestamp_offset": "00:06:57",
+      "section_range": "*00:06:57-00:08:02",
+      "viral_hook": "WILL GTA 6 LAUNCH THIS YEAR?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed the craziest 5-star police chase in GTA 6! Can a rocket launcher really take down a cop car? Share your thoughts in the comments below! #GTA6 #GamingCommunity",
+        "title": "5-Star Chaos! #Shorts #GTA6",
+        "source_views": 118801,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 - How Long Can a R32 GT-R Survive in a 6 Star Wanted Level Chase?",
       "creator": "IsuckAtDriving",
       "event_category": "5_STAR_POLICE",
@@ -3498,6 +3536,25 @@
         "media_id": "18112480682206943",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 - Using The Fastest Car in the Game to Escape a 6 Star Wanted Level Chase",
+      "creator": "IsuckAtDriving",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=NvX3SaEH72U",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "CAN I ESCAPE A 6 STAR CHASE?",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just witnessed the most insane 6 star wanted level chase in GTA 6! Fastest car in the game? Can it really help me escape? Share your thoughts in the comments below! #GTA6 #WantedLevel #Gaming",
+        "title": "GTA 6 - FASTEST ESCAPE #Shorts #GTA6",
+        "source_views": 177460,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -4569,8 +4626,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T16:41:35.006208+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2027-01-01T17:19:33.972737+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
@@ -5063,6 +5120,27 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "IS GTA 6 A DISASTER WAITING TO HAPPEN?",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK. What do you guys think? Is this a masterpiece or a mess? Let's discuss in the comments below!",
+        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
+        "source_views": 4347971,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-01T17:40:50.523084+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -6880,6 +6958,26 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-30T08:42:17.506634+00:00",
         "media_id": "18237519505330531"
+      }
+    },
+    {
+      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
+      "creator": "Lobby Reactions",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
+      "stream_timestamp_offset": "00:05:52",
+      "section_range": "*00:05:52-00:06:57",
+      "viral_hook": "WHAT'S NEXT FOR NIKO BELLIC? ",
+      "priority": 84,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Gamers are FREAKING OUT over the Niko Bellic reveal in GTA 6! 'Is he a villain or a hero?' Share your thoughts in the comments below! Let's get the debate started! #GTA6Reveal #GamingCommunity",
+        "title": "GTA6 Niko Bellic Reveal REACTIONS! #Shorts #GTA6",
+        "source_views": 1961117,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-01T17:40:50.275603+00:00"
       }
     },
     {
@@ -9801,8 +9899,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T16:29:35.271205+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2027-01-01T17:17:26.735748+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -10328,7 +10426,7 @@
       "section_range": "*00:04:29-00:05:34",
       "viral_hook": "GTA 6's SHOCKING Ending REVEALED?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just finished GTA 6 and I'm still reeling from that ending What did you guys think?! Was it a masterclass or a mess? Share your thoughts in the comments below!",
         "title": "GTA 6 Ending Breakdown #Shorts #GTA6",
@@ -10337,7 +10435,8 @@
         "has_facecam": false,
         "duration_sec": 65,
         "_processing_started_at": "2027-01-01T16:43:29.798217+00:00",
-        "_consecutive_failures": 5
+        "_consecutive_failures": 5,
+        "_perm_failed": true
       }
     },
     {
@@ -10357,8 +10456,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T16:18:06.630807+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2027-01-01T17:15:03.888921+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -11592,8 +11691,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T14:48:33.155927+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2027-01-01T17:33:02.860981+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -13283,6 +13382,27 @@
         "_processing_started_at": "2026-12-29T18:27:19.660381+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "We need to talk about GTA 6",
+      "creator": "Asmongold TV  ",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=NMFn6IjThPk",
+      "stream_timestamp_offset": "00:09:29",
+      "section_range": "*00:09:29-00:10:34",
+      "viral_hook": "GTA 6 LEAKS ARE COMING",
+      "priority": 88,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just got word about GTA 6 leaks and I'm SHOOK! What do you guys think is going to be in the game? Share your theories in the comments below!",
+        "title": "GTA 6 LEAKS EXPLAINED #Shorts #GTA6",
+        "source_views": 2672266,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-01T17:37:04.532072+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
