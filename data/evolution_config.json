@@ -176,30 +176,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "steady_state_check",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2026-12-30T22:58:04.432163+00:00",
-      "reason": "low_watch_5.65s->tighter_pacing, rotate_hook_preset_and_tone, boost_GTAlert",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 45,
-          "to": 39
-        },
-        "hook_style_preset": {
-          "from": "viral_gold",
-          "to": "neon_cyan"
-        },
-        "zoom_factor": {
-          "from": 1.18,
-          "to": 1.21
-        },
-        "caption_tone": {
-          "from": "hinglish_story_curiosity",
-          "to": "duo_share_banter"
-        }
-      }
-    },
     {
       "timestamp_utc": "2026-12-31T01:03:20.108035+00:00",
       "reason": "ai_adapted_gen_1",
@@ -328,6 +306,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2027-01-01T00:12:55.862042+00:00",
+      "reason": "steady_state_check",
+      "changed": {}
     }
   ]
 }
