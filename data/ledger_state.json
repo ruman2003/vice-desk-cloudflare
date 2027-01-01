@@ -4569,8 +4569,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T15:12:31.013475+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2027-01-01T16:41:35.006208+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -9801,8 +9801,8 @@
         "is_live": false,
         "has_facecam": true,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T15:42:10.408808+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2027-01-01T16:29:35.271205+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -10336,8 +10336,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T14:44:13.398226+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2027-01-01T16:43:29.798217+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -10357,8 +10357,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T15:30:23.103829+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2027-01-01T16:18:06.630807+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
