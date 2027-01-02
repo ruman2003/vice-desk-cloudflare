@@ -1908,10 +1908,29 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T10:03:58.658460+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2027-01-02T11:05:04.491179+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
+      }
+    },
+    {
+      "headline": "Doja Cat Plays GTA 6 💸💗",
+      "creator": "Doja Rexha",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=p3sjoqi4QRA",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "IS DOJA CAT A NATURAL GTA PRO?",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "OMG you guys, I just discovered the best GTA 6 hack and I'm low-key obsessed! Who else is playing this game? Let's collab in-game and show off our skills! #GTA6Gaming #GamerGirl #DojaCatGaming",
+        "title": "GTA 6 Gameplay with Doja Cat #Shorts #GTA6",
+        "source_views": 159503,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -3088,6 +3107,25 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-27T02:42:56.403527+00:00",
         "media_id": "18164448802507825"
+      }
+    },
+    {
+      "headline": "GTA 6 - Jason Dumps Lucia vs Lucia Dumps Jason (Ending Scene)",
+      "creator": "AFGuidesHD",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
+      "stream_timestamp_offset": "00:01:21",
+      "section_range": "*00:01:21-00:02:26",
+      "viral_hook": "GTA 6 Ending Scene SHOCKER!",
+      "priority": 64,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just watched the GTA 6 ending scene and I'm still reeling from the twist! Who do you think made the right choice? Lucia or Jason? Share your thoughts in the comments below!",
+        "title": "GTA 6 Lucia vs Jason ENDING #Shorts #GTA6",
+        "source_views": 287582,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
       }
     },
     {
@@ -4446,6 +4484,25 @@
       }
     },
     {
+      "headline": "GTA 6 Has the Most INSANE Police Wanted System!",
+      "creator": "Camodo Gaming",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MUQpt6U4N20",
+      "stream_timestamp_offset": "00:20:00",
+      "section_range": "*00:20:00-00:21:05",
+      "viral_hook": "WILL GTA 6 CRUSH MY REPUTATION?",
+      "priority": 76,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got caught by the cops in GTA 6... again! What's the most creative way you've evaded the law? Share your strategies in the comments below! #GamingCommunity #GTA6Leaks",
+        "title": "GTA 6 Police Wanted System REVEAL! #Shorts #GTA6",
+        "source_views": 1502947,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "GTA 6 How to Steal a Military Jet and Escape 5 Star Police Chase",
       "creator": "VikanGaming",
       "event_category": "5_STAR_POLICE",
@@ -5130,6 +5187,27 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:00:30",
+      "section_range": "*00:00:30-00:01:35",
+      "viral_hook": "GTA 6 Gameplay TRAILER LEAKED NOW!",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "WHAT'S GOING ON WITH LUCAS?! Did Rockstar just confirm the return of our favorite character? Share your thoughts in the comments! DM me if you think he's coming back!",
+        "title": "#GTA6 #Shorts",
+        "source_views": 4348848,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-02T11:11:41.466325+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -6887,6 +6965,25 @@
       }
     },
     {
+      "headline": "Gamers React to Driving in GTA 6 for the first Time Compilation! (PART 1)",
+      "creator": "Lobby Reactions",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=C8RWjo5t7-0",
+      "stream_timestamp_offset": "00:06:26",
+      "section_range": "*00:06:26-00:07:31",
+      "viral_hook": "GAMERS LOSE CONTROL IN GTA 6!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Gamers freak out when they try driving in GTA 6 for the first time! Who else was this bad at driving? Share your worst driving moments in the comments below!",
+        "title": "GTA 6 DRIVING REACTIONS #Shorts #GTA6",
+        "source_views": 26275,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Gamers React to GTA 6 Map for the first Time Compilation! (PART 1)",
       "creator": "Lobby Reactions",
       "event_category": "LIVE_STREAM_REACTION",
@@ -6972,6 +7069,26 @@
       }
     },
     {
+      "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 1)",
+      "creator": "Lobby Reactions",
+      "event_category": "LEARNED_NICHE_WINNER",
+      "stream_url": "https://www.youtube.com/watch?v=q3JAU2Zs0C8",
+      "stream_timestamp_offset": "00:05:52",
+      "section_range": "*00:05:52-00:06:57",
+      "viral_hook": "IS NIKO BELLIC REALLY BACK?!",
+      "priority": 88,
+      "status": "SKIPPED_DEDUP",
+      "metadata_json": {
+        "caption": "Gamers are losing it over the return of Niko Bellic in GTA 6! Who else is hyped?! Share your thoughts in the comments below! What do you think about the new game? #GTA6 #GamingCommunity",
+        "title": "GTA 6 Niko Bellic Reveal! #Shorts #GTA6",
+        "source_views": 1966302,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-02T11:11:41.209216+00:00"
+      }
+    },
+    {
       "headline": "Gamers React to Niko Bellic Reveal in GTA 6 for the first Time Compilation! (PART 2)",
       "creator": "Lobby Reactions",
       "event_category": "LIVE_STREAM_REACTION",
@@ -7008,8 +7125,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T09:42:25.602580+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2027-01-02T11:08:14.391437+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
@@ -8737,7 +8854,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 A GAME CHANGER?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it worth the hype? Let me know in the comments below and we can discuss! #Gaming #GTA6",
         "title": "GTA 6 Review - Does it Live Up? #Shorts #GTA6",
@@ -11077,8 +11194,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T10:00:58.225031+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2027-01-02T11:02:29.838334+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -11098,8 +11215,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T09:45:47.013423+00:00",
-        "_consecutive_failures": 3,
+        "_processing_started_at": "2027-01-02T10:57:36.224172+00:00",
+        "_consecutive_failures": 4,
         "_perm_failed": true
       }
     },
@@ -12753,8 +12870,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T09:49:14.828381+00:00",
-        "_consecutive_failures": 2
+        "_processing_started_at": "2027-01-02T10:59:55.740406+00:00",
+        "_consecutive_failures": 3
       }
     },
     {
