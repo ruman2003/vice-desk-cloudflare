@@ -1915,6 +1915,25 @@
       }
     },
     {
+      "headline": "Doja Cat Plays GTA 6 💸💗",
+      "creator": "Doja Rexha",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=p3sjoqi4QRA",
+      "stream_timestamp_offset": "00:15:00",
+      "section_range": "*00:15:00-00:16:05",
+      "viral_hook": "BRO WAS NOT READY 💀😭",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
+        "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
+        "source_views": 162919,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "EMIWAY BANTAI - GTA VI &  HOOD MEI LIVE REACTION",
       "creator": "Emiway Bantai",
       "event_category": "LIVE_STREAM_REACTION",
@@ -2126,6 +2145,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-11-26T09:26:03.531810+00:00",
         "media_id": "18037138892879565",
+        "_consecutive_failures": 1
+      }
+    },
+    {
+      "headline": "Exploring GTA 6 SUPERCARS and FULL MAP! GTA 6 LIVE with Mythpat",
+      "creator": "Mythpat",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=jSZK6H7AgBI",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "GTA 6 MAP REVEALED NOW",
+      "priority": 80,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Yeh map dekh ke toh dimaag hil gaya! 🤯 Kya aapko bhi lagta hai ki yeh GTA 6 ka final version hai? Comment mein batao, kaunsi supercar sabse best lag rahi hai? 👇\n\n#GTA6 #Mythpat #GamingHindi #GTA6Map #GamerLife",
+        "title": "GTA 6 Full Map & Supercars Exposed! #Shorts #GTA6",
+        "source_views": 3969460,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-02T17:15:18.022842+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -3711,8 +3751,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T16:15:46.787651+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2027-01-02T16:52:28.045881+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
@@ -6209,8 +6249,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T16:18:13.334970+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2027-01-02T16:54:36.953741+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true
       }
     },
@@ -14137,6 +14177,27 @@
       }
     },
     {
+      "headline": "iShowSpeed's First Time Playing GTA 6!",
+      "creator": "SpeedUniverse",
+      "event_category": "SPEED_STREAM_HIGHLIGHT",
+      "stream_url": "https://www.youtube.com/watch?v=kR8bhkVAgBY",
+      "stream_timestamp_offset": "00:02:00",
+      "section_range": "*00:02:00-00:03:05",
+      "viral_hook": "SPEED BREAKS GTA 6 CONTROLS",
+      "priority": 86,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "He actually panicked on the first jump 😭 Who else thinks Speed needs a driving lesson before his next stream? DM me your best fail clip! 👇 #GTA6 #iShowSpeed #Gaming #Shorts #Trending",
+        "title": "iShowSpeed's First GTA 6 Reaction is INSANE #Shorts #GTA6",
+        "source_views": 2601275,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-02T16:57:26.621754+00:00",
+        "_consecutive_failures": 1
+      }
+    },
+    {
       "headline": "most players never wait long enough to see this.. #gta6 #gtavi #gaming #gtaonline #gta #gta6clips",
       "creator": "ItsAFtv",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -14554,7 +14615,7 @@
       "section_range": "*00:07:00-00:08:05",
       "viral_hook": "SPEED FOUND THE SECRET",
       "priority": 92,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Bro literally broke the game lol 😭🔥 Did you see that easter egg? Drop a '👀' if you want part 2! #GTA6 #IShowSpeed #Gaming #ViceCity #GamerLife",
         "title": "IShowSpeed Finds GTA6 Secret? 🤯 #Shorts #GTA6",
