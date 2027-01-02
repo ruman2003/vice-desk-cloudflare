@@ -593,6 +593,25 @@
       }
     },
     {
+      "headline": "A Normal GTA 6 Police Chase Turned Into 6-Star Chaos",
+      "creator": "Phunix",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=iWrYrsVXTS0",
+      "stream_timestamp_offset": "00:08:30",
+      "section_range": "*00:08:30-00:09:35",
+      "viral_hook": "WITNESS THE POLICE CHASE MELTDOWN!",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just when I thought I'd seen it all... What's the craziest police chase you've ever experienced in GTA 6? Share your DMs or comments below!",
+        "title": "GTA 6 6-Star Chaos Unleashed! #Shorts #GTA6",
+        "source_views": 202194,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "Aaj Karenge Bank Robbery in GTA 6 🛑 (Day 5)",
       "creator": "Live Insaan",
       "event_category": "INDIAN_GAMER_GTA6",
@@ -1279,6 +1298,27 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-11T18:12:31.645552+00:00",
         "media_id": "18123382067087466"
+      }
+    },
+    {
+      "headline": "Can I Convince AI That First Person GTA 6 is REAL Life?",
+      "creator": "Brecci Plays",
+      "event_category": "VEHICLE_PHYSICS",
+      "stream_url": "https://www.youtube.com/watch?v=MsdC1UH3WZY",
+      "stream_timestamp_offset": "00:04:37",
+      "section_range": "*00:04:37-00:05:42",
+      "viral_hook": "IS GTA 6 REAL LIFE OR NOT?",
+      "priority": 76,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just when I thought I knew what was real... Can AI fool me into thinking I'm playing GTA 6 in real life? DM me your theories and let's get the debate started! #GamingDebate #GTA6",
+        "title": "GTA 6 Convinced Me It's REAL #Shorts #GTA6",
+        "source_views": 4716782,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-02T01:48:31.909397+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
@@ -3075,17 +3115,16 @@
       "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
       "stream_timestamp_offset": "00:01:21",
       "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHO DUMPED WHOM IN GTA 6?",
+      "viral_hook": "WHO DUMPED WHO IN GTA 6?",
       "priority": 64,
-      "status": "SKIPPED_DEDUP",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched the new GTA 6 ending scene and I'm still reeling from the twist! Who do you think made the right choice? Share your thoughts in the comments below! #GTA6Community #GamingDebates",
-        "title": "GTA 6 Ending Scene REACTION! #Shorts #GTA6",
-        "source_views": 287162,
+        "caption": "Just watched the new GTA 6 ending scene and I'm SHOOK! Who do you think dumped the other? DM me your thoughts and let's get a debate going! #GTA6 #GamingDebates #AFGuidesHD",
+        "title": "GTA 6 Ending Scene REACT",
+        "source_views": 287166,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T00:49:32.498235+00:00"
+        "duration_sec": 65
       }
     },
     {
@@ -4760,8 +4799,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T00:30:58.989952+00:00",
-        "_consecutive_failures": 4
+        "_processing_started_at": "2027-01-02T01:38:00.231881+00:00",
+        "_consecutive_failures": 5
       }
     },
     {
@@ -5127,6 +5166,28 @@
         "media_id": "18191366683420855",
         "_consecutive_failures": 1,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "GTA 6 Ne DIMAAG HILA DIYA 🤯 (Grand Theft Auto 6 Gameplay Trailer)",
+      "creator": "Mythpat and MythPlays",
+      "event_category": "INDIAN_GAMER_GTA6",
+      "stream_url": "https://www.youtube.com/watch?v=ftOAikxrZl8",
+      "stream_timestamp_offset": "00:05:40",
+      "section_range": "*00:05:40-00:06:45",
+      "viral_hook": "WHAT'S NEXT FOR GROUNDBRAKER?",
+      "priority": 80,
+      "status": "FAILED_PERMANENT",
+      "metadata_json": {
+        "caption": "Just watched the new GTA 6 trailer and I'm SHOOK! What do you guys think about the new setting? DM me your thoughts and let's get a debate going! #GamingCommunity #GTA6Trailer",
+        "title": "GTA 6 Gameplay Trailer REACTION! #Shorts #GTA6",
+        "source_views": 4348261,
+        "is_live": false,
+        "has_facecam": true,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-02T01:47:05.388437+00:00",
+        "_perm_failed": true,
+        "_fail_reason": "unplayable_source"
       }
     },
     {
@@ -6234,27 +6295,6 @@
       }
     },
     {
-      "headline": "GTA 6 – Robbing BIGGEST BANKS With Jason and Lucia! (Crazy 5-Star Police Chase Escape)",
-      "creator": "Champs Network",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
-      "stream_timestamp_offset": "00:07:02",
-      "section_range": "*00:07:02-00:08:07",
-      "viral_hook": "WHAT'S THE LARGEST BANK HEIST?",
-      "priority": 62,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "OMG, you won't believe what Jason and Lucia just pulled off! 'Did they get away with the loot?' DM me your thoughts! #GamingCommunity #GTA6",
-        "title": "GTA 6 BIGGEST BANK HEIST #Shorts #GTA6",
-        "source_views": 308794,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T00:51:38.671996+00:00",
-        "_consecutive_failures": 1
-      }
-    },
-    {
       "headline": "GTA 6 – STEALING A FIGHTER JET FROM MILITARY BASE + INSANE 5-STAR MILITARY ESCAPE!",
       "creator": "ZeroLagz Games",
       "event_category": "5_STAR_POLICE",
@@ -7091,8 +7131,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T00:33:05.323080+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2027-01-02T01:39:51.780951+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -7102,19 +7142,18 @@
       "creator": "REACT",
       "event_category": "LIVE_STREAM_REACTION",
       "stream_url": "https://www.youtube.com/watch?v=g21oqfMOImY",
-      "stream_timestamp_offset": "00:20:00",
-      "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "BOYFRIENDS PLAY GTA 6 IN SECRET?",
+      "stream_timestamp_offset": "00:09:01",
+      "section_range": "*00:09:01-00:10:06",
+      "viral_hook": "WHAT SHE SAW WHILE HE WAS AWAY",
       "priority": 75,
       "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just watched my bf play GTA 6 for 5 hours straight and I'm still shaking. Did he really think I wouldn't find out? #GTA6Community #GamersReactions #GamingSecrets",
-        "title": "GTA 6 Girlfriend Reaction #Shorts #GTA6",
-        "source_views": 243159,
+        "caption": "Just watched my bf play GTA6 for 10 hours straight and I'm still trying to figure out what's going on in this game... But what really got me was when he started talking to this girl in the game... Is he cheating on me? DM me if you're a gamer and have any thoughts!",
+        "title": "GTA6 BF Caught Cheating? #Shorts #GTA6",
+        "source_views": 244714,
         "is_live": false,
         "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T00:49:32.496873+00:00"
+        "duration_sec": 65
       }
     },
     {
@@ -8254,25 +8293,6 @@
       }
     },
     {
-      "headline": "I Pushed GTA 6's Police System to Its LIMIT… How Good Is It REALLY??",
-      "creator": "L321",
-      "event_category": "5_STAR_POLICE",
-      "stream_url": "https://www.youtube.com/watch?v=MiWiwrvpEaY",
-      "stream_timestamp_offset": "00:05:28",
-      "section_range": "*00:05:28-00:06:33",
-      "viral_hook": "GTA 6 Cops Got SERIOUSLY TOUGH NOW!",
-      "priority": 62,
-      "status": "SCHEDULED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 and I'm SHOOK! The police system is on a whole new level! I'm not sure if I'm a hero or a villain anymore. What do you guys think? Share your thoughts in the comments below!",
-        "title": "GTA 6 Police System REVEALED #Shorts #GTA6",
-        "source_views": 243156,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65
-      }
-    },
-    {
       "headline": "I Raced Kai Cenat To $1,000,000 In GTA 6..",
       "creator": "Live Speedy",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -8759,8 +8779,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T00:44:55.338019+00:00",
-        "_consecutive_failures": 2,
+        "_processing_started_at": "2027-01-02T01:42:05.181871+00:00",
+        "_consecutive_failures": 3,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -11844,6 +11864,25 @@
       }
     },
     {
+      "headline": "THE BOYS GTA 6 - LIVE",
+      "creator": "The Boys Gaming",
+      "event_category": "LIVE_STREAM_REACTION",
+      "stream_url": "https://www.youtube.com/watch?v=yb1sV-lDWsU",
+      "stream_timestamp_offset": "00:30:00",
+      "section_range": "*00:30:00-00:31:05",
+      "viral_hook": "GTA 6 LEAKS TODAY? WE FOUND OUT!",
+      "priority": 75,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just got my hands on some exclusive info about GTA 6! Share your theories in the comments below! What do you think about the new map? Let's discuss! #GTA6Theories #GamingCommunity",
+        "title": "GTA 6 REACTIONS #Shorts #GTA6",
+        "source_views": 894621,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "THE COOK CHALLENGE WITH CHEF RAMSAY | Platabush Animation",
       "creator": "PlataBush",
       "event_category": "LEARNED_NICHE_WINNER",
@@ -11998,7 +12037,7 @@
       "section_range": "*00:08:14-00:09:19",
       "viral_hook": "IS TACO TRUCK DAY FINALLY HERE?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "FAILED_PERMANENT",
       "metadata_json": {
         "caption": "Just got my hands on the latest GTA 6 leak and I'm SHOOK! What do you guys think about these taco trucks? Are they ready for the big leagues? DM me your thoughts! @DashieGames",
         "title": "GTA 6 HYPE IS REAL! #Shorts #GTA6",
@@ -12592,8 +12631,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-02T00:49:32.673200+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2027-01-02T01:44:15.291791+00:00",
+        "_consecutive_failures": 2
       }
     },
     {
