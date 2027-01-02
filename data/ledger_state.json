@@ -3075,17 +3075,17 @@
       "stream_url": "https://www.youtube.com/watch?v=g6C4Ikh6yQE",
       "stream_timestamp_offset": "00:01:21",
       "section_range": "*00:01:21-00:02:26",
-      "viral_hook": "WHAT'S GOING ON IN GTA 6?",
+      "viral_hook": "WHO DUMPED WHOM IN GTA 6?",
       "priority": 64,
       "status": "SKIPPED_DEDUP",
       "metadata_json": {
-        "caption": "OMG just watched Jason DUMP Lucia in GTA 6 and I'm still reeling from the ending scene! What do you guys think? Should Lucia have dumped Jason instead? Share your thoughts in the comments below! #GTA6 #GamingDebates #LuciaVsJason",
-        "title": "GTA 6 Jason vs Lucia ENDING",
-        "source_views": 287166,
+        "caption": "Just watched the new GTA 6 ending scene and I'm still reeling from the twist! Who do you think made the right choice? Share your thoughts in the comments below! #GTA6Community #GamingDebates",
+        "title": "GTA 6 Ending Scene REACTION! #Shorts #GTA6",
+        "source_views": 287162,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T23:53:21.499695+00:00"
+        "_processing_started_at": "2027-01-02T00:49:32.498235+00:00"
       }
     },
     {
@@ -4760,8 +4760,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T23:42:26.547905+00:00",
-        "_consecutive_failures": 3
+        "_processing_started_at": "2027-01-02T00:30:58.989952+00:00",
+        "_consecutive_failures": 4
       }
     },
     {
@@ -5497,27 +5497,6 @@
         "duration_sec": 65,
         "_processing_started_at": "2026-12-02T20:13:17.033787+00:00",
         "media_id": "18123577715102161",
-        "_consecutive_failures": 1
-      }
-    },
-    {
-      "headline": "GTA 6 WTF and Funny Moments! #11",
-      "creator": "Zynxize",
-      "event_category": "VEHICLE_PHYSICS",
-      "stream_url": "https://www.youtube.com/watch?v=by4ZqU_aQo4",
-      "stream_timestamp_offset": "00:06:55",
-      "section_range": "*00:06:55-00:08:00",
-      "viral_hook": "GTA 6 LEAKS REVEAL SHOCKING TRUTH!",
-      "priority": 68,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just watched the latest GTA 6 leak and I'm still trying to process it all. What do you guys think about the new gameplay mechanics? Share your thoughts in the comments below and let's get the conversation started!",
-        "title": "GTA 6 Funny Moments #11 #Shorts #GTA6",
-        "source_views": 229694,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T23:51:11.029727+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -6261,17 +6240,17 @@
       "stream_url": "https://www.youtube.com/watch?v=OzTrwPr2Ovs",
       "stream_timestamp_offset": "00:07:02",
       "section_range": "*00:07:02-00:08:07",
-      "viral_hook": "WILL THEY GET AWAY WITH $100M?",
+      "viral_hook": "WHAT'S THE LARGEST BANK HEIST?",
       "priority": 62,
       "status": "FAILED",
       "metadata_json": {
-        "caption": "Just watched Jason and Lucia rob the biggest bank in Liberty City... but will they escape the 5-star police chase? Thoughts? DM me your reactions! Should they have taken the cash or not? Let's discuss!",
-        "title": "GTA 6 Bank Heist Gone Wrong! #Shorts #GTA6",
-        "source_views": 308726,
+        "caption": "OMG, you won't believe what Jason and Lucia just pulled off! 'Did they get away with the loot?' DM me your thoughts! #GamingCommunity #GTA6",
+        "title": "GTA 6 BIGGEST BANK HEIST #Shorts #GTA6",
+        "source_views": 308794,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T23:53:21.900338+00:00",
+        "_processing_started_at": "2027-01-02T00:51:38.671996+00:00",
         "_consecutive_failures": 1
       }
     },
@@ -6707,26 +6686,6 @@
       }
     },
     {
-      "headline": "GTA VI - Netflix First Look! - Group Reaction!!",
-      "creator": "The Normies",
-      "event_category": "LEARNED_NICHE_WINNER",
-      "stream_url": "https://www.youtube.com/watch?v=bcWemwMLhmM",
-      "stream_timestamp_offset": "00:30:00",
-      "section_range": "*00:30:00-00:31:05",
-      "viral_hook": "WHAT'S NEXT FOR GTA VI?!",
-      "priority": 75,
-      "status": "SKIPPED_DEDUP",
-      "metadata_json": {
-        "caption": "Just watched the #GTA6 Netflix first look with the crew! Thoughts? 'Is this the end of the GTA series?' Let me know in the comments! DM us your theories! #Gaming #GTA6",
-        "title": "GTA VI Netflix First Look! #Shorts #GTA6",
-        "source_views": 621500,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T23:47:24.679072+00:00"
-      }
-    },
-    {
       "headline": "GTA VI Gameplay Reveal - MinnMax's Live Reaction",
       "creator": "MinnMax",
       "event_category": "LIVE_STREAM_REACTION",
@@ -7124,7 +7083,7 @@
       "section_range": "*00:15:00-00:16:05",
       "viral_hook": "BRO WAS NOT READY 💀😭",
       "priority": 75,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Watch till the end to see the full reaction... 🤯\n\nDid you see this coming? Drop a comment below! 👇\n\n#GTA6 #ViceCity #GamingMoments #ViralReels #GTA6Gameplay #Shorts",
         "title": "Nobody expected this to happen in GTA 6 #Shorts #GTA6",
@@ -7132,8 +7091,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T23:15:26.101371+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2027-01-02T00:33:05.323080+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
       }
@@ -7145,18 +7104,17 @@
       "stream_url": "https://www.youtube.com/watch?v=g21oqfMOImY",
       "stream_timestamp_offset": "00:20:00",
       "section_range": "*00:20:00-00:21:05",
-      "viral_hook": "SHE'S BEEN PLAYING BEHIND HIS BACK?",
+      "viral_hook": "BOYFRIENDS PLAY GTA 6 IN SECRET?",
       "priority": 75,
-      "status": "FAILED",
+      "status": "SCHEDULED",
       "metadata_json": {
-        "caption": "Just got a DM from my bf's 'friend' saying she's been playing GTA 6 with him online. I'm low-key curious, but also kinda salty #GamingCommunity #GTA6Gf",
-        "title": "GTA 6 GF Spotted? #Shorts #GTA6",
-        "source_views": 241722,
+        "caption": "Just watched my bf play GTA 6 for 5 hours straight and I'm still shaking. Did he really think I wouldn't find out? #GTA6Community #GamersReactions #GamingSecrets",
+        "title": "GTA 6 Girlfriend Reaction #Shorts #GTA6",
+        "source_views": 243159,
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T23:47:24.933129+00:00",
-        "_consecutive_failures": 1
+        "_processing_started_at": "2027-01-02T00:49:32.496873+00:00"
       }
     },
     {
@@ -8296,6 +8254,25 @@
       }
     },
     {
+      "headline": "I Pushed GTA 6's Police System to Its LIMIT… How Good Is It REALLY??",
+      "creator": "L321",
+      "event_category": "5_STAR_POLICE",
+      "stream_url": "https://www.youtube.com/watch?v=MiWiwrvpEaY",
+      "stream_timestamp_offset": "00:05:28",
+      "section_range": "*00:05:28-00:06:33",
+      "viral_hook": "GTA 6 Cops Got SERIOUSLY TOUGH NOW!",
+      "priority": 62,
+      "status": "SCHEDULED",
+      "metadata_json": {
+        "caption": "Just played GTA 6 and I'm SHOOK! The police system is on a whole new level! I'm not sure if I'm a hero or a villain anymore. What do you guys think? Share your thoughts in the comments below!",
+        "title": "GTA 6 Police System REVEALED #Shorts #GTA6",
+        "source_views": 243156,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65
+      }
+    },
+    {
       "headline": "I Raced Kai Cenat To $1,000,000 In GTA 6..",
       "creator": "Live Speedy",
       "event_category": "SPEED_LIVE_HIGHLIGHT",
@@ -8774,7 +8751,7 @@
       "section_range": "*00:20:00-00:21:05",
       "viral_hook": "IS GTA 6 A GAME CHANGER?",
       "priority": 75,
-      "status": "FAILED_PERMANENT",
+      "status": "FAILED",
       "metadata_json": {
         "caption": "Just played GTA 6 for the first time and I'm SHOOK! Is it worth the hype? Let me know in the comments below and we can discuss! #Gaming #GTA6",
         "title": "GTA 6 Review - Does it Live Up? #Shorts #GTA6",
@@ -8782,31 +8759,10 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T23:16:49.755789+00:00",
-        "_consecutive_failures": 5,
+        "_processing_started_at": "2027-01-02T00:44:55.338019+00:00",
+        "_consecutive_failures": 2,
         "_perm_failed": true,
         "_fail_reason": "unplayable_source"
-      }
-    },
-    {
-      "headline": "I've NEVER Played GTA Before...DOES GTA 6 LIVE UP TO THE HYPE?!",
-      "creator": "mandersnatch",
-      "event_category": "LIVE_STREAM_REACTION",
-      "stream_url": "https://www.youtube.com/watch?v=pwttrLqfhPM",
-      "stream_timestamp_offset": "00:15:00",
-      "section_range": "*00:15:00-00:16:05",
-      "viral_hook": "IS GTA 6 A DISAPPOINTMENT?!",
-      "priority": 75,
-      "status": "FAILED",
-      "metadata_json": {
-        "caption": "Just played GTA 6 for the first time! Thoughts? DM me your reactions! I'm still trying to wrap my head around the new storyline...what do you guys think? #GamingCommunity #GTA6Review",
-        "title": "GTA 6 HYPE vs REALITY #Shorts #GTA6",
-        "source_views": 179435,
-        "is_live": false,
-        "has_facecam": false,
-        "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T23:49:16.226311+00:00",
-        "_consecutive_failures": 1
       }
     },
     {
@@ -12050,8 +12006,8 @@
         "is_live": false,
         "has_facecam": false,
         "duration_sec": 65,
-        "_processing_started_at": "2027-01-01T23:44:33.724265+00:00",
-        "_consecutive_failures": 4,
+        "_processing_started_at": "2027-01-02T00:46:50.510471+00:00",
+        "_consecutive_failures": 5,
         "_perm_failed": true
       }
     },
@@ -12617,6 +12573,27 @@
         "_processing_started_at": "2026-12-24T03:03:02.283989+00:00",
         "_consecutive_failures": 5,
         "_perm_failed": true
+      }
+    },
+    {
+      "headline": "This GTA 6 Relationship Update Is INSANE - Rockstar Just SECRETLY Changed Jason And Lucia's System!",
+      "creator": "MrBossFTW",
+      "event_category": "EMOTIONAL_STORY_ENDING",
+      "stream_url": "https://www.youtube.com/watch?v=yXseDibHMSY",
+      "stream_timestamp_offset": "00:03:01",
+      "section_range": "*00:03:01-00:04:06",
+      "viral_hook": "WHAT'S GOING ON WITH JASON AND LUCIA?!",
+      "priority": 64,
+      "status": "FAILED",
+      "metadata_json": {
+        "caption": "Just dropped into the latest MrBossFTW stream and I'm FUMING about this new relationship update in GTA 6! What do you guys think about this change? DM me your thoughts and let's get a discussion going! #GTA6 #RockstarGames #GamingCommunity",
+        "title": "GTA 6 Relationship Update SHOCK!",
+        "source_views": 95205,
+        "is_live": false,
+        "has_facecam": false,
+        "duration_sec": 65,
+        "_processing_started_at": "2027-01-02T00:49:32.673200+00:00",
+        "_consecutive_failures": 1
       }
     },
     {
