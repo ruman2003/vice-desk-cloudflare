@@ -1,13 +1,13 @@
 {
   "version": 1,
   "clip_duration_target_sec": 34,
-  "hook_style_preset": "neon_cyan",
+  "hook_style_preset": "neon_green",
   "hook_font_size": 54,
   "hook_duration_ms": 4500,
   "zoom_factor": 1.22,
   "top_facecam_pct": 0.3,
   "subtitles_mode": "verified_lip_sync_only",
-  "caption_tone": "duo_share_banter",
+  "caption_tone": "hot_take_debate",
   "creator_boosts": {
     "CarryisLive": 5,
     "IShowSpeed": 4,
@@ -161,8 +161,7 @@
   ],
   "learned_search_queries": [
     "Asmongold TV   GTA 6 gameplay reaction",
-    "Asmongold Clips GTA 6 gameplay reaction",
-    "Lobby Reactions GTA 6 gameplay reaction"
+    "Asmongold Clips GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
     "#carryminati",
@@ -179,16 +178,6 @@
   ],
   "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2027-01-01T13:42:25.573700+00:00",
-      "reason": "yt_niche_pacing->50s",
-      "changed": {
-        "clip_duration_target_sec": {
-          "from": 42,
-          "to": 50
-        }
-      }
-    },
     {
       "timestamp_utc": "2027-01-01T14:42:22.012765+00:00",
       "reason": "low_watch_5.65s->tighter_pacing, boost_GTAlert",
@@ -300,6 +289,20 @@
         "caption_tone": {
           "from": "hinglish_story_curiosity",
           "to": "duo_share_banter"
+        }
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-02T15:02:17.283050+00:00",
+      "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+      "changed": {
+        "hook_style_preset": {
+          "from": "neon_cyan",
+          "to": "neon_green"
+        },
+        "caption_tone": {
+          "from": "duo_share_banter",
+          "to": "hot_take_debate"
         }
       }
     }
