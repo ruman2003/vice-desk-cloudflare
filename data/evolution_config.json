@@ -161,11 +161,12 @@
   ],
   "learned_search_queries": [
     "Asmongold TV   GTA 6 gameplay reaction",
-    "DashieGames GTA 6 gameplay reaction"
+    "DashieGames GTA 6 gameplay reaction",
+    "Asmongold Clips GTA 6 gameplay reaction"
   ],
   "learned_hashtags": [
-    "#typicalgamer",
     "#fortnite",
+    "#typicalgamer",
     "#carryminati",
     "#modiji",
     "#internet",
@@ -176,22 +177,8 @@
     20,
     22
   ],
-  "last_mutation_reason": "rotate_hook_preset_and_tone, boost_GTAlert",
+  "last_mutation_reason": "boost_GTAlert",
   "adaptation_history": [
-    {
-      "timestamp_utc": "2027-01-01T01:15:15.359938+00:00",
-      "reason": "rotate_hook_preset_and_tone, boost_GTAlert",
-      "changed": {
-        "hook_style_preset": {
-          "from": "neon_cyan",
-          "to": "neon_green"
-        },
-        "caption_tone": {
-          "from": "duo_share_banter",
-          "to": "hot_take_debate"
-        }
-      }
-    },
     {
       "timestamp_utc": "2027-01-01T03:59:18.265140+00:00",
       "reason": "boost_GTAlert",
@@ -322,6 +309,11 @@
           "to": "duo_share_banter"
         }
       }
+    },
+    {
+      "timestamp_utc": "2027-01-02T02:33:38.890147+00:00",
+      "reason": "boost_GTAlert",
+      "changed": {}
     }
   ]
 }

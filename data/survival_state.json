@@ -1,11 +1,11 @@
 {
   "generation": 1,
-  "credits": 178.48,
+  "credits": 176.55,
   "max_credits": 500.0,
   "tier": "CRITICAL",
   "active_strategy": "curiosity_gap_share",
   "total_deaths": 0,
-  "last_checkpoint_utc": "2027-01-02T01:38:00.221740+00:00",
+  "last_checkpoint_utc": "2027-01-02T02:33:38.166259+00:00",
   "last_metrics": {
     "followers": 9,
     "total_views": 262,
@@ -51,7 +51,7 @@
     "avg_watch_time_sec": 0.91,
     "score": 1.47
   },
-  "last_niche_analysis_utc": "2027-01-01T19:43:37.410990+00:00",
+  "last_niche_analysis_utc": "2027-01-02T02:33:31.038994+00:00",
   "niche_insights_summary": {
     "ig_niche_hooks": [
       "The RAREST token in Fortnite! #typicalgamer #fortnite",
@@ -60,8 +60,8 @@
       "YouTuber Lafda Simulator bana diya🤣 Aap bhi banao aur Miami Jao"
     ],
     "ig_niche_hashtags": [
-      "#typicalgamer",
       "#fortnite",
+      "#typicalgamer",
       "#carryminati",
       "#modiji",
       "#internet",
@@ -69,7 +69,8 @@
     ],
     "yt_top_creators": [
       "Asmongold TV  ",
-      "DashieGames"
+      "DashieGames",
+      "Asmongold Clips"
     ],
     "yt_recommended_short_sec": 0,
     "own_peak_hours_utc": [
@@ -78,5 +79,5 @@
       22
     ]
   },
-  "last_insights_fetch_utc": "2027-01-02T00:30:56.649570+00:00"
+  "last_insights_fetch_utc": "2027-01-02T02:33:31.038994+00:00"
 }
